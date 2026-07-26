@@ -1,0 +1,716 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://paper2poster.dev/schemas/paper-representation-1.0.0.json",
+  "title": "Paper2Poster paper representation",
+  "type": "object",
+  "required": [
+    "artifact_type",
+    "schema_version",
+    "document_id",
+    "source",
+    "metadata",
+    "sections",
+    "figures",
+    "tables",
+    "layout",
+    "fusion"
+  ],
+  "properties": {
+    "artifact_type": {
+      "const": "paper2poster.representation"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "document_id": {
+      "type": "string",
+      "pattern": "^sha256:[a-f0-9]{64}$"
+    },
+    "source": {
+      "$ref": "#/$defs/source"
+    },
+    "metadata": {
+      "$ref": "#/$defs/metadata"
+    },
+    "sections": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/section"
+      }
+    },
+    "figures": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/figure"
+      }
+    },
+    "tables": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/table"
+      }
+    },
+    "layout": {
+      "$ref": "#/$defs/layout"
+    },
+    "fusion": {
+      "$ref": "#/$defs/fusion"
+    },
+    "extensions": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "bbox": {
+      "type": "array",
+      "prefixItems": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "number"
+        },
+        {
+          "type": "number"
+        },
+        {
+          "type": "number"
+        }
+      ],
+      "minItems": 4,
+      "maxItems": 4
+    },
+    "confidence": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      }
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "file_name",
+        "sha256",
+        "media_type",
+        "size_bytes",
+        "page_count"
+      ],
+      "properties": {
+        "file_name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "media_type": {
+          "const": "application/pdf"
+        },
+        "size_bytes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "page_count": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "metadata": {
+      "type": "object",
+      "required": [
+        "title",
+        "author",
+        "authors",
+        "abstract",
+        "page_count",
+        "pdf_type",
+        "quality"
+      ],
+      "properties": {
+        "title": {
+          "type": "string"
+        },
+        "author": {
+          "type": "string"
+        },
+        "authors": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "abstract": {
+          "type": "string"
+        },
+        "page_count": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "pdf_type": {
+          "enum": [
+            "digital",
+            "hybrid",
+            "scanned"
+          ]
+        },
+        "quality": {
+          "type": "object",
+          "required": [
+            "text_layer_page_ratio",
+            "dropped_corrupt_text_blocks",
+            "two_column_page_count",
+            "warnings"
+          ],
+          "properties": {
+            "text_layer_page_ratio": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "dropped_corrupt_text_blocks": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "two_column_page_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "warnings": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "paragraph": {
+      "type": "object",
+      "required": [
+        "id",
+        "text",
+        "page_start",
+        "page_end",
+        "bbox",
+        "role",
+        "layout_element_ids",
+        "confidence"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^sec-[0-9]{4}-p[0-9]{4}$"
+        },
+        "text": {
+          "type": "string"
+        },
+        "page_start": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "page_end": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "bbox": {
+          "$ref": "#/$defs/bbox"
+        },
+        "role": {
+          "enum": [
+            "body",
+            "caption",
+            "figure_text",
+            "table_text"
+          ]
+        },
+        "layout_element_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "confidence": {
+          "$ref": "#/$defs/confidence"
+        }
+      },
+      "additionalProperties": false
+    },
+    "section": {
+      "type": "object",
+      "required": [
+        "id",
+        "title",
+        "level",
+        "parent_id",
+        "heading_page",
+        "heading_bbox",
+        "text",
+        "page_start",
+        "page_end",
+        "confidence",
+        "paragraphs"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^sec-[0-9]{4}$"
+        },
+        "title": {
+          "type": "string"
+        },
+        "level": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 4
+        },
+        "parent_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "heading_page": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "heading_bbox": {
+          "$ref": "#/$defs/bbox"
+        },
+        "text": {
+          "type": "string"
+        },
+        "page_start": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "page_end": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "heading_layout_element_id": {
+          "type": "string"
+        },
+        "confidence": {
+          "$ref": "#/$defs/confidence"
+        },
+        "paragraphs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/paragraph"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "image_asset": {
+      "type": "object",
+      "required": [
+        "path",
+        "media_type",
+        "sha256",
+        "width_px",
+        "height_px"
+      ],
+      "properties": {
+        "path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "media_type": {
+          "const": "image/png"
+        },
+        "sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "width_px": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "height_px": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "figure": {
+      "type": "object",
+      "required": [
+        "asset_id",
+        "id",
+        "image_path",
+        "asset",
+        "caption",
+        "caption_bbox",
+        "page",
+        "bbox",
+        "context",
+        "extraction_method",
+        "layout_element_id",
+        "confidence"
+      ],
+      "properties": {
+        "asset_id": {
+          "type": "string",
+          "pattern": "^fig-[0-9]{4}$"
+        },
+        "id": {
+          "type": "string"
+        },
+        "image_path": {
+          "type": "string"
+        },
+        "asset": {
+          "$ref": "#/$defs/image_asset"
+        },
+        "caption": {
+          "type": "string"
+        },
+        "caption_bbox": {
+          "$ref": "#/$defs/bbox"
+        },
+        "page": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "bbox": {
+          "$ref": "#/$defs/bbox"
+        },
+        "context": {
+          "type": "string"
+        },
+        "extraction_method": {
+          "type": "string"
+        },
+        "layout_element_id": {
+          "type": "string"
+        },
+        "confidence": {
+          "$ref": "#/$defs/confidence"
+        }
+      },
+      "additionalProperties": false
+    },
+    "table": {
+      "type": "object",
+      "required": [
+        "asset_id",
+        "id",
+        "caption",
+        "caption_bbox",
+        "content",
+        "page",
+        "bbox",
+        "image_path",
+        "asset",
+        "extraction_method",
+        "layout_element_id",
+        "confidence"
+      ],
+      "properties": {
+        "asset_id": {
+          "type": "string",
+          "pattern": "^tbl-[0-9]{4}$"
+        },
+        "id": {
+          "type": "string"
+        },
+        "caption": {
+          "type": "string"
+        },
+        "caption_bbox": {
+          "$ref": "#/$defs/bbox"
+        },
+        "content": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "page": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "bbox": {
+          "$ref": "#/$defs/bbox"
+        },
+        "image_path": {
+          "type": "string"
+        },
+        "asset": {
+          "$ref": "#/$defs/image_asset"
+        },
+        "extraction_method": {
+          "type": "string"
+        },
+        "layout_element_id": {
+          "type": "string"
+        },
+        "confidence": {
+          "$ref": "#/$defs/confidence"
+        }
+      },
+      "additionalProperties": false
+    },
+    "layout_element": {
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "bbox",
+        "reading_order",
+        "column",
+        "confidence"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "type": {
+          "enum": [
+            "text",
+            "figure",
+            "table"
+          ]
+        },
+        "bbox": {
+          "$ref": "#/$defs/bbox"
+        },
+        "reading_order": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "column": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "confidence": {
+          "$ref": "#/$defs/confidence"
+        },
+        "text": {
+          "type": "string"
+        },
+        "ref_id": {
+          "type": "string"
+        },
+        "label": {
+          "type": "string"
+        },
+        "container_id": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "page": {
+      "type": "object",
+      "required": [
+        "page",
+        "width",
+        "height",
+        "structure",
+        "elements"
+      ],
+      "properties": {
+        "page": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "width": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "height": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "structure": {
+          "type": "object",
+          "required": [
+            "type",
+            "columns",
+            "spanning_element_ids",
+            "confidence"
+          ],
+          "properties": {
+            "type": {
+              "enum": [
+                "single_column",
+                "two_column",
+                "empty"
+              ]
+            },
+            "columns": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "id",
+                  "bbox"
+                ],
+                "properties": {
+                  "id": {
+                    "type": "string"
+                  },
+                  "bbox": {
+                    "$ref": "#/$defs/bbox"
+                  }
+                },
+                "additionalProperties": false
+              }
+            },
+            "spanning_element_ids": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "confidence": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            }
+          },
+          "additionalProperties": false
+        },
+        "elements": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/layout_element"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "layout": {
+      "type": "object",
+      "required": [
+        "coordinate_system",
+        "pages"
+      ],
+      "properties": {
+        "coordinate_system": {
+          "type": "object",
+          "required": [
+            "origin",
+            "unit",
+            "bbox_format"
+          ],
+          "properties": {
+            "origin": {
+              "const": "top-left"
+            },
+            "unit": {
+              "const": "pdf-point"
+            },
+            "bbox_format": {
+              "const": [
+                "x0",
+                "y0",
+                "x1",
+                "y1"
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        "pages": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/page"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "fusion": {
+      "type": "object",
+      "required": [
+        "sources",
+        "counts",
+        "confidence",
+        "warnings"
+      ],
+      "properties": {
+        "sources": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "required": [
+              "path",
+              "sha256"
+            ],
+            "properties": {
+              "path": {
+                "type": "string"
+              },
+              "sha256": {
+                "$ref": "#/$defs/sha256"
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "counts": {
+          "type": "object",
+          "required": [
+            "pages",
+            "sections",
+            "figures",
+            "tables"
+          ],
+          "properties": {
+            "pages": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "sections": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "figures": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "tables": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "additionalProperties": false
+        },
+        "confidence": {
+          "$ref": "#/$defs/confidence"
+        },
+        "warnings": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}
