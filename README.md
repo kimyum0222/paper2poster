@@ -1,15 +1,22 @@
-# Paper2Poster: grounded paper parsing and understanding
+# Paper2Poster: grounded paper understanding and poster planning
 
 Paper2Poster Module 1 converts a local research-paper PDF into structured text,
 reusable figure and table crops, positioned page elements, and a validated
 `paper_representation.json`. Module 2 guides the Agent running this Skill
 through paper understanding and produces a validated
-`semantic_representation.json` for Poster Planning.
+`semantic_representation.json`. Module 3.1 guides the Agent through Poster
+Narrative Planning and produces `poster_narrative.json`. Module 3.2 turns that
+narrative into concise, source-grounded `poster_content.json`. Module 3.3
+organizes that content into an abstract layout specification and produces
+`poster_spec.json`.
 
 No Python component calls an LLM. Python handles deterministic PDF work,
 prompt/context preparation, Agent-response validation, and artifact assembly.
-The Agent running this Skill is responsible for semantic reasoning. Neither
-module designs the poster.
+The Agent running this Skill is responsible for semantic and narrative
+reasoning and final poster copy. Module 3.1 does not generate copy, while
+Module 3.2 does not generate layout. Module 3.3 plans relative spatial
+organization but does not calculate coordinates, choose fonts, draw, or
+generate SVG.
 
 ## Requirements
 
@@ -37,18 +44,30 @@ paper_representation.json
 Module 2 — Paper understanding
 semantic_representation.json
     ↓
-Module 3 — Poster planning
-poster planning artifact
+Module 3.1 — Poster Narrative Planning
+poster_narrative.json
+    ↓
+Module 3.2 — Poster Content Generation
+poster_content.json
+    ↓
+Module 3.3 — Poster Layout Planning
+poster_spec.json
+    ↓
+Module 4 — SVG rendering (downstream)
 ```
 
 The modules communicate only through validated JSON contracts:
 
 - Module 1 never performs semantic interpretation.
 - Module 2 never reparses the PDF and never generates a poster.
-- Module 3 must use `semantic_representation.json` as its only paper-content
-  input.
-- This repository currently implements Module 1 and Module 2. Module 3 is a
-  downstream integration boundary, not part of the current implementation.
+- Module 3.1 and Module 3.2 use `semantic_representation.json` as their only
+  paper-content source.
+- Module 3.3 takes final Module 3.2 content as its only explicit input,
+  resolves the linked Module 3.1 narrative from validated provenance, and
+  does not reinterpret the paper.
+- This repository implements Module 3.1 narrative planning, Module 3.2 content
+  generation, and Module 3.3 layout planning. SVG rendering remains
+  downstream Module 4 work.
 
 ### Input routing
 
@@ -56,7 +75,9 @@ The modules communicate only through validated JSON contracts:
 | --- | --- | --- |
 | `paper.pdf` | Module 1 | Parse first; continue to Module 2 only when semantic understanding or poster planning is requested |
 | `paper_representation.json` | Module 2 | Validate and build `semantic_representation.json` without rerunning PDF parsing |
-| `semantic_representation.json` | Module 3 | Validate and hand off without rerunning Module 1 or Module 2 |
+| `semantic_representation.json` | Module 3.1 | Validate and build `poster_narrative.json` without rerunning Module 1 or Module 2 |
+| `poster_narrative.json` plus matching semantics | Module 3.2 | Validate both and build `poster_content.json` without regenerating upstream artifacts |
+| `poster_content.json` | Module 3.3 | Resolve and verify its linked narrative, then build `poster_spec.json` without rewriting content or rereading semantics |
 
 ### Module inputs and outputs
 
@@ -64,10 +85,26 @@ The modules communicate only through validated JSON contracts:
 | --- | --- | --- | --- |
 | Module 1 | Local research-paper PDF | `paper_representation.json` | `figures/`, `tables/`, `validation_report.json`, deterministic intermediate/debug files |
 | Module 2 | Validated `paper_representation.json` plus its local Figure/Table assets | `semantic_representation.json` | `semantic_validation_report.json`, `semantic_intermediate/` prompts, contexts, and Agent responses |
-| Module 3 | Validated `semantic_representation.json` only | Poster planning artifact | Defined by the future Module 3 contract |
+| Module 3.1 | Validated `semantic_representation.json` only | `poster_narrative.json` | `poster_narrative_validation_report.json`, `poster_intermediate/` prompts, contexts, and Agent response |
+| Module 3.2 | Matching validated `poster_narrative.json` and `semantic_representation.json` | `poster_content.json` | `poster_content_validation_report.json`, `poster_intermediate/` prompts, context, and Agent response |
+| Module 3.3 | Validated `poster_content.json`; narrative resolved from its provenance | `poster_spec.json` | `poster_spec_validation_report.json`, `poster_intermediate/` prompt, context, and Agent response |
 
-`document_id` remains unchanged between Module 1 and Module 2. Neither module
-overwrites the output of another module.
+`document_id` remains unchanged across Modules 1, 2, 3.1, 3.2, and 3.3. No
+module overwrites an upstream artifact.
+
+### Integration invariants
+
+- Module 2 rejects poster sections, layout, coordinates, typography, final
+  copy, and rendering instructions.
+- Module 3.1 produces story decisions only; Module 3.2 produces visible copy
+  only; Module 3.3 produces abstract spatial organization only.
+- Every Module 3.1 and 3.2 source reference must resolve to a Module 2 content
+  element, claim, evidence item, or contribution as required by its schema.
+- Every `poster_spec.json` section must resolve to one
+  `poster_content.json` section, and every selected visual must resolve to its
+  existing caption block.
+- Modules 1 through 3 never create SVG. Module 4 is the first stage allowed to
+  calculate geometry, measure fonts, draw, or emit SVG.
 
 ## Usage examples
 
@@ -110,7 +147,7 @@ python module2/analyze_paper.py prepare \
 Continue through contributions, Figure/Table analysis, evidence mapping, and
 final assembly. Module 1 files remain unchanged.
 
-### Example 3: Poster-planning handoff
+### Example 3: Poster Narrative Planning
 
 When `semantic_validation_report.json` contains `"valid": true`, provide:
 
@@ -118,8 +155,36 @@ When `semantic_validation_report.json` contains `"valid": true`, provide:
 paper2poster-output/semantic_representation.json
 ```
 
-as the only paper-content input to Module 3. Module 3 must not reinterpret
-`paper.pdf` or depend on Module 1 layout internals.
+as the only paper-content input to Module 3.1. Module 3.1 must not reinterpret
+`paper.pdf` or depend on Module 1 layout internals. Run the Module 3.1 workflow
+documented below to produce `poster_narrative.json`.
+
+### Example 4: Poster Content Generation
+
+When both upstream validation reports are valid, provide:
+
+```text
+paper2poster-output/poster_narrative.json
+paper2poster-output/semantic_representation.json
+```
+
+to Module 3.2. It preserves the narrative sections and produces final
+source-grounded section titles, headlines, bullets, captions, and result
+highlights in `poster_content.json`.
+
+### Example 5: Poster Layout Planning
+
+Provide the Module 3.2 output:
+
+```text
+paper2poster-output/poster_content.json
+```
+
+Module 3.3 selects an abstract layout family, assigns each section to a named
+region, and assigns relative visual sizes. It produces `poster_spec.json`
+without copying or rewriting poster text and without generating coordinates,
+fonts, or SVG. It safely resolves `poster_narrative.json` from the path stored
+in the content artifact and verifies that file against the stored SHA-256.
 
 Example user requests:
 
@@ -317,6 +382,211 @@ the required `audience_question` and `communication_role` fields. Version 4
 retains the Figure ontologies and communication fields. This is an
 intentionally breaking contract change: regenerate the Module 2 artifact or
 use an explicit migration step.
+
+## Module 3.1: Poster Narrative Planning
+
+Module 3.1 follows the same explicit Agent handoff and contains no model
+client:
+
+```text
+prepare narrative prompt/context
+        ↓
+running Agent selects the grounded poster story
+        ↓
+save and validate the Agent response
+        ↓
+assemble poster_narrative.json
+```
+
+Prepare:
+
+```bash
+python module3/plan_narrative.py prepare \
+  paper2poster-output/semantic_representation.json \
+  --workspace paper2poster-output/poster_intermediate
+```
+
+The Agent reads
+`poster_intermediate/prompts/poster_narrative.md`, authors exactly one JSON
+response, then saves it:
+
+```bash
+python module3/plan_narrative.py save \
+  paper2poster-output/semantic_representation.json \
+  --workspace paper2poster-output/poster_intermediate \
+  --response agent-poster-narrative.json
+```
+
+Build the immutable artifact and validation report:
+
+```bash
+python module3/build_poster_narrative.py \
+  paper2poster-output/semantic_representation.json \
+  --workspace paper2poster-output/poster_intermediate
+```
+
+Validate an existing artifact independently:
+
+```bash
+python module3/validate_narrative.py \
+  paper2poster-output/poster_narrative.json
+```
+
+The formal Draft 2020-12 contract is
+`module3/schemas/poster-narrative.schema.json`. It fixes the audience logic to
+`problem → gap → insight → solution → evidence`, requires every story beat and
+section to resolve to Module 2 IDs, and permits `visual_story` to select only
+existing figures and tables.
+
+`poster_narrative.json` contains internal planning language only:
+
+- one grounded core message;
+- five ordered narrative beats;
+- required/supporting/optional semantic sections;
+- selected Figure/Table participation and narrative reasons;
+- input identity, provenance, coverage, and warnings.
+
+It contains no final headline or body copy, no spatial regions, no coordinates,
+no typography, and no rendering instructions. Those remain downstream Module
+3.2, Module 3.3, and Module 4 responsibilities.
+
+## Module 3.2: Poster Content Generation
+
+Module 3.2 uses the same local Agent handoff and contains no model client:
+
+```text
+prepare filtered narrative/semantic context
+        ↓
+running Agent authors concise grounded content
+        ↓
+save and validate every content/source relationship
+        ↓
+assemble poster_content.json
+```
+
+Prepare:
+
+```bash
+python module3/generate_content.py prepare \
+  paper2poster-output/poster_narrative.json \
+  paper2poster-output/semantic_representation.json \
+  --workspace paper2poster-output/poster_intermediate
+```
+
+The Agent reads `poster_intermediate/prompts/poster_content.md`, authors one
+JSON response, then saves it:
+
+```bash
+python module3/generate_content.py save \
+  paper2poster-output/poster_narrative.json \
+  paper2poster-output/semantic_representation.json \
+  --workspace paper2poster-output/poster_intermediate \
+  --response agent-poster-content.json
+```
+
+Build the immutable artifact and validation report:
+
+```bash
+python module3/build_poster_content.py \
+  paper2poster-output/poster_narrative.json \
+  paper2poster-output/semantic_representation.json \
+  --workspace paper2poster-output/poster_intermediate
+```
+
+Validate independently:
+
+```bash
+python module3/validate_content.py \
+  paper2poster-output/poster_content.json
+```
+
+The Draft 2020-12 contract is
+`module3/schemas/poster-content.schema.json`. Every visible section title has
+`title_source_ids`; every headline, bullet, caption, and result highlight has
+`source_ids`, `claim_ids`, and `evidence_ids`. The validator enforces:
+
+- the exact Module 3.1 section IDs and logical order;
+- source/claim/evidence membership in the corresponding narrative section;
+- exactly one caption for every Figure/Table selected by `visual_story`;
+- numeric tokens grounded in the referenced source, claim, or evidence;
+- upstream document identity and artifact hashes;
+- closed schemas that reject layout, typography, coordinates, and rendering
+  fields.
+
+The content is final visible copy for downstream planning, but it contains no
+spatial regions, placement, dimensions, fonts, color system, or SVG.
+
+## Module 3.3: Poster Layout Planning
+
+Module 3.3 uses the same local Agent handoff and contains no model client:
+
+```text
+prepare content and provenance-linked narrative context
+        ↓
+running Agent plans abstract spatial organization
+        ↓
+save and validate every allocation
+        ↓
+assemble poster_spec.json
+```
+
+Prepare:
+
+```bash
+python module3/plan_layout.py prepare \
+  paper2poster-output/poster_content.json \
+  --workspace paper2poster-output/poster_intermediate
+```
+
+The Agent reads `poster_intermediate/prompts/poster_spec.md`, authors one JSON
+response, then saves it:
+
+```bash
+python module3/plan_layout.py save \
+  paper2poster-output/poster_content.json \
+  --workspace paper2poster-output/poster_intermediate \
+  --response agent-poster-spec.json
+```
+
+Build the immutable artifact and validation report:
+
+```bash
+python module3/build_poster_spec.py \
+  paper2poster-output/poster_content.json \
+  --workspace paper2poster-output/poster_intermediate
+```
+
+Validate independently:
+
+```bash
+python module3/validate_spec.py \
+  paper2poster-output/poster_spec.json
+```
+
+The Draft 2020-12 contract is
+`module3/schemas/poster-spec.schema.json`. It supports four layout families:
+`three_column`, `two_column`, `central_method`, and `story_flow`. Each family
+has named abstract regions; these region labels are templates, not
+coordinates.
+
+The validator enforces:
+
+- every Module 3.2 section appears exactly once and preserves its reading
+  order;
+- section priority, relative `space_weight`, and compatible named positions;
+- every Module 3.1 visual selection appears exactly once and links to its
+  Module 3.2 caption block;
+- relative visual size levels (`small`, `medium`, `large`, or `hero`) and at
+  most one hero visual;
+- exact upstream document identity and content/narrative hashes;
+- safe automatic narrative resolution from `poster_content.json` provenance;
+- a closed schema that rejects coordinates, font instructions, copied content,
+  and SVG.
+
+`poster_spec.json` is the Module 4 handoff contract. Module 4 resolves abstract
+positions, weights, size levels, reading order, and rendering hints into a
+concrete canvas, coordinates, typography, and SVG. Module 4 reads visible text
+from `poster_content.json`; Module 3.3 never duplicates that text.
 
 ## Module 1 quick start
 
@@ -573,6 +843,26 @@ Run the offline test suite:
 python -m unittest discover -s tests -v
 ```
 
+Run only the Module 3 integration contract matrix:
+
+```bash
+python -m unittest tests.test_module3_integration -v
+```
+
+The offline matrix uses reduced, source-grounded fixtures representing three
+paper styles:
+
+- Agent: ReAct;
+- CV: ResNet;
+- LLM: LLaMA.
+
+Each fixture completes Module 3.1 → 3.2 → 3.3 and exercises a different layout
+family. The tests validate all three JSON Schemas, source grounding, artifact
+hashes, the single-input Module 3.3 interface, exact layout-to-content
+coverage, and the absence of SVG output. Negative probes verify that Module 2
+rejects poster layout, Module 3.1/3.2 reject SVG fields, unknown content
+sources fail, and an incomplete layout cannot pass.
+
 Run the grounded Module 2 evaluation after producing three local Module 1
 artifacts:
 
@@ -604,6 +894,14 @@ The tests generate PDFs at runtime and cover:
 - structured table extraction;
 - positioned layout and cross-artifact fusion;
 - cross-PDF fusion rejection;
+- Module 3.1 story-flow, cross-reference, visual-selection, and input-hash
+  validation;
+- Module 3.2 content grounding, section boundaries, visual captions, numeric
+  traceability, and both input hashes;
+- Module 3.3 layout-family constraints, exact section allocation, reading
+  order, visual/caption linkage, relative sizing, single-content-input
+  provenance resolution, and upstream hashes;
+- Agent/ReAct, CV/ResNet, and LLM/LLaMA Module 3 integration contracts;
 - one-command build and full schema/asset validation.
 
 Release review also uses temporary, uncommitted copies of three public paper

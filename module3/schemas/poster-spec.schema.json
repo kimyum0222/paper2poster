@@ -1,0 +1,506 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://paper2poster.dev/schemas/poster-spec-1.0.0.json",
+  "title": "Paper2Poster poster layout specification",
+  "description": "Template-level spatial organization for grounded poster content. It contains no coordinates, font rendering, drawing commands, or SVG.",
+  "type": "object",
+  "required": [
+    "artifact_type",
+    "schema_version",
+    "document_id",
+    "source",
+    "provenance",
+    "layout",
+    "visual_elements",
+    "rendering_hints",
+    "quality"
+  ],
+  "properties": {
+    "artifact_type": {
+      "const": "paper2poster.poster_spec"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "document_id": {
+      "$ref": "#/$defs/documentId"
+    },
+    "source": {
+      "$ref": "#/$defs/source"
+    },
+    "provenance": {
+      "$ref": "#/$defs/provenance"
+    },
+    "layout": {
+      "$ref": "#/$defs/layout"
+    },
+    "visual_elements": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/visualElement"
+      }
+    },
+    "rendering_hints": {
+      "$ref": "#/$defs/renderingHints"
+    },
+    "quality": {
+      "$ref": "#/$defs/quality"
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "documentId": {
+      "type": "string",
+      "pattern": "^sha256:[a-f0-9]{64}$"
+    },
+    "relativePath": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^(?!/)(?![A-Za-z]:[\\\\/])(?!.*(?:^|[\\\\/])\\.\\.(?:[\\\\/]|$)).+"
+    },
+    "sectionId": {
+      "type": "string",
+      "pattern": "^poster-sec-[0-9]{3}$"
+    },
+    "sectionIdList": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/sectionId"
+      },
+      "uniqueItems": true
+    },
+    "visualSourceId": {
+      "type": "string",
+      "pattern": "^(fig|tbl)-[0-9]{4}$"
+    },
+    "contentBlockId": {
+      "type": "string",
+      "pattern": "^content-[0-9]{4}$"
+    },
+    "layoutType": {
+      "enum": [
+        "three_column",
+        "two_column",
+        "central_method",
+        "story_flow"
+      ]
+    },
+    "position": {
+      "enum": [
+        "column_1",
+        "column_2",
+        "column_3",
+        "left_support",
+        "center_focus",
+        "right_support",
+        "flow_start",
+        "flow_middle",
+        "flow_end"
+      ]
+    },
+    "sectionPriority": {
+      "enum": [
+        "primary",
+        "secondary",
+        "supporting"
+      ]
+    },
+    "layoutSection": {
+      "type": "object",
+      "required": [
+        "id",
+        "position",
+        "priority",
+        "space_weight",
+        "order_in_position",
+        "keep_together"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/sectionId"
+        },
+        "position": {
+          "$ref": "#/$defs/position"
+        },
+        "priority": {
+          "$ref": "#/$defs/sectionPriority"
+        },
+        "space_weight": {
+          "description": "Relative template area only; not a coordinate or physical size.",
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 3
+        },
+        "order_in_position": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "keep_together": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    },
+    "layout": {
+      "type": "object",
+      "required": [
+        "type",
+        "rationale",
+        "reading_order",
+        "sections"
+      ],
+      "properties": {
+        "type": {
+          "$ref": "#/$defs/layoutType"
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 300
+        },
+        "reading_order": {
+          "$ref": "#/$defs/sectionIdList"
+        },
+        "sections": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/layoutSection"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "displayRole": {
+      "enum": [
+        "context",
+        "focal_insight",
+        "focal_method",
+        "primary_evidence",
+        "supporting_evidence",
+        "comparison"
+      ]
+    },
+    "sizeLevel": {
+      "enum": [
+        "small",
+        "medium",
+        "large",
+        "hero"
+      ]
+    },
+    "captionPosition": {
+      "enum": [
+        "below",
+        "side",
+        "adaptive"
+      ]
+    },
+    "visualElement": {
+      "type": "object",
+      "required": [
+        "source_id",
+        "section_id",
+        "caption_block_id",
+        "display_role",
+        "size_level",
+        "caption_position",
+        "order_in_section"
+      ],
+      "properties": {
+        "source_id": {
+          "$ref": "#/$defs/visualSourceId"
+        },
+        "section_id": {
+          "$ref": "#/$defs/sectionId"
+        },
+        "caption_block_id": {
+          "$ref": "#/$defs/contentBlockId"
+        },
+        "display_role": {
+          "$ref": "#/$defs/displayRole"
+        },
+        "size_level": {
+          "$ref": "#/$defs/sizeLevel"
+        },
+        "caption_position": {
+          "$ref": "#/$defs/captionPosition"
+        },
+        "order_in_section": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "renderingHints": {
+      "type": "object",
+      "required": [
+        "orientation",
+        "reading_direction",
+        "density",
+        "section_gap_level",
+        "content_overflow_policy"
+      ],
+      "properties": {
+        "orientation": {
+          "enum": [
+            "portrait",
+            "landscape"
+          ]
+        },
+        "reading_direction": {
+          "enum": [
+            "left_to_right",
+            "top_to_bottom"
+          ]
+        },
+        "density": {
+          "enum": [
+            "airy",
+            "balanced",
+            "compact"
+          ]
+        },
+        "section_gap_level": {
+          "enum": [
+            "small",
+            "medium",
+            "large"
+          ]
+        },
+        "content_overflow_policy": {
+          "const": "fail"
+        }
+      },
+      "additionalProperties": false
+    },
+    "layoutPlanningOutput": {
+      "type": "object",
+      "required": [
+        "layout",
+        "visual_elements",
+        "rendering_hints"
+      ],
+      "properties": {
+        "layout": {
+          "$ref": "#/$defs/layout"
+        },
+        "visual_elements": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/visualElement"
+          }
+        },
+        "rendering_hints": {
+          "$ref": "#/$defs/renderingHints"
+        }
+      },
+      "additionalProperties": false
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "poster_content_path",
+        "poster_content_sha256",
+        "poster_content_schema_version",
+        "poster_narrative_path",
+        "poster_narrative_sha256",
+        "poster_narrative_schema_version"
+      ],
+      "properties": {
+        "poster_content_path": {
+          "$ref": "#/$defs/relativePath"
+        },
+        "poster_content_sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "poster_content_schema_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "poster_narrative_path": {
+          "$ref": "#/$defs/relativePath"
+        },
+        "poster_narrative_sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "poster_narrative_schema_version": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "provenance": {
+      "type": "object",
+      "required": [
+        "method",
+        "module",
+        "skill",
+        "skill_version",
+        "generated_at"
+      ],
+      "properties": {
+        "method": {
+          "const": "agent_reasoning"
+        },
+        "module": {
+          "const": "poster_layout_planning"
+        },
+        "skill": {
+          "const": "paper2poster"
+        },
+        "skill_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "generated_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "additionalProperties": false
+    },
+    "warning": {
+      "type": "object",
+      "required": [
+        "code",
+        "severity",
+        "message",
+        "source_ids"
+      ],
+      "properties": {
+        "code": {
+          "type": "string",
+          "pattern": "^[A-Z][A-Z0-9_]*$"
+        },
+        "severity": {
+          "enum": [
+            "info",
+            "warning",
+            "error"
+          ]
+        },
+        "message": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/visualSourceId"
+          },
+          "uniqueItems": true
+        }
+      },
+      "additionalProperties": false
+    },
+    "coverage": {
+      "type": "object",
+      "required": [
+        "section_count",
+        "allocated_section_count",
+        "visual_count",
+        "allocated_visual_count",
+        "positions_used",
+        "hero_visual_count",
+        "allocated_section_ratio",
+        "allocated_visual_ratio"
+      ],
+      "properties": {
+        "section_count": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "allocated_section_count": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "visual_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "allocated_visual_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "positions_used": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/position"
+          },
+          "uniqueItems": true
+        },
+        "hero_visual_count": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "allocated_section_ratio": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "allocated_visual_ratio": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "quality": {
+      "type": "object",
+      "required": [
+        "status",
+        "input_validation",
+        "coverage",
+        "warnings"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "complete",
+            "degraded"
+          ]
+        },
+        "input_validation": {
+          "type": "object",
+          "required": [
+            "content_valid",
+            "narrative_valid",
+            "input_hashes_checked"
+          ],
+          "properties": {
+            "content_valid": {
+              "const": true
+            },
+            "narrative_valid": {
+              "const": true
+            },
+            "input_hashes_checked": {
+              "const": true
+            }
+          },
+          "additionalProperties": false
+        },
+        "coverage": {
+          "$ref": "#/$defs/coverage"
+        },
+        "warnings": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/warning"
+          }
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}
