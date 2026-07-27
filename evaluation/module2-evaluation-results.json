@@ -1,0 +1,382 @@
+{
+  "artifact_type": "paper2poster.module2_evaluation",
+  "schema_version": "4.0.0",
+  "generated_at": "2026-07-27T06:25:03.840705+00:00",
+  "protocol": {
+    "model_api_called": false,
+    "agent_response_mode": "grounded_snapshot_replay",
+    "asset_integrity_checked": true
+  },
+  "cases": [
+    {
+      "name": "agent",
+      "paper_title": "REACT: SYNERGIZING REASONING AND ACTING IN LANGUAGE MODELS",
+      "paper_kind": "Agent 论文",
+      "paper_url": "https://arxiv.org/abs/2210.03629",
+      "input_counts": {
+        "paragraphs": 352,
+        "figures": 5,
+        "tables": 10
+      },
+      "output_path": "/private/tmp/paper2poster-regression-agent/semantic_representation.eval.json",
+      "schema_validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "build_report_agrees": true
+      },
+      "artifact_quality": {
+        "status": "degraded",
+        "warnings": [
+          {
+            "code": "CORRUPT_TEXT_BLOCKS_DROPPED",
+            "severity": "warning",
+            "message": "{\"code\": \"CORRUPT_TEXT_BLOCKS_DROPPED\", \"component\": \"text\"}",
+            "source_ids": []
+          }
+        ]
+      },
+      "module_boundary": {
+        "presentation_fields_rejected": true,
+        "probe_error_codes": [
+          "JSON_SCHEMA",
+          "MODULE_BOUNDARY_VIOLATION"
+        ]
+      },
+      "coverage": {
+        "figures_complete": true,
+        "tables_complete": true,
+        "selected_paragraph_count": 7
+      },
+      "figure_reasonableness": {
+        "all_visual_forms_reasonable": true,
+        "all_scientific_roles_reasonable": true,
+        "all_experiment_roles_reasonable": true,
+        "checks": [
+          {
+            "source_id": "fig-0001",
+            "actual_visual_form": "illustration",
+            "acceptable_visual_forms": [
+              "illustration"
+            ],
+            "visual_form_pass": true,
+            "actual_scientific_role": "key_insight",
+            "acceptable_scientific_roles": [
+              "key_insight"
+            ],
+            "scientific_role_pass": true,
+            "actual_experiment_role": "qualitative",
+            "expected_experiment_role": "qualitative",
+            "experiment_role_pass": true,
+            "actual_communication_role": "illustrate_example",
+            "acceptable_communication_roles": [
+              "illustrate_example"
+            ],
+            "communication_role_pass": true,
+            "audience_question": "How does interleaving reasoning and acting change task-solving trajectories?",
+            "audience_question_pass": true,
+            "ontology_pass": true,
+            "actual_content_type": "qualitative_result",
+            "actual_content_semantic_role": "key_insight"
+          },
+          {
+            "source_id": "fig-0002",
+            "actual_visual_form": "plot",
+            "acceptable_visual_forms": [
+              "plot"
+            ],
+            "visual_form_pass": true,
+            "actual_scientific_role": "analysis",
+            "acceptable_scientific_roles": [
+              "analysis",
+              "evidence",
+              "result"
+            ],
+            "scientific_role_pass": true,
+            "actual_experiment_role": "ablation",
+            "expected_experiment_role": "ablation",
+            "experiment_role_pass": true,
+            "actual_communication_role": "show_evidence",
+            "acceptable_communication_roles": [
+              "show_evidence"
+            ],
+            "communication_role_pass": true,
+            "audience_question": "Does ReAct retain its advantage across different self-consistency sampling budgets?",
+            "audience_question_pass": true,
+            "ontology_pass": true,
+            "actual_content_type": "ablation",
+            "actual_content_semantic_role": "evidence"
+          }
+        ]
+      },
+      "poster_planning_readiness": {
+        "score": 100.0,
+        "ready": true,
+        "story_slots_ready": true,
+        "contributions_ready": true,
+        "evidence_ready": true,
+        "visual_coverage_ready": true,
+        "communication_ready": true,
+        "high_importance_visual_count": 2,
+        "sole_input_contract": {
+          "valid": true,
+          "checks": {
+            "story_sources_resolvable": true,
+            "story_claims_resolvable": true,
+            "contribution_sources_resolvable": true,
+            "contribution_claims_resolvable": true,
+            "evidence_links_resolvable": true,
+            "important_elements_available": true,
+            "visual_candidates_available": true,
+            "visual_assets_embedded": true,
+            "communication_context_embedded": true
+          },
+          "important_element_count": 22,
+          "important_visual_count": 15
+        }
+      }
+    },
+    {
+      "name": "cv",
+      "paper_title": "Deep Residual Learning for Image Recognition",
+      "paper_kind": "CV 论文",
+      "paper_url": "https://arxiv.org/abs/1512.03385",
+      "input_counts": {
+        "paragraphs": 484,
+        "figures": 7,
+        "tables": 14
+      },
+      "output_path": "/private/tmp/paper2poster-regression-cv/semantic_representation.eval.json",
+      "schema_validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "build_report_agrees": true
+      },
+      "artifact_quality": {
+        "status": "degraded",
+        "warnings": [
+          {
+            "code": "CORRUPT_TEXT_BLOCKS_DROPPED",
+            "severity": "warning",
+            "message": "{\"code\": \"CORRUPT_TEXT_BLOCKS_DROPPED\", \"component\": \"text\"}",
+            "source_ids": []
+          }
+        ]
+      },
+      "module_boundary": {
+        "presentation_fields_rejected": true,
+        "probe_error_codes": [
+          "JSON_SCHEMA",
+          "MODULE_BOUNDARY_VIOLATION"
+        ]
+      },
+      "coverage": {
+        "figures_complete": true,
+        "tables_complete": true,
+        "selected_paragraph_count": 6
+      },
+      "figure_reasonableness": {
+        "all_visual_forms_reasonable": true,
+        "all_scientific_roles_reasonable": true,
+        "all_experiment_roles_reasonable": true,
+        "checks": [
+          {
+            "source_id": "fig-0002",
+            "actual_visual_form": "diagram",
+            "acceptable_visual_forms": [
+              "diagram"
+            ],
+            "visual_form_pass": true,
+            "actual_scientific_role": "key_insight",
+            "acceptable_scientific_roles": [
+              "key_insight",
+              "method"
+            ],
+            "scientific_role_pass": true,
+            "actual_experiment_role": null,
+            "expected_experiment_role": null,
+            "experiment_role_pass": true,
+            "actual_communication_role": "explain_method",
+            "acceptable_communication_roles": [
+              "explain_method"
+            ],
+            "communication_role_pass": true,
+            "audience_question": "How does a residual block learn F(x) while preserving the identity path?",
+            "audience_question_pass": true,
+            "ontology_pass": true,
+            "actual_content_type": "method_description",
+            "actual_content_semantic_role": "key_insight"
+          },
+          {
+            "source_id": "fig-0004",
+            "actual_visual_form": "plot",
+            "acceptable_visual_forms": [
+              "plot"
+            ],
+            "visual_form_pass": true,
+            "actual_scientific_role": "evidence",
+            "acceptable_scientific_roles": [
+              "evidence",
+              "result"
+            ],
+            "scientific_role_pass": true,
+            "actual_experiment_role": "main_result",
+            "expected_experiment_role": "main_result",
+            "experiment_role_pass": true,
+            "actual_communication_role": "compare_baseline",
+            "acceptable_communication_roles": [
+              "compare_baseline",
+              "highlight_result"
+            ],
+            "communication_role_pass": true,
+            "audience_question": "Do residual networks optimize better than matched plain networks as depth increases?",
+            "audience_question_pass": true,
+            "ontology_pass": true,
+            "actual_content_type": "comparison",
+            "actual_content_semantic_role": "evidence"
+          }
+        ]
+      },
+      "poster_planning_readiness": {
+        "score": 100.0,
+        "ready": true,
+        "story_slots_ready": true,
+        "contributions_ready": true,
+        "evidence_ready": true,
+        "visual_coverage_ready": true,
+        "communication_ready": true,
+        "high_importance_visual_count": 5,
+        "sole_input_contract": {
+          "valid": true,
+          "checks": {
+            "story_sources_resolvable": true,
+            "story_claims_resolvable": true,
+            "contribution_sources_resolvable": true,
+            "contribution_claims_resolvable": true,
+            "evidence_links_resolvable": true,
+            "important_elements_available": true,
+            "visual_candidates_available": true,
+            "visual_assets_embedded": true,
+            "communication_context_embedded": true
+          },
+          "important_element_count": 27,
+          "important_visual_count": 21
+        }
+      }
+    },
+    {
+      "name": "llm",
+      "paper_title": "LLaMA: Open and Efﬁcient Foundation Language Models",
+      "paper_kind": "LLM 论文",
+      "paper_url": "https://arxiv.org/abs/2302.13971",
+      "input_counts": {
+        "paragraphs": 510,
+        "figures": 3,
+        "tables": 16
+      },
+      "output_path": "/private/tmp/paper2poster-regression-llm/semantic_representation.eval.json",
+      "schema_validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "build_report_agrees": true
+      },
+      "artifact_quality": {
+        "status": "complete",
+        "warnings": []
+      },
+      "module_boundary": {
+        "presentation_fields_rejected": true,
+        "probe_error_codes": [
+          "JSON_SCHEMA",
+          "MODULE_BOUNDARY_VIOLATION"
+        ]
+      },
+      "coverage": {
+        "figures_complete": true,
+        "tables_complete": true,
+        "selected_paragraph_count": 5
+      },
+      "figure_reasonableness": {
+        "all_visual_forms_reasonable": true,
+        "all_scientific_roles_reasonable": true,
+        "all_experiment_roles_reasonable": true,
+        "checks": [
+          {
+            "source_id": "fig-0002",
+            "actual_visual_form": "plot",
+            "acceptable_visual_forms": [
+              "plot"
+            ],
+            "visual_form_pass": true,
+            "actual_scientific_role": "evidence",
+            "acceptable_scientific_roles": [
+              "evidence",
+              "result",
+              "key_insight"
+            ],
+            "scientific_role_pass": true,
+            "actual_experiment_role": "main_result",
+            "expected_experiment_role": "main_result",
+            "experiment_role_pass": true,
+            "actual_communication_role": "highlight_result",
+            "acceptable_communication_roles": [
+              "highlight_result",
+              "show_evidence"
+            ],
+            "communication_role_pass": true,
+            "audience_question": "Does downstream performance continue improving late in pre-training?",
+            "audience_question_pass": true,
+            "ontology_pass": true,
+            "actual_content_type": "quantitative_result",
+            "actual_content_semantic_role": "evidence"
+          }
+        ]
+      },
+      "poster_planning_readiness": {
+        "score": 100.0,
+        "ready": true,
+        "story_slots_ready": true,
+        "contributions_ready": true,
+        "evidence_ready": true,
+        "visual_coverage_ready": true,
+        "communication_ready": true,
+        "high_importance_visual_count": 1,
+        "sole_input_contract": {
+          "valid": true,
+          "checks": {
+            "story_sources_resolvable": true,
+            "story_claims_resolvable": true,
+            "contribution_sources_resolvable": true,
+            "contribution_claims_resolvable": true,
+            "evidence_links_resolvable": true,
+            "important_elements_available": true,
+            "visual_candidates_available": true,
+            "visual_assets_embedded": true,
+            "communication_context_embedded": true
+          },
+          "important_element_count": 24,
+          "important_visual_count": 19
+        }
+      }
+    }
+  ],
+  "aggregate": {
+    "case_count": 3,
+    "schema_valid_cases": 3,
+    "complete_quality_cases": 1,
+    "degraded_quality_cases": 2,
+    "complete_figure_coverage_cases": 3,
+    "poster_sole_input_contract_cases": 3,
+    "module_boundary_rejection_cases": 3,
+    "visual_form_checks_passed": 5,
+    "scientific_role_checks_passed": 5,
+    "experiment_role_checks_passed": 5,
+    "communication_role_checks_passed": 5,
+    "audience_question_checks_passed": 5,
+    "ontology_checks_passed": 5,
+    "ontology_checks_total": 5,
+    "mean_poster_readiness_score": 100.0
+  }
+}

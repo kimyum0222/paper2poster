@@ -1,4 +1,4 @@
 interface:
   display_name: "Paper to Poster"
-  short_description: "Parse research PDFs into structured paper data"
-  default_prompt: "Use $paper2poster to parse this research PDF into a structured paper_representation.json without summarizing it."
+  short_description: "Parse papers and build grounded semantic representations"
+  default_prompt: "Use $paper2poster to parse a research paper or continue from a validated representation and build semantic_representation.json for Poster Planning."

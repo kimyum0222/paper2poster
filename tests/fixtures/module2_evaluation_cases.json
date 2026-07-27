@@ -1,0 +1,1375 @@
+{
+  "agent": {
+    "paper_kind": "Agent 论文",
+    "paper_url": "https://arxiv.org/abs/2210.03629",
+    "expected_title_contains": "REACT",
+    "keywords": [
+      "language agents",
+      "reasoning and acting",
+      "ReAct",
+      "tool use"
+    ],
+    "paragraphs": {
+      "sec-0001-p0001": {
+        "role": "contribution",
+        "content_type": "claim",
+        "description": "The abstract introduces ReAct as an interleaved reasoning-and-acting paradigm and summarizes evaluations on knowledge-intensive reasoning and interactive decision-making tasks.",
+        "message": "ReAct combines reasoning traces, actions, and observations in one agent trajectory.",
+        "score": 0.95,
+        "claim_ids": [
+          "clm-0001",
+          "clm-0002"
+        ],
+        "evidence_ids": [
+          "evd-0001"
+        ]
+      },
+      "sec-0002-p0006": {
+        "role": "problem",
+        "content_type": "background_context",
+        "description": "Chain-of-thought is internally generated and ungrounded, while action-only agents lack reasoning that can guide interaction, creating hallucination and error-propagation failure modes.",
+        "message": "Reason-only and action-only approaches have complementary weaknesses.",
+        "score": 0.86,
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ]
+      },
+      "sec-0002-p0007": {
+        "role": "solution",
+        "content_type": "method_description",
+        "description": "ReAct prompts a language model to interleave verbal reasoning traces with task actions so that reasoning guides plans and observations ground later reasoning.",
+        "message": "Interleaving Thought, Act, and Observation closes the loop between planning and the environment.",
+        "score": 0.97,
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ]
+      },
+      "sec-0002-p0008": {
+        "role": "evidence",
+        "content_type": "benchmark_description",
+        "description": "The paper evaluates ReAct and baselines on HotpotQA, FEVER, ALFWorld, and WebShop, covering both knowledge reasoning and interactive decision making.",
+        "message": "The evaluation spans four benchmarks and two distinct agent capability regimes.",
+        "score": 0.84,
+        "claim_ids": [
+          "clm-0002"
+        ],
+        "evidence_ids": [
+          "evd-0001"
+        ]
+      },
+      "sec-0002-p0009": {
+        "role": "contribution",
+        "content_type": "claim",
+        "description": "The authors explicitly list the ReAct paradigm, broad benchmark evaluation, and systematic ablations and analyses as the paper's contributions.",
+        "message": "The contribution is a method plus cross-task empirical analysis, not a new dataset.",
+        "score": 0.9,
+        "claim_ids": [
+          "clm-0001",
+          "clm-0002",
+          "clm-0003"
+        ],
+        "evidence_ids": [
+          "evd-0001",
+          "evd-0002",
+          "evd-0003"
+        ]
+      },
+      "sec-0007-p0013": {
+        "role": "result",
+        "content_type": "ablation",
+        "description": "The sample-count study shows that hybrid ReAct and self-consistency prompting remains stronger than self-consistency alone across multiple sampling budgets.",
+        "message": "ReAct hybrids achieve strong results with fewer self-consistency samples.",
+        "score": 0.8,
+        "claim_ids": [
+          "clm-0002"
+        ],
+        "evidence_ids": [
+          "evd-0002"
+        ]
+      },
+      "sec-0010-p0001": {
+        "role": "impact",
+        "content_type": "claim",
+        "description": "The conclusion frames ReAct as a simple general method that improves task performance while exposing interpretable decision traces, and records remaining scaling limitations.",
+        "message": "ReAct offers performance and interpretability, but complex action spaces still need more demonstrations.",
+        "score": 0.82,
+        "claim_ids": [
+          "clm-0003"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ]
+      }
+    },
+    "story": {
+      "motivation": {
+        "description": "Language models can reason and can act, but agent systems benefit when these abilities cooperate during task execution.",
+        "message": "Useful language agents must connect deliberation to environmental interaction.",
+        "source_ids": [
+          "sec-0001-p0001"
+        ],
+        "claim_ids": [],
+        "score": 0.9
+      },
+      "problem": {
+        "description": "Reason-only traces can hallucinate because they are not grounded, while action-only trajectories lack high-level planning and recovery.",
+        "message": "Reason-only and action-only agents fail for different, complementary reasons.",
+        "source_ids": [
+          "sec-0002-p0006"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "score": 0.92
+      },
+      "research_gap": {
+        "description": "Prior work largely studies reasoning traces and action generation separately rather than as a unified, general prompting paradigm.",
+        "message": "The missing piece is a general closed loop between reasoning and action.",
+        "source_ids": [
+          "sec-0001-p0001",
+          "sec-0002-p0006"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "score": 0.83
+      },
+      "key_insight": {
+        "description": "Language thoughts can be treated as internal actions that update context without changing the environment, allowing thoughts to guide actions and observations to revise thoughts.",
+        "message": "Make reasoning part of the trajectory rather than a separate preprocessing step.",
+        "source_ids": [
+          "sec-0002-p0007"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "score": 0.97
+      },
+      "solution": {
+        "description": "ReAct prompts an LLM to generate interleaved Thought, Act, and Observation steps for reasoning and decision-making tasks.",
+        "message": "ReAct unifies planning, tool interaction, and feedback in one textual trajectory.",
+        "source_ids": [
+          "sec-0002-p0007"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "score": 0.98
+      },
+      "evidence": {
+        "description": "Experiments across HotpotQA, FEVER, ALFWorld, and WebShop, together with sample-count and failure-mode analyses, compare ReAct with reasoning-only and action-only baselines.",
+        "message": "Broad benchmark results and targeted analyses support the claimed synergy.",
+        "source_ids": [
+          "sec-0002-p0008",
+          "sec-0007-p0013"
+        ],
+        "claim_ids": [
+          "clm-0002",
+          "clm-0003"
+        ],
+        "score": 0.91
+      },
+      "impact": {
+        "description": "ReAct provides a reusable language-agent pattern with interpretable trajectories and a path to human correction and grounded tool use.",
+        "message": "The method improves both agent capability and inspectability.",
+        "source_ids": [
+          "sec-0010-p0001"
+        ],
+        "claim_ids": [
+          "clm-0003"
+        ],
+        "score": 0.84
+      }
+    },
+    "contributions": [
+      {
+        "description": "A prompting method that interleaves language reasoning traces with task-specific actions and environment observations.",
+        "type": "method",
+        "score": 0.98,
+        "source_ids": [
+          "sec-0002-p0007",
+          "fig-0001"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ]
+      },
+      {
+        "description": "A cross-domain empirical analysis, including failure modes, scaling, and sample-budget sensitivity, of reasoning-and-acting agents.",
+        "type": "analysis",
+        "score": 0.84,
+        "source_ids": [
+          "sec-0002-p0009",
+          "fig-0002",
+          "tbl-0002"
+        ],
+        "claim_ids": [
+          "clm-0002",
+          "clm-0003"
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "statement": "Interleaving reasoning traces, actions, and observations lets reasoning guide interaction while external feedback grounds later reasoning.",
+        "type": "key_insight",
+        "source_ids": [
+          "sec-0002-p0007",
+          "fig-0001"
+        ],
+        "score": 0.96,
+        "status": "supported"
+      },
+      {
+        "statement": "ReAct and ReAct hybrids improve performance over action-only or reasoning-only baselines across the evaluated tasks and sampling budgets.",
+        "type": "result",
+        "source_ids": [
+          "sec-0002-p0008",
+          "sec-0007-p0013"
+        ],
+        "score": 0.92,
+        "status": "supported"
+      },
+      {
+        "statement": "ReAct trajectories are more grounded and interpretable, while retaining identifiable reasoning and retrieval failure modes.",
+        "type": "impact",
+        "source_ids": [
+          "sec-0010-p0001",
+          "tbl-0002"
+        ],
+        "score": 0.8,
+        "status": "supported"
+      }
+    ],
+    "evidence": [
+      {
+        "description": "Benchmark tables report ReAct against baselines on HotpotQA, FEVER, ALFWorld, and WebShop.",
+        "type": "benchmark_result",
+        "key_result": "ReAct consistently improves over action-only baselines and is competitive or stronger in the broader comparisons.",
+        "source_ids": [
+          "tbl-0001",
+          "tbl-0003",
+          "tbl-0004"
+        ],
+        "score": 0.93
+      },
+      {
+        "description": "The CoT self-consistency sample-count plot varies the number of samples and compares hybrid strategies.",
+        "type": "ablation",
+        "key_result": "ReAct hybrids stay above self-consistency alone across multiple sample budgets.",
+        "source_ids": [
+          "fig-0002",
+          "sec-0007-p0013"
+        ],
+        "score": 0.84
+      },
+      {
+        "description": "Trajectory comparisons and human-coded failure modes expose grounding, hallucination, reasoning, and search behavior.",
+        "type": "qualitative_result",
+        "key_result": "ReAct grounds decisions through observations and produces inspectable traces, although it introduces its own reasoning and search failures.",
+        "source_ids": [
+          "fig-0001",
+          "tbl-0002",
+          "fig-0005"
+        ],
+        "score": 0.82
+      }
+    ],
+    "links": [
+      {
+        "claim": 1,
+        "evidence": 3,
+        "relation": "supports",
+        "directness": "direct",
+        "strength": 0.88,
+        "explanation": "The side-by-side trajectories directly illustrate how thoughts guide actions and observations update the trajectory."
+      },
+      {
+        "claim": 2,
+        "evidence": 1,
+        "relation": "supports",
+        "directness": "direct",
+        "strength": 0.94,
+        "explanation": "The benchmark tables directly compare ReAct with the relevant baselines."
+      },
+      {
+        "claim": 2,
+        "evidence": 2,
+        "relation": "supports",
+        "directness": "direct",
+        "strength": 0.84,
+        "explanation": "The sample-budget analysis supports robustness of the hybrid advantage."
+      },
+      {
+        "claim": 3,
+        "evidence": 3,
+        "relation": "supports",
+        "directness": "direct",
+        "strength": 0.82,
+        "explanation": "The qualitative traces and failure-mode coding directly expose grounding and interpretability properties."
+      }
+    ],
+    "figures": {
+      "fig-0001": {
+        "visual_form": "illustration",
+        "scientific_role": "key_insight",
+        "experiment_role": "qualitative",
+        "role": "key_insight",
+        "secondary_roles": [
+          "method",
+          "comparison"
+        ],
+        "content_type": "qualitative_result",
+        "description": "Side-by-side HotpotQA and ALFWorld trajectories contrast standard, reasoning-only, action-only, and ReAct prompting, showing where isolated reasoning or action fails and the interleaved trajectory succeeds.",
+        "message": "Thought plus action produces a grounded, goal-directed trajectory that neither component achieves alone.",
+        "score": 0.98,
+        "audience_question": "How does interleaving reasoning and acting change task-solving trajectories?",
+        "communication_role": "illustrate_example",
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ]
+      },
+      "fig-0002": {
+        "visual_form": "plot",
+        "scientific_role": "analysis",
+        "experiment_role": "ablation",
+        "role": "evidence",
+        "secondary_roles": [
+          "result",
+          "comparison"
+        ],
+        "content_type": "ablation",
+        "description": "Two line charts vary the number of chain-of-thought self-consistency trials and compare ReAct hybrids against fixed ReAct, CoT, and self-consistency baselines on HotpotQA and FEVER.",
+        "message": "The ReAct hybrids retain an advantage across sampling budgets and can match many-sample self-consistency with fewer trials.",
+        "score": 0.83,
+        "audience_question": "Does ReAct retain its advantage across different self-consistency sampling budgets?",
+        "communication_role": "show_evidence",
+        "claim_ids": [
+          "clm-0002"
+        ],
+        "evidence_ids": [
+          "evd-0002"
+        ]
+      },
+      "fig-0003": {
+        "visual_form": "plot",
+        "scientific_role": "result",
+        "experiment_role": "main_result",
+        "role": "result",
+        "secondary_roles": [
+          "evidence"
+        ],
+        "content_type": "comparison",
+        "description": "Scaling plots compare prompting and fine-tuning for Standard, CoT, Act, and ReAct across PaLM model sizes on HotpotQA.",
+        "message": "Fine-tuned ReAct scales strongly and can outperform much larger prompted models.",
+        "score": 0.77,
+        "audience_question": "How does ReAct performance change with model scale and fine-tuning?",
+        "communication_role": "highlight_result",
+        "claim_ids": [
+          "clm-0002"
+        ],
+        "evidence_ids": [
+          "evd-0001"
+        ]
+      },
+      "fig-0004": {
+        "visual_form": "illustration",
+        "scientific_role": "evidence",
+        "experiment_role": "qualitative",
+        "role": "evidence",
+        "secondary_roles": [
+          "result"
+        ],
+        "content_type": "case_study",
+        "description": "A HotpotQA example compares methods on a question whose stored label is outdated; only ReAct retrieves current information and reasons to the updated answer.",
+        "message": "Grounded web interaction plus reasoning can overcome stale benchmark labels.",
+        "score": 0.64,
+        "audience_question": "Can grounded interaction recover an up-to-date answer when benchmark labels are stale?",
+        "communication_role": "illustrate_example",
+        "claim_ids": [
+          "clm-0003"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ]
+      },
+      "fig-0005": {
+        "visual_form": "illustration",
+        "scientific_role": "evidence",
+        "experiment_role": "qualitative",
+        "role": "evidence",
+        "secondary_roles": [
+          "impact",
+          "limitation"
+        ],
+        "content_type": "case_study",
+        "description": "A failed ALFWorld ReAct trajectory is corrected by editing two thoughts, after which the action sequence succeeds.",
+        "message": "Readable thought traces create a practical intervention point for human correction.",
+        "score": 0.72,
+        "audience_question": "Can a human correct agent behavior by editing interpretable reasoning traces?",
+        "communication_role": "illustrate_example",
+        "claim_ids": [
+          "clm-0003"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ]
+      }
+    },
+    "table_types": {
+      "tbl-0001": "benchmark_description",
+      "tbl-0002": "qualitative_result",
+      "tbl-0003": "quantitative_result",
+      "tbl-0004": "quantitative_result",
+      "tbl-0005": "comparison",
+      "tbl-0006": "method_description",
+      "tbl-0007": "method_description",
+      "tbl-0008": "method_description",
+      "tbl-0009": "method_description",
+      "tbl-0010": "case_study"
+    },
+    "table_primary_ids": [
+      "tbl-0001",
+      "tbl-0002",
+      "tbl-0003",
+      "tbl-0004"
+    ],
+    "figure_checks": {
+      "fig-0001": {
+        "acceptable_visual_forms": [
+          "illustration"
+        ],
+        "acceptable_scientific_roles": [
+          "key_insight"
+        ],
+        "expected_experiment_role": "qualitative",
+        "acceptable_communication_roles": [
+          "illustrate_example"
+        ]
+      },
+      "fig-0002": {
+        "acceptable_visual_forms": [
+          "plot"
+        ],
+        "acceptable_scientific_roles": [
+          "analysis",
+          "evidence",
+          "result"
+        ],
+        "expected_experiment_role": "ablation",
+        "acceptable_communication_roles": [
+          "show_evidence"
+        ]
+      }
+    }
+  },
+  "cv": {
+    "paper_kind": "CV 论文",
+    "paper_url": "https://arxiv.org/abs/1512.03385",
+    "expected_title_contains": "Residual Learning",
+    "keywords": [
+      "computer vision",
+      "residual networks",
+      "image recognition",
+      "deep learning"
+    ],
+    "paragraphs": {
+      "sec-0001-p0001": {
+        "role": "contribution",
+        "content_type": "claim",
+        "description": "The abstract presents residual learning as a way to optimize substantially deeper image-recognition networks and summarizes ImageNet and CIFAR evidence.",
+        "message": "Residual learning makes very deep networks easier to optimize and more accurate.",
+        "score": 0.97,
+        "claim_ids": [
+          "clm-0001",
+          "clm-0002"
+        ],
+        "evidence_ids": [
+          "evd-0001",
+          "evd-0002"
+        ]
+      },
+      "sec-0001-p0002": {
+        "role": "impact",
+        "content_type": "claim",
+        "description": "The residual representations transfer to detection and segmentation, producing a reported relative COCO detection improvement and multiple competition wins.",
+        "message": "Residual networks generalize beyond classification to major visual recognition tasks.",
+        "score": 0.86,
+        "claim_ids": [
+          "clm-0003"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ]
+      },
+      "sec-0002-p0020": {
+        "role": "problem",
+        "content_type": "background_context",
+        "description": "Increasing depth in plain networks can increase training error even after vanishing gradients are controlled, exposing an optimization degradation problem rather than overfitting.",
+        "message": "Simply stacking layers can make the training objective harder, not just generalization worse.",
+        "score": 0.94,
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [
+          "evd-0001"
+        ]
+      },
+      "sec-0002-p0030": {
+        "role": "key_insight",
+        "content_type": "method_description",
+        "description": "Instead of directly fitting H(x), stacked layers fit the residual F(x)=H(x)-x and recover the target through F(x)+x.",
+        "message": "Learning a residual around identity is easier than learning an unconstrained mapping from scratch.",
+        "score": 0.99,
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [
+          "evd-0001"
+        ]
+      },
+      "sec-0002-p0032": {
+        "role": "evidence",
+        "content_type": "quantitative_result",
+        "description": "The authors summarize controlled ImageNet experiments showing that residual counterparts optimize better than equally sized plain networks and gain accuracy from depth.",
+        "message": "Controlled plain-versus-residual comparisons isolate the value of residual learning.",
+        "score": 0.92,
+        "claim_ids": [
+          "clm-0001",
+          "clm-0002"
+        ],
+        "evidence_ids": [
+          "evd-0001",
+          "evd-0002"
+        ]
+      },
+      "sec-0011-p0052": {
+        "role": "evidence",
+        "content_type": "quantitative_result",
+        "description": "Layer-response magnitudes are smaller in residual networks, supporting the motivating hypothesis that residual functions tend to be closer to zero than unreferenced mappings.",
+        "message": "Internal response analysis is consistent with the residual-learning hypothesis.",
+        "score": 0.71,
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [
+          "evd-0001"
+        ]
+      }
+    },
+    "story": {
+      "motivation": {
+        "description": "Greater depth enriches learned visual representations and had driven progress in image recognition.",
+        "message": "Depth is valuable only if deeper models remain trainable.",
+        "source_ids": [
+          "sec-0001-p0001"
+        ],
+        "claim_ids": [],
+        "score": 0.88
+      },
+      "problem": {
+        "description": "Plain networks exhibit degradation: adding layers can increase training error even when gradients converge.",
+        "message": "The barrier is optimization degradation, not simply overfitting.",
+        "source_ids": [
+          "sec-0002-p0020"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "score": 0.96
+      },
+      "research_gap": {
+        "description": "Existing deep architectures did not provide a simple construction that made identity-like solutions easy for much deeper networks to learn.",
+        "message": "A deeper model needs a parameterization that does not make a good shallow solution harder to reach.",
+        "source_ids": [
+          "sec-0002-p0020",
+          "sec-0002-p0030"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "score": 0.85
+      },
+      "key_insight": {
+        "description": "Parameterize stacked layers as a residual F(x) around an identity shortcut so a near-identity mapping corresponds to a near-zero residual.",
+        "message": "Optimize F(x), then add x back.",
+        "source_ids": [
+          "sec-0002-p0030",
+          "fig-0002"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "score": 0.99
+      },
+      "solution": {
+        "description": "Residual blocks add identity shortcut connections around stacked nonlinear layers and train the resulting deep network end to end.",
+        "message": "Identity shortcuts implement residual learning without adding parameters or substantial computation.",
+        "source_ids": [
+          "sec-0002-p0030",
+          "fig-0002",
+          "fig-0003"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "score": 0.98
+      },
+      "evidence": {
+        "description": "Controlled plain-versus-residual training curves, ImageNet and CIFAR results, and transfer experiments test optimization, classification accuracy, and downstream detection.",
+        "message": "Evidence links the parameterization to easier optimization, depth gains, and transfer.",
+        "source_ids": [
+          "sec-0002-p0032",
+          "fig-0004",
+          "tbl-0003"
+        ],
+        "claim_ids": [
+          "clm-0001",
+          "clm-0002",
+          "clm-0003"
+        ],
+        "score": 0.95
+      },
+      "impact": {
+        "description": "Residual networks enabled substantially deeper backbones and improved classification, detection, localization, and segmentation.",
+        "message": "Residual learning became a broadly useful visual representation backbone.",
+        "source_ids": [
+          "sec-0001-p0002"
+        ],
+        "claim_ids": [
+          "clm-0003"
+        ],
+        "score": 0.9
+      }
+    },
+    "contributions": [
+      {
+        "description": "The residual-learning parameterization and identity-shortcut building block for optimizing very deep neural networks.",
+        "type": "method",
+        "score": 0.99,
+        "source_ids": [
+          "sec-0002-p0030",
+          "fig-0002"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ]
+      },
+      {
+        "description": "Controlled optimization and layer-response analyses that explain why residual networks benefit from increased depth.",
+        "type": "analysis",
+        "score": 0.82,
+        "source_ids": [
+          "sec-0002-p0032",
+          "sec-0011-p0052",
+          "fig-0007"
+        ],
+        "claim_ids": [
+          "clm-0001",
+          "clm-0002"
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "statement": "Residual parameterization with identity shortcuts makes substantially deeper networks easier to optimize than matched plain networks.",
+        "type": "key_insight",
+        "source_ids": [
+          "sec-0002-p0030",
+          "fig-0002"
+        ],
+        "score": 0.98,
+        "status": "supported"
+      },
+      {
+        "statement": "Residual networks gain recognition accuracy from increased depth and achieve strong ImageNet and CIFAR results.",
+        "type": "result",
+        "source_ids": [
+          "sec-0001-p0001",
+          "sec-0002-p0032"
+        ],
+        "score": 0.95,
+        "status": "supported"
+      },
+      {
+        "statement": "Residual representations transfer effectively to object detection and other visual recognition tasks.",
+        "type": "impact",
+        "source_ids": [
+          "sec-0001-p0002"
+        ],
+        "score": 0.86,
+        "status": "supported"
+      }
+    ],
+    "evidence": [
+      {
+        "description": "Matched plain and residual training curves and validation tables compare optimization behavior with no extra parameters in the residual counterpart.",
+        "type": "comparison",
+        "key_result": "Deeper plain networks degrade, whereas residual networks optimize and improve with depth.",
+        "source_ids": [
+          "fig-0001",
+          "fig-0004",
+          "tbl-0002"
+        ],
+        "score": 0.97
+      },
+      {
+        "description": "ImageNet and CIFAR tables report classification error across deep residual variants and prior systems.",
+        "type": "benchmark_result",
+        "key_result": "Deep residual models achieve competitive or leading classification accuracy, including the reported 152-layer ensemble result.",
+        "source_ids": [
+          "tbl-0003",
+          "tbl-0004",
+          "tbl-0005",
+          "tbl-0006"
+        ],
+        "score": 0.94
+      },
+      {
+        "description": "PASCAL, COCO, and ImageNet detection and localization tables evaluate residual backbones downstream.",
+        "type": "benchmark_result",
+        "key_result": "Residual backbones improve detection and localization over the compared VGG-based systems.",
+        "source_ids": [
+          "tbl-0007",
+          "tbl-0008",
+          "tbl-0012",
+          "tbl-0014"
+        ],
+        "score": 0.84
+      }
+    ],
+    "links": [
+      {
+        "claim": 1,
+        "evidence": 1,
+        "relation": "supports",
+        "directness": "direct",
+        "strength": 0.97,
+        "explanation": "The matched training curves directly compare the optimization behavior of plain and residual networks."
+      },
+      {
+        "claim": 2,
+        "evidence": 2,
+        "relation": "supports",
+        "directness": "direct",
+        "strength": 0.95,
+        "explanation": "The classification benchmarks directly report accuracy across depths and architectures."
+      },
+      {
+        "claim": 3,
+        "evidence": 3,
+        "relation": "supports",
+        "directness": "direct",
+        "strength": 0.88,
+        "explanation": "The downstream benchmark tables directly compare residual and prior backbones."
+      }
+    ],
+    "figures": {
+      "fig-0001": {
+        "visual_form": "plot",
+        "scientific_role": "problem",
+        "experiment_role": "main_result",
+        "role": "problem",
+        "secondary_roles": [
+          "motivation",
+          "evidence"
+        ],
+        "content_type": "comparison",
+        "description": "CIFAR-10 training and test curves compare 20-layer and 56-layer plain networks; the deeper model has higher training error as well as test error.",
+        "message": "More layers can make a plain network harder to optimize, exposing the degradation problem.",
+        "score": 0.92,
+        "audience_question": "Why can simply increasing the depth of a plain network hurt optimization?",
+        "communication_role": "explain_problem",
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [
+          "evd-0001"
+        ]
+      },
+      "fig-0002": {
+        "visual_form": "diagram",
+        "scientific_role": "key_insight",
+        "experiment_role": null,
+        "role": "key_insight",
+        "secondary_roles": [
+          "method"
+        ],
+        "content_type": "method_description",
+        "description": "A residual block routes x through two weight layers to learn F(x) while an identity shortcut adds x before the final activation.",
+        "message": "The block learns a residual F(x) and reconstructs the mapping as F(x)+x.",
+        "score": 0.99,
+        "audience_question": "How does a residual block learn F(x) while preserving the identity path?",
+        "communication_role": "explain_method",
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [
+          "evd-0001"
+        ]
+      },
+      "fig-0003": {
+        "visual_form": "architecture",
+        "scientific_role": "method",
+        "experiment_role": null,
+        "role": "method",
+        "secondary_roles": [
+          "comparison"
+        ],
+        "content_type": "system_description",
+        "description": "The diagram aligns VGG-19, a 34-layer plain network, and a 34-layer residual network, highlighting shortcut placement and matched computational scale.",
+        "message": "ResNet changes connectivity through shortcuts while retaining a comparable deep backbone.",
+        "score": 0.8,
+        "audience_question": "How does the ResNet architecture differ from matched plain and VGG networks?",
+        "communication_role": "explain_method",
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": []
+      },
+      "fig-0004": {
+        "visual_form": "plot",
+        "scientific_role": "evidence",
+        "experiment_role": "main_result",
+        "role": "evidence",
+        "secondary_roles": [
+          "result"
+        ],
+        "content_type": "comparison",
+        "description": "ImageNet training and validation curves contrast 18- and 34-layer plain networks with equally sized ResNets.",
+        "message": "Depth hurts the plain network but helps the residual network under the matched setup.",
+        "score": 0.95,
+        "audience_question": "Do residual networks optimize better than matched plain networks as depth increases?",
+        "communication_role": "compare_baseline",
+        "claim_ids": [
+          "clm-0001",
+          "clm-0002"
+        ],
+        "evidence_ids": [
+          "evd-0001"
+        ]
+      },
+      "fig-0005": {
+        "visual_form": "architecture",
+        "scientific_role": "method",
+        "experiment_role": null,
+        "role": "method",
+        "secondary_roles": [],
+        "content_type": "method_description",
+        "description": "The figure compares the basic two-layer residual block with the three-layer bottleneck block used by deeper ResNet-50/101/152 models.",
+        "message": "Bottleneck blocks preserve residual learning while making very deep networks computationally practical.",
+        "score": 0.73,
+        "audience_question": "How does the bottleneck residual block enable deeper ResNet models?",
+        "communication_role": "explain_method",
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": []
+      },
+      "fig-0006": {
+        "visual_form": "plot",
+        "scientific_role": "analysis",
+        "experiment_role": "ablation",
+        "role": "evidence",
+        "secondary_roles": [
+          "result"
+        ],
+        "content_type": "ablation",
+        "description": "CIFAR-10 curves vary depth for plain and residual networks, then compare 110- and 1202-layer residual models.",
+        "message": "Residual optimization continues to very large depth, although the 1202-layer model exposes a generalization limit.",
+        "score": 0.82,
+        "audience_question": "How does network depth affect plain and residual models on CIFAR-10?",
+        "communication_role": "show_evidence",
+        "claim_ids": [
+          "clm-0001",
+          "clm-0002"
+        ],
+        "evidence_ids": [
+          "evd-0002"
+        ]
+      },
+      "fig-0007": {
+        "visual_form": "plot",
+        "scientific_role": "analysis",
+        "experiment_role": null,
+        "role": "evidence",
+        "secondary_roles": [
+          "key_insight"
+        ],
+        "content_type": "quantitative_result",
+        "description": "Layer-response standard deviations are plotted by layer and rank for plain and residual networks of different depths.",
+        "message": "Residual responses are generally smaller, consistent with learning perturbations around identity.",
+        "score": 0.66,
+        "audience_question": "Are learned residual responses smaller than responses in comparable plain networks?",
+        "communication_role": "show_evidence",
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [
+          "evd-0001"
+        ]
+      }
+    },
+    "table_types": {
+      "tbl-0001": "system_description",
+      "tbl-0002": "comparison",
+      "tbl-0003": "quantitative_result",
+      "tbl-0004": "benchmark_description",
+      "tbl-0005": "benchmark_description",
+      "tbl-0006": "quantitative_result",
+      "tbl-0007": "quantitative_result",
+      "tbl-0008": "quantitative_result",
+      "tbl-0009": "quantitative_result",
+      "tbl-0010": "quantitative_result",
+      "tbl-0011": "quantitative_result",
+      "tbl-0012": "benchmark_description",
+      "tbl-0013": "quantitative_result",
+      "tbl-0014": "benchmark_description"
+    },
+    "table_primary_ids": [
+      "tbl-0002",
+      "tbl-0003",
+      "tbl-0006",
+      "tbl-0008"
+    ],
+    "figure_checks": {
+      "fig-0002": {
+        "acceptable_visual_forms": [
+          "diagram"
+        ],
+        "acceptable_scientific_roles": [
+          "key_insight",
+          "method"
+        ],
+        "expected_experiment_role": null,
+        "acceptable_communication_roles": [
+          "explain_method"
+        ]
+      },
+      "fig-0004": {
+        "acceptable_visual_forms": [
+          "plot"
+        ],
+        "acceptable_scientific_roles": [
+          "evidence",
+          "result"
+        ],
+        "expected_experiment_role": "main_result",
+        "acceptable_communication_roles": [
+          "compare_baseline",
+          "highlight_result"
+        ]
+      }
+    }
+  },
+  "llm": {
+    "paper_kind": "LLM 论文",
+    "paper_url": "https://arxiv.org/abs/2302.13971",
+    "expected_title_contains": "LLaMA",
+    "keywords": [
+      "large language models",
+      "foundation models",
+      "scaling",
+      "public data"
+    ],
+    "paragraphs": {
+      "sec-0001-p0001": {
+        "role": "contribution",
+        "content_type": "claim",
+        "description": "The abstract introduces the 7B-to-65B LLaMA model family, public-data-only training, and the headline benchmark comparisons.",
+        "message": "Smaller openly trainable LLaMA models can match or beat much larger foundation models.",
+        "score": 0.98,
+        "claim_ids": [
+          "clm-0001",
+          "clm-0002",
+          "clm-0003"
+        ],
+        "evidence_ids": [
+          "evd-0001",
+          "evd-0002"
+        ]
+      },
+      "sec-0002-p0002": {
+        "role": "research_gap",
+        "content_type": "background_context",
+        "description": "Compute-optimal scaling focused on training budget while underweighting inference cost, which favors smaller models trained for longer at a target performance.",
+        "message": "The practically optimal model depends on inference budget, not training compute alone.",
+        "score": 0.91,
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ]
+      },
+      "sec-0002-p0006": {
+        "role": "solution",
+        "content_type": "system_description",
+        "description": "The work trains a family of 7B-to-65B models on more tokens than common scaling prescriptions to target strong performance across inference budgets.",
+        "message": "Train smaller models longer to improve the performance-efficiency trade-off.",
+        "score": 0.96,
+        "claim_ids": [
+          "clm-0001",
+          "clm-0002"
+        ],
+        "evidence_ids": [
+          "evd-0001",
+          "evd-0003"
+        ]
+      },
+      "sec-0002-p0007": {
+        "role": "key_insight",
+        "content_type": "dataset_description",
+        "description": "Unlike several leading proprietary models, LLaMA trains exclusively on documented publicly available data compatible with model release.",
+        "message": "Competitive foundation models do not require inaccessible proprietary training corpora.",
+        "score": 0.9,
+        "claim_ids": [
+          "clm-0003"
+        ],
+        "evidence_ids": [
+          "evd-0002"
+        ]
+      },
+      "sec-0025-p0001": {
+        "role": "impact",
+        "content_type": "claim",
+        "description": "The conclusion restates the size-efficiency and public-data results and positions model release as a way to broaden research access while acknowledging model risks.",
+        "message": "LLaMA aims to democratize foundation-model research with smaller competitive open models.",
+        "score": 0.88,
+        "claim_ids": [
+          "clm-0002",
+          "clm-0003"
+        ],
+        "evidence_ids": [
+          "evd-0001",
+          "evd-0002"
+        ]
+      }
+    },
+    "story": {
+      "motivation": {
+        "description": "Foundation-model quality had improved through scale, but serving very large models is expensive and many leading training datasets are inaccessible.",
+        "message": "Strong language models should be efficient to run and reproducible from accessible data.",
+        "source_ids": [
+          "sec-0002-p0002",
+          "sec-0002-p0007"
+        ],
+        "claim_ids": [],
+        "score": 0.9
+      },
+      "problem": {
+        "description": "Training-compute-optimal choices can be poor at inference scale, and proprietary data limits reproducibility and access.",
+        "message": "The largest model is not necessarily the most practical model.",
+        "source_ids": [
+          "sec-0002-p0002",
+          "sec-0002-p0007"
+        ],
+        "claim_ids": [
+          "clm-0001",
+          "clm-0003"
+        ],
+        "score": 0.92
+      },
+      "research_gap": {
+        "description": "Prior scaling objectives did not directly optimize the inference-performance trade-off, and no public-data model family matched the strongest closed systems across sizes.",
+        "message": "There was room for smaller, longer-trained, reproducible foundation models.",
+        "source_ids": [
+          "sec-0002-p0002",
+          "sec-0002-p0007"
+        ],
+        "claim_ids": [
+          "clm-0001",
+          "clm-0003"
+        ],
+        "score": 0.86
+      },
+      "key_insight": {
+        "description": "At a target inference budget, a smaller model trained on substantially more tokens can be preferable and remain competitive with much larger models.",
+        "message": "Spend more tokens in training to save parameters at inference.",
+        "source_ids": [
+          "sec-0002-p0002",
+          "sec-0002-p0006"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "score": 0.95
+      },
+      "solution": {
+        "description": "LLaMA is a 7B-to-65B transformer model family trained on one to 1.4 trillion tokens from publicly available sources, with practical architecture and training refinements.",
+        "message": "A family of smaller, longer-trained models targets multiple inference budgets.",
+        "source_ids": [
+          "sec-0001-p0001",
+          "sec-0002-p0006",
+          "sec-0002-p0007"
+        ],
+        "claim_ids": [
+          "clm-0001",
+          "clm-0003"
+        ],
+        "score": 0.97
+      },
+      "evidence": {
+        "description": "Training curves and benchmark tables compare LLaMA sizes with GPT-3, Chinchilla, PaLM, and open models across reasoning, QA, reading, math, code, and MMLU.",
+        "message": "Broad evaluations test both the scaling behavior and headline model comparisons.",
+        "source_ids": [
+          "fig-0001",
+          "fig-0002",
+          "tbl-0003",
+          "tbl-0009"
+        ],
+        "claim_ids": [
+          "clm-0001",
+          "clm-0002"
+        ],
+        "score": 0.94
+      },
+      "impact": {
+        "description": "Releasing competitive models across several sizes lowers the resource barrier for foundation-model research while making limitations and risks inspectable.",
+        "message": "LLaMA broadens access to competitive foundation-model research.",
+        "source_ids": [
+          "sec-0025-p0001"
+        ],
+        "claim_ids": [
+          "clm-0003"
+        ],
+        "score": 0.88
+      }
+    },
+    "contributions": [
+      {
+        "description": "A released family of 7B, 13B, 33B, and 65B foundation language models targeting different inference budgets.",
+        "type": "system",
+        "score": 0.97,
+        "source_ids": [
+          "sec-0001-p0001",
+          "sec-0002-p0006"
+        ],
+        "claim_ids": [
+          "clm-0001",
+          "clm-0002"
+        ]
+      },
+      {
+        "description": "An empirical scaling analysis showing that smaller models trained longer remain competitive and can be preferable for inference.",
+        "type": "analysis",
+        "score": 0.9,
+        "source_ids": [
+          "sec-0002-p0002",
+          "fig-0001",
+          "fig-0002"
+        ],
+        "claim_ids": [
+          "clm-0001",
+          "clm-0002"
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "statement": "For a target inference budget, smaller language models trained on more tokens can offer a better performance-efficiency trade-off.",
+        "type": "key_insight",
+        "source_ids": [
+          "sec-0002-p0002",
+          "sec-0002-p0006"
+        ],
+        "score": 0.94,
+        "status": "supported"
+      },
+      {
+        "statement": "LLaMA-13B outperforms GPT-3 175B on most reported benchmarks, while LLaMA-65B is competitive with leading larger models.",
+        "type": "result",
+        "source_ids": [
+          "sec-0001-p0001",
+          "sec-0025-p0001"
+        ],
+        "score": 0.97,
+        "status": "supported"
+      },
+      {
+        "statement": "Competitive foundation models can be trained exclusively on documented publicly available data and released for research.",
+        "type": "impact",
+        "source_ids": [
+          "sec-0002-p0007",
+          "sec-0025-p0001"
+        ],
+        "score": 0.91,
+        "status": "supported"
+      }
+    ],
+    "evidence": [
+      {
+        "description": "Benchmark tables compare LLaMA model sizes with closed and open foundation models across multiple task families.",
+        "type": "benchmark_result",
+        "key_result": "The reported results support the headline size-efficiency comparisons, including LLaMA-13B versus GPT-3.",
+        "source_ids": [
+          "tbl-0003",
+          "tbl-0004",
+          "tbl-0008",
+          "tbl-0007",
+          "tbl-0009"
+        ],
+        "score": 0.96
+      },
+      {
+        "description": "The pre-training mixture table documents public data sources, proportions, epochs, and disk sizes.",
+        "type": "dataset_statistic",
+        "key_result": "The training corpus is assembled from documented public sources and totals roughly 1.4 trillion tokens.",
+        "source_ids": [
+          "tbl-0001",
+          "sec-0002-p0007"
+        ],
+        "score": 0.9
+      },
+      {
+        "description": "Loss and downstream-performance curves track how model quality evolves over the training-token budget.",
+        "type": "quantitative_result",
+        "key_result": "Model performance continues to improve during long training, including for smaller model sizes.",
+        "source_ids": [
+          "fig-0001",
+          "fig-0002"
+        ],
+        "score": 0.88
+      }
+    ],
+    "links": [
+      {
+        "claim": 1,
+        "evidence": 3,
+        "relation": "supports",
+        "directness": "direct",
+        "strength": 0.88,
+        "explanation": "Training-token curves directly show continued loss and task-performance improvement."
+      },
+      {
+        "claim": 2,
+        "evidence": 1,
+        "relation": "supports",
+        "directness": "direct",
+        "strength": 0.96,
+        "explanation": "The benchmark tables directly compare the named model sizes and baselines."
+      },
+      {
+        "claim": 3,
+        "evidence": 2,
+        "relation": "supports",
+        "directness": "direct",
+        "strength": 0.91,
+        "explanation": "The documented corpus composition directly supports the public-data training claim."
+      }
+    ],
+    "figures": {
+      "fig-0001": {
+        "visual_form": "plot",
+        "scientific_role": "analysis",
+        "experiment_role": null,
+        "role": "evidence",
+        "secondary_roles": [
+          "result"
+        ],
+        "content_type": "quantitative_result",
+        "description": "Training-loss curves plot token budget for the 7B, 13B, 33B, and 65B models, with larger models trained to 1.4 trillion tokens and smaller models to one trillion.",
+        "message": "Loss continues to improve across long training runs and model sizes.",
+        "score": 0.75,
+        "audience_question": "How does training loss evolve with token budget across LLaMA model sizes?",
+        "communication_role": "show_evidence",
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ]
+      },
+      "fig-0002": {
+        "visual_form": "plot",
+        "scientific_role": "evidence",
+        "experiment_role": "main_result",
+        "role": "evidence",
+        "secondary_roles": [
+          "result",
+          "key_insight"
+        ],
+        "content_type": "quantitative_result",
+        "description": "Performance trajectories on question answering and common-sense reasoning are plotted over the number of training tokens.",
+        "message": "Downstream quality keeps improving late in training, supporting longer training at fixed model size.",
+        "score": 0.83,
+        "audience_question": "Does downstream performance continue improving late in pre-training?",
+        "communication_role": "highlight_result",
+        "claim_ids": [
+          "clm-0001",
+          "clm-0002"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ]
+      },
+      "fig-0003": {
+        "visual_form": "illustration",
+        "scientific_role": "method",
+        "experiment_role": "qualitative",
+        "role": "method",
+        "secondary_roles": [
+          "evidence"
+        ],
+        "content_type": "benchmark_description",
+        "description": "Formatted one-shot Natural Questions and TriviaQA examples show the context, question-answer demonstrations, and target expected by the evaluation protocol.",
+        "message": "The figure makes the closed-book QA prompting and answer format concrete.",
+        "score": 0.43,
+        "audience_question": "How are one-shot question-answering examples formatted for evaluation?",
+        "communication_role": "illustrate_example",
+        "claim_ids": [],
+        "evidence_ids": []
+      }
+    },
+    "table_types": {
+      "tbl-0001": "dataset_description",
+      "tbl-0002": "system_description",
+      "tbl-0003": "benchmark_description",
+      "tbl-0004": "quantitative_result",
+      "tbl-0005": "quantitative_result",
+      "tbl-0006": "quantitative_result",
+      "tbl-0007": "quantitative_result",
+      "tbl-0008": "quantitative_result",
+      "tbl-0009": "benchmark_description",
+      "tbl-0010": "comparison",
+      "tbl-0011": "qualitative_result",
+      "tbl-0012": "qualitative_result",
+      "tbl-0013": "qualitative_result",
+      "tbl-0014": "qualitative_result",
+      "tbl-0015": "quantitative_result",
+      "tbl-0016": "quantitative_result"
+    },
+    "table_primary_ids": [
+      "tbl-0001",
+      "tbl-0003",
+      "tbl-0004",
+      "tbl-0009"
+    ],
+    "figure_checks": {
+      "fig-0002": {
+        "acceptable_visual_forms": [
+          "plot"
+        ],
+        "acceptable_scientific_roles": [
+          "evidence",
+          "result",
+          "key_insight"
+        ],
+        "expected_experiment_role": "main_result",
+        "acceptable_communication_roles": [
+          "highlight_result",
+          "show_evidence"
+        ]
+      }
+    }
+  }
+}

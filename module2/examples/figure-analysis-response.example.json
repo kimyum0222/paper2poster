@@ -1,0 +1,49 @@
+{
+  "source_id": "fig-0001",
+  "analysis": {
+    "semantic_role": {
+      "primary": "method",
+      "secondary": [
+        "key_insight"
+      ]
+    },
+    "content_type": "method_description",
+    "semantic_description": "The diagram shows how a memory component feeds retrieved state into the agent's reasoning loop before the next action is selected.",
+    "key_message": "Memory is integrated as an explicit retrieval step inside the reasoning-action loop.",
+    "importance": {
+      "score": 0.9,
+      "level": "essential",
+      "rationale": "The visual explains the central mechanism of the proposed agent."
+    },
+    "audience_question": "How does the proposed agent integrate memory into the reasoning process?",
+    "communication_role": "explain_method",
+    "claim_ids": [
+      "clm-0001"
+    ],
+    "evidence_ids": [],
+    "confidence": {
+      "score": 0.93,
+      "basis": "explicit",
+      "uncertainties": []
+    }
+  },
+  "figure_analysis": {
+    "analysis_id": "fig-analysis-0001",
+    "source_id": "fig-0001",
+    "visual_form": "architecture",
+    "scientific_role": "mechanism",
+    "experiment_role": null,
+    "explanation": "The figure connects memory retrieval, reasoning, and action selection as components of one agent loop.",
+    "audience_question": "How does the proposed agent integrate memory into the reasoning process?",
+    "communication_role": "explain_method",
+    "claim_ids": [
+      "clm-0001"
+    ],
+    "evidence_ids": [],
+    "confidence": {
+      "score": 0.93,
+      "basis": "explicit",
+      "uncertainties": []
+    }
+  }
+}

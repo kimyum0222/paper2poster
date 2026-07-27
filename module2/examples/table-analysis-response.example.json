@@ -1,0 +1,33 @@
+{
+  "source_id": "tbl-0001",
+  "analysis": {
+    "semantic_role": {
+      "primary": "comparison",
+      "secondary": [
+        "evidence",
+        "result"
+      ]
+    },
+    "content_type": "comparison",
+    "semantic_description": "The table compares the proposed method with named baselines across the paper's primary evaluation metrics.",
+    "key_message": "The proposed method improves the main metric while remaining competitive on the secondary metrics.",
+    "importance": {
+      "score": 0.86,
+      "level": "essential",
+      "rationale": "The table contains direct comparative evidence for the main empirical claim."
+    },
+    "audience_question": "How does the proposed method compare with the reported baselines on the main evaluation metrics?",
+    "communication_role": "compare_baseline",
+    "claim_ids": [
+      "clm-0002"
+    ],
+    "evidence_ids": [
+      "evd-0001"
+    ],
+    "confidence": {
+      "score": 0.9,
+      "basis": "explicit",
+      "uncertainties": []
+    }
+  }
+}

@@ -1,12 +1,15 @@
-# Paper2Poster: deterministic paper parsing
+# Paper2Poster: grounded paper parsing and understanding
 
 Paper2Poster Module 1 converts a local research-paper PDF into structured text,
 reusable figure and table crops, positioned page elements, and a validated
-`paper_representation.json`.
+`paper_representation.json`. Module 2 guides the Agent running this Skill
+through paper understanding and produces a validated
+`semantic_representation.json` for Poster Planning.
 
-It does not call an LLM, summarize the paper, interpret claims, or design a
-poster. Python handles deterministic PDF work; the Agent running this Skill is
-responsible for later reasoning.
+No Python component calls an LLM. Python handles deterministic PDF work,
+prompt/context preparation, Agent-response validation, and artifact assembly.
+The Agent running this Skill is responsible for semantic reasoning. Neither
+module designs the poster.
 
 ## Requirements
 
@@ -23,7 +26,299 @@ python -m pip install -r requirements.txt
 No LLM API key, external service, model download, or network connection is
 required at runtime.
 
-## Quick start
+## End-to-end workflow
+
+```text
+Module 1 — PDF parsing
+paper.pdf
+    ↓
+paper_representation.json
+    ↓
+Module 2 — Paper understanding
+semantic_representation.json
+    ↓
+Module 3 — Poster planning
+poster planning artifact
+```
+
+The modules communicate only through validated JSON contracts:
+
+- Module 1 never performs semantic interpretation.
+- Module 2 never reparses the PDF and never generates a poster.
+- Module 3 must use `semantic_representation.json` as its only paper-content
+  input.
+- This repository currently implements Module 1 and Module 2. Module 3 is a
+  downstream integration boundary, not part of the current implementation.
+
+### Input routing
+
+| Supplied input | Start at | Result |
+| --- | --- | --- |
+| `paper.pdf` | Module 1 | Parse first; continue to Module 2 only when semantic understanding or poster planning is requested |
+| `paper_representation.json` | Module 2 | Validate and build `semantic_representation.json` without rerunning PDF parsing |
+| `semantic_representation.json` | Module 3 | Validate and hand off without rerunning Module 1 or Module 2 |
+
+### Module inputs and outputs
+
+| Module | Input | Primary output | Supporting output |
+| --- | --- | --- | --- |
+| Module 1 | Local research-paper PDF | `paper_representation.json` | `figures/`, `tables/`, `validation_report.json`, deterministic intermediate/debug files |
+| Module 2 | Validated `paper_representation.json` plus its local Figure/Table assets | `semantic_representation.json` | `semantic_validation_report.json`, `semantic_intermediate/` prompts, contexts, and Agent responses |
+| Module 3 | Validated `semantic_representation.json` only | Poster planning artifact | Defined by the future Module 3 contract |
+
+`document_id` remains unchanged between Module 1 and Module 2. Neither module
+overwrites the output of another module.
+
+## Usage examples
+
+### Example 1: PDF to semantic representation
+
+Parse the PDF:
+
+```bash
+python scripts/build_paper_representation.py paper.pdf \
+  --output-dir paper2poster-output
+```
+
+Confirm that:
+
+```text
+paper2poster-output/validation_report.json
+```
+
+contains `"valid": true`. Then run the Module 2 workflow described below with:
+
+```text
+input:     paper2poster-output/paper_representation.json
+workspace: paper2poster-output/semantic_intermediate
+output:    paper2poster-output/semantic_representation.json
+```
+
+Do not run Module 2 when Module 1 validation fails.
+
+### Example 2: Start from an existing representation
+
+When a validated representation already exists, skip PDF parsing:
+
+```bash
+python module2/analyze_paper.py prepare \
+  paper2poster-output/paper_representation.json \
+  --stage story \
+  --workspace paper2poster-output/semantic_intermediate
+```
+
+Continue through contributions, Figure/Table analysis, evidence mapping, and
+final assembly. Module 1 files remain unchanged.
+
+### Example 3: Poster-planning handoff
+
+When `semantic_validation_report.json` contains `"valid": true`, provide:
+
+```text
+paper2poster-output/semantic_representation.json
+```
+
+as the only paper-content input to Module 3. Module 3 must not reinterpret
+`paper.pdf` or depend on Module 1 layout internals.
+
+Example user requests:
+
+```text
+Use $paper2poster to parse paper.pdf and build a semantic representation.
+```
+
+```text
+Use $paper2poster to continue from paper_representation.json and perform paper
+understanding without reparsing the PDF.
+```
+
+## Module 2: Agent-driven paper understanding
+
+Module 2 uses an explicit Agent handoff:
+
+```text
+prepare prompt/context
+        ↓
+running Agent reads, reasons, and authors JSON
+        ↓
+save and validate the Agent response
+        ↓
+assemble semantic_representation.json
+```
+
+There is deliberately no model client in `module2/`.
+
+Create a workspace next to `paper_representation.json`:
+
+```bash
+python module2/analyze_paper.py prepare \
+  paper2poster-output/paper_representation.json \
+  --stage story \
+  --workspace paper2poster-output/semantic_intermediate
+```
+
+The command writes:
+
+```text
+semantic_intermediate/
+├── contexts/
+├── prompts/
+└── responses/
+```
+
+The Agent reads `prompts/paper_story.md`, authors a JSON response, and asks the
+script to validate and save it:
+
+```bash
+python module2/analyze_paper.py save \
+  paper2poster-output/paper_representation.json \
+  --stage story \
+  --workspace paper2poster-output/semantic_intermediate \
+  --response agent-paper-story.json
+```
+
+Repeat for contributions:
+
+```bash
+python module2/analyze_paper.py prepare \
+  paper2poster-output/paper_representation.json \
+  --stage contributions \
+  --workspace paper2poster-output/semantic_intermediate
+```
+
+Prepare visual prompts after story and contributions have been saved:
+
+```bash
+python module2/analyze_figures.py prepare \
+  paper2poster-output/paper_representation.json \
+  --workspace paper2poster-output/semantic_intermediate
+
+python module2/analyze_tables.py prepare \
+  paper2poster-output/paper_representation.json \
+  --workspace paper2poster-output/semantic_intermediate
+```
+
+For each rendered prompt, the Agent must inspect the referenced local image and
+save one response:
+
+```bash
+python module2/analyze_figures.py save \
+  paper2poster-output/paper_representation.json \
+  --workspace paper2poster-output/semantic_intermediate \
+  --response agent-fig-0001.json
+
+python module2/analyze_tables.py save \
+  paper2poster-output/paper_representation.json \
+  --workspace paper2poster-output/semantic_intermediate \
+  --response agent-tbl-0001.json
+```
+
+After all visuals are saved, prepare and save the evidence stage:
+
+```bash
+python module2/analyze_paper.py prepare \
+  paper2poster-output/paper_representation.json \
+  --stage evidence \
+  --workspace paper2poster-output/semantic_intermediate
+```
+
+Finally assemble:
+
+```bash
+python module2/build_semantic_representation.py \
+  paper2poster-output/paper_representation.json \
+  --workspace paper2poster-output/semantic_intermediate
+```
+
+This creates:
+
+```text
+paper2poster-output/
+├── semantic_representation.json
+├── semantic_validation_report.json
+└── semantic_intermediate/
+    ├── contexts/
+    ├── prompts/
+    └── responses/
+```
+
+Validate independently with:
+
+```bash
+python module2/validate_semantic.py \
+  paper2poster-output/semantic_representation.json
+```
+
+The formal Draft 2020-12 output contract is
+`module2/schemas/semantic-representation.schema.json`.
+
+Module 2 output contains:
+
+- paper story: motivation, problem, research gap, key insight, solution,
+  evidence, and impact;
+- typed contributions;
+- unified paragraph, figure, table, and optional equation content elements;
+- detailed figure semantics with independent `visual_form`,
+  `scientific_role`, and nullable `experiment_role` ontologies;
+- Figure/Table communication semantics: `audience_question` states the
+  scientific question the visual helps an audience answer, while
+  `communication_role` states why that visual exists in the explanation;
+- normalized claims, evidence nodes, and claim-to-evidence links;
+- source identity, asset references, coverage, and quality warnings.
+
+For every Figure and Table, `communication_role` is exactly one of:
+`explain_problem`, `explain_method`, `explain_algorithm`, `show_evidence`,
+`highlight_result`, `compare_baseline`, or `illustrate_example`.
+
+Module 2 answers **what is important and why it matters to the audience**.
+It does not choose crops, redraws, chart conversions, dimensions, coordinates,
+layout, or final presentation. Those **how to present it** decisions belong
+exclusively to Module 3.
+
+`importance` contains only `score`, `level`, and a semantic `rationale`.
+It does not contain a poster-inclusion decision such as `poster_candidate`.
+Module 3 may use importance as one input to its own selection policy, but
+Module 2 does not make that selection.
+
+The shared score policy is enforced by both stage Schema and the final
+Validator: `essential` is 0.80–1.00, `high` is 0.65–<0.80, `medium` is
+0.45–<0.65, `low` is 0.25–<0.45, and `exclude` is 0.00–<0.25.
+
+Intrinsic source facts copied from Module 1 remain available for grounding:
+paper page references and an asset's native `width_px`/`height_px` describe
+the source document and source image. They are not poster coordinates or
+requested render dimensions.
+
+The semantic validator fails with `MODULE_BOUNDARY_VIOLATION` if a JSON key
+encodes poster/layout/rendering intent, including poster structure or usage,
+layout, columns, coordinates or bounding boxes, font/typography, placement,
+crop/redraw/render instructions, section sizing/order, final copy, or text
+length limits. The output schema is closed and no longer provides an
+unrestricted top-level `extensions` escape hatch.
+
+Example stage responses:
+
+- [Figure analysis example](module2/examples/figure-analysis-response.example.json)
+- [Table analysis example](module2/examples/table-analysis-response.example.json)
+
+The essential visual communication fields look like:
+
+```json
+{
+  "audience_question": "How does the proposed agent integrate memory into the reasoning process?",
+  "communication_role": "explain_method"
+}
+```
+
+Module 2 semantic schema version `4.0.0` removes `poster_candidate`, removes
+the unrestricted output `extensions` object, and explicitly rejects
+Module 3 presentation fields. Version 3 removed `poster_usage` and introduced
+the required `audience_question` and `communication_role` fields. Version 4
+retains the Figure ontologies and communication fields. This is an
+intentionally breaking contract change: regenerate the Module 2 artifact or
+use an explicit migration step.
+
+## Module 1 quick start
 
 Run the complete pipeline:
 
@@ -277,6 +572,26 @@ Run the offline test suite:
 ```bash
 python -m unittest discover -s tests -v
 ```
+
+Run the grounded Module 2 evaluation after producing three local Module 1
+artifacts:
+
+```bash
+python tests/evaluate_module2.py \
+  --case agent=/path/to/react/paper_representation.json \
+  --case cv=/path/to/resnet/paper_representation.json \
+  --case llm=/path/to/llama/paper_representation.json \
+  --json-output evaluation/module2-evaluation-results.json \
+  --markdown-output evaluation/module2-evaluation-report.md
+```
+
+This replays Agent-authored, source-grounded response snapshots through the
+real Module 2 prompt/save/build/validate workflow. It does not call a model API.
+The evaluator checks schema and cross-reference validity, Figure/Table
+coverage, the independent visual-form/scientific-role/experiment-role
+ontologies, the audience question and communication role, and whether Poster
+Planning can resolve its inputs from `semantic_representation.json` alone. It
+also verifies that Module 3 layout/rendering fields are rejected.
 
 The tests generate PDFs at runtime and cover:
 
