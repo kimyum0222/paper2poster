@@ -1,0 +1,54 @@
+{
+  "source_id": "fig-0001",
+  "analysis": {
+    "semantic_role": {
+      "primary": "problem",
+      "secondary": [
+        "motivation",
+        "evidence"
+      ]
+    },
+    "content_type": "comparison",
+    "semantic_description": "CIFAR-10 training and test curves compare 20-layer and 56-layer plain networks; the deeper model has higher training error as well as test error.",
+    "key_message": "More layers can make a plain network harder to optimize, exposing the degradation problem.",
+    "importance": {
+      "score": 0.92,
+      "level": "essential",
+      "rationale": "Agent-authored evaluation annotation grounded in the source."
+    },
+    "claim_ids": [
+      "clm-0001"
+    ],
+    "evidence_ids": [
+      "evd-0001"
+    ],
+    "confidence": {
+      "score": 0.9,
+      "basis": "explicit",
+      "uncertainties": []
+    },
+    "audience_question": "Why can simply increasing the depth of a plain network hurt optimization?",
+    "communication_role": "explain_problem"
+  },
+  "figure_analysis": {
+    "analysis_id": "fig-analysis-0001",
+    "source_id": "fig-0001",
+    "visual_form": "plot",
+    "scientific_role": "problem",
+    "experiment_role": "main_result",
+    "explanation": "CIFAR-10 training and test curves compare 20-layer and 56-layer plain networks; the deeper model has higher training error as well as test error.",
+    "audience_question": "Why can simply increasing the depth of a plain network hurt optimization?",
+    "communication_role": "explain_problem",
+    "claim_ids": [
+      "clm-0001"
+    ],
+    "evidence_ids": [
+      "evd-0001"
+    ],
+    "confidence": {
+      "score": 0.9,
+      "basis": "explicit",
+      "uncertainties": []
+    }
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "artifact_type": "paper2poster.poster_spec",
+  "schema_version": "2.0.0",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "source": {
+    "poster_content_path": "poster_content.json",
+    "poster_content_sha256": "120eef4366c04376d969959b61857b085cd4e11c80004dc68ad9ad9d68ea1697",
+    "poster_content_schema_version": "3.0.0",
+    "poster_narrative_path": "poster_narrative.json",
+    "poster_narrative_sha256": "e444ae7279b760c27c7f702f6f1a2e631f8d594fc64ca31db160f6e3fdadd36c",
+    "poster_narrative_schema_version": "2.0.0"
+  },
+  "provenance": {
+    "method": "agent_reasoning",
+    "module": "poster_layout_planning",
+    "skill": "paper2poster",
+    "skill_version": "1.0.0",
+    "generated_at": "2026-07-29T05:21:18.338781Z"
+  },
+  "layout": {
+    "type": "story_flow",
+    "rationale": "The story_flow developer template matches the paper's planned narrative emphasis.",
+    "reading_order": [
+      "poster-sec-001",
+      "poster-sec-002",
+      "poster-sec-003",
+      "poster-sec-004"
+    ],
+    "sections": [
+      {
+        "id": "poster-sec-001",
+        "position": "flow_start",
+        "priority": "primary",
+        "space_weight": 3,
+        "order_in_position": 1,
+        "keep_together": true,
+        "composition": "visual_lead",
+        "visual_text_relation": "side_by_side",
+        "target_visual_share": "dominant",
+        "density_target": "high",
+        "allow_span": 1,
+        "content_order": [
+          "content-0001",
+          "fig-0001",
+          "content-0002",
+          "content-0003"
+        ]
+      },
+      {
+        "id": "poster-sec-002",
+        "position": "flow_middle",
+        "priority": "supporting",
+        "space_weight": 1,
+        "order_in_position": 1,
+        "keep_together": true,
+        "composition": "text_only",
+        "visual_text_relation": "stacked",
+        "target_visual_share": "none",
+        "density_target": "low",
+        "allow_span": 1,
+        "content_order": [
+          "content-0004"
+        ]
+      },
+      {
+        "id": "poster-sec-003",
+        "position": "flow_middle",
+        "priority": "primary",
+        "space_weight": 3,
+        "order_in_position": 2,
+        "keep_together": true,
+        "composition": "highlight_with_evidence",
+        "visual_text_relation": "side_by_side",
+        "target_visual_share": "balanced",
+        "density_target": "medium",
+        "allow_span": 1,
+        "content_order": [
+          "content-0005",
+          "tbl-0001",
+          "content-0006"
+        ]
+      },
+      {
+        "id": "poster-sec-004",
+        "position": "flow_end",
+        "priority": "secondary",
+        "space_weight": 2,
+        "order_in_position": 1,
+        "keep_together": true,
+        "composition": "text_visual_split",
+        "visual_text_relation": "side_by_side",
+        "target_visual_share": "balanced",
+        "density_target": "medium",
+        "allow_span": 1,
+        "content_order": [
+          "content-0007",
+          "tbl-0002",
+          "content-0008"
+        ]
+      }
+    ]
+  },
+  "visual_elements": [
+    {
+      "source_id": "fig-0001",
+      "section_id": "poster-sec-001",
+      "caption_block_id": "content-0002",
+      "display_role": "focal_method",
+      "size_level": "hero",
+      "caption_position": "below",
+      "order_in_section": 1
+    },
+    {
+      "source_id": "tbl-0001",
+      "section_id": "poster-sec-003",
+      "caption_block_id": "content-0006",
+      "display_role": "primary_evidence",
+      "size_level": "large",
+      "caption_position": "below",
+      "order_in_section": 1
+    },
+    {
+      "source_id": "tbl-0002",
+      "section_id": "poster-sec-004",
+      "caption_block_id": "content-0008",
+      "display_role": "comparison",
+      "size_level": "medium",
+      "caption_position": "below",
+      "order_in_section": 1
+    }
+  ],
+  "rendering_hints": {
+    "orientation": "landscape",
+    "reading_direction": "left_to_right",
+    "density": "balanced",
+    "section_gap_level": "medium",
+    "content_overflow_policy": "fail"
+  },
+  "quality": {
+    "status": "degraded",
+    "input_validation": {
+      "content_valid": true,
+      "narrative_valid": true,
+      "input_hashes_checked": true
+    },
+    "coverage": {
+      "section_count": 4,
+      "allocated_section_count": 4,
+      "visual_count": 3,
+      "allocated_visual_count": 3,
+      "positions_used": [
+        "flow_end",
+        "flow_middle",
+        "flow_start"
+      ],
+      "hero_visual_count": 1,
+      "multi_visual_section_count": 0,
+      "content_order_complete_ratio": 1.0,
+      "allocated_section_ratio": 1.0,
+      "allocated_visual_ratio": 1.0
+    },
+    "warnings": [
+      {
+        "code": "CORRUPT_TEXT_BLOCKS_DROPPED",
+        "severity": "warning",
+        "message": "{\"code\": \"CORRUPT_TEXT_BLOCKS_DROPPED\", \"component\": \"text\"}",
+        "source_ids": []
+      },
+      {
+        "code": "POSTER_IDENTITY_AFFILIATIONS_MISSING",
+        "severity": "warning",
+        "message": "Immutable semantic metadata contains no affiliations; AffiliationBlock will be omitted without inventing institutions.",
+        "source_ids": []
+      }
+    ]
+  }
+}

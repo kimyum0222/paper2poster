@@ -25,9 +25,9 @@ DEFAULT_CONTENT_SCHEMA = (
 DEFAULT_SPEC_SCHEMA = (
     MODULE3_ROOT / "schemas" / "poster-spec.schema.json"
 )
-MODULE3_NARRATIVE_SCHEMA_VERSION = "1.0.0"
-MODULE3_CONTENT_SCHEMA_VERSION = "1.0.0"
-MODULE3_SPEC_SCHEMA_VERSION = "1.0.0"
+MODULE3_NARRATIVE_SCHEMA_VERSION = "2.0.0"
+MODULE3_CONTENT_SCHEMA_VERSION = "3.0.0"
+MODULE3_SPEC_SCHEMA_VERSION = "2.0.0"
 NARRATIVE_OUTPUT_DEFINITION = "narrativePlanningOutput"
 CONTENT_OUTPUT_DEFINITION = "contentGenerationOutput"
 SPEC_OUTPUT_DEFINITION = "layoutPlanningOutput"
@@ -35,6 +35,50 @@ SPEC_OUTPUT_DEFINITION = "layoutPlanningOutput"
 
 class Module3Error(RuntimeError):
     """Raised when Module 3 cannot safely prepare or consume an artifact."""
+
+
+def poster_identity_from_semantic(
+    semantic: Mapping[str, Any],
+) -> dict[str, Any]:
+    """Copy the immutable paper identity into the Module 3.2 handoff.
+
+    Current Module 2 metadata exposes the source title and an ordered list of
+    author strings, but not author-to-affiliation links or affiliations.
+    Author strings are therefore copied one-for-one and are never parsed,
+    normalized, split, or rewritten.
+    """
+    metadata = semantic["metadata"]
+    source_title = metadata["title"]
+    authors = [
+        {
+            "name": name,
+            "affiliation_ids": [],
+        }
+        for name in metadata["authors"]
+    ]
+    return {
+        "source_title": source_title,
+        "display_title": source_title,
+        "authors": authors,
+        "affiliations": [],
+        "logos": [],
+        "source_refs": [
+            "semantic_representation#/metadata/title",
+            "semantic_representation#/metadata/authors",
+        ],
+    }
+
+
+def poster_identity_warning_codes(
+    identity: Mapping[str, Any],
+) -> tuple[str, ...]:
+    """Return deterministic degradation warnings for missing identity fields."""
+    codes: list[str] = []
+    if not identity["authors"]:
+        codes.append("POSTER_IDENTITY_AUTHORS_MISSING")
+    if not identity["affiliations"]:
+        codes.append("POSTER_IDENTITY_AFFILIATIONS_MISSING")
+    return tuple(codes)
 
 
 def load_json_object(path: str | Path) -> dict[str, Any]:

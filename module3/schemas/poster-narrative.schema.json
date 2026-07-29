@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://paper2poster.dev/schemas/poster-narrative-1.0.0.json",
+  "$id": "https://paper2poster.dev/schemas/poster-narrative-2.0.0.json",
   "title": "Paper2Poster poster narrative",
-  "description": "Agent-authored poster story planning. It selects the message, logical flow, required semantic sections, and participating figures/tables without producing final copy or layout.",
+  "description": "Agent-authored, source-grounded poster story planning with a paper-specific archetype and flexible narrative flow. It contains no final copy, geometry, typography, rendering, or SVG.",
   "type": "object",
   "required": [
     "artifact_type",
@@ -20,7 +20,7 @@
       "const": "paper2poster.poster_narrative"
     },
     "schema_version": {
-      "const": "1.0.0"
+      "const": "2.0.0"
     },
     "document_id": {
       "$ref": "#/$defs/documentId"
@@ -35,17 +35,10 @@
       "$ref": "#/$defs/posterStory"
     },
     "sections": {
-      "type": "array",
-      "minItems": 1,
-      "items": {
-        "$ref": "#/$defs/section"
-      }
+      "$ref": "#/$defs/sections"
     },
     "visual_story": {
-      "type": "array",
-      "items": {
-        "$ref": "#/$defs/visualStoryItem"
-      }
+      "$ref": "#/$defs/visualStory"
     },
     "quality": {
       "$ref": "#/$defs/quality"
@@ -129,24 +122,66 @@
     "importance": {
       "enum": [
         "essential",
-        "supporting",
-        "optional"
+        "high",
+        "medium",
+        "low"
       ]
     },
-    "storyStage": {
+    "storyArchetype": {
       "enum": [
+        "problem_solution",
+        "method_first",
+        "system_pipeline",
+        "benchmark_evidence",
+        "concept_explainer",
+        "theory_argument"
+      ]
+    },
+    "narrativeRole": {
+      "enum": [
+        "context",
+        "motivation",
         "problem",
         "gap",
+        "concept",
+        "theory",
+        "hypothesis",
         "insight",
-        "solution",
-        "evidence"
+        "method",
+        "system",
+        "pipeline",
+        "experiment",
+        "comparison",
+        "evidence",
+        "result",
+        "implication",
+        "limitation",
+        "takeaway"
+      ]
+    },
+    "visualRequirement": {
+      "enum": [
+        "required",
+        "preferred",
+        "optional",
+        "none"
+      ]
+    },
+    "preferredComposition": {
+      "enum": [
+        "text_only",
+        "visual_lead",
+        "text_visual_split",
+        "comparison_pair",
+        "result_grid",
+        "highlight_with_evidence"
       ]
     },
     "narrativeBeat": {
       "type": "object",
       "required": [
         "beat_id",
-        "stage",
+        "narrative_role",
         "purpose",
         "key_question",
         "narrative_intent",
@@ -161,8 +196,8 @@
           "type": "string",
           "pattern": "^beat-[0-9]{3}$"
         },
-        "stage": {
-          "$ref": "#/$defs/storyStage"
+        "narrative_role": {
+          "$ref": "#/$defs/narrativeRole"
         },
         "purpose": {
           "type": "string",
@@ -203,97 +238,18 @@
       "additionalProperties": false
     },
     "storyFlow": {
-      "description": "The fixed audience reasoning sequence: problem, gap, insight, solution, evidence.",
+      "description": "A paper-specific logical sequence selected for the declared story archetype.",
       "type": "array",
-      "minItems": 5,
-      "maxItems": 5,
-      "prefixItems": [
-        {
-          "allOf": [
-            {
-              "$ref": "#/$defs/narrativeBeat"
-            },
-            {
-              "properties": {
-                "stage": {
-                  "const": "problem"
-                }
-              }
-            }
-          ]
-        },
-        {
-          "allOf": [
-            {
-              "$ref": "#/$defs/narrativeBeat"
-            },
-            {
-              "properties": {
-                "stage": {
-                  "const": "gap"
-                }
-              }
-            }
-          ]
-        },
-        {
-          "allOf": [
-            {
-              "$ref": "#/$defs/narrativeBeat"
-            },
-            {
-              "properties": {
-                "stage": {
-                  "const": "insight"
-                }
-              }
-            }
-          ]
-        },
-        {
-          "allOf": [
-            {
-              "$ref": "#/$defs/narrativeBeat"
-            },
-            {
-              "properties": {
-                "stage": {
-                  "const": "solution"
-                }
-              }
-            }
-          ]
-        },
-        {
-          "allOf": [
-            {
-              "$ref": "#/$defs/narrativeBeat"
-            },
-            {
-              "properties": {
-                "stage": {
-                  "const": "evidence"
-                },
-                "evidence_ids": {
-                  "allOf": [
-                    {
-                      "$ref": "#/$defs/evidenceIdList"
-                    },
-                    {
-                      "minItems": 1
-                    }
-                  ]
-                }
-              }
-            }
-          ]
-        }
-      ],
-      "items": false
+      "minItems": 2,
+      "maxItems": 8,
+      "items": {
+        "$ref": "#/$defs/narrativeBeat"
+      }
     },
     "posterStory": {
       "type": "object",
       "required": [
+        "story_archetype",
         "main_message",
         "main_message_source_ids",
         "main_message_claim_ids",
@@ -302,6 +258,9 @@
         "story_flow"
       ],
       "properties": {
+        "story_archetype": {
+          "$ref": "#/$defs/storyArchetype"
+        },
         "main_message": {
           "description": "The internal core communication message; it is not a headline or final poster copy.",
           "type": "string",
@@ -344,8 +303,12 @@
       "required": [
         "id",
         "purpose",
+        "narrative_role",
         "key_question",
+        "visual_requirement",
+        "preferred_composition",
         "importance",
+        "no_visual_reason",
         "source_ids",
         "claim_ids",
         "evidence_ids",
@@ -360,12 +323,33 @@
           "type": "string",
           "minLength": 1
         },
+        "narrative_role": {
+          "$ref": "#/$defs/narrativeRole"
+        },
         "key_question": {
           "type": "string",
           "minLength": 1
         },
+        "visual_requirement": {
+          "$ref": "#/$defs/visualRequirement"
+        },
+        "preferred_composition": {
+          "$ref": "#/$defs/preferredComposition"
+        },
         "importance": {
           "$ref": "#/$defs/importance"
+        },
+        "no_visual_reason": {
+          "description": "A concise grounded planning reason when no selected visual serves this section; null when a visual is selected.",
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
         },
         "source_ids": {
           "allOf": [
@@ -389,14 +373,27 @@
       },
       "additionalProperties": false
     },
+    "sections": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 10,
+      "items": {
+        "$ref": "#/$defs/section"
+      }
+    },
     "visualRole": {
       "enum": [
+        "establish_context",
         "establish_problem",
-        "reveal_gap",
-        "explain_insight",
-        "explain_solution",
+        "explain_concept",
+        "explain_method",
+        "illustrate_pipeline",
+        "show_system",
+        "support_argument",
         "show_evidence",
-        "compare_results"
+        "highlight_result",
+        "compare_results",
+        "illustrate_example"
       ]
     },
     "visualStoryItem": {
@@ -437,6 +434,12 @@
       },
       "additionalProperties": false
     },
+    "visualStory": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/visualStoryItem"
+      }
+    },
     "narrativePlanningOutput": {
       "type": "object",
       "required": [
@@ -449,17 +452,10 @@
           "$ref": "#/$defs/posterStory"
         },
         "sections": {
-          "type": "array",
-          "minItems": 1,
-          "items": {
-            "$ref": "#/$defs/section"
-          }
+          "$ref": "#/$defs/sections"
         },
         "visual_story": {
-          "type": "array",
-          "items": {
-            "$ref": "#/$defs/visualStoryItem"
-          }
+          "$ref": "#/$defs/visualStory"
         }
       },
       "additionalProperties": false
@@ -548,24 +544,37 @@
     "coverage": {
       "type": "object",
       "required": [
+        "story_archetype",
         "story_beat_count",
+        "distinct_narrative_role_count",
         "section_count",
         "essential_section_count",
         "visual_count",
         "selected_figure_count",
         "selected_table_count",
-        "core_flow_complete",
+        "required_visual_section_count",
+        "satisfied_required_visual_section_count",
+        "required_visual_satisfaction_ratio",
         "grounded_beat_ratio",
         "grounded_section_ratio",
         "grounded_visual_ratio"
       ],
       "properties": {
+        "story_archetype": {
+          "$ref": "#/$defs/storyArchetype"
+        },
         "story_beat_count": {
-          "const": 5
+          "type": "integer",
+          "minimum": 2,
+          "maximum": 8
+        },
+        "distinct_narrative_role_count": {
+          "type": "integer",
+          "minimum": 1
         },
         "section_count": {
           "type": "integer",
-          "minimum": 1
+          "minimum": 2
         },
         "essential_section_count": {
           "type": "integer",
@@ -583,8 +592,18 @@
           "type": "integer",
           "minimum": 0
         },
-        "core_flow_complete": {
-          "const": true
+        "required_visual_section_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "satisfied_required_visual_section_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "required_visual_satisfaction_ratio": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
         },
         "grounded_beat_ratio": {
           "type": "number",

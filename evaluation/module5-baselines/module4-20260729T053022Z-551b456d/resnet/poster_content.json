@@ -1,0 +1,249 @@
+{
+  "artifact_type": "paper2poster.poster_content",
+  "schema_version": "3.0.0",
+  "document_id": "sha256:1e0651b6810ecba34a3dbc5b5b0209226f889004607c1f203540a48d64e5a93a",
+  "source": {
+    "semantic_representation_path": "semantic_representation.eval.json",
+    "semantic_representation_sha256": "5ee55fe8894a39c6645ea6bf13ca043cccf03c1277998f4eb3444bbf5bab15a7",
+    "semantic_schema_version": "4.0.0",
+    "poster_narrative_path": "poster_narrative.json",
+    "poster_narrative_sha256": "346f920b31d770a2f201a69ed3cd7c596ed0f45a1fde1264b0e1cb9f826d64d8",
+    "poster_narrative_schema_version": "2.0.0"
+  },
+  "provenance": {
+    "method": "agent_reasoning",
+    "module": "poster_content_generation",
+    "skill": "paper2poster",
+    "skill_version": "1.0.0",
+    "generated_at": "2026-07-29T05:21:18.790509Z"
+  },
+  "poster_identity": {
+    "source_title": "Deep Residual Learning for Image Recognition",
+    "display_title": "Deep Residual Learning for Image Recognition",
+    "authors": [
+      {
+        "name": "Kaiming He Xiangyu Zhang Shaoqing Ren Jian Sun",
+        "affiliation_ids": []
+      }
+    ],
+    "affiliations": [],
+    "logos": [],
+    "source_refs": [
+      "semantic_representation#/metadata/title",
+      "semantic_representation#/metadata/authors"
+    ]
+  },
+  "language": "en",
+  "sections": [
+    {
+      "id": "poster-sec-001",
+      "title": "Identity Shortcuts",
+      "title_source_ids": [
+        "sec-0002-p0030"
+      ],
+      "content_blocks": [
+        {
+          "block_id": "content-0001",
+          "type": "method_steps",
+          "text": "The block learns a residual and adds the unchanged input through a shortcut.",
+          "source_ids": [
+            "sec-0002-p0030",
+            "fig-0002"
+          ],
+          "claim_ids": [],
+          "evidence_ids": []
+        },
+        {
+          "block_id": "content-0002",
+          "type": "figure_caption",
+          "text": "The residual block learns a change while the identity path carries the input forward.",
+          "source_ids": [
+            "fig-0002"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "evidence_ids": [
+            "evd-0001"
+          ],
+          "visual_source_id": "fig-0002"
+        },
+        {
+          "block_id": "content-0003",
+          "type": "figure_annotation",
+          "text": "The residual block directly exposes the learned residual and identity shortcut.",
+          "source_ids": [
+            "fig-0002"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "evidence_ids": [
+            "evd-0001"
+          ],
+          "visual_source_id": "fig-0002"
+        }
+      ]
+    },
+    {
+      "id": "poster-sec-002",
+      "title": "Depth Creates Degradation",
+      "title_source_ids": [
+        "sec-0002-p0020"
+      ],
+      "content_blocks": [
+        {
+          "block_id": "content-0004",
+          "type": "problem_statement",
+          "text": "Simply stacking layers can make optimization harder even when overfitting is not the cause.",
+          "source_ids": [
+            "sec-0002-p0020",
+            "fig-0001"
+          ],
+          "claim_ids": [],
+          "evidence_ids": []
+        },
+        {
+          "block_id": "content-0005",
+          "type": "figure_caption",
+          "text": "The deeper plain network has higher training error, revealing degradation rather than overfitting.",
+          "source_ids": [
+            "fig-0001"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "evidence_ids": [
+            "evd-0001"
+          ],
+          "visual_source_id": "fig-0001"
+        }
+      ]
+    },
+    {
+      "id": "poster-sec-003",
+      "title": "Learn the Residual",
+      "title_source_ids": [
+        "sec-0002-p0030"
+      ],
+      "content_blocks": [
+        {
+          "block_id": "content-0006",
+          "type": "section_lede",
+          "text": "Learning a change around identity is easier than learning the full mapping from scratch.",
+          "source_ids": [
+            "sec-0002-p0030"
+          ],
+          "claim_ids": [],
+          "evidence_ids": []
+        }
+      ]
+    },
+    {
+      "id": "poster-sec-004",
+      "title": "Depth Becomes an Advantage",
+      "title_source_ids": [
+        "sec-0002-p0032"
+      ],
+      "content_blocks": [
+        {
+          "block_id": "content-0007",
+          "type": "result_highlight",
+          "text": "Controlled comparisons show deeper residual networks optimize effectively and improve recognition.",
+          "source_ids": [
+            "sec-0002-p0032",
+            "fig-0004",
+            "tbl-0003"
+          ],
+          "claim_ids": [
+            "clm-0001",
+            "clm-0002"
+          ],
+          "evidence_ids": [
+            "evd-0001",
+            "evd-0002"
+          ]
+        },
+        {
+          "block_id": "content-0008",
+          "type": "figure_caption",
+          "text": "Residual networks reverse the degradation pattern in a matched plain-versus-residual comparison.",
+          "source_ids": [
+            "fig-0004"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "evidence_ids": [
+            "evd-0001"
+          ],
+          "visual_source_id": "fig-0004"
+        },
+        {
+          "block_id": "content-0009",
+          "type": "figure_caption",
+          "text": "ImageNet error rates summarize the reported gains across deeper residual models.",
+          "source_ids": [
+            "tbl-0003"
+          ],
+          "claim_ids": [
+            "clm-0002"
+          ],
+          "evidence_ids": [
+            "evd-0002"
+          ],
+          "visual_source_id": "tbl-0003"
+        }
+      ]
+    }
+  ],
+  "quality": {
+    "status": "degraded",
+    "input_validation": {
+      "semantic_valid": true,
+      "narrative_valid": true,
+      "source_checked": true,
+      "assets_checked": true
+    },
+    "coverage": {
+      "section_count": 4,
+      "content_block_count": 9,
+      "block_type_counts": {
+        "section_lede": 1,
+        "problem_statement": 1,
+        "bullet_list": 0,
+        "method_steps": 1,
+        "equation_callout": 0,
+        "key_number": 0,
+        "comparison": 0,
+        "result_highlight": 1,
+        "figure_annotation": 1,
+        "figure_caption": 4,
+        "takeaway": 0
+      },
+      "selected_visual_count": 4,
+      "figure_caption_count": 4,
+      "figure_annotation_count": 1,
+      "captioned_visual_count": 4,
+      "essential_high_section_count": 3,
+      "enriched_essential_high_section_count": 3,
+      "uniformly_sparse_section_count": 1,
+      "grounded_title_ratio": 1.0,
+      "grounded_block_ratio": 1.0
+    },
+    "warnings": [
+      {
+        "code": "CORRUPT_TEXT_BLOCKS_DROPPED",
+        "severity": "warning",
+        "message": "{\"code\": \"CORRUPT_TEXT_BLOCKS_DROPPED\", \"component\": \"text\"}",
+        "source_ids": []
+      },
+      {
+        "code": "POSTER_IDENTITY_AFFILIATIONS_MISSING",
+        "severity": "warning",
+        "message": "Immutable semantic metadata contains no affiliations; AffiliationBlock will be omitted without inventing institutions.",
+        "source_ids": []
+      }
+    ]
+  }
+}

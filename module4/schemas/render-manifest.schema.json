@@ -1,0 +1,650 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://paper2poster.dev/schemas/render-manifest-3.0.0.json",
+  "title": "Paper2Poster deterministic render manifest",
+  "description": "Audit contract for the formal template-aware SVG Renderer. It records every immutable input, resolved and embedded visual asset, rendered text block, template topology, and render completeness.",
+  "type": "object",
+  "required": [
+    "artifact_type",
+    "schema_version",
+    "document_id",
+    "source",
+    "provenance",
+    "template",
+    "header",
+    "visuals",
+    "texts",
+    "quality"
+  ],
+  "properties": {
+    "artifact_type": {
+      "const": "paper2poster.render_manifest"
+    },
+    "schema_version": {
+      "const": "3.0.0"
+    },
+    "document_id": {
+      "$ref": "#/$defs/documentId"
+    },
+    "source": {
+      "$ref": "#/$defs/source"
+    },
+    "provenance": {
+      "$ref": "#/$defs/provenance"
+    },
+    "template": {
+      "$ref": "#/$defs/templateSummary"
+    },
+    "header": {
+      "$ref": "#/$defs/renderedHeader"
+    },
+    "visuals": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/renderedVisual"
+      }
+    },
+    "texts": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/renderedText"
+      }
+    },
+    "quality": {
+      "$ref": "#/$defs/quality"
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "documentId": {
+      "type": "string",
+      "pattern": "^sha256:[a-f0-9]{64}$"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "relativePath": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^(?!/)(?![A-Za-z]:[\\\\/])(?!.*(?:^|[\\\\/])\\.\\.(?:[\\\\/]|$)).+"
+    },
+    "visualSourceId": {
+      "type": "string",
+      "pattern": "^(fig|tbl)-[0-9]{4}$"
+    },
+    "sectionId": {
+      "type": "string",
+      "pattern": "^poster-sec-[0-9]{3}$"
+    },
+    "contentBlockId": {
+      "type": "string",
+      "pattern": "^content-[0-9]{4}$"
+    },
+    "sourceArtifact": {
+      "type": "object",
+      "required": [
+        "path",
+        "sha256",
+        "schema_version"
+      ],
+      "properties": {
+        "path": {
+          "$ref": "#/$defs/relativePath"
+        },
+        "sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "schema_version": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "svgArtifact": {
+      "type": "object",
+      "required": [
+        "path",
+        "sha256"
+      ],
+      "properties": {
+        "path": {
+          "$ref": "#/$defs/relativePath"
+        },
+        "sha256": {
+          "$ref": "#/$defs/sha256"
+        }
+      },
+      "additionalProperties": false
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "template",
+        "layout",
+        "text_layout",
+        "poster_content",
+        "poster_assets",
+        "svg"
+      ],
+      "properties": {
+        "template": {
+          "$ref": "#/$defs/sourceArtifact"
+        },
+        "layout": {
+          "$ref": "#/$defs/sourceArtifact"
+        },
+        "text_layout": {
+          "$ref": "#/$defs/sourceArtifact"
+        },
+        "poster_content": {
+          "$ref": "#/$defs/sourceArtifact"
+        },
+        "poster_assets": {
+          "$ref": "#/$defs/sourceArtifact"
+        },
+        "svg": {
+          "$ref": "#/$defs/svgArtifact"
+        }
+      },
+      "additionalProperties": false
+    },
+    "provenance": {
+      "type": "object",
+      "required": [
+        "method",
+        "module",
+        "skill",
+        "skill_version",
+        "renderer_id",
+        "renderer_version",
+        "generated_at"
+      ],
+      "properties": {
+        "method": {
+          "const": "deterministic_rendering"
+        },
+        "module": {
+          "const": "poster_svg_renderer"
+        },
+        "skill": {
+          "const": "paper2poster"
+        },
+        "skill_version": {
+          "$ref": "#/$defs/version"
+        },
+        "renderer_id": {
+          "const": "paper2poster.template_aware_svg"
+        },
+        "renderer_version": {
+          "$ref": "#/$defs/version"
+        },
+        "generated_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "additionalProperties": false
+    },
+    "templateSummary": {
+      "type": "object",
+      "required": [
+        "template_id",
+        "template_version",
+        "layout_type",
+        "topology_kind",
+        "reading_axis",
+        "connector_policy",
+        "visual_style_tag",
+        "focal_region_ids"
+      ],
+      "properties": {
+        "template_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "template_version": {
+          "$ref": "#/$defs/version"
+        },
+        "layout_type": {
+          "enum": [
+            "three_column",
+            "two_column",
+            "central_method",
+            "story_flow"
+          ]
+        },
+        "topology_kind": {
+          "enum": [
+            "asymmetric_columns",
+            "focal_center",
+            "horizontal_story_path",
+            "alternating_story_nodes"
+          ]
+        },
+        "reading_axis": {
+          "enum": [
+            "horizontal",
+            "vertical"
+          ]
+        },
+        "connector_policy": {
+          "enum": [
+            "none",
+            "allowed",
+            "required"
+          ]
+        },
+        "visual_style_tag": {
+          "type": "string",
+          "minLength": 1
+        },
+        "focal_region_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        }
+      },
+      "additionalProperties": false
+    },
+    "bbox": {
+      "type": "object",
+      "required": [
+        "x",
+        "y",
+        "width",
+        "height"
+      ],
+      "properties": {
+        "x": {
+          "type": "number"
+        },
+        "y": {
+          "type": "number"
+        },
+        "width": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "height": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        }
+      },
+      "additionalProperties": false
+    },
+    "headerBlock": {
+      "type": "object",
+      "required": [
+        "block_type",
+        "source_field",
+        "source_value_sha256",
+        "values",
+        "item_count",
+        "bbox",
+        "font_role",
+        "font_size_pt",
+        "line_count",
+        "render_status",
+        "svg_element_ids",
+        "asset_sha256s"
+      ],
+      "properties": {
+        "block_type": {
+          "enum": [
+            "TitleBlock",
+            "AuthorBlock",
+            "AffiliationBlock",
+            "LogoBlock"
+          ]
+        },
+        "source_field": {
+          "enum": [
+            "display_title",
+            "authors",
+            "affiliations",
+            "logos"
+          ]
+        },
+        "source_value_sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "values": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "item_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "bbox": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/bbox"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "font_role": {
+          "oneOf": [
+            {
+              "enum": [
+                "poster_title",
+                "body",
+                "caption"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "font_size_pt": {
+          "oneOf": [
+            {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "line_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "render_status": {
+          "enum": [
+            "rendered",
+            "omitted_missing"
+          ]
+        },
+        "svg_element_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "asset_sha256s": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/sha256"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "renderedHeader": {
+      "type": "object",
+      "required": [
+        "region_id",
+        "bbox",
+        "identity_sha256",
+        "blocks",
+        "identity_preserved"
+      ],
+      "properties": {
+        "region_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "bbox": {
+          "$ref": "#/$defs/bbox"
+        },
+        "identity_sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "blocks": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "items": {
+            "$ref": "#/$defs/headerBlock"
+          }
+        },
+        "identity_preserved": {
+          "const": true
+        }
+      },
+      "additionalProperties": false
+    },
+    "renderedVisual": {
+      "type": "object",
+      "required": [
+        "source_id",
+        "section_id",
+        "asset_type",
+        "resolved_path",
+        "media_type",
+        "asset_sha256",
+        "viewport_bbox",
+        "fitted_bbox",
+        "fit_mode",
+        "effective_coverage_ratio",
+        "caption_position",
+        "embed_status",
+        "svg_element_id"
+      ],
+      "properties": {
+        "source_id": {
+          "$ref": "#/$defs/visualSourceId"
+        },
+        "section_id": {
+          "$ref": "#/$defs/sectionId"
+        },
+        "asset_type": {
+          "enum": [
+            "figure",
+            "table"
+          ]
+        },
+        "resolved_path": {
+          "$ref": "#/$defs/relativePath"
+        },
+        "media_type": {
+          "enum": [
+            "image/png",
+            "image/jpeg",
+            "image/svg+xml"
+          ]
+        },
+        "asset_sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "viewport_bbox": {
+          "$ref": "#/$defs/bbox"
+        },
+        "fitted_bbox": {
+          "$ref": "#/$defs/bbox"
+        },
+        "fit_mode": {
+          "enum": [
+            "contain",
+            "cover",
+            "stretch"
+          ]
+        },
+        "effective_coverage_ratio": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "maximum": 1
+        },
+        "caption_position": {
+          "enum": [
+            "below",
+            "side"
+          ]
+        },
+        "embed_status": {
+          "enum": [
+            "embedded",
+            "external"
+          ]
+        },
+        "svg_element_id": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "renderedText": {
+      "type": "object",
+      "required": [
+        "text_block_id",
+        "section_id",
+        "content_block_id",
+        "content_kind",
+        "region_id",
+        "font_role",
+        "font_size_pt",
+        "minimum_font_size_pt",
+        "line_count",
+        "bbox",
+        "overflow_status",
+        "svg_element_id"
+      ],
+      "properties": {
+        "text_block_id": {
+          "type": "string",
+          "pattern": "^text-block-[0-9]{4}$"
+        },
+        "section_id": {
+          "$ref": "#/$defs/sectionId"
+        },
+        "content_block_id": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/contentBlockId"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "content_kind": {
+          "type": "string",
+          "minLength": 1
+        },
+        "region_id": {
+          "type": "string",
+          "pattern": "^layout-text-[0-9]{4}$"
+        },
+        "font_role": {
+          "enum": [
+            "poster_title",
+            "section_header",
+            "body",
+            "bullet",
+            "caption"
+          ]
+        },
+        "font_size_pt": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "minimum_font_size_pt": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "line_count": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "bbox": {
+          "$ref": "#/$defs/bbox"
+        },
+        "overflow_status": {
+          "type": "boolean"
+        },
+        "svg_element_id": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "quality": {
+      "type": "object",
+      "required": [
+        "status",
+        "visual_count",
+        "embedded_visual_count",
+        "text_count",
+        "overflow_text_count",
+        "asset_hashes_verified",
+        "text_preserved",
+        "template_applied",
+        "header_block_count",
+        "rendered_header_block_count",
+        "header_identity_preserved",
+        "warnings"
+      ],
+      "properties": {
+        "status": {
+          "const": "complete"
+        },
+        "visual_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "embedded_visual_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "text_count": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "overflow_text_count": {
+          "const": 0
+        },
+        "asset_hashes_verified": {
+          "const": true
+        },
+        "text_preserved": {
+          "const": true
+        },
+        "template_applied": {
+          "const": true
+        },
+        "header_block_count": {
+          "const": 4
+        },
+        "rendered_header_block_count": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 4
+        },
+        "header_identity_preserved": {
+          "const": true
+        },
+        "warnings": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

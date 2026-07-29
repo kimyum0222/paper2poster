@@ -28,16 +28,6 @@ from module3.common import (  # noqa: E402
 )
 
 
-ROLE_STAGE_COMPATIBILITY = {
-    "establish_problem": {"problem"},
-    "reveal_gap": {"gap"},
-    "explain_insight": {"insight"},
-    "explain_solution": {"solution"},
-    "show_evidence": {"evidence"},
-    "compare_results": {"evidence"},
-}
-
-
 def _error(
     errors: list[dict[str, str]],
     code: str,
@@ -180,7 +170,7 @@ def validate_narrative_payload(
     flow_claim_ids: set[str] = set()
     flow_evidence_ids: set[str] = set()
     flow_contribution_ids: set[str] = set()
-    section_stages: dict[str, set[str]] = {
+    section_roles: dict[str, set[str]] = {
         section_id: set() for section_id in section_ids
     }
 
@@ -227,8 +217,8 @@ def validate_narrative_payload(
         flow_evidence_ids.update(beat["evidence_ids"])
         flow_contribution_ids.update(beat["contribution_ids"])
         for section_id in beat["section_ids"]:
-            if section_id in section_stages:
-                section_stages[section_id].add(beat["stage"])
+            if section_id in section_roles:
+                section_roles[section_id].add(beat["narrative_role"])
 
     for field, known, selected, kind in (
         (
@@ -310,6 +300,20 @@ def validate_narrative_payload(
                 f"{base}.id",
                 section["id"],
             )
+        linked_roles = section_roles.get(section["id"], set())
+        if (
+            linked_roles
+            and section["narrative_role"] not in linked_roles
+        ):
+            _error(
+                errors,
+                "SECTION_NARRATIVE_ROLE_MISMATCH",
+                f"{base}.narrative_role",
+                (
+                    f"{section['narrative_role']} is not represented by "
+                    f"its linked beat roles {sorted(linked_roles)}"
+                ),
+            )
 
     if not any(
         section["importance"] == "essential" for section in sections
@@ -327,21 +331,22 @@ def validate_narrative_payload(
         evidence_links.setdefault(link["evidence_id"], set()).add(
             link["claim_id"]
         )
-    evidence_beat = beats[-1]
-    if (
-        evidence_beat["claim_ids"]
-        and not any(
-            evidence_links.get(evidence_id, set())
-            & set(evidence_beat["claim_ids"])
-            for evidence_id in evidence_beat["evidence_ids"]
-        )
-    ):
-        _error(
-            errors,
-            "EVIDENCE_BEAT_DISCONNECTED",
-            "$.poster_story.story_flow[4].evidence_ids",
-            "Evidence beat does not connect to any of its selected claims",
-        )
+    for index, beat in enumerate(beats):
+        if (
+            beat["claim_ids"]
+            and beat["evidence_ids"]
+            and not any(
+                evidence_links.get(evidence_id, set())
+                & set(beat["claim_ids"])
+                for evidence_id in beat["evidence_ids"]
+            )
+        ):
+            _error(
+                errors,
+                "BEAT_EVIDENCE_DISCONNECTED",
+                f"$.poster_story.story_flow[{index}].evidence_ids",
+                "Beat evidence does not connect to its selected claims",
+            )
 
     for index, visual in enumerate(visuals):
         base = f"$.visual_story[{index}]"
@@ -399,23 +404,6 @@ def validate_narrative_payload(
                     f"{source_id} is absent from {section_id}.source_ids",
                 )
 
-        linked_stages = {
-            stage
-            for section_id in visual["section_ids"]
-            for stage in section_stages.get(section_id, set())
-        }
-        compatible = ROLE_STAGE_COMPATIBILITY[visual["role"]]
-        if linked_stages and not linked_stages & compatible:
-            _error(
-                errors,
-                "VISUAL_ROLE_STAGE_MISMATCH",
-                f"{base}.role",
-                (
-                    f"{visual['role']} is incompatible with linked stages "
-                    f"{sorted(linked_stages)}"
-                ),
-            )
-
         for value in sorted(
             set(visual["claim_ids"]) - set(element["claim_ids"])
         ):
@@ -444,6 +432,48 @@ def validate_narrative_payload(
                 source_ids=[source_id],
             )
 
+    visuals_by_section: dict[str, set[str]] = {
+        section_id: set() for section_id in section_ids
+    }
+    for visual in visuals:
+        for section_id in visual["section_ids"]:
+            if section_id in visuals_by_section:
+                visuals_by_section[section_id].add(visual["source_id"])
+
+    for index, section in enumerate(sections):
+        base = f"$.sections[{index}]"
+        section_visuals = visuals_by_section[section["id"]]
+        requirement = section["visual_requirement"]
+        reason = section["no_visual_reason"]
+        if requirement == "required" and not section_visuals:
+            _error(
+                errors,
+                "REQUIRED_VISUAL_MISSING",
+                f"{base}.visual_requirement",
+                section["id"],
+            )
+        if requirement == "none" and section_visuals:
+            _error(
+                errors,
+                "VISUAL_FOR_NONE_SECTION",
+                f"{base}.visual_requirement",
+                sorted(section_visuals).__repr__(),
+            )
+        if section_visuals and reason is not None:
+            _error(
+                errors,
+                "CONTRADICTORY_NO_VISUAL_REASON",
+                f"{base}.no_visual_reason",
+                "must be null when the section has a selected visual",
+            )
+        if not section_visuals and not reason:
+            _error(
+                errors,
+                "NO_VISUAL_REASON_REQUIRED",
+                f"{base}.no_visual_reason",
+                "explain why no available Figure/Table serves this section",
+            )
+
     if not visuals:
         _warning(
             warnings,
@@ -468,8 +498,22 @@ def narrative_coverage(payload: Mapping[str, Any]) -> dict[str, Any]:
     beats = payload["poster_story"]["story_flow"]
     sections = payload["sections"]
     visuals = payload["visual_story"]
+    required_sections = [
+        section
+        for section in sections
+        if section["visual_requirement"] == "required"
+    ]
+    visual_section_ids = {
+        section_id
+        for visual in visuals
+        for section_id in visual["section_ids"]
+    }
     return {
+        "story_archetype": payload["poster_story"]["story_archetype"],
         "story_beat_count": len(beats),
+        "distinct_narrative_role_count": len(
+            {value["narrative_role"] for value in beats}
+        ),
         "section_count": len(sections),
         "essential_section_count": sum(
             value["importance"] == "essential" for value in sections
@@ -481,10 +525,15 @@ def narrative_coverage(payload: Mapping[str, Any]) -> dict[str, Any]:
         "selected_table_count": sum(
             value["source_id"].startswith("tbl-") for value in visuals
         ),
-        "core_flow_complete": [
-            value["stage"] for value in beats
-        ]
-        == ["problem", "gap", "insight", "solution", "evidence"],
+        "required_visual_section_count": len(required_sections),
+        "satisfied_required_visual_section_count": sum(
+            section["id"] in visual_section_ids
+            for section in required_sections
+        ),
+        "required_visual_satisfaction_ratio": _ratio(
+            section["id"] in visual_section_ids
+            for section in required_sections
+        ),
         "grounded_beat_ratio": _ratio(
             bool(value["source_ids"]) for value in beats
         ),

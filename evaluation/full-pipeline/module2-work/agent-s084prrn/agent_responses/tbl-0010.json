@@ -1,0 +1,26 @@
+{
+  "source_id": "tbl-0010",
+  "analysis": {
+    "semantic_role": {
+      "primary": "method",
+      "secondary": []
+    },
+    "content_type": "case_study",
+    "semantic_description": "Table semantics grounded in its caption: Table 10: Example trajectories for Webshop predicted by Act and ReAct. Compared to Act, ReAct uses reasoning to ﬁnd products that satisfy all target attributes.",
+    "key_message": "Table 10: Example trajectories for Webshop predicted by Act and ReAct. Compared to Act, ReAct uses reasoning to ﬁnd products that satisfy all target attributes.",
+    "importance": {
+      "score": 0.38,
+      "level": "low",
+      "rationale": "Agent-authored evaluation annotation grounded in the source."
+    },
+    "claim_ids": [],
+    "evidence_ids": [],
+    "confidence": {
+      "score": 0.9,
+      "basis": "explicit",
+      "uncertainties": []
+    },
+    "audience_question": "What scientific information does tbl-0010 provide about Table 10: Example trajectories for Webshop predicted by Act and ReAct. Compared to Act, ReAct uses reasoning to ﬁnd products that satisfy all target attributes?",
+    "communication_role": "explain_method"
+  }
+}

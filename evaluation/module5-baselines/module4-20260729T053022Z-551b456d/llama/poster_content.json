@@ -1,0 +1,226 @@
+{
+  "artifact_type": "paper2poster.poster_content",
+  "schema_version": "3.0.0",
+  "document_id": "sha256:2e663675ae36ad12adb2f5a05281bac2747ecf8d23d92bedd9f937a89fee7136",
+  "source": {
+    "semantic_representation_path": "semantic_representation.eval.json",
+    "semantic_representation_sha256": "4bd410c20107c70a3d8541739ab39cf8cad43ca3974bca114a245edb383036a7",
+    "semantic_schema_version": "4.0.0",
+    "poster_narrative_path": "poster_narrative.json",
+    "poster_narrative_sha256": "945297cad0a40bd02a77190bea34a2232449e41a048c6ae89bef0fcb8f7e50f3",
+    "poster_narrative_schema_version": "2.0.0"
+  },
+  "provenance": {
+    "method": "agent_reasoning",
+    "module": "poster_content_generation",
+    "skill": "paper2poster",
+    "skill_version": "1.0.0",
+    "generated_at": "2026-07-29T05:21:19.352310Z"
+  },
+  "poster_identity": {
+    "source_title": "LLaMA: Open and Efﬁcient Foundation Language Models",
+    "display_title": "LLaMA: Open and Efﬁcient Foundation Language Models",
+    "authors": [
+      {
+        "name": "Hugo Touvron∗, Thibaut Lavril∗, Gautier Izacard∗, Xavier Martinet Marie-Anne Lachaux, Timothee Lacroix, Baptiste Rozière, Naman Goyal Eric Hambro, Faisal Azhar, Aurelien Rodriguez, Armand Joulin Edouard Grave∗, Guillaume Lample∗",
+        "affiliation_ids": []
+      }
+    ],
+    "affiliations": [],
+    "logos": [],
+    "source_refs": [
+      "semantic_representation#/metadata/title",
+      "semantic_representation#/metadata/authors"
+    ]
+  },
+  "language": "en",
+  "sections": [
+    {
+      "id": "poster-sec-001",
+      "title": "Quality Keeps Improving",
+      "title_source_ids": [
+        "fig-0002"
+      ],
+      "content_blocks": [
+        {
+          "block_id": "content-0001",
+          "type": "comparison",
+          "text": "Downstream quality continues improving late in training, supporting longer training at fixed model size.",
+          "source_ids": [
+            "fig-0002",
+            "tbl-0003",
+            "sec-0002-p0006"
+          ],
+          "claim_ids": [
+            "clm-0001",
+            "clm-0002"
+          ],
+          "evidence_ids": [
+            "evd-0001",
+            "evd-0003"
+          ]
+        },
+        {
+          "block_id": "content-0002",
+          "type": "figure_caption",
+          "text": "Downstream performance keeps improving as training continues.",
+          "source_ids": [
+            "fig-0002"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "evidence_ids": [
+            "evd-0003"
+          ],
+          "visual_source_id": "fig-0002"
+        },
+        {
+          "block_id": "content-0003",
+          "type": "figure_caption",
+          "text": "Zero-shot common-sense results compare the model family with reported baselines.",
+          "source_ids": [
+            "tbl-0003"
+          ],
+          "claim_ids": [
+            "clm-0002"
+          ],
+          "evidence_ids": [
+            "evd-0001"
+          ],
+          "visual_source_id": "tbl-0003"
+        }
+      ]
+    },
+    {
+      "id": "poster-sec-002",
+      "title": "Scale Is Not the Goal",
+      "title_source_ids": [
+        "sec-0002-p0002"
+      ],
+      "content_blocks": [
+        {
+          "block_id": "content-0004",
+          "type": "problem_statement",
+          "text": "The practically useful model depends on inference budget, not training compute alone.",
+          "source_ids": [
+            "sec-0002-p0002"
+          ],
+          "claim_ids": [],
+          "evidence_ids": []
+        }
+      ]
+    },
+    {
+      "id": "poster-sec-003",
+      "title": "A Family for Inference Budgets",
+      "title_source_ids": [
+        "sec-0002-p0006"
+      ],
+      "content_blocks": [
+        {
+          "block_id": "content-0005",
+          "type": "method_steps",
+          "text": "LLaMA combines longer training with documented public data across a family of model sizes.",
+          "source_ids": [
+            "sec-0002-p0006",
+            "sec-0002-p0007"
+          ],
+          "claim_ids": [],
+          "evidence_ids": []
+        }
+      ]
+    },
+    {
+      "id": "poster-sec-004",
+      "title": "Spend Tokens, Save Parameters",
+      "title_source_ids": [
+        "sec-0002-p0002"
+      ],
+      "content_blocks": [
+        {
+          "block_id": "content-0006",
+          "type": "section_lede",
+          "text": "Training a smaller model longer can improve its deployment trade-off.",
+          "source_ids": [
+            "sec-0002-p0002",
+            "sec-0002-p0006"
+          ],
+          "claim_ids": [],
+          "evidence_ids": []
+        }
+      ]
+    },
+    {
+      "id": "poster-sec-005",
+      "title": "Accessible Models Were Missing",
+      "title_source_ids": [
+        "sec-0002-p0007"
+      ],
+      "content_blocks": [
+        {
+          "block_id": "content-0007",
+          "type": "section_lede",
+          "text": "Competitive foundation models should not depend on inaccessible proprietary training corpora.",
+          "source_ids": [
+            "sec-0002-p0007"
+          ],
+          "claim_ids": [],
+          "evidence_ids": []
+        }
+      ]
+    }
+  ],
+  "quality": {
+    "status": "degraded",
+    "input_validation": {
+      "semantic_valid": true,
+      "narrative_valid": true,
+      "source_checked": true,
+      "assets_checked": true
+    },
+    "coverage": {
+      "section_count": 5,
+      "content_block_count": 7,
+      "block_type_counts": {
+        "section_lede": 2,
+        "problem_statement": 1,
+        "bullet_list": 0,
+        "method_steps": 1,
+        "equation_callout": 0,
+        "key_number": 0,
+        "comparison": 1,
+        "result_highlight": 0,
+        "figure_annotation": 0,
+        "figure_caption": 2,
+        "takeaway": 0
+      },
+      "selected_visual_count": 2,
+      "figure_caption_count": 2,
+      "figure_annotation_count": 0,
+      "captioned_visual_count": 2,
+      "essential_high_section_count": 2,
+      "enriched_essential_high_section_count": 1,
+      "uniformly_sparse_section_count": 4,
+      "grounded_title_ratio": 1.0,
+      "grounded_block_ratio": 1.0
+    },
+    "warnings": [
+      {
+        "code": "SPARSE_HIGH_IMPORTANCE_SECTION",
+        "severity": "warning",
+        "message": "poster-sec-003 should use multiple complementary grounded block types when sources support them",
+        "source_ids": [
+          "sec-0002-p0006",
+          "sec-0002-p0007"
+        ]
+      },
+      {
+        "code": "POSTER_IDENTITY_AFFILIATIONS_MISSING",
+        "severity": "warning",
+        "message": "Immutable semantic metadata contains no affiliations; AffiliationBlock will be omitted without inventing institutions.",
+        "source_ids": []
+      }
+    ]
+  }
+}

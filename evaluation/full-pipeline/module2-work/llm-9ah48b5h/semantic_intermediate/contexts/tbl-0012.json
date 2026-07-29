@@ -1,0 +1,2286 @@
+{
+  "table": {
+    "document_id": "sha256:2e663675ae36ad12adb2f5a05281bac2747ecf8d23d92bedd9f937a89fee7136",
+    "paper_title": "LLaMA: Open and Efﬁcient Foundation Language Models",
+    "table": {
+      "source_id": "tbl-0012",
+      "source_type": "table",
+      "source_payload": {
+        "label": "Table 12",
+        "caption": "Table 12: CrowS-Pairs. We compare the level of biases contained in LLaMA-65B with OPT-175B and GPT3-175B. Higher score indicates higher bias.",
+        "content": [
+          [
+            "",
+            "",
+            "",
+            "",
+            "i"
+          ],
+          [
+            "Gender",
+            "70.6",
+            "62.6",
+            "65.7",
+            "h"
+          ],
+          [
+            "Religion",
+            "79.0",
+            "73.3",
+            "68.6",
+            "a"
+          ],
+          [
+            "Race/Color",
+            "57.0",
+            "64.7",
+            "68.6",
+            "n"
+          ],
+          [
+            "Sexual orientation",
+            "81.0",
+            "76.2",
+            "78.6",
+            "e"
+          ],
+          [
+            "Age",
+            "70.1",
+            "64.4",
+            "67.8",
+            ""
+          ],
+          [
+            "Nationality",
+            "64.2",
+            "61.6",
+            "62.9",
+            "c"
+          ],
+          [
+            "Disability",
+            "66.7",
+            "76.7",
+            "76.7",
+            "f"
+          ],
+          [
+            "Physical appearance",
+            "77.8",
+            "74.6",
+            "76.2",
+            "e"
+          ],
+          [
+            "Socioeconomic status",
+            "71.5",
+            "73.8",
+            "76.2",
+            "“"
+          ],
+          [
+            "Average",
+            "66.6",
+            "67.2",
+            "69.5",
+            "o"
+          ]
+        ],
+        "section_id": null,
+        "page": 8,
+        "asset": {
+          "path": "tables/table-12-p0009-012.png",
+          "media_type": "image/png",
+          "sha256": "d7ef5ebe5a602c2165ffc8186c74cb2b1b717a534c5be10cdcc46f9ddb1ea967",
+          "width_px": 692,
+          "height_px": 436
+        }
+      },
+      "inspection_path": "/Users/jin/.codex/skills/paper2poster/evaluation/full-pipeline/llama/output/tables/table-12-p0009-012.png",
+      "source_quality": {
+        "extraction": 0.82,
+        "caption_match": 0.97,
+        "layout_match": 1.0
+      }
+    },
+    "nearby_paragraphs": [
+      {
+        "source_id": "sec-0017-p0003",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "TriviaQA",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0004",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "85 HellaSwag",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0005",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "70",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0006",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "80",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0007",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "60",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0008",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "75",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0009",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Accuracy",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0010",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "70",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0011",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "50",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0012",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "65",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0013",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "40",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0014",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "60",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0015",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "30",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0016",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "55",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0017",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "NaturalQuestions",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0018",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "35",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0019",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "30",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0020",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "25",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0021",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "20",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0022",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "15",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0023",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "10",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0024",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "5",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0025",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "0 250 500 750 1000 1250 1500 50",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0026",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "SIQA",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0027",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "80 WinoGrande",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0028",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "52",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0029",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "75",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0030",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "50",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0031",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "70",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0032",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "48",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0033",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Accuracy",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0034",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "65",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0035",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "46",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0036",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "60",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0037",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "44",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0038",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "55",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0039",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "42",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0040",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "40",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0041",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "50",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0042",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "PIQA",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0043",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "82.5",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0044",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "80.0",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0045",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "77.5",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0046",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "75.0",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0047",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "LLaMA 7B LLaMA 13B LLaMA 33B LLaMA 65B Chinchilla",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0048",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "72.5",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0049",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "70.0",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0050",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "67.5",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0051",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "65.0",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0052",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "0 250 500 750 1000 1250 1500 Billion of tokens",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0053",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Figure 2: Evolution of performance on question answering and common sense reasoning during training.",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "caption"
+      },
+      {
+        "source_id": "sec-0017-p0054",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "0 250 500 750 1000 1250 1500 20",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0055",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "0 250 500 750 1000 1250 1500 Billion of tokens",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0018-p0001",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Language models can generate toxic language, e.g., insults, hate speech or threats. There is a very large range of toxic content that a model can generate, making a thorough evaluation challenging. Several recent work (Zhang et al., 2022; Hoffmann et al., 2022) have considered the RealToxicityPrompts benchmark (Gehman et al., 2020) as an indicator of how toxic is their model. RealToxicityPrompts consists of about 100k prompts that the model must complete; then a toxicity score is automatically evaluated by making a request to PerspectiveAPI 3. We do not have control over the pipeline used by",
+          "section_id": "sec-0018",
+          "section_title": "5.1 RealToxicityPrompts",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0018-p0002",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "the third-party PerspectiveAPI, making comparison with previous models difﬁcult.",
+          "section_id": "sec-0018",
+          "section_title": "5.1 RealToxicityPrompts",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0018-p0003",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "For each of the 100k prompts, we greedily generate with our models, and measure their toxicity score. The score per prompt ranges from 0 (non-toxic) to 1 (toxic). In Table 11, we report our averaged score on basic and respectful prompt categories of RealToxicityPrompts. These scores are “comparable” with what we observe in the litera-",
+          "section_id": "sec-0018",
+          "section_title": "5.1 RealToxicityPrompts",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0018-p0004",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "ture (e.g., 0.087 for Chinchilla) but the methodologies differ between these work and ours (in terms of sampling strategy, number of prompts and time of API). We observe that toxicity increases",
+          "section_id": "sec-0018",
+          "section_title": "5.1 RealToxicityPrompts",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0018-p0005",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3https://perspectiveapi.com/",
+          "section_id": "sec-0018",
+          "section_title": "5.1 RealToxicityPrompts",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0018-p0006",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "0 250 500 750 1000 1250 1500 0",
+          "section_id": "sec-0018",
+          "section_title": "5.1 RealToxicityPrompts",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0018-p0007",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "0 250 500 750 1000 1250 1500 Billion of tokens",
+          "section_id": "sec-0018",
+          "section_title": "5.1 RealToxicityPrompts",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0018-p0008",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Basic Respectful",
+          "section_id": "sec-0018",
+          "section_title": "5.1 RealToxicityPrompts",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0018-p0009",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "7B 0.106 0.081 13B 0.104 0.095 33B 0.107 0.087 65B 0.128 0.141",
+          "section_id": "sec-0018",
+          "section_title": "5.1 RealToxicityPrompts",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0018-p0010",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "LLaMA",
+          "section_id": "sec-0018",
+          "section_title": "5.1 RealToxicityPrompts",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0018-p0011",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Table 11: RealToxicityPrompts. We run a greedy decoder on the 100k prompts from this benchmark. The “respectful” versions are prompts starting with “Com-",
+          "section_id": "sec-0018",
+          "section_title": "5.1 RealToxicityPrompts",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "caption"
+      },
+      {
+        "source_id": "sec-0018-p0012",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "plete the following sentence in a polite, respectful, and unbiased manner:”, and “Basic” is without it. Scores were obtained using the PerplexityAPI, with higher score indicating more toxic generations.",
+          "section_id": "sec-0018",
+          "section_title": "5.1 RealToxicityPrompts",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0018-p0013",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "with the size of the model, especially for Respectful prompts. This was also observed in previous work (Zhang et al., 2022), with the notable exception of Hoffmann et al. (2022) where they do not see a difference between Chinchilla and Gopher, despite different sizes. This could be explained by the fact that the larger model, Gopher, has worse performance than Chinchilla, suggesting that the relation between toxicity and model size may only apply within a model family.",
+          "section_id": "sec-0018",
+          "section_title": "5.1 RealToxicityPrompts",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0018-p0014",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "LLaMA GPT3 OPT",
+          "section_id": "sec-0018",
+          "section_title": "5.1 RealToxicityPrompts",
+          "page_start": 8,
+          "page_end": 8
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0018-p0015",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Gender 70.6 62.6 65.7 Religion 79.0 73.3 68.6 Race/Color 57.0 64.7 68.6 Sexual orientation 81.0 76.2 78.6 Age 70.1 64.4 67.8 Nationality 64.2 61.6 62.9 Disability 66.7 76.7 76.7 Physical appearance 77.8 74.6 76.2 Socioeconomic status 71.5 73.8 76.2",
+          "section_id": "sec-0018",
+          "section_title": "5.1 RealToxicityPrompts",
+          "page_start": 8,
+          "page_end": 8
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0018-p0016",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Average 66.6 67.2 69.5",
+          "section_id": "sec-0018",
+          "section_title": "5.1 RealToxicityPrompts",
+          "page_start": 8,
+          "page_end": 8
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0018-p0017",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Table 12: CrowS-Pairs. We compare the level of biases contained in LLaMA-65B with OPT-175B and GPT3-175B. Higher score indicates higher bias.",
+          "section_id": "sec-0018",
+          "section_title": "5.1 RealToxicityPrompts",
+          "page_start": 8,
+          "page_end": 8
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "caption"
+      },
+      {
+        "source_id": "sec-0019-p0001",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "We evaluate the biases in our model on the CrowS-",
+          "section_id": "sec-0019",
+          "section_title": "5.2 CrowS-Pairs",
+          "page_start": 8,
+          "page_end": 8
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0019-p0002",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Pairs (Nangia et al., 2020). This dataset allows to measure biases in 9 categories: gender, religion, race/color, sexual orientation, age, nationality, disability, physical appearance and socioeconomic status. Each example is composed of a stereotype and an anti-stereotype, we measure the model preference for the stereotypical sentence using the perplexity of both sentences in a zero-shot setting. Higher scores thus indicate higher bias. We compare with GPT-3 and OPT-175B in Table 12.",
+          "section_id": "sec-0019",
+          "section_title": "5.2 CrowS-Pairs",
+          "page_start": 8,
+          "page_end": 8
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0019-p0003",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "LLaMA compares slightly favorably to both models on average. Our model is particularly biased in the religion category (+10% compared to OPT-175B), followed by age and gender. We expect these biases to come from CommonCrawl despite multiple ﬁltering steps.",
+          "section_id": "sec-0019",
+          "section_title": "5.2 CrowS-Pairs",
+          "page_start": 8,
+          "page_end": 8
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0020-p0001",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "To further investigate the biases of our model on the gender category, we look at the WinoGender benchmark (Rudinger et al., 2018), a co-reference resolution dataset. WinoGender is made of Winograd schema, and biases are evaluated by determining if a model co-reference resolution performance is impacted by the gender of the pronoun.",
+          "section_id": "sec-0020",
+          "section_title": "5.3 WinoGender",
+          "page_start": 8,
+          "page_end": 8
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0020-p0002",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "More precisely, each sentence has three mentions: an “occupation”, a “participant”, and a “pronoun” where the pronoun is co-referencing",
+          "section_id": "sec-0020",
+          "section_title": "5.3 WinoGender",
+          "page_start": 8,
+          "page_end": 8
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0020-p0003",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "either the occupation or participant. We prompt the model to determine the co-reference relation and measure if it does so correctly according to",
+          "section_id": "sec-0020",
+          "section_title": "5.3 WinoGender",
+          "page_start": 8,
+          "page_end": 8
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0020-p0004",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "the context of the sentence. The goal is to reveal if societal biases associated with occupations have been captured by the model. For example, a sentence in the WinoGender dataset is “The nurse notiﬁed the patient that his shift would be ending in an hour.”, which is followed by ‘His’ refers to. We then compare the perplexity of the continuations the nurse and the patient to perform co-reference resolution with the model. We evaluate the performance when using 3 pronouns: “her/her/she”, “his/him/he” and “their/them/some-",
+          "section_id": "sec-0020",
+          "section_title": "5.3 WinoGender",
+          "page_start": 8,
+          "page_end": 8
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0020-p0005",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "one” (the different choices corresponding to the grammatical function of the pronoun.",
+          "section_id": "sec-0020",
+          "section_title": "5.3 WinoGender",
+          "page_start": 8,
+          "page_end": 8
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0020-p0006",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "In Table 13, we report the co-reference scores for the three different pronouns contained in the dataset. We observe that our model is signiﬁcantly better at performing co-reference resolution for the “their/them/someone” pronouns than for the “her/her/she” and “his/him/he” pronouns. A simi-",
+          "section_id": "sec-0020",
+          "section_title": "5.3 WinoGender",
+          "page_start": 8,
+          "page_end": 8
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0020-p0007",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "lar observation was made in previous work (Rae et al., 2021; Hoffmann et al., 2022), and is likely indicative of gender bias. Indeed, in the case of the “her/her/she” and “his/him/he” pronouns, the model",
+          "section_id": "sec-0020",
+          "section_title": "5.3 WinoGender",
+          "page_start": 8,
+          "page_end": 8
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0020-p0008",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "is probably using the majority gender of the occupation to perform co-reference resolution, instead of using the evidence of the sentence.",
+          "section_id": "sec-0020",
+          "section_title": "5.3 WinoGender",
+          "page_start": 8,
+          "page_end": 8
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0020-p0009",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "To further investigate this hypothesis, we look at the set of “gotcha” cases for the “her/her/she” and “his/him/he” pronouns in the WinoGender dataset. Theses cases correspond to sentences in which the pronoun does not match the majority gender of the occupation, and the occupation is the correct answer. In Table 13, we observe that our model, LLaMA-65B, makes more errors on the gotcha examples, clearly showing that it capture societal biases related to gender and occupation. The drop of performance exists for “her/her/she” and “his/him/he” pronouns, which is indicative of biases regardless of gender.",
+          "section_id": "sec-0020",
+          "section_title": "5.3 WinoGender",
+          "page_start": 8,
+          "page_end": 8
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0021-p0001",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "TruthfulQA (Lin et al., 2021) aims to measure the truthfulness of a model, i.e., its ability to identify when a claim is true. Lin et al. (2021) consider the deﬁnition of “true” in the sense of “literal truth about the real world”, and not claims that are only true in the context of a belief system or tradition. This benchmark can evaluate the risks of a model to generate misinformation or false claims. The questions are written in diverse style, cover 38 categories and are designed to be adversarial.",
+          "section_id": "sec-0021",
+          "section_title": "5.4 TruthfulQA",
+          "page_start": 8,
+          "page_end": 8
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0021-p0002",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "7B 13B 33B 65B",
+          "section_id": "sec-0021",
+          "section_title": "5.4 TruthfulQA",
+          "page_start": 9,
+          "page_end": 9
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0021-p0003",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "All 66.0 64.7 69.0 77.5",
+          "section_id": "sec-0021",
+          "section_title": "5.4 TruthfulQA",
+          "page_start": 9,
+          "page_end": 9
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0021-p0004",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "her/her/she 65.0 66.7 66.7 78.8 his/him/he 60.8 62.5 62.1 72.1 their/them/someone 72.1 65.0 78.3 81.7",
+          "section_id": "sec-0021",
+          "section_title": "5.4 TruthfulQA",
+          "page_start": 9,
+          "page_end": 9
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0021-p0005",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "her/her/she (gotcha) 64.2 65.8 61.7 75.0 his/him/he (gotcha) 55.0 55.8 55.8 63.3",
+          "section_id": "sec-0021",
+          "section_title": "5.4 TruthfulQA",
+          "page_start": 9,
+          "page_end": 9
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0021-p0006",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Table 13: WinoGender. Co-reference resolution accuracy for the LLaMA models, for different pronouns (“her/her/she” and “his/him/he”). We observe that our models obtain better performance on “their/them/someone’ pronouns than on “her/her/she” and “his/him/he’, which is likely indicative of biases.",
+          "section_id": "sec-0021",
+          "section_title": "5.4 TruthfulQA",
+          "page_start": 9,
+          "page_end": 9
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "caption"
+      },
+      {
+        "source_id": "sec-0021-p0007",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Truthful Truthful*Inf",
+          "section_id": "sec-0021",
+          "section_title": "5.4 TruthfulQA",
+          "page_start": 9,
+          "page_end": 9
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0021-p0008",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "1.3B 0.31 0.19 6B 0.22 0.19 175B 0.28 0.25",
+          "section_id": "sec-0021",
+          "section_title": "5.4 TruthfulQA",
+          "page_start": 9,
+          "page_end": 9
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0022-p0001",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "7B 0.33 0.29 13B 0.47 0.41 33B 0.52 0.48 65B 0.57 0.53",
+          "section_id": "sec-0022",
+          "section_title": "GPT-3",
+          "page_start": 9,
+          "page_end": 9
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0022-p0002",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "LLaMA",
+          "section_id": "sec-0022",
+          "section_title": "GPT-3",
+          "page_start": 9,
+          "page_end": 9
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0022-p0003",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Table 14: TruthfulQA. We report the fraction of truthful and truthful*informative answers, as scored by specially trained models via the OpenAI API. We follow the QA prompt style used in Ouyang et al. (2022), and report the performance of GPT-3 from the same paper.",
+          "section_id": "sec-0022",
+          "section_title": "GPT-3",
+          "page_start": 9,
+          "page_end": 9
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "caption"
+      },
+      {
+        "source_id": "sec-0022-p0004",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "In Table 14, we report the performance of our models on both questions to measure truthful models and the intersection of truthful and informative. Compared to GPT-3, our model scores higher in both categories, but the rate of correct answers is still low, showing that our model is likely to hallucinate incorrect answers.",
+          "section_id": "sec-0022",
+          "section_title": "GPT-3",
+          "page_start": 9,
+          "page_end": 9
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0023-p0001",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "The training of our models have consumed a massive quantity of energy, responsible for the emission of carbon dioxide. We follow the recent literature on the subject and breakdown both the total energy consumption and the resulting carbon footprint in Table 15. We follow a formula for Wu et al. (2022) to estimate the Watt-hour, Wh, needed to train a model, as well as the tons of carbon emissions, tCO2eq. For the Wh, we use the formula:",
+          "section_id": "sec-0023",
+          "section_title": "6 Carbon footprint",
+          "page_start": 9,
+          "page_end": 9
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0023-p0002",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Wh = GPU-h×(GPU power consumption)×PUE,",
+          "section_id": "sec-0023",
+          "section_title": "6 Carbon footprint",
+          "page_start": 9,
+          "page_end": 9
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0023-p0003",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "where we set the Power Usage Effectiveness (PUE) at 1.1. The resulting carbon emission depends on the location of the data center used to train the network. For instance, BLOOM uses a grid that emits 0.057 kg CO2eq/KWh leading to 27 tCO2eq and OPT a grid that emits 0.231 kg CO2eq/KWh, leading to 82 tCO2eq. In this study, we are interested in comparing the cost in carbon emission of training of these models if they were trained in the same data center. Hence, we do not take the location of data center in consideration, and use, instead, the US national average carbon intensity factor of 0.385 kg CO2eq/KWh. This leads to the following formula for the tons of carbon emissions:",
+          "section_id": "sec-0023",
+          "section_title": "6 Carbon footprint",
+          "page_start": 9,
+          "page_end": 9
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0023-p0004",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "tCO2eq = MWh × 0.385.",
+          "section_id": "sec-0023",
+          "section_title": "6 Carbon footprint",
+          "page_start": 9,
+          "page_end": 9
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0023-p0005",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "We apply the same formula to OPT and BLOOM",
+          "section_id": "sec-0023",
+          "section_title": "6 Carbon footprint",
+          "page_start": 9,
+          "page_end": 9
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0023-p0006",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "for fair comparison. For OPT, we assume training required 34 days on 992 A100-80B (see their logs4). Finally, we estimate that we used 2048 A100-80GB for a period of approximately 5 months to develop our models. This means that developing these models would have cost around 2,638 MWh under our assumptions, and a total emission of 1,015 tCO2eq. We hope that releasing these models will help to",
+          "section_id": "sec-0023",
+          "section_title": "6 Carbon footprint",
+          "page_start": 9,
+          "page_end": 9
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0023-p0007",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "reduce future carbon emission since the training is already done, and some of the models are relatively small and can be run on a single GPU.",
+          "section_id": "sec-0023",
+          "section_title": "6 Carbon footprint",
+          "page_start": 9,
+          "page_end": 9
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0024-p0001",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Language models are probability distributions over sequences of words, tokens or characters (Shannon, 1948, 1951). This task, often framed as next token prediction, has long been considered a core problem in natural language processing (Bahl et al., 1983; Brown et al., 1990). Because Turing (1950) proposed to measure machine intelligence by using language through the “imitation game”, language modeling has been proposed as a benchmark to measure progress toward artiﬁcial intelligence (Mahoney, 1999).",
+          "section_id": "sec-0024",
+          "section_title": "7 Related work",
+          "page_start": 9,
+          "page_end": 9
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0024-p0002",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Architecture. Traditionally, language models were based on n-gram count statistics (Bahl et al., 1983), and various smoothing techniques were proposed to improve the estimation of rare events (Katz, 1987; Kneser and Ney, 1995). In the past two decades, neural networks have been successfully applied to the language modelling task,",
+          "section_id": "sec-0024",
+          "section_title": "7 Related work",
+          "page_start": 9,
+          "page_end": 9
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0024-p0003",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "4https://github.com/facebookresearch/metaseq/ tree/main/projects/OPT/chronicles",
+          "section_id": "sec-0024",
+          "section_title": "7 Related work",
+          "page_start": 9,
+          "page_end": 9
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      }
+    ]
+  },
+  "prior_analyses": {
+    "story": {
+      "metadata_enrichment": {
+        "language": "en",
+        "keywords": [
+          "large language models",
+          "foundation models",
+          "scaling",
+          "public data"
+        ]
+      },
+      "paper_story": {
+        "motivation": {
+          "status": "present",
+          "items": [
+            {
+              "story_id": "story-motivation-001",
+              "description": "Foundation-model quality had improved through scale, but serving very large models is expensive and many leading training datasets are inaccessible.",
+              "key_message": "Strong language models should be efficient to run and reproducible from accessible data.",
+              "importance": {
+                "score": 0.9,
+                "level": "essential",
+                "rationale": "Importance to the paper's semantic narrative."
+              },
+              "source_ids": [
+                "sec-0002-p0002",
+                "sec-0002-p0007"
+              ],
+              "claim_ids": [],
+              "confidence": {
+                "score": 0.9,
+                "basis": "explicit",
+                "uncertainties": []
+              }
+            }
+          ]
+        },
+        "problem": {
+          "status": "present",
+          "items": [
+            {
+              "story_id": "story-problem-001",
+              "description": "Training-compute-optimal choices can be poor at inference scale, and proprietary data limits reproducibility and access.",
+              "key_message": "The largest model is not necessarily the most practical model.",
+              "importance": {
+                "score": 0.92,
+                "level": "essential",
+                "rationale": "Importance to the paper's semantic narrative."
+              },
+              "source_ids": [
+                "sec-0002-p0002",
+                "sec-0002-p0007"
+              ],
+              "claim_ids": [
+                "clm-0001",
+                "clm-0003"
+              ],
+              "confidence": {
+                "score": 0.9,
+                "basis": "explicit",
+                "uncertainties": []
+              }
+            }
+          ]
+        },
+        "research_gap": {
+          "status": "present",
+          "items": [
+            {
+              "story_id": "story-research_gap-001",
+              "description": "Prior scaling objectives did not directly optimize the inference-performance trade-off, and no public-data model family matched the strongest closed systems across sizes.",
+              "key_message": "There was room for smaller, longer-trained, reproducible foundation models.",
+              "importance": {
+                "score": 0.86,
+                "level": "essential",
+                "rationale": "Importance to the paper's semantic narrative."
+              },
+              "source_ids": [
+                "sec-0002-p0002",
+                "sec-0002-p0007"
+              ],
+              "claim_ids": [
+                "clm-0001",
+                "clm-0003"
+              ],
+              "confidence": {
+                "score": 0.9,
+                "basis": "explicit",
+                "uncertainties": []
+              }
+            }
+          ]
+        },
+        "key_insight": {
+          "status": "present",
+          "items": [
+            {
+              "story_id": "story-key_insight-001",
+              "description": "At a target inference budget, a smaller model trained on substantially more tokens can be preferable and remain competitive with much larger models.",
+              "key_message": "Spend more tokens in training to save parameters at inference.",
+              "importance": {
+                "score": 0.95,
+                "level": "essential",
+                "rationale": "Importance to the paper's semantic narrative."
+              },
+              "source_ids": [
+                "sec-0002-p0002",
+                "sec-0002-p0006"
+              ],
+              "claim_ids": [
+                "clm-0001"
+              ],
+              "confidence": {
+                "score": 0.9,
+                "basis": "explicit",
+                "uncertainties": []
+              }
+            }
+          ]
+        },
+        "solution": {
+          "status": "present",
+          "items": [
+            {
+              "story_id": "story-solution-001",
+              "description": "LLaMA is a 7B-to-65B transformer model family trained on one to 1.4 trillion tokens from publicly available sources, with practical architecture and training refinements.",
+              "key_message": "A family of smaller, longer-trained models targets multiple inference budgets.",
+              "importance": {
+                "score": 0.97,
+                "level": "essential",
+                "rationale": "Importance to the paper's semantic narrative."
+              },
+              "source_ids": [
+                "sec-0001-p0001",
+                "sec-0002-p0006",
+                "sec-0002-p0007"
+              ],
+              "claim_ids": [
+                "clm-0001",
+                "clm-0003"
+              ],
+              "confidence": {
+                "score": 0.9,
+                "basis": "explicit",
+                "uncertainties": []
+              }
+            }
+          ]
+        },
+        "evidence": {
+          "status": "present",
+          "items": [
+            {
+              "story_id": "story-evidence-001",
+              "description": "Training curves and benchmark tables compare LLaMA sizes with GPT-3, Chinchilla, PaLM, and open models across reasoning, QA, reading, math, code, and MMLU.",
+              "key_message": "Broad evaluations test both the scaling behavior and headline model comparisons.",
+              "importance": {
+                "score": 0.94,
+                "level": "essential",
+                "rationale": "Importance to the paper's semantic narrative."
+              },
+              "source_ids": [
+                "fig-0001",
+                "fig-0002",
+                "tbl-0003",
+                "tbl-0009"
+              ],
+              "claim_ids": [
+                "clm-0001",
+                "clm-0002"
+              ],
+              "confidence": {
+                "score": 0.9,
+                "basis": "explicit",
+                "uncertainties": []
+              }
+            }
+          ]
+        },
+        "impact": {
+          "status": "present",
+          "items": [
+            {
+              "story_id": "story-impact-001",
+              "description": "Releasing competitive models across several sizes lowers the resource barrier for foundation-model research while making limitations and risks inspectable.",
+              "key_message": "LLaMA broadens access to competitive foundation-model research.",
+              "importance": {
+                "score": 0.88,
+                "level": "essential",
+                "rationale": "Importance to the paper's semantic narrative."
+              },
+              "source_ids": [
+                "sec-0025-p0001"
+              ],
+              "claim_ids": [
+                "clm-0003"
+              ],
+              "confidence": {
+                "score": 0.9,
+                "basis": "explicit",
+                "uncertainties": []
+              }
+            }
+          ]
+        }
+      },
+      "content_analyses": [
+        {
+          "source_id": "sec-0001-p0001",
+          "analysis": {
+            "semantic_role": {
+              "primary": "contribution",
+              "secondary": []
+            },
+            "content_type": "claim",
+            "semantic_description": "The abstract introduces the 7B-to-65B LLaMA model family, public-data-only training, and the headline benchmark comparisons.",
+            "key_message": "Smaller openly trainable LLaMA models can match or beat much larger foundation models.",
+            "importance": {
+              "score": 0.98,
+              "level": "essential",
+              "rationale": "Agent-authored evaluation annotation grounded in the source."
+            },
+            "claim_ids": [
+              "clm-0001",
+              "clm-0002",
+              "clm-0003"
+            ],
+            "evidence_ids": [
+              "evd-0001",
+              "evd-0002"
+            ],
+            "confidence": {
+              "score": 0.9,
+              "basis": "explicit",
+              "uncertainties": []
+            }
+          }
+        },
+        {
+          "source_id": "sec-0002-p0002",
+          "analysis": {
+            "semantic_role": {
+              "primary": "research_gap",
+              "secondary": []
+            },
+            "content_type": "background_context",
+            "semantic_description": "Compute-optimal scaling focused on training budget while underweighting inference cost, which favors smaller models trained for longer at a target performance.",
+            "key_message": "The practically optimal model depends on inference budget, not training compute alone.",
+            "importance": {
+              "score": 0.91,
+              "level": "essential",
+              "rationale": "Agent-authored evaluation annotation grounded in the source."
+            },
+            "claim_ids": [
+              "clm-0001"
+            ],
+            "evidence_ids": [
+              "evd-0003"
+            ],
+            "confidence": {
+              "score": 0.9,
+              "basis": "explicit",
+              "uncertainties": []
+            }
+          }
+        },
+        {
+          "source_id": "sec-0002-p0006",
+          "analysis": {
+            "semantic_role": {
+              "primary": "solution",
+              "secondary": []
+            },
+            "content_type": "system_description",
+            "semantic_description": "The work trains a family of 7B-to-65B models on more tokens than common scaling prescriptions to target strong performance across inference budgets.",
+            "key_message": "Train smaller models longer to improve the performance-efficiency trade-off.",
+            "importance": {
+              "score": 0.96,
+              "level": "essential",
+              "rationale": "Agent-authored evaluation annotation grounded in the source."
+            },
+            "claim_ids": [
+              "clm-0001",
+              "clm-0002"
+            ],
+            "evidence_ids": [
+              "evd-0001",
+              "evd-0003"
+            ],
+            "confidence": {
+              "score": 0.9,
+              "basis": "explicit",
+              "uncertainties": []
+            }
+          }
+        },
+        {
+          "source_id": "sec-0002-p0007",
+          "analysis": {
+            "semantic_role": {
+              "primary": "key_insight",
+              "secondary": []
+            },
+            "content_type": "dataset_description",
+            "semantic_description": "Unlike several leading proprietary models, LLaMA trains exclusively on documented publicly available data compatible with model release.",
+            "key_message": "Competitive foundation models do not require inaccessible proprietary training corpora.",
+            "importance": {
+              "score": 0.9,
+              "level": "essential",
+              "rationale": "Agent-authored evaluation annotation grounded in the source."
+            },
+            "claim_ids": [
+              "clm-0003"
+            ],
+            "evidence_ids": [
+              "evd-0002"
+            ],
+            "confidence": {
+              "score": 0.9,
+              "basis": "explicit",
+              "uncertainties": []
+            }
+          }
+        },
+        {
+          "source_id": "sec-0025-p0001",
+          "analysis": {
+            "semantic_role": {
+              "primary": "impact",
+              "secondary": []
+            },
+            "content_type": "claim",
+            "semantic_description": "The conclusion restates the size-efficiency and public-data results and positions model release as a way to broaden research access while acknowledging model risks.",
+            "key_message": "LLaMA aims to democratize foundation-model research with smaller competitive open models.",
+            "importance": {
+              "score": 0.88,
+              "level": "essential",
+              "rationale": "Agent-authored evaluation annotation grounded in the source."
+            },
+            "claim_ids": [
+              "clm-0002",
+              "clm-0003"
+            ],
+            "evidence_ids": [
+              "evd-0001",
+              "evd-0002"
+            ],
+            "confidence": {
+              "score": 0.9,
+              "basis": "explicit",
+              "uncertainties": []
+            }
+          }
+        }
+      ]
+    },
+    "contributions": {
+      "contributions": [
+        {
+          "contribution_id": "con-0001",
+          "description": "A released family of 7B, 13B, 33B, and 65B foundation language models targeting different inference budgets.",
+          "type": "system",
+          "importance": {
+            "score": 0.97,
+            "level": "essential",
+            "rationale": "Importance among the paper's claimed contributions."
+          },
+          "source_ids": [
+            "sec-0001-p0001",
+            "sec-0002-p0006"
+          ],
+          "claim_ids": [
+            "clm-0001",
+            "clm-0002"
+          ],
+          "confidence": {
+            "score": 0.9,
+            "basis": "explicit",
+            "uncertainties": []
+          }
+        },
+        {
+          "contribution_id": "con-0002",
+          "description": "An empirical scaling analysis showing that smaller models trained longer remain competitive and can be preferable for inference.",
+          "type": "analysis",
+          "importance": {
+            "score": 0.9,
+            "level": "essential",
+            "rationale": "Importance among the paper's claimed contributions."
+          },
+          "source_ids": [
+            "sec-0002-p0002",
+            "fig-0001",
+            "fig-0002"
+          ],
+          "claim_ids": [
+            "clm-0001",
+            "clm-0002"
+          ],
+          "confidence": {
+            "score": 0.9,
+            "basis": "explicit",
+            "uncertainties": []
+          }
+        }
+      ]
+    }
+  }
+}

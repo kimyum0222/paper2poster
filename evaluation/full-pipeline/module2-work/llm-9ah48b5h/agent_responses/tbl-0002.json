@@ -1,0 +1,26 @@
+{
+  "source_id": "tbl-0002",
+  "analysis": {
+    "semantic_role": {
+      "primary": "method",
+      "secondary": []
+    },
+    "content_type": "system_description",
+    "semantic_description": "Table semantics grounded in its caption: Table 2: Model sizes, architectures, and optimization hyper-parameters.",
+    "key_message": "Table 2: Model sizes, architectures, and optimization hyper-parameters.",
+    "importance": {
+      "score": 0.38,
+      "level": "low",
+      "rationale": "Agent-authored evaluation annotation grounded in the source."
+    },
+    "claim_ids": [],
+    "evidence_ids": [],
+    "confidence": {
+      "score": 0.9,
+      "basis": "explicit",
+      "uncertainties": []
+    },
+    "audience_question": "What scientific information does tbl-0002 provide about Table 2: Model sizes, architectures, and optimization hyper-parameters?",
+    "communication_role": "explain_method"
+  }
+}

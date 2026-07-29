@@ -1,0 +1,19 @@
+{
+  "artifact_type": "paper2poster.preview_manifest",
+  "schema_version": "1.0.0",
+  "source_svg_path": "evaluation/full-pipeline/llama/output/poster.svg",
+  "source_svg_sha256": "38b5eb8caa6eae9ec831a1f477c2552befb08e83d12af6010ee01fb1488cc8f0",
+  "output_png_path": "evaluation/full-pipeline/llama/output/preview.png",
+  "output_png_sha256": "4698d407a65ca730b40430ec80561fb1a3e716a639b5c856aa46fba51f91ba5a",
+  "render_backend": "cairosvg",
+  "render_backend_version": "2.9.0",
+  "image_size": {
+    "width": 4494,
+    "height": 3179,
+    "unit": "px",
+    "color_mode": "RGBA"
+  },
+  "dpi": 96.0,
+  "timestamp": "2026-07-29T05:23:20.507720Z",
+  "warnings": []
+}

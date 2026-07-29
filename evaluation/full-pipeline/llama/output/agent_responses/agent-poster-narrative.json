@@ -1,0 +1,288 @@
+{
+  "poster_story": {
+    "story_archetype": "benchmark_evidence",
+    "main_message": "Smaller language models trained longer can deliver a stronger performance-efficiency trade-off at inference time.",
+    "main_message_source_ids": [
+      "fig-0002",
+      "tbl-0003",
+      "sec-0002-p0006",
+      "sec-0002-p0002"
+    ],
+    "main_message_claim_ids": [
+      "clm-0001",
+      "clm-0002"
+    ],
+    "main_message_evidence_ids": [
+      "evd-0001",
+      "evd-0003"
+    ],
+    "main_message_contribution_ids": [
+      "con-0002",
+      "con-0001"
+    ],
+    "story_flow": [
+      {
+        "beat_id": "beat-001",
+        "narrative_role": "comparison",
+        "purpose": "Show the source-grounded evidence for the central claim.",
+        "key_question": "What evidence supports the paper's main claim?",
+        "narrative_intent": "Show the source-grounded evidence for the central claim.",
+        "section_ids": [
+          "poster-sec-001"
+        ],
+        "source_ids": [
+          "fig-0002",
+          "tbl-0003",
+          "sec-0002-p0006"
+        ],
+        "claim_ids": [
+          "clm-0001",
+          "clm-0002"
+        ],
+        "evidence_ids": [
+          "evd-0001",
+          "evd-0003"
+        ],
+        "contribution_ids": [
+          "con-0002"
+        ]
+      },
+      {
+        "beat_id": "beat-002",
+        "narrative_role": "problem",
+        "purpose": "Establish the concrete problem the paper addresses.",
+        "key_question": "What prevents the existing approach from succeeding?",
+        "narrative_intent": "Establish the concrete problem the paper addresses.",
+        "section_ids": [
+          "poster-sec-002"
+        ],
+        "source_ids": [
+          "sec-0002-p0002"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ],
+        "contribution_ids": []
+      },
+      {
+        "beat_id": "beat-003",
+        "narrative_role": "method",
+        "purpose": "Explain how the proposed method realizes the insight.",
+        "key_question": "How does the proposed method implement that idea?",
+        "narrative_intent": "Explain how the proposed method realizes the insight.",
+        "section_ids": [
+          "poster-sec-003"
+        ],
+        "source_ids": [
+          "sec-0002-p0006",
+          "sec-0002-p0007"
+        ],
+        "claim_ids": [
+          "clm-0001",
+          "clm-0003"
+        ],
+        "evidence_ids": [
+          "evd-0002",
+          "evd-0003"
+        ],
+        "contribution_ids": [
+          "con-0001"
+        ]
+      },
+      {
+        "beat_id": "beat-004",
+        "narrative_role": "concept",
+        "purpose": "Introduce the conceptual shift behind the contribution.",
+        "key_question": "What new idea changes the framing?",
+        "narrative_intent": "Introduce the conceptual shift behind the contribution.",
+        "section_ids": [
+          "poster-sec-004"
+        ],
+        "source_ids": [
+          "sec-0002-p0002",
+          "sec-0002-p0006"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ],
+        "contribution_ids": [
+          "con-0002"
+        ]
+      },
+      {
+        "beat_id": "beat-005",
+        "narrative_role": "gap",
+        "purpose": "Explain why existing approaches leave the problem unresolved.",
+        "key_question": "What capability or formulation is missing?",
+        "narrative_intent": "Explain why existing approaches leave the problem unresolved.",
+        "section_ids": [
+          "poster-sec-005"
+        ],
+        "source_ids": [
+          "sec-0002-p0007"
+        ],
+        "claim_ids": [
+          "clm-0003"
+        ],
+        "evidence_ids": [
+          "evd-0002"
+        ],
+        "contribution_ids": []
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "poster-sec-001",
+      "purpose": "Show the source-grounded evidence for the central claim.",
+      "narrative_role": "comparison",
+      "key_question": "What evidence supports the paper's main claim?",
+      "visual_requirement": "required",
+      "preferred_composition": "comparison_pair",
+      "importance": "essential",
+      "no_visual_reason": null,
+      "source_ids": [
+        "fig-0002",
+        "tbl-0003",
+        "sec-0002-p0006"
+      ],
+      "claim_ids": [
+        "clm-0001",
+        "clm-0002"
+      ],
+      "evidence_ids": [
+        "evd-0001",
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0002"
+      ]
+    },
+    {
+      "id": "poster-sec-002",
+      "purpose": "Establish the concrete problem the paper addresses.",
+      "narrative_role": "problem",
+      "key_question": "What prevents the existing approach from succeeding?",
+      "visual_requirement": "none",
+      "preferred_composition": "text_only",
+      "importance": "medium",
+      "no_visual_reason": "No available Figure/Table has a distinct grounded role for this problem section.",
+      "source_ids": [
+        "sec-0002-p0002"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0003"
+      ],
+      "contribution_ids": []
+    },
+    {
+      "id": "poster-sec-003",
+      "purpose": "Explain how the proposed method realizes the insight.",
+      "narrative_role": "method",
+      "key_question": "How does the proposed method implement that idea?",
+      "visual_requirement": "none",
+      "preferred_composition": "text_only",
+      "importance": "essential",
+      "no_visual_reason": "No available Figure/Table has a distinct grounded role for this method section.",
+      "source_ids": [
+        "sec-0002-p0006",
+        "sec-0002-p0007"
+      ],
+      "claim_ids": [
+        "clm-0001",
+        "clm-0003"
+      ],
+      "evidence_ids": [
+        "evd-0002",
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0001"
+      ]
+    },
+    {
+      "id": "poster-sec-004",
+      "purpose": "Introduce the conceptual shift behind the contribution.",
+      "narrative_role": "concept",
+      "key_question": "What new idea changes the framing?",
+      "visual_requirement": "none",
+      "preferred_composition": "text_only",
+      "importance": "medium",
+      "no_visual_reason": "No available Figure/Table has a distinct grounded role for this concept section.",
+      "source_ids": [
+        "sec-0002-p0002",
+        "sec-0002-p0006"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0002"
+      ]
+    },
+    {
+      "id": "poster-sec-005",
+      "purpose": "Explain why existing approaches leave the problem unresolved.",
+      "narrative_role": "gap",
+      "key_question": "What capability or formulation is missing?",
+      "visual_requirement": "none",
+      "preferred_composition": "text_only",
+      "importance": "medium",
+      "no_visual_reason": "No available Figure/Table has a distinct grounded role for this gap section.",
+      "source_ids": [
+        "sec-0002-p0007"
+      ],
+      "claim_ids": [
+        "clm-0003"
+      ],
+      "evidence_ids": [
+        "evd-0002"
+      ],
+      "contribution_ids": []
+    }
+  ],
+  "visual_story": [
+    {
+      "source_id": "fig-0002",
+      "role": "highlight_result",
+      "reason": "The curve shows that downstream performance keeps improving late in pre-training.",
+      "section_ids": [
+        "poster-sec-001"
+      ],
+      "importance": "essential",
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0003"
+      ]
+    },
+    {
+      "source_id": "tbl-0003",
+      "role": "compare_results",
+      "reason": "The benchmark table provides a direct zero-shot comparison.",
+      "section_ids": [
+        "poster-sec-001"
+      ],
+      "importance": "essential",
+      "claim_ids": [
+        "clm-0002"
+      ],
+      "evidence_ids": [
+        "evd-0001"
+      ]
+    }
+  ]
+}

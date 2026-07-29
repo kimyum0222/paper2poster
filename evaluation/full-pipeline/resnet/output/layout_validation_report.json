@@ -1,0 +1,18 @@
+{
+  "valid": true,
+  "schema_version": "2.1.0",
+  "layout_path": "layout.json",
+  "errors": [],
+  "warnings": [],
+  "checks": {
+    "in_bounds": true,
+    "no_overlaps": true,
+    "template_rules_satisfied": true,
+    "asset_metadata_consistent": true,
+    "composition_feasible": true,
+    "visual_coverage_satisfied": true,
+    "hero_rules_satisfied": true,
+    "content_occupancy_estimated": true,
+    "overflow": false
+  }
+}

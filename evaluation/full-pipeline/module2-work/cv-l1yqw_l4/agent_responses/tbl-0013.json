@@ -1,0 +1,28 @@
+{
+  "source_id": "tbl-0013",
+  "analysis": {
+    "semantic_role": {
+      "primary": "evidence",
+      "secondary": [
+        "result"
+      ]
+    },
+    "content_type": "quantitative_result",
+    "semantic_description": "Table semantics grounded in its caption: Table 13. Localization error (%) on the ImageNet validation. In the column of “LOC error on GT class” ([41]), the ground truth class is used. In the “testing” column, “1-crop” denotes testing on a center crop of 224×224 pixels, “dense” denotes dense (fully convolutional) and multi-scale testing.",
+    "key_message": "Table 13. Localization error (%) on the ImageNet validation. In the column of “LOC error on GT class” ([41]), the ground truth class is used. In the “testing” column, “1-crop” denotes testing on a center crop of 224×224 pixels, “dense” denotes dense (fully convolutional) and multi-scale testing.",
+    "importance": {
+      "score": 0.38,
+      "level": "low",
+      "rationale": "Agent-authored evaluation annotation grounded in the source."
+    },
+    "claim_ids": [],
+    "evidence_ids": [],
+    "confidence": {
+      "score": 0.9,
+      "basis": "explicit",
+      "uncertainties": []
+    },
+    "audience_question": "What scientific information does tbl-0013 provide about Table 13. Localization error (%) on the ImageNet validation. In the column of “LOC error on GT class” ([41]), the ground truth class is used. In the “testing” column, “1-crop” denotes testing on a center crop of 224×224 pixels, “dense” denotes dense (fully convolutional) and multi-scale testing?",
+    "communication_role": "show_evidence"
+  }
+}

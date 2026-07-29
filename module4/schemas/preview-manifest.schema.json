@@ -1,0 +1,113 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://paper2poster.dev/schemas/preview-manifest-1.0.0.json",
+  "title": "Paper2Poster SVG preview manifest",
+  "description": "Provenance and output metadata for a PNG preview rasterized from an immutable poster.svg.",
+  "type": "object",
+  "required": [
+    "artifact_type",
+    "schema_version",
+    "source_svg_path",
+    "source_svg_sha256",
+    "output_png_path",
+    "output_png_sha256",
+    "render_backend",
+    "render_backend_version",
+    "image_size",
+    "dpi",
+    "timestamp",
+    "warnings"
+  ],
+  "properties": {
+    "artifact_type": {
+      "const": "paper2poster.preview_manifest"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "source_svg_path": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_svg_sha256": {
+      "$ref": "#/$defs/sha256"
+    },
+    "output_png_path": {
+      "type": "string",
+      "minLength": 1
+    },
+    "output_png_sha256": {
+      "$ref": "#/$defs/sha256"
+    },
+    "render_backend": {
+      "const": "cairosvg"
+    },
+    "render_backend_version": {
+      "$ref": "#/$defs/version"
+    },
+    "image_size": {
+      "$ref": "#/$defs/imageSize"
+    },
+    "dpi": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "maximum": 1200
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "warnings": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "imageSize": {
+      "type": "object",
+      "required": [
+        "width",
+        "height",
+        "unit",
+        "color_mode"
+      ],
+      "properties": {
+        "width": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "height": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "unit": {
+          "const": "px"
+        },
+        "color_mode": {
+          "enum": [
+            "1",
+            "L",
+            "LA",
+            "P",
+            "RGB",
+            "RGBA"
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

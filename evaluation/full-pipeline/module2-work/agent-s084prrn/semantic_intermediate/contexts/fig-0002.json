@@ -1,0 +1,1367 @@
+{
+  "figure": {
+    "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+    "paper_title": "REACT: SYNERGIZING REASONING AND ACTING IN LANGUAGE MODELS",
+    "figure": {
+      "source_id": "fig-0002",
+      "source_type": "figure",
+      "source_payload": {
+        "label": "Figure 2",
+        "caption": "Figure 2: PaLM-540B prompting results with respect to number of CoT-SC samples used.",
+        "context": "ReAct + CoT-SC perform best for prompting LLMs Also shown in Table 1, the best prompting method on HotpotQA and Fever are ReAct →CoT-SC and CoT-SC →ReAct respectively. Furthermore, Figure 2 shows how different methods perform with respect to the number of CoT-SC samples used. While two ReAct + CoT-SC methods are advantageous at one task each, they both signiﬁcantly and consistently outperform CoT-SC across different number of samples, reaching CoT-SC performance with 21 samples using merely 3-5 samples. These results indicate the value of properly combining model internal knowledge and external knowledge for reasoning tasks.",
+        "section_id": null,
+        "page": 4,
+        "asset": {
+          "path": "figures/figure-2-p0005-002.png",
+          "media_type": "image/png",
+          "sha256": "c9c603c9975e9e9318a3eaec70a35ab7829cde8a3f0b1e038676282397276d5e",
+          "width_px": 652,
+          "height_px": 359
+        }
+      },
+      "inspection_path": "/Users/jin/.codex/skills/paper2poster/evaluation/full-pipeline/react/output/figures/figure-2-p0005-002.png",
+      "source_quality": {
+        "extraction": 0.9,
+        "caption_match": 0.97,
+        "layout_match": 1.0
+      }
+    },
+    "nearby_paragraphs": [
+      {
+        "source_id": "sec-0003-p0005",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "appear sparsely in the most relevant positions of a trajectory, so we let the language model decide the asynchronous occurrence of thoughts and actions for itself.",
+          "section_id": "sec-0003",
+          "section_title": "2 REAC T: SYNERGIZING REASONING + ACTING",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0003-p0006",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Since decision making and reasoning capabilities are integrated into a large language model, ReAct enjoys several unique features: A) Intuitive and easy to design: Designing ReAct prompts is straightforward as human annotators just type down their thoughts in language on top of their actions taken. No ad-hoc format choice, thought design, or example selection is used in this paper. We detail prompt design for each task in Sections 3 and 4. B) General and ﬂexible: Due to the ﬂexible thought space and thought-action occurrence format, ReAct works for diverse tasks with distinct action spaces and reasoning needs, including but not limited to QA, fact veriﬁcation, text game, and web navigation. C) Performant and robust: ReAct shows strong generalization to new task instances while learning solely from one to six in-context examples, consistently outperforming baselines with only reasoning or acting across different domains. We also show in Section 3 additional beneﬁts when ﬁnetuning is enabled, and in Section 4 how ReAct performance is robust to prompt selections. D) Human aligned and controllable: ReAct promises an interpretable sequential decision making and reasoning process where humans can easily inspect reasoning and factual correctness. Moreover, humans can also control or correct the agent behavior on the go by thought editing, as shown in Figure 5 in Section 4.",
+          "section_id": "sec-0003",
+          "section_title": "2 REAC T: SYNERGIZING REASONING + ACTING",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0004-p0001",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "We begin with knowledge-intensive reasoning tasks like multi-hop question answering and fact veriﬁcation. As shown in Figure 1(1d), by interacting with a Wikipedia API, ReAct is able to retrieve information to support reasoning, while also use reasoning to target what to retrieve next, demonstrating a synergy of reasoning and acting.",
+          "section_id": "sec-0004",
+          "section_title": "3 KNOWLEDGE-INTENSIVE REASONING TASKS",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0005-p0001",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Domains We consider two datasets challenging knowledge retrieval and reasoning: (1) Hot- PotQA (Yang et al., 2018), a multi-hop question answering benchmark that requires reasoning over two or more Wikipedia passages, and (2) FEVER (Thorne et al., 2018), a fact veriﬁcation benchmark where each claim is annotated SUPPORTS, REFUTES, or NOT ENOUGH INFO, based on if there exists a Wikipedia passage to verify the claim. In this work, we operate in a question-only setup for both tasks, where models only receive the question/claim as input without access to support paragraphs, and have to rely on their internal knowledge or retrieve knowledge via interacting with an external environment to support reasoning.",
+          "section_id": "sec-0005",
+          "section_title": "3.1 SETUP",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0005-p0002",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Action Space We design a simple Wikipedia web API with three types of actions to support interactive information retrieval: (1) search[entity], which returns the ﬁrst 5 sentences from the corresponding entity wiki page if it exists, or else suggests top-5 similar entities from the Wikipedia search engine, (2) lookup[string], which would return the next sentence in the page containing string, simulating Ctrl+F functionality on the browser. (3) finish[answer], which would ﬁnish the current task with answer. We note that this action space mostly can only retrieve a small part of a passage based on exact passage name, which is signiﬁcantly weaker than state-of-theart lexical or neural retrievers. The purpose is to simulate how humans would interact with Wikipedia, and force models to retrieve via explicit reasoning in language.",
+          "section_id": "sec-0005",
+          "section_title": "3.1 SETUP",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0006-p0001",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "ReAct Prompting For HotpotQA and Fever, we randomly select 6 and 3 cases2 from the training set and manually compose ReAct-format trajectories to use as few-shot exemplars in the prompts. Similar to Figure 1(d), each trajectory consists of multiple thought-action-observation steps (i.e. dense thought), where free-form thoughts are used for various purposes. Speciﬁcally, we use a combination of thoughts that decompose questions (“I need to search x, ﬁnd y, then ﬁnd z”), extract information from Wikipedia observations (“x was started in 1844”, “The paragraph does not tell x”), perform commonsense (“x is not y, so z must instead be...”) or arithmetic reasoning (“1844 < 1989”), guide",
+          "section_id": "sec-0006",
+          "section_title": "3.2 METHODS",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0006-p0002",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "2We ﬁnd more examples do not improve performance.",
+          "section_id": "sec-0006",
+          "section_title": "3.2 METHODS",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0006-p0003",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Prompt Methoda HotpotQA Fever (EM) (Acc)",
+          "section_id": "sec-0006",
+          "section_title": "3.2 METHODS",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.86,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0006-p0004",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Standard 28.7 57.1 CoT (Wei et al., 2022) 29.4 56.3 CoT-SC (Wang et al., 2022a) 33.4 60.4",
+          "section_id": "sec-0006",
+          "section_title": "3.2 METHODS",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.86,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0006-p0005",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "34",
+          "section_id": "sec-0006",
+          "section_title": "3.2 METHODS",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.86,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0006-p0006",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "32",
+          "section_id": "sec-0006",
+          "section_title": "3.2 METHODS",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.86,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0006-p0007",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "HotpotQA EM",
+          "section_id": "sec-0006",
+          "section_title": "3.2 METHODS",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.86,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0006-p0008",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Act 25.7 58.9 ReAct 27.4 60.9 CoT-SC →ReAct 34.2 64.6 ReAct→CoT-SC 35.1 62.0",
+          "section_id": "sec-0006",
+          "section_title": "3.2 METHODS",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.86,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0006-p0009",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "30",
+          "section_id": "sec-0006",
+          "section_title": "3.2 METHODS",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.86,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0006-p0010",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "28",
+          "section_id": "sec-0006",
+          "section_title": "3.2 METHODS",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.86,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0006-p0011",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "26",
+          "section_id": "sec-0006",
+          "section_title": "3.2 METHODS",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.86,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0006-p0012",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Supervised SoTAb 67.5 89.5",
+          "section_id": "sec-0006",
+          "section_title": "3.2 METHODS",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.86,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0006-p0013",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Table 1: PaLM-540B prompting results on HotpotQA and Fever.",
+          "section_id": "sec-0006",
+          "section_title": "3.2 METHODS",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.86,
+          "layout_match": 1.0
+        },
+        "source_role": "caption"
+      },
+      {
+        "source_id": "sec-0006-p0014",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "aHotpotQA EM is 27.1, 28.9, 33.8 for Standard, CoT, CoT-SC in Wang et al. (2022b).",
+          "section_id": "sec-0006",
+          "section_title": "3.2 METHODS",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.86,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0006-p0015",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "b(Zhu et al., 2021; Lewis et al., 2020)",
+          "section_id": "sec-0006",
+          "section_title": "3.2 METHODS",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.86,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0006-p0016",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "65.0",
+          "section_id": "sec-0006",
+          "section_title": "3.2 METHODS",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.86,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0006-p0017",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "62.5",
+          "section_id": "sec-0006",
+          "section_title": "3.2 METHODS",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.86,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0006-p0018",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "60.0",
+          "section_id": "sec-0006",
+          "section_title": "3.2 METHODS",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.86,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0006-p0019",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Fever Acc",
+          "section_id": "sec-0006",
+          "section_title": "3.2 METHODS",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.86,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0006-p0020",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "57.5",
+          "section_id": "sec-0006",
+          "section_title": "3.2 METHODS",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.86,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0006-p0021",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Method CoT-SC -> ReAct ReAct -> CoT-SC CoT-SC ReAct CoT",
+          "section_id": "sec-0006",
+          "section_title": "3.2 METHODS",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.86,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0006-p0022",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "55.0",
+          "section_id": "sec-0006",
+          "section_title": "3.2 METHODS",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.86,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0006-p0023",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "52.5",
+          "section_id": "sec-0006",
+          "section_title": "3.2 METHODS",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.86,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0006-p0024",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "50.0",
+          "section_id": "sec-0006",
+          "section_title": "3.2 METHODS",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.86,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0006-p0025",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "47.5",
+          "section_id": "sec-0006",
+          "section_title": "3.2 METHODS",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.86,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0006-p0026",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "0 5 10 15 20 #CoT-SC trials",
+          "section_id": "sec-0006",
+          "section_title": "3.2 METHODS",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.86,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0006-p0027",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "0 5 10 15 20 #CoT-SC trials",
+          "section_id": "sec-0006",
+          "section_title": "3.2 METHODS",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.86,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0006-p0028",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Figure 2: PaLM-540B prompting results with respect to number of CoT-SC samples used.",
+          "section_id": "sec-0006",
+          "section_title": "3.2 METHODS",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.86,
+          "layout_match": 1.0
+        },
+        "source_role": "caption"
+      },
+      {
+        "source_id": "sec-0006-p0029",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "search reformulation (“maybe I can search/look up x instead”), and synthesize the ﬁnal answer (“...so the answer is x”). See Appendix C for more details.",
+          "section_id": "sec-0006",
+          "section_title": "3.2 METHODS",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.86,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0006-p0030",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Baselines We systematically ablate ReAct trajectories to build prompts for multiple baselines (with formats as Figure 1(1a-1c)): (a) Standard prompting (Standard), which removes all thoughts, actions, observations in ReAct trajectories. (b) Chain-of-thought prompting (CoT) (Wei et al., 2022), which removes actions and observations and serve as a reasoning-only baseline. We also build a self-consistency baseline (CoT-SC) (Wang et al., 2022a;b) by sampling 21 CoT trajectories with decoding temperature 0.7 during inference and adopting the majority answer, which is found to consistently boost performance over CoT. (c) Acting-only prompt (Act), which removes thoughts in ReAct trajectories, loosely resembling how WebGPT (Nakano et al., 2021) interacts with the Internet to answer questions, though it operates on a different task and action space, and uses imitation and reinforcement learning instead of prompting.",
+          "section_id": "sec-0006",
+          "section_title": "3.2 METHODS",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.86,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0006-p0031",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Combining Internal and External Knowledge As will be detail in Section 3.3, we observe that the problem solving process demonstrated by ReAct is more factual and grounded, whereas CoT is more accurate in formulating reasoning structure but can easily suffer from hallucinated facts or thoughts. We therefore propose to incorporate ReAct and CoT-SC, and let the model decide when to switch to the other method based on the following heuristics: A) ReAct →CoT-SC: when ReAct fails to return an answer within given steps, back off to CoT-SC. We set 7 and 5 steps for HotpotQA and FEVER respectively as we ﬁnd more steps will not improve ReAct performance3. B) CoT-SC →ReAct: when the majority answer among n CoT-SC samples occurs less than n/2 times (i.e. internal knowledge might not support the task conﬁdently), back off to ReAct.",
+          "section_id": "sec-0006",
+          "section_title": "3.2 METHODS",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.86,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0006-p0032",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Finetuning Due to the challenge of manually annotating reasoning traces and actions at scale, we consider a bootstraping approach similar to Zelikman et al. (2022), using 3,000 trajectories with correct answers generated by ReAct (also for other baselines) to ﬁnetune smaller language models (PaLM-8/62B) to decode trajectories (all thoughts, actions, observations) conditioned on input questions/claims. More details are in Appendix B.1.",
+          "section_id": "sec-0006",
+          "section_title": "3.2 METHODS",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.86,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0007-p0001",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "ReAct outperforms Act consistently Table 1 shows HotpotQA and Fever results using PaLM- 540B as the base model with different prompting methods. We note that ReAct is better than Act on both tasks, demonstrating the value of reasoning to guide acting, especially for synthesizing the ﬁnal answer, as shown in Figure 1 (1c-d). Fine-tuning results 3 also conﬁrm the beneﬁt of reasoning traces for more informed acting.",
+          "section_id": "sec-0007",
+          "section_title": "3.3 RESULTS AND OBSERVATIONS",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.86,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0007-p0002",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3Of all trajectories with correct ﬁnal answers, those with 7 steps on HotpotQA and 5 steps on FEVER only take up 0.84% and 1.33% respectively.",
+          "section_id": "sec-0007",
+          "section_title": "3.3 RESULTS AND OBSERVATIONS",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.86,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0007-p0003",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Type Deﬁnition ReAct CoT",
+          "section_id": "sec-0007",
+          "section_title": "3.3 RESULTS AND OBSERVATIONS",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0007-p0004",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Success True positive Correct reasoning trace and facts 94% 86% False positive Hallucinated reasoning trace or facts 6% 14%",
+          "section_id": "sec-0007",
+          "section_title": "3.3 RESULTS AND OBSERVATIONS",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0007-p0005",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Reasoning error Wrong reasoning trace (including failing to recover from repetitive steps) 47% 16% Search result error Search return empty or does not contain useful information 23% - Hallucination Hallucinated reasoning trace or facts 0% 56% Label ambiguity Right prediction but did not match the label precisely 29% 28%",
+          "section_id": "sec-0007",
+          "section_title": "3.3 RESULTS AND OBSERVATIONS",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0007-p0006",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Failure",
+          "section_id": "sec-0007",
+          "section_title": "3.3 RESULTS AND OBSERVATIONS",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0007-p0007",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Table 2: Types of success and failure modes of ReAct and CoT on HotpotQA, as well as their percentages in randomly selected examples studied by human.",
+          "section_id": "sec-0007",
+          "section_title": "3.3 RESULTS AND OBSERVATIONS",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "caption"
+      },
+      {
+        "source_id": "sec-0007-p0008",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "ReAct vs. CoT On the other hand, ReAct outperforms CoT on Fever (60.9 vs. 56.3) and slightly lags behind CoT on HotpotQA (27.4 vs. 29.4). Fever claims for SUPPORTS/REFUTES might only differ by a slight amount (see Appendix D.1), so acting to retrieve accurate and up-to-date knowledge is vital. To better understand the behavioral difference between ReAct and CoT on HotpotQA, we randomly sampled 50 trajectories with correct and incorrect answers (judged by EM) from ReAct and CoT respectively (thus 200 examples in total), and manually labeled their success and failure modes in Table 2. Some key observations are as follows:",
+          "section_id": "sec-0007",
+          "section_title": "3.3 RESULTS AND OBSERVATIONS",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0007-p0009",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "A) Hallucination is a serious problem for CoT, resulting in much higher false positive rate than ReAct (14% vs. 6%) in success mode, and make up its major failure mode (56%). In contrast, the problem solving trajectory of ReActis more grounded, fact-driven, and trustworthy, thanks to the access of an external knowledge base.",
+          "section_id": "sec-0007",
+          "section_title": "3.3 RESULTS AND OBSERVATIONS",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0007-p0010",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "B) While interleaving reasoning, action and observation steps improves ReAct’s groundedness and trustworthiness, such a structural constraint also reduces its ﬂexibility in formulating reasoning steps, leading to more reasoning error rate than CoT. we note that there is one frequent error pattern speciﬁc to ReAct, in which the model repetitively generates the previous thoughts and actions, and we categorize it as part of “reasoning error” as the model fails to reason about what the proper next action to take and jump out of the loop4.",
+          "section_id": "sec-0007",
+          "section_title": "3.3 RESULTS AND OBSERVATIONS",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0007-p0011",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "C) For ReAct, successfully retrieving informative knowledge via search is critical. Noninformative search, which counts for 23% of the error cases, derails the model reasoning and gives it a hard time to recover and reformulate thoughts. This is perhaps an expected trade-off between factuality and ﬂexibility, which motivates our proposed strategies of combining two methods.",
+          "section_id": "sec-0007",
+          "section_title": "3.3 RESULTS AND OBSERVATIONS",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0007-p0012",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "We provide examples for each success and failure modes in Appendix E.1. We also ﬁnd some HotpotQA questions may contain outdated answer labels, see Figure 4 for example.",
+          "section_id": "sec-0007",
+          "section_title": "3.3 RESULTS AND OBSERVATIONS",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0007-p0013",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "ReAct + CoT-SC perform best for prompting LLMs Also shown in Table 1, the best prompting method on HotpotQA and Fever are ReAct →CoT-SC and CoT-SC →ReAct respectively. Furthermore, Figure 2 shows how different methods perform with respect to the number of CoT-SC samples used. While two ReAct + CoT-SC methods are advantageous at one task each, they both signiﬁcantly and consistently outperform CoT-SC across different number of samples, reaching CoT-SC performance with 21 samples using merely 3-5 samples. These results indicate the value of properly combining model internal knowledge and external knowledge for reasoning tasks.",
+          "section_id": "sec-0007",
+          "section_title": "3.3 RESULTS AND OBSERVATIONS",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0007-p0014",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "ReAct performs best for ﬁne-tuning Figure 3 shows the scaling effect of prompting/ﬁnetuning four methods (Standard, CoT, Act, ReAct) on HotpotQA. With PaLM-8/62B, prompting ReAct performs worst among four methods due to the difﬁculty to learn both reasoning and acting from in-context examples. However, when ﬁnetuned with just 3,000 examples, ReAct becomes the best method among the four, with PaLM-8B ﬁnetuned ReAct outperforming all PaLM-62B prompting methods, and PaLM-62B ﬁnetuned ReAct outperforming all 540B prompting methods. In contrast, ﬁnetuning Standard or CoT is signiﬁcantly worse than ﬁnetuning ReAct or Act for both PaLM- 8/62B, as the former essentially teaches models to memorize (potentially halluincated) knowledge facts, and the latter teaches models how to (reason and) act to access information from Wikipedia, a more generalizable skill for knowledge reasoning. As all prompting methods are still signiﬁcantly far from domain-speciﬁc state-of-the-art approaches (Table 1), we believe ﬁnetuning with more human-written data might be a better way to unleash the power of ReAct.",
+          "section_id": "sec-0007",
+          "section_title": "3.3 RESULTS AND OBSERVATIONS",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0007-p0015",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "4We suspect that this could be due to the sub-optimal greedy decoding procedure, and future work using better decoding (e.g. beam search) might help address this issue.",
+          "section_id": "sec-0007",
+          "section_title": "3.3 RESULTS AND OBSERVATIONS",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      }
+    ]
+  },
+  "prior_analyses": {
+    "story": {
+      "metadata_enrichment": {
+        "language": "en",
+        "keywords": [
+          "language agents",
+          "reasoning and acting",
+          "ReAct",
+          "tool use"
+        ]
+      },
+      "paper_story": {
+        "motivation": {
+          "status": "present",
+          "items": [
+            {
+              "story_id": "story-motivation-001",
+              "description": "Language models can reason and can act, but agent systems benefit when these abilities cooperate during task execution.",
+              "key_message": "Useful language agents must connect deliberation to environmental interaction.",
+              "importance": {
+                "score": 0.9,
+                "level": "essential",
+                "rationale": "Importance to the paper's semantic narrative."
+              },
+              "source_ids": [
+                "sec-0001-p0001"
+              ],
+              "claim_ids": [],
+              "confidence": {
+                "score": 0.9,
+                "basis": "explicit",
+                "uncertainties": []
+              }
+            }
+          ]
+        },
+        "problem": {
+          "status": "present",
+          "items": [
+            {
+              "story_id": "story-problem-001",
+              "description": "Reason-only traces can hallucinate because they are not grounded, while action-only trajectories lack high-level planning and recovery.",
+              "key_message": "Reason-only and action-only agents fail for different, complementary reasons.",
+              "importance": {
+                "score": 0.92,
+                "level": "essential",
+                "rationale": "Importance to the paper's semantic narrative."
+              },
+              "source_ids": [
+                "sec-0002-p0006"
+              ],
+              "claim_ids": [
+                "clm-0001"
+              ],
+              "confidence": {
+                "score": 0.9,
+                "basis": "explicit",
+                "uncertainties": []
+              }
+            }
+          ]
+        },
+        "research_gap": {
+          "status": "present",
+          "items": [
+            {
+              "story_id": "story-research_gap-001",
+              "description": "Prior work largely studies reasoning traces and action generation separately rather than as a unified, general prompting paradigm.",
+              "key_message": "The missing piece is a general closed loop between reasoning and action.",
+              "importance": {
+                "score": 0.83,
+                "level": "essential",
+                "rationale": "Importance to the paper's semantic narrative."
+              },
+              "source_ids": [
+                "sec-0001-p0001",
+                "sec-0002-p0006"
+              ],
+              "claim_ids": [
+                "clm-0001"
+              ],
+              "confidence": {
+                "score": 0.9,
+                "basis": "explicit",
+                "uncertainties": []
+              }
+            }
+          ]
+        },
+        "key_insight": {
+          "status": "present",
+          "items": [
+            {
+              "story_id": "story-key_insight-001",
+              "description": "Language thoughts can be treated as internal actions that update context without changing the environment, allowing thoughts to guide actions and observations to revise thoughts.",
+              "key_message": "Make reasoning part of the trajectory rather than a separate preprocessing step.",
+              "importance": {
+                "score": 0.97,
+                "level": "essential",
+                "rationale": "Importance to the paper's semantic narrative."
+              },
+              "source_ids": [
+                "sec-0002-p0007"
+              ],
+              "claim_ids": [
+                "clm-0001"
+              ],
+              "confidence": {
+                "score": 0.9,
+                "basis": "explicit",
+                "uncertainties": []
+              }
+            }
+          ]
+        },
+        "solution": {
+          "status": "present",
+          "items": [
+            {
+              "story_id": "story-solution-001",
+              "description": "ReAct prompts an LLM to generate interleaved Thought, Act, and Observation steps for reasoning and decision-making tasks.",
+              "key_message": "ReAct unifies planning, tool interaction, and feedback in one textual trajectory.",
+              "importance": {
+                "score": 0.98,
+                "level": "essential",
+                "rationale": "Importance to the paper's semantic narrative."
+              },
+              "source_ids": [
+                "sec-0002-p0007"
+              ],
+              "claim_ids": [
+                "clm-0001"
+              ],
+              "confidence": {
+                "score": 0.9,
+                "basis": "explicit",
+                "uncertainties": []
+              }
+            }
+          ]
+        },
+        "evidence": {
+          "status": "present",
+          "items": [
+            {
+              "story_id": "story-evidence-001",
+              "description": "Experiments across HotpotQA, FEVER, ALFWorld, and WebShop, together with sample-count and failure-mode analyses, compare ReAct with reasoning-only and action-only baselines.",
+              "key_message": "Broad benchmark results and targeted analyses support the claimed synergy.",
+              "importance": {
+                "score": 0.91,
+                "level": "essential",
+                "rationale": "Importance to the paper's semantic narrative."
+              },
+              "source_ids": [
+                "sec-0002-p0008",
+                "sec-0007-p0013"
+              ],
+              "claim_ids": [
+                "clm-0002",
+                "clm-0003"
+              ],
+              "confidence": {
+                "score": 0.9,
+                "basis": "explicit",
+                "uncertainties": []
+              }
+            }
+          ]
+        },
+        "impact": {
+          "status": "present",
+          "items": [
+            {
+              "story_id": "story-impact-001",
+              "description": "ReAct provides a reusable language-agent pattern with interpretable trajectories and a path to human correction and grounded tool use.",
+              "key_message": "The method improves both agent capability and inspectability.",
+              "importance": {
+                "score": 0.84,
+                "level": "essential",
+                "rationale": "Importance to the paper's semantic narrative."
+              },
+              "source_ids": [
+                "sec-0010-p0001"
+              ],
+              "claim_ids": [
+                "clm-0003"
+              ],
+              "confidence": {
+                "score": 0.9,
+                "basis": "explicit",
+                "uncertainties": []
+              }
+            }
+          ]
+        }
+      },
+      "content_analyses": [
+        {
+          "source_id": "sec-0001-p0001",
+          "analysis": {
+            "semantic_role": {
+              "primary": "contribution",
+              "secondary": []
+            },
+            "content_type": "claim",
+            "semantic_description": "The abstract introduces ReAct as an interleaved reasoning-and-acting paradigm and summarizes evaluations on knowledge-intensive reasoning and interactive decision-making tasks.",
+            "key_message": "ReAct combines reasoning traces, actions, and observations in one agent trajectory.",
+            "importance": {
+              "score": 0.95,
+              "level": "essential",
+              "rationale": "Agent-authored evaluation annotation grounded in the source."
+            },
+            "claim_ids": [
+              "clm-0001",
+              "clm-0002"
+            ],
+            "evidence_ids": [
+              "evd-0001"
+            ],
+            "confidence": {
+              "score": 0.9,
+              "basis": "explicit",
+              "uncertainties": []
+            }
+          }
+        },
+        {
+          "source_id": "sec-0002-p0006",
+          "analysis": {
+            "semantic_role": {
+              "primary": "problem",
+              "secondary": []
+            },
+            "content_type": "background_context",
+            "semantic_description": "Chain-of-thought is internally generated and ungrounded, while action-only agents lack reasoning that can guide interaction, creating hallucination and error-propagation failure modes.",
+            "key_message": "Reason-only and action-only approaches have complementary weaknesses.",
+            "importance": {
+              "score": 0.86,
+              "level": "essential",
+              "rationale": "Agent-authored evaluation annotation grounded in the source."
+            },
+            "claim_ids": [
+              "clm-0001"
+            ],
+            "evidence_ids": [
+              "evd-0003"
+            ],
+            "confidence": {
+              "score": 0.9,
+              "basis": "explicit",
+              "uncertainties": []
+            }
+          }
+        },
+        {
+          "source_id": "sec-0002-p0007",
+          "analysis": {
+            "semantic_role": {
+              "primary": "solution",
+              "secondary": []
+            },
+            "content_type": "method_description",
+            "semantic_description": "ReAct prompts a language model to interleave verbal reasoning traces with task actions so that reasoning guides plans and observations ground later reasoning.",
+            "key_message": "Interleaving Thought, Act, and Observation closes the loop between planning and the environment.",
+            "importance": {
+              "score": 0.97,
+              "level": "essential",
+              "rationale": "Agent-authored evaluation annotation grounded in the source."
+            },
+            "claim_ids": [
+              "clm-0001"
+            ],
+            "evidence_ids": [
+              "evd-0003"
+            ],
+            "confidence": {
+              "score": 0.9,
+              "basis": "explicit",
+              "uncertainties": []
+            }
+          }
+        },
+        {
+          "source_id": "sec-0002-p0008",
+          "analysis": {
+            "semantic_role": {
+              "primary": "evidence",
+              "secondary": []
+            },
+            "content_type": "benchmark_description",
+            "semantic_description": "The paper evaluates ReAct and baselines on HotpotQA, FEVER, ALFWorld, and WebShop, covering both knowledge reasoning and interactive decision making.",
+            "key_message": "The evaluation spans four benchmarks and two distinct agent capability regimes.",
+            "importance": {
+              "score": 0.84,
+              "level": "essential",
+              "rationale": "Agent-authored evaluation annotation grounded in the source."
+            },
+            "claim_ids": [
+              "clm-0002"
+            ],
+            "evidence_ids": [
+              "evd-0001"
+            ],
+            "confidence": {
+              "score": 0.9,
+              "basis": "explicit",
+              "uncertainties": []
+            }
+          }
+        },
+        {
+          "source_id": "sec-0002-p0009",
+          "analysis": {
+            "semantic_role": {
+              "primary": "contribution",
+              "secondary": []
+            },
+            "content_type": "claim",
+            "semantic_description": "The authors explicitly list the ReAct paradigm, broad benchmark evaluation, and systematic ablations and analyses as the paper's contributions.",
+            "key_message": "The contribution is a method plus cross-task empirical analysis, not a new dataset.",
+            "importance": {
+              "score": 0.9,
+              "level": "essential",
+              "rationale": "Agent-authored evaluation annotation grounded in the source."
+            },
+            "claim_ids": [
+              "clm-0001",
+              "clm-0002",
+              "clm-0003"
+            ],
+            "evidence_ids": [
+              "evd-0001",
+              "evd-0002",
+              "evd-0003"
+            ],
+            "confidence": {
+              "score": 0.9,
+              "basis": "explicit",
+              "uncertainties": []
+            }
+          }
+        },
+        {
+          "source_id": "sec-0007-p0013",
+          "analysis": {
+            "semantic_role": {
+              "primary": "result",
+              "secondary": []
+            },
+            "content_type": "ablation",
+            "semantic_description": "The sample-count study shows that hybrid ReAct and self-consistency prompting remains stronger than self-consistency alone across multiple sampling budgets.",
+            "key_message": "ReAct hybrids achieve strong results with fewer self-consistency samples.",
+            "importance": {
+              "score": 0.8,
+              "level": "essential",
+              "rationale": "Agent-authored evaluation annotation grounded in the source."
+            },
+            "claim_ids": [
+              "clm-0002"
+            ],
+            "evidence_ids": [
+              "evd-0002"
+            ],
+            "confidence": {
+              "score": 0.9,
+              "basis": "explicit",
+              "uncertainties": []
+            }
+          }
+        },
+        {
+          "source_id": "sec-0010-p0001",
+          "analysis": {
+            "semantic_role": {
+              "primary": "impact",
+              "secondary": []
+            },
+            "content_type": "claim",
+            "semantic_description": "The conclusion frames ReAct as a simple general method that improves task performance while exposing interpretable decision traces, and records remaining scaling limitations.",
+            "key_message": "ReAct offers performance and interpretability, but complex action spaces still need more demonstrations.",
+            "importance": {
+              "score": 0.82,
+              "level": "essential",
+              "rationale": "Agent-authored evaluation annotation grounded in the source."
+            },
+            "claim_ids": [
+              "clm-0003"
+            ],
+            "evidence_ids": [
+              "evd-0003"
+            ],
+            "confidence": {
+              "score": 0.9,
+              "basis": "explicit",
+              "uncertainties": []
+            }
+          }
+        }
+      ]
+    },
+    "contributions": {
+      "contributions": [
+        {
+          "contribution_id": "con-0001",
+          "description": "A prompting method that interleaves language reasoning traces with task-specific actions and environment observations.",
+          "type": "method",
+          "importance": {
+            "score": 0.98,
+            "level": "essential",
+            "rationale": "Importance among the paper's claimed contributions."
+          },
+          "source_ids": [
+            "sec-0002-p0007",
+            "fig-0001"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "confidence": {
+            "score": 0.9,
+            "basis": "explicit",
+            "uncertainties": []
+          }
+        },
+        {
+          "contribution_id": "con-0002",
+          "description": "A cross-domain empirical analysis, including failure modes, scaling, and sample-budget sensitivity, of reasoning-and-acting agents.",
+          "type": "analysis",
+          "importance": {
+            "score": 0.84,
+            "level": "essential",
+            "rationale": "Importance among the paper's claimed contributions."
+          },
+          "source_ids": [
+            "sec-0002-p0009",
+            "fig-0002",
+            "tbl-0002"
+          ],
+          "claim_ids": [
+            "clm-0002",
+            "clm-0003"
+          ],
+          "confidence": {
+            "score": 0.9,
+            "basis": "explicit",
+            "uncertainties": []
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "source_id": "tbl-0004",
+  "analysis": {
+    "semantic_role": {
+      "primary": "evidence",
+      "secondary": [
+        "result"
+      ]
+    },
+    "content_type": "benchmark_description",
+    "semantic_description": "Table semantics grounded in its caption: Table 4. Error rates (%) of single-model results on the ImageNet validation set (except † reported on the test set).",
+    "key_message": "Table 4. Error rates (%) of single-model results on the ImageNet validation set (except † reported on the test set).",
+    "importance": {
+      "score": 0.38,
+      "level": "low",
+      "rationale": "Agent-authored evaluation annotation grounded in the source."
+    },
+    "claim_ids": [
+      "clm-0002"
+    ],
+    "evidence_ids": [
+      "evd-0002"
+    ],
+    "confidence": {
+      "score": 0.9,
+      "basis": "explicit",
+      "uncertainties": []
+    },
+    "audience_question": "What scientific information does tbl-0004 provide about Table 4. Error rates (%) of single-model results on the ImageNet validation set (except † reported on the test set)?",
+    "communication_role": "show_evidence"
+  }
+}

@@ -1,0 +1,375 @@
+{
+  "metadata_enrichment": {
+    "language": "en",
+    "keywords": [
+      "computer vision",
+      "residual networks",
+      "image recognition",
+      "deep learning"
+    ]
+  },
+  "paper_story": {
+    "motivation": {
+      "status": "present",
+      "items": [
+        {
+          "story_id": "story-motivation-001",
+          "description": "Greater depth enriches learned visual representations and had driven progress in image recognition.",
+          "key_message": "Depth is valuable only if deeper models remain trainable.",
+          "importance": {
+            "score": 0.88,
+            "level": "essential",
+            "rationale": "Importance to the paper's semantic narrative."
+          },
+          "source_ids": [
+            "sec-0001-p0001"
+          ],
+          "claim_ids": [],
+          "confidence": {
+            "score": 0.9,
+            "basis": "explicit",
+            "uncertainties": []
+          }
+        }
+      ]
+    },
+    "problem": {
+      "status": "present",
+      "items": [
+        {
+          "story_id": "story-problem-001",
+          "description": "Plain networks exhibit degradation: adding layers can increase training error even when gradients converge.",
+          "key_message": "The barrier is optimization degradation, not simply overfitting.",
+          "importance": {
+            "score": 0.96,
+            "level": "essential",
+            "rationale": "Importance to the paper's semantic narrative."
+          },
+          "source_ids": [
+            "sec-0002-p0020"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "confidence": {
+            "score": 0.9,
+            "basis": "explicit",
+            "uncertainties": []
+          }
+        }
+      ]
+    },
+    "research_gap": {
+      "status": "present",
+      "items": [
+        {
+          "story_id": "story-research_gap-001",
+          "description": "Existing deep architectures did not provide a simple construction that made identity-like solutions easy for much deeper networks to learn.",
+          "key_message": "A deeper model needs a parameterization that does not make a good shallow solution harder to reach.",
+          "importance": {
+            "score": 0.85,
+            "level": "essential",
+            "rationale": "Importance to the paper's semantic narrative."
+          },
+          "source_ids": [
+            "sec-0002-p0020",
+            "sec-0002-p0030"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "confidence": {
+            "score": 0.9,
+            "basis": "explicit",
+            "uncertainties": []
+          }
+        }
+      ]
+    },
+    "key_insight": {
+      "status": "present",
+      "items": [
+        {
+          "story_id": "story-key_insight-001",
+          "description": "Parameterize stacked layers as a residual F(x) around an identity shortcut so a near-identity mapping corresponds to a near-zero residual.",
+          "key_message": "Optimize F(x), then add x back.",
+          "importance": {
+            "score": 0.99,
+            "level": "essential",
+            "rationale": "Importance to the paper's semantic narrative."
+          },
+          "source_ids": [
+            "sec-0002-p0030",
+            "fig-0002"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "confidence": {
+            "score": 0.9,
+            "basis": "explicit",
+            "uncertainties": []
+          }
+        }
+      ]
+    },
+    "solution": {
+      "status": "present",
+      "items": [
+        {
+          "story_id": "story-solution-001",
+          "description": "Residual blocks add identity shortcut connections around stacked nonlinear layers and train the resulting deep network end to end.",
+          "key_message": "Identity shortcuts implement residual learning without adding parameters or substantial computation.",
+          "importance": {
+            "score": 0.98,
+            "level": "essential",
+            "rationale": "Importance to the paper's semantic narrative."
+          },
+          "source_ids": [
+            "sec-0002-p0030",
+            "fig-0002",
+            "fig-0003"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "confidence": {
+            "score": 0.9,
+            "basis": "explicit",
+            "uncertainties": []
+          }
+        }
+      ]
+    },
+    "evidence": {
+      "status": "present",
+      "items": [
+        {
+          "story_id": "story-evidence-001",
+          "description": "Controlled plain-versus-residual training curves, ImageNet and CIFAR results, and transfer experiments test optimization, classification accuracy, and downstream detection.",
+          "key_message": "Evidence links the parameterization to easier optimization, depth gains, and transfer.",
+          "importance": {
+            "score": 0.95,
+            "level": "essential",
+            "rationale": "Importance to the paper's semantic narrative."
+          },
+          "source_ids": [
+            "sec-0002-p0032",
+            "fig-0004",
+            "tbl-0003"
+          ],
+          "claim_ids": [
+            "clm-0001",
+            "clm-0002",
+            "clm-0003"
+          ],
+          "confidence": {
+            "score": 0.9,
+            "basis": "explicit",
+            "uncertainties": []
+          }
+        }
+      ]
+    },
+    "impact": {
+      "status": "present",
+      "items": [
+        {
+          "story_id": "story-impact-001",
+          "description": "Residual networks enabled substantially deeper backbones and improved classification, detection, localization, and segmentation.",
+          "key_message": "Residual learning became a broadly useful visual representation backbone.",
+          "importance": {
+            "score": 0.9,
+            "level": "essential",
+            "rationale": "Importance to the paper's semantic narrative."
+          },
+          "source_ids": [
+            "sec-0001-p0002"
+          ],
+          "claim_ids": [
+            "clm-0003"
+          ],
+          "confidence": {
+            "score": 0.9,
+            "basis": "explicit",
+            "uncertainties": []
+          }
+        }
+      ]
+    }
+  },
+  "content_analyses": [
+    {
+      "source_id": "sec-0001-p0001",
+      "analysis": {
+        "semantic_role": {
+          "primary": "contribution",
+          "secondary": []
+        },
+        "content_type": "claim",
+        "semantic_description": "The abstract presents residual learning as a way to optimize substantially deeper image-recognition networks and summarizes ImageNet and CIFAR evidence.",
+        "key_message": "Residual learning makes very deep networks easier to optimize and more accurate.",
+        "importance": {
+          "score": 0.97,
+          "level": "essential",
+          "rationale": "Agent-authored evaluation annotation grounded in the source."
+        },
+        "claim_ids": [
+          "clm-0001",
+          "clm-0002"
+        ],
+        "evidence_ids": [
+          "evd-0001",
+          "evd-0002"
+        ],
+        "confidence": {
+          "score": 0.9,
+          "basis": "explicit",
+          "uncertainties": []
+        }
+      }
+    },
+    {
+      "source_id": "sec-0001-p0002",
+      "analysis": {
+        "semantic_role": {
+          "primary": "impact",
+          "secondary": []
+        },
+        "content_type": "claim",
+        "semantic_description": "The residual representations transfer to detection and segmentation, producing a reported relative COCO detection improvement and multiple competition wins.",
+        "key_message": "Residual networks generalize beyond classification to major visual recognition tasks.",
+        "importance": {
+          "score": 0.86,
+          "level": "essential",
+          "rationale": "Agent-authored evaluation annotation grounded in the source."
+        },
+        "claim_ids": [
+          "clm-0003"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ],
+        "confidence": {
+          "score": 0.9,
+          "basis": "explicit",
+          "uncertainties": []
+        }
+      }
+    },
+    {
+      "source_id": "sec-0002-p0020",
+      "analysis": {
+        "semantic_role": {
+          "primary": "problem",
+          "secondary": []
+        },
+        "content_type": "background_context",
+        "semantic_description": "Increasing depth in plain networks can increase training error even after vanishing gradients are controlled, exposing an optimization degradation problem rather than overfitting.",
+        "key_message": "Simply stacking layers can make the training objective harder, not just generalization worse.",
+        "importance": {
+          "score": 0.94,
+          "level": "essential",
+          "rationale": "Agent-authored evaluation annotation grounded in the source."
+        },
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [
+          "evd-0001"
+        ],
+        "confidence": {
+          "score": 0.9,
+          "basis": "explicit",
+          "uncertainties": []
+        }
+      }
+    },
+    {
+      "source_id": "sec-0002-p0030",
+      "analysis": {
+        "semantic_role": {
+          "primary": "key_insight",
+          "secondary": []
+        },
+        "content_type": "method_description",
+        "semantic_description": "Instead of directly fitting H(x), stacked layers fit the residual F(x)=H(x)-x and recover the target through F(x)+x.",
+        "key_message": "Learning a residual around identity is easier than learning an unconstrained mapping from scratch.",
+        "importance": {
+          "score": 0.99,
+          "level": "essential",
+          "rationale": "Agent-authored evaluation annotation grounded in the source."
+        },
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [
+          "evd-0001"
+        ],
+        "confidence": {
+          "score": 0.9,
+          "basis": "explicit",
+          "uncertainties": []
+        }
+      }
+    },
+    {
+      "source_id": "sec-0002-p0032",
+      "analysis": {
+        "semantic_role": {
+          "primary": "evidence",
+          "secondary": []
+        },
+        "content_type": "quantitative_result",
+        "semantic_description": "The authors summarize controlled ImageNet experiments showing that residual counterparts optimize better than equally sized plain networks and gain accuracy from depth.",
+        "key_message": "Controlled plain-versus-residual comparisons isolate the value of residual learning.",
+        "importance": {
+          "score": 0.92,
+          "level": "essential",
+          "rationale": "Agent-authored evaluation annotation grounded in the source."
+        },
+        "claim_ids": [
+          "clm-0001",
+          "clm-0002"
+        ],
+        "evidence_ids": [
+          "evd-0001",
+          "evd-0002"
+        ],
+        "confidence": {
+          "score": 0.9,
+          "basis": "explicit",
+          "uncertainties": []
+        }
+      }
+    },
+    {
+      "source_id": "sec-0011-p0052",
+      "analysis": {
+        "semantic_role": {
+          "primary": "evidence",
+          "secondary": []
+        },
+        "content_type": "quantitative_result",
+        "semantic_description": "Layer-response magnitudes are smaller in residual networks, supporting the motivating hypothesis that residual functions tend to be closer to zero than unreferenced mappings.",
+        "key_message": "Internal response analysis is consistent with the residual-learning hypothesis.",
+        "importance": {
+          "score": 0.71,
+          "level": "high",
+          "rationale": "Agent-authored evaluation annotation grounded in the source."
+        },
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [
+          "evd-0001"
+        ],
+        "confidence": {
+          "score": 0.9,
+          "basis": "explicit",
+          "uncertainties": []
+        }
+      }
+    }
+  ]
+}

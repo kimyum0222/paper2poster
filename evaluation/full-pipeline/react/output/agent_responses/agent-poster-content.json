@@ -1,0 +1,148 @@
+{
+  "language": "en",
+  "sections": [
+    {
+      "id": "poster-sec-001",
+      "title": "ReAct in One Trajectory",
+      "title_source_ids": [
+        "sec-0002-p0007"
+      ],
+      "content_blocks": [
+        {
+          "block_id": "content-0001",
+          "type": "method_steps",
+          "text": "Reasoning guides each action while observations ground the next reasoning step.",
+          "source_ids": [
+            "sec-0002-p0007",
+            "fig-0001"
+          ],
+          "claim_ids": [],
+          "evidence_ids": []
+        },
+        {
+          "block_id": "content-0002",
+          "type": "figure_caption",
+          "text": "A ReAct trajectory alternates reasoning, action, and environment feedback.",
+          "source_ids": [
+            "fig-0001"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "evidence_ids": [
+            "evd-0003"
+          ],
+          "visual_source_id": "fig-0001"
+        },
+        {
+          "block_id": "content-0003",
+          "type": "figure_annotation",
+          "text": "The trajectory makes the reasoning-action-observation loop directly inspectable.",
+          "source_ids": [
+            "fig-0001"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "evidence_ids": [
+            "evd-0003"
+          ],
+          "visual_source_id": "fig-0001"
+        }
+      ]
+    },
+    {
+      "id": "poster-sec-002",
+      "title": "Interleave, Do Not Isolate",
+      "title_source_ids": [
+        "sec-0002-p0007"
+      ],
+      "content_blocks": [
+        {
+          "block_id": "content-0004",
+          "type": "section_lede",
+          "text": "Thought, action, and observation become one grounded trajectory.",
+          "source_ids": [
+            "sec-0002-p0007"
+          ],
+          "claim_ids": [],
+          "evidence_ids": []
+        }
+      ]
+    },
+    {
+      "id": "poster-sec-003",
+      "title": "Evidence Across Tasks",
+      "title_source_ids": [
+        "sec-0002-p0008"
+      ],
+      "content_blocks": [
+        {
+          "block_id": "content-0005",
+          "type": "result_highlight",
+          "text": "Reported evaluations show benefits over reasoning-only and action-only baselines.",
+          "source_ids": [
+            "sec-0002-p0008",
+            "tbl-0001"
+          ],
+          "claim_ids": [
+            "clm-0002"
+          ],
+          "evidence_ids": [
+            "evd-0001"
+          ]
+        },
+        {
+          "block_id": "content-0006",
+          "type": "figure_caption",
+          "text": "Reported HotpotQA and Fever results compare ReAct with reasoning-only and action-only prompting.",
+          "source_ids": [
+            "tbl-0001"
+          ],
+          "claim_ids": [
+            "clm-0002"
+          ],
+          "evidence_ids": [
+            "evd-0001"
+          ],
+          "visual_source_id": "tbl-0001"
+        }
+      ]
+    },
+    {
+      "id": "poster-sec-004",
+      "title": "Complementary Failure Modes",
+      "title_source_ids": [
+        "sec-0002-p0006"
+      ],
+      "content_blocks": [
+        {
+          "block_id": "content-0007",
+          "type": "problem_statement",
+          "text": "Reason-only and action-only agents fail in complementary ways.",
+          "source_ids": [
+            "sec-0002-p0006",
+            "tbl-0002"
+          ],
+          "claim_ids": [],
+          "evidence_ids": []
+        },
+        {
+          "block_id": "content-0008",
+          "type": "figure_caption",
+          "text": "Failure analysis contrasts where ReAct and chain-of-thought trajectories break down.",
+          "source_ids": [
+            "tbl-0002"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "evidence_ids": [
+            "evd-0003"
+          ],
+          "visual_source_id": "tbl-0002"
+        }
+      ]
+    }
+  ]
+}

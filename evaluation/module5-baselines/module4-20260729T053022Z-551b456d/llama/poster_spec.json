@@ -1,0 +1,182 @@
+{
+  "artifact_type": "paper2poster.poster_spec",
+  "schema_version": "2.0.0",
+  "document_id": "sha256:2e663675ae36ad12adb2f5a05281bac2747ecf8d23d92bedd9f937a89fee7136",
+  "source": {
+    "poster_content_path": "poster_content.json",
+    "poster_content_sha256": "1a1c5a45d18ead427c6a7e98d088f0ee7dc85750e53895e343ad3081bd89c445",
+    "poster_content_schema_version": "3.0.0",
+    "poster_narrative_path": "poster_narrative.json",
+    "poster_narrative_sha256": "945297cad0a40bd02a77190bea34a2232449e41a048c6ae89bef0fcb8f7e50f3",
+    "poster_narrative_schema_version": "2.0.0"
+  },
+  "provenance": {
+    "method": "agent_reasoning",
+    "module": "poster_layout_planning",
+    "skill": "paper2poster",
+    "skill_version": "1.0.0",
+    "generated_at": "2026-07-29T05:21:19.374468Z"
+  },
+  "layout": {
+    "type": "three_column",
+    "rationale": "The three_column developer template matches the paper's planned narrative emphasis.",
+    "reading_order": [
+      "poster-sec-001",
+      "poster-sec-002",
+      "poster-sec-003",
+      "poster-sec-004",
+      "poster-sec-005"
+    ],
+    "sections": [
+      {
+        "id": "poster-sec-001",
+        "position": "column_1",
+        "priority": "primary",
+        "space_weight": 3,
+        "order_in_position": 1,
+        "keep_together": true,
+        "composition": "comparison_pair",
+        "visual_text_relation": "grid",
+        "target_visual_share": "dominant",
+        "density_target": "high",
+        "allow_span": 2,
+        "content_order": [
+          "content-0001",
+          "fig-0002",
+          "content-0002",
+          "tbl-0003",
+          "content-0003"
+        ]
+      },
+      {
+        "id": "poster-sec-002",
+        "position": "column_1",
+        "priority": "supporting",
+        "space_weight": 1,
+        "order_in_position": 2,
+        "keep_together": true,
+        "composition": "text_only",
+        "visual_text_relation": "stacked",
+        "target_visual_share": "none",
+        "density_target": "low",
+        "allow_span": 1,
+        "content_order": [
+          "content-0004"
+        ]
+      },
+      {
+        "id": "poster-sec-003",
+        "position": "column_2",
+        "priority": "primary",
+        "space_weight": 3,
+        "order_in_position": 1,
+        "keep_together": true,
+        "composition": "text_only",
+        "visual_text_relation": "stacked",
+        "target_visual_share": "none",
+        "density_target": "low",
+        "allow_span": 2,
+        "content_order": [
+          "content-0005"
+        ]
+      },
+      {
+        "id": "poster-sec-004",
+        "position": "column_2",
+        "priority": "supporting",
+        "space_weight": 1,
+        "order_in_position": 2,
+        "keep_together": true,
+        "composition": "text_only",
+        "visual_text_relation": "stacked",
+        "target_visual_share": "none",
+        "density_target": "low",
+        "allow_span": 1,
+        "content_order": [
+          "content-0006"
+        ]
+      },
+      {
+        "id": "poster-sec-005",
+        "position": "column_3",
+        "priority": "supporting",
+        "space_weight": 1,
+        "order_in_position": 1,
+        "keep_together": true,
+        "composition": "text_only",
+        "visual_text_relation": "stacked",
+        "target_visual_share": "none",
+        "density_target": "low",
+        "allow_span": 1,
+        "content_order": [
+          "content-0007"
+        ]
+      }
+    ]
+  },
+  "visual_elements": [
+    {
+      "source_id": "fig-0002",
+      "section_id": "poster-sec-001",
+      "caption_block_id": "content-0002",
+      "display_role": "primary_evidence",
+      "size_level": "hero",
+      "caption_position": "below",
+      "order_in_section": 1
+    },
+    {
+      "source_id": "tbl-0003",
+      "section_id": "poster-sec-001",
+      "caption_block_id": "content-0003",
+      "display_role": "comparison",
+      "size_level": "large",
+      "caption_position": "below",
+      "order_in_section": 2
+    }
+  ],
+  "rendering_hints": {
+    "orientation": "landscape",
+    "reading_direction": "left_to_right",
+    "density": "balanced",
+    "section_gap_level": "medium",
+    "content_overflow_policy": "fail"
+  },
+  "quality": {
+    "status": "degraded",
+    "input_validation": {
+      "content_valid": true,
+      "narrative_valid": true,
+      "input_hashes_checked": true
+    },
+    "coverage": {
+      "section_count": 5,
+      "allocated_section_count": 5,
+      "visual_count": 2,
+      "allocated_visual_count": 2,
+      "positions_used": [
+        "column_1",
+        "column_2",
+        "column_3"
+      ],
+      "hero_visual_count": 1,
+      "multi_visual_section_count": 1,
+      "content_order_complete_ratio": 1.0,
+      "allocated_section_ratio": 1.0,
+      "allocated_visual_ratio": 1.0
+    },
+    "warnings": [
+      {
+        "code": "SPARSE_HIGH_IMPORTANCE_SECTION",
+        "severity": "warning",
+        "message": "poster-sec-003 should use multiple complementary grounded block types when sources support them",
+        "source_ids": []
+      },
+      {
+        "code": "POSTER_IDENTITY_AFFILIATIONS_MISSING",
+        "severity": "warning",
+        "message": "Immutable semantic metadata contains no affiliations; AffiliationBlock will be omitted without inventing institutions.",
+        "source_ids": []
+      }
+    ]
+  }
+}

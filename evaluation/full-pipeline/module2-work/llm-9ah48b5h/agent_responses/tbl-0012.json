@@ -1,0 +1,28 @@
+{
+  "source_id": "tbl-0012",
+  "analysis": {
+    "semantic_role": {
+      "primary": "evidence",
+      "secondary": [
+        "result"
+      ]
+    },
+    "content_type": "qualitative_result",
+    "semantic_description": "Table semantics grounded in its caption: Table 12: CrowS-Pairs. We compare the level of biases contained in LLaMA-65B with OPT-175B and GPT3-175B. Higher score indicates higher bias.",
+    "key_message": "Table 12: CrowS-Pairs. We compare the level of biases contained in LLaMA-65B with OPT-175B and GPT3-175B. Higher score indicates higher bias.",
+    "importance": {
+      "score": 0.38,
+      "level": "low",
+      "rationale": "Agent-authored evaluation annotation grounded in the source."
+    },
+    "claim_ids": [],
+    "evidence_ids": [],
+    "confidence": {
+      "score": 0.9,
+      "basis": "explicit",
+      "uncertainties": []
+    },
+    "audience_question": "What scientific information does tbl-0012 provide about Table 12: CrowS-Pairs. We compare the level of biases contained in LLaMA-65B with OPT-175B and GPT3-175B. Higher score indicates higher bias?",
+    "communication_role": "show_evidence"
+  }
+}

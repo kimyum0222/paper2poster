@@ -1,0 +1,50 @@
+{
+  "contributions": [
+    {
+      "contribution_id": "con-0001",
+      "description": "A prompting method that interleaves language reasoning traces with task-specific actions and environment observations.",
+      "type": "method",
+      "importance": {
+        "score": 0.98,
+        "level": "essential",
+        "rationale": "Importance among the paper's claimed contributions."
+      },
+      "source_ids": [
+        "sec-0002-p0007",
+        "fig-0001"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "confidence": {
+        "score": 0.9,
+        "basis": "explicit",
+        "uncertainties": []
+      }
+    },
+    {
+      "contribution_id": "con-0002",
+      "description": "A cross-domain empirical analysis, including failure modes, scaling, and sample-budget sensitivity, of reasoning-and-acting agents.",
+      "type": "analysis",
+      "importance": {
+        "score": 0.84,
+        "level": "essential",
+        "rationale": "Importance among the paper's claimed contributions."
+      },
+      "source_ids": [
+        "sec-0002-p0009",
+        "fig-0002",
+        "tbl-0002"
+      ],
+      "claim_ids": [
+        "clm-0002",
+        "clm-0003"
+      ],
+      "confidence": {
+        "score": 0.9,
+        "basis": "explicit",
+        "uncertainties": []
+      }
+    }
+  ]
+}

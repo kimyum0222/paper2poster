@@ -1,0 +1,355 @@
+{
+  "metadata_enrichment": {
+    "language": "en",
+    "keywords": [
+      "large language models",
+      "foundation models",
+      "scaling",
+      "public data"
+    ]
+  },
+  "paper_story": {
+    "motivation": {
+      "status": "present",
+      "items": [
+        {
+          "story_id": "story-motivation-001",
+          "description": "Foundation-model quality had improved through scale, but serving very large models is expensive and many leading training datasets are inaccessible.",
+          "key_message": "Strong language models should be efficient to run and reproducible from accessible data.",
+          "importance": {
+            "score": 0.9,
+            "level": "essential",
+            "rationale": "Importance to the paper's semantic narrative."
+          },
+          "source_ids": [
+            "sec-0002-p0002",
+            "sec-0002-p0007"
+          ],
+          "claim_ids": [],
+          "confidence": {
+            "score": 0.9,
+            "basis": "explicit",
+            "uncertainties": []
+          }
+        }
+      ]
+    },
+    "problem": {
+      "status": "present",
+      "items": [
+        {
+          "story_id": "story-problem-001",
+          "description": "Training-compute-optimal choices can be poor at inference scale, and proprietary data limits reproducibility and access.",
+          "key_message": "The largest model is not necessarily the most practical model.",
+          "importance": {
+            "score": 0.92,
+            "level": "essential",
+            "rationale": "Importance to the paper's semantic narrative."
+          },
+          "source_ids": [
+            "sec-0002-p0002",
+            "sec-0002-p0007"
+          ],
+          "claim_ids": [
+            "clm-0001",
+            "clm-0003"
+          ],
+          "confidence": {
+            "score": 0.9,
+            "basis": "explicit",
+            "uncertainties": []
+          }
+        }
+      ]
+    },
+    "research_gap": {
+      "status": "present",
+      "items": [
+        {
+          "story_id": "story-research_gap-001",
+          "description": "Prior scaling objectives did not directly optimize the inference-performance trade-off, and no public-data model family matched the strongest closed systems across sizes.",
+          "key_message": "There was room for smaller, longer-trained, reproducible foundation models.",
+          "importance": {
+            "score": 0.86,
+            "level": "essential",
+            "rationale": "Importance to the paper's semantic narrative."
+          },
+          "source_ids": [
+            "sec-0002-p0002",
+            "sec-0002-p0007"
+          ],
+          "claim_ids": [
+            "clm-0001",
+            "clm-0003"
+          ],
+          "confidence": {
+            "score": 0.9,
+            "basis": "explicit",
+            "uncertainties": []
+          }
+        }
+      ]
+    },
+    "key_insight": {
+      "status": "present",
+      "items": [
+        {
+          "story_id": "story-key_insight-001",
+          "description": "At a target inference budget, a smaller model trained on substantially more tokens can be preferable and remain competitive with much larger models.",
+          "key_message": "Spend more tokens in training to save parameters at inference.",
+          "importance": {
+            "score": 0.95,
+            "level": "essential",
+            "rationale": "Importance to the paper's semantic narrative."
+          },
+          "source_ids": [
+            "sec-0002-p0002",
+            "sec-0002-p0006"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "confidence": {
+            "score": 0.9,
+            "basis": "explicit",
+            "uncertainties": []
+          }
+        }
+      ]
+    },
+    "solution": {
+      "status": "present",
+      "items": [
+        {
+          "story_id": "story-solution-001",
+          "description": "LLaMA is a 7B-to-65B transformer model family trained on one to 1.4 trillion tokens from publicly available sources, with practical architecture and training refinements.",
+          "key_message": "A family of smaller, longer-trained models targets multiple inference budgets.",
+          "importance": {
+            "score": 0.97,
+            "level": "essential",
+            "rationale": "Importance to the paper's semantic narrative."
+          },
+          "source_ids": [
+            "sec-0001-p0001",
+            "sec-0002-p0006",
+            "sec-0002-p0007"
+          ],
+          "claim_ids": [
+            "clm-0001",
+            "clm-0003"
+          ],
+          "confidence": {
+            "score": 0.9,
+            "basis": "explicit",
+            "uncertainties": []
+          }
+        }
+      ]
+    },
+    "evidence": {
+      "status": "present",
+      "items": [
+        {
+          "story_id": "story-evidence-001",
+          "description": "Training curves and benchmark tables compare LLaMA sizes with GPT-3, Chinchilla, PaLM, and open models across reasoning, QA, reading, math, code, and MMLU.",
+          "key_message": "Broad evaluations test both the scaling behavior and headline model comparisons.",
+          "importance": {
+            "score": 0.94,
+            "level": "essential",
+            "rationale": "Importance to the paper's semantic narrative."
+          },
+          "source_ids": [
+            "fig-0001",
+            "fig-0002",
+            "tbl-0003",
+            "tbl-0009"
+          ],
+          "claim_ids": [
+            "clm-0001",
+            "clm-0002"
+          ],
+          "confidence": {
+            "score": 0.9,
+            "basis": "explicit",
+            "uncertainties": []
+          }
+        }
+      ]
+    },
+    "impact": {
+      "status": "present",
+      "items": [
+        {
+          "story_id": "story-impact-001",
+          "description": "Releasing competitive models across several sizes lowers the resource barrier for foundation-model research while making limitations and risks inspectable.",
+          "key_message": "LLaMA broadens access to competitive foundation-model research.",
+          "importance": {
+            "score": 0.88,
+            "level": "essential",
+            "rationale": "Importance to the paper's semantic narrative."
+          },
+          "source_ids": [
+            "sec-0025-p0001"
+          ],
+          "claim_ids": [
+            "clm-0003"
+          ],
+          "confidence": {
+            "score": 0.9,
+            "basis": "explicit",
+            "uncertainties": []
+          }
+        }
+      ]
+    }
+  },
+  "content_analyses": [
+    {
+      "source_id": "sec-0001-p0001",
+      "analysis": {
+        "semantic_role": {
+          "primary": "contribution",
+          "secondary": []
+        },
+        "content_type": "claim",
+        "semantic_description": "The abstract introduces the 7B-to-65B LLaMA model family, public-data-only training, and the headline benchmark comparisons.",
+        "key_message": "Smaller openly trainable LLaMA models can match or beat much larger foundation models.",
+        "importance": {
+          "score": 0.98,
+          "level": "essential",
+          "rationale": "Agent-authored evaluation annotation grounded in the source."
+        },
+        "claim_ids": [
+          "clm-0001",
+          "clm-0002",
+          "clm-0003"
+        ],
+        "evidence_ids": [
+          "evd-0001",
+          "evd-0002"
+        ],
+        "confidence": {
+          "score": 0.9,
+          "basis": "explicit",
+          "uncertainties": []
+        }
+      }
+    },
+    {
+      "source_id": "sec-0002-p0002",
+      "analysis": {
+        "semantic_role": {
+          "primary": "research_gap",
+          "secondary": []
+        },
+        "content_type": "background_context",
+        "semantic_description": "Compute-optimal scaling focused on training budget while underweighting inference cost, which favors smaller models trained for longer at a target performance.",
+        "key_message": "The practically optimal model depends on inference budget, not training compute alone.",
+        "importance": {
+          "score": 0.91,
+          "level": "essential",
+          "rationale": "Agent-authored evaluation annotation grounded in the source."
+        },
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ],
+        "confidence": {
+          "score": 0.9,
+          "basis": "explicit",
+          "uncertainties": []
+        }
+      }
+    },
+    {
+      "source_id": "sec-0002-p0006",
+      "analysis": {
+        "semantic_role": {
+          "primary": "solution",
+          "secondary": []
+        },
+        "content_type": "system_description",
+        "semantic_description": "The work trains a family of 7B-to-65B models on more tokens than common scaling prescriptions to target strong performance across inference budgets.",
+        "key_message": "Train smaller models longer to improve the performance-efficiency trade-off.",
+        "importance": {
+          "score": 0.96,
+          "level": "essential",
+          "rationale": "Agent-authored evaluation annotation grounded in the source."
+        },
+        "claim_ids": [
+          "clm-0001",
+          "clm-0002"
+        ],
+        "evidence_ids": [
+          "evd-0001",
+          "evd-0003"
+        ],
+        "confidence": {
+          "score": 0.9,
+          "basis": "explicit",
+          "uncertainties": []
+        }
+      }
+    },
+    {
+      "source_id": "sec-0002-p0007",
+      "analysis": {
+        "semantic_role": {
+          "primary": "key_insight",
+          "secondary": []
+        },
+        "content_type": "dataset_description",
+        "semantic_description": "Unlike several leading proprietary models, LLaMA trains exclusively on documented publicly available data compatible with model release.",
+        "key_message": "Competitive foundation models do not require inaccessible proprietary training corpora.",
+        "importance": {
+          "score": 0.9,
+          "level": "essential",
+          "rationale": "Agent-authored evaluation annotation grounded in the source."
+        },
+        "claim_ids": [
+          "clm-0003"
+        ],
+        "evidence_ids": [
+          "evd-0002"
+        ],
+        "confidence": {
+          "score": 0.9,
+          "basis": "explicit",
+          "uncertainties": []
+        }
+      }
+    },
+    {
+      "source_id": "sec-0025-p0001",
+      "analysis": {
+        "semantic_role": {
+          "primary": "impact",
+          "secondary": []
+        },
+        "content_type": "claim",
+        "semantic_description": "The conclusion restates the size-efficiency and public-data results and positions model release as a way to broaden research access while acknowledging model risks.",
+        "key_message": "LLaMA aims to democratize foundation-model research with smaller competitive open models.",
+        "importance": {
+          "score": 0.88,
+          "level": "essential",
+          "rationale": "Agent-authored evaluation annotation grounded in the source."
+        },
+        "claim_ids": [
+          "clm-0002",
+          "clm-0003"
+        ],
+        "evidence_ids": [
+          "evd-0001",
+          "evd-0002"
+        ],
+        "confidence": {
+          "score": 0.9,
+          "basis": "explicit",
+          "uncertainties": []
+        }
+      }
+    }
+  ]
+}

@@ -24,6 +24,8 @@ from module3.common import (  # noqa: E402
     load_saved_content_response,
     load_validated_narrative,
     load_validated_semantic,
+    poster_identity_from_semantic,
+    poster_identity_warning_codes,
     utc_now,
     workspace_path,
     write_json_atomic,
@@ -144,6 +146,7 @@ def assemble(
             f"Saved poster content response is invalid:\n{details}"
         )
 
+    poster_identity = poster_identity_from_semantic(semantic)
     warnings = [
         _normalize_warning(value)
         for value in semantic["quality"]["warnings"]
@@ -161,6 +164,25 @@ def assemble(
             default_source_ids=value.get("source_ids", []),
         )
         for value in response_report["warnings"]
+    )
+    identity_warning_messages = {
+        "POSTER_IDENTITY_AUTHORS_MISSING": (
+            "Immutable semantic metadata contains no authors; AuthorBlock "
+            "will be omitted without inventing author names."
+        ),
+        "POSTER_IDENTITY_AFFILIATIONS_MISSING": (
+            "Immutable semantic metadata contains no affiliations; "
+            "AffiliationBlock will be omitted without inventing institutions."
+        ),
+    }
+    warnings.extend(
+        {
+            "code": code,
+            "severity": "warning",
+            "message": identity_warning_messages[code],
+            "source_ids": [],
+        }
+        for code in poster_identity_warning_codes(poster_identity)
     )
     warnings = _unique_warnings(warnings)
 
@@ -183,6 +205,7 @@ def assemble(
             "skill_version": skill_version,
             "generated_at": utc_now(),
         },
+        "poster_identity": poster_identity,
         **response,
         "quality": {
             "status": "degraded" if warnings else "complete",

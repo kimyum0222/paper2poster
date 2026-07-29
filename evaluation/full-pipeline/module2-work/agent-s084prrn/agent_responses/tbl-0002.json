@@ -1,0 +1,33 @@
+{
+  "source_id": "tbl-0002",
+  "analysis": {
+    "semantic_role": {
+      "primary": "evidence",
+      "secondary": [
+        "result"
+      ]
+    },
+    "content_type": "qualitative_result",
+    "semantic_description": "Table semantics grounded in its caption: Table 2: Types of success and failure modes of ReAct and CoT on HotpotQA, as well as their percentages in randomly selected examples studied by human.",
+    "key_message": "Table 2: Types of success and failure modes of ReAct and CoT on HotpotQA, as well as their percentages in randomly selected examples studied by human.",
+    "importance": {
+      "score": 0.76,
+      "level": "high",
+      "rationale": "Agent-authored evaluation annotation grounded in the source."
+    },
+    "claim_ids": [
+      "clm-0001",
+      "clm-0003"
+    ],
+    "evidence_ids": [
+      "evd-0003"
+    ],
+    "confidence": {
+      "score": 0.9,
+      "basis": "explicit",
+      "uncertainties": []
+    },
+    "audience_question": "What scientific information does tbl-0002 provide about Table 2: Types of success and failure modes of ReAct and CoT on HotpotQA, as well as their percentages in randomly selected examples studied by human?",
+    "communication_role": "show_evidence"
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "artifact_type": "paper2poster.poster_content",
+  "schema_version": "3.0.0",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "source": {
+    "semantic_representation_path": "semantic_representation.eval.json",
+    "semantic_representation_sha256": "de66a5b8f50645cfe7093cfe1a093ceba94da11bee21feef48cc906d80726ced",
+    "semantic_schema_version": "4.0.0",
+    "poster_narrative_path": "poster_narrative.json",
+    "poster_narrative_sha256": "e444ae7279b760c27c7f702f6f1a2e631f8d594fc64ca31db160f6e3fdadd36c",
+    "poster_narrative_schema_version": "2.0.0"
+  },
+  "provenance": {
+    "method": "agent_reasoning",
+    "module": "poster_content_generation",
+    "skill": "paper2poster",
+    "skill_version": "1.0.0",
+    "generated_at": "2026-07-29T05:21:18.317113Z"
+  },
+  "poster_identity": {
+    "source_title": "REACT: SYNERGIZING REASONING AND ACTING IN LANGUAGE MODELS",
+    "display_title": "REACT: SYNERGIZING REASONING AND ACTING IN LANGUAGE MODELS",
+    "authors": [
+      {
+        "name": "Shunyu Yao∗*,1, Jeffrey Zhao2, Dian Yu2, Nan Du2, Izhak Shafran2, Karthik Narasimhan1, Yuan Cao2",
+        "affiliation_ids": []
+      }
+    ],
+    "affiliations": [],
+    "logos": [],
+    "source_refs": [
+      "semantic_representation#/metadata/title",
+      "semantic_representation#/metadata/authors"
+    ]
+  },
+  "language": "en",
+  "sections": [
+    {
+      "id": "poster-sec-001",
+      "title": "ReAct in One Trajectory",
+      "title_source_ids": [
+        "sec-0002-p0007"
+      ],
+      "content_blocks": [
+        {
+          "block_id": "content-0001",
+          "type": "method_steps",
+          "text": "Reasoning guides each action while observations ground the next reasoning step.",
+          "source_ids": [
+            "sec-0002-p0007",
+            "fig-0001"
+          ],
+          "claim_ids": [],
+          "evidence_ids": []
+        },
+        {
+          "block_id": "content-0002",
+          "type": "figure_caption",
+          "text": "A ReAct trajectory alternates reasoning, action, and environment feedback.",
+          "source_ids": [
+            "fig-0001"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "evidence_ids": [
+            "evd-0003"
+          ],
+          "visual_source_id": "fig-0001"
+        },
+        {
+          "block_id": "content-0003",
+          "type": "figure_annotation",
+          "text": "The trajectory makes the reasoning-action-observation loop directly inspectable.",
+          "source_ids": [
+            "fig-0001"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "evidence_ids": [
+            "evd-0003"
+          ],
+          "visual_source_id": "fig-0001"
+        }
+      ]
+    },
+    {
+      "id": "poster-sec-002",
+      "title": "Interleave, Do Not Isolate",
+      "title_source_ids": [
+        "sec-0002-p0007"
+      ],
+      "content_blocks": [
+        {
+          "block_id": "content-0004",
+          "type": "section_lede",
+          "text": "Thought, action, and observation become one grounded trajectory.",
+          "source_ids": [
+            "sec-0002-p0007"
+          ],
+          "claim_ids": [],
+          "evidence_ids": []
+        }
+      ]
+    },
+    {
+      "id": "poster-sec-003",
+      "title": "Evidence Across Tasks",
+      "title_source_ids": [
+        "sec-0002-p0008"
+      ],
+      "content_blocks": [
+        {
+          "block_id": "content-0005",
+          "type": "result_highlight",
+          "text": "Reported evaluations show benefits over reasoning-only and action-only baselines.",
+          "source_ids": [
+            "sec-0002-p0008",
+            "tbl-0001"
+          ],
+          "claim_ids": [
+            "clm-0002"
+          ],
+          "evidence_ids": [
+            "evd-0001"
+          ]
+        },
+        {
+          "block_id": "content-0006",
+          "type": "figure_caption",
+          "text": "Reported HotpotQA and Fever results compare ReAct with reasoning-only and action-only prompting.",
+          "source_ids": [
+            "tbl-0001"
+          ],
+          "claim_ids": [
+            "clm-0002"
+          ],
+          "evidence_ids": [
+            "evd-0001"
+          ],
+          "visual_source_id": "tbl-0001"
+        }
+      ]
+    },
+    {
+      "id": "poster-sec-004",
+      "title": "Complementary Failure Modes",
+      "title_source_ids": [
+        "sec-0002-p0006"
+      ],
+      "content_blocks": [
+        {
+          "block_id": "content-0007",
+          "type": "problem_statement",
+          "text": "Reason-only and action-only agents fail in complementary ways.",
+          "source_ids": [
+            "sec-0002-p0006",
+            "tbl-0002"
+          ],
+          "claim_ids": [],
+          "evidence_ids": []
+        },
+        {
+          "block_id": "content-0008",
+          "type": "figure_caption",
+          "text": "Failure analysis contrasts where ReAct and chain-of-thought trajectories break down.",
+          "source_ids": [
+            "tbl-0002"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "evidence_ids": [
+            "evd-0003"
+          ],
+          "visual_source_id": "tbl-0002"
+        }
+      ]
+    }
+  ],
+  "quality": {
+    "status": "degraded",
+    "input_validation": {
+      "semantic_valid": true,
+      "narrative_valid": true,
+      "source_checked": true,
+      "assets_checked": true
+    },
+    "coverage": {
+      "section_count": 4,
+      "content_block_count": 8,
+      "block_type_counts": {
+        "section_lede": 1,
+        "problem_statement": 1,
+        "bullet_list": 0,
+        "method_steps": 1,
+        "equation_callout": 0,
+        "key_number": 0,
+        "comparison": 0,
+        "result_highlight": 1,
+        "figure_annotation": 1,
+        "figure_caption": 3,
+        "takeaway": 0
+      },
+      "selected_visual_count": 3,
+      "figure_caption_count": 3,
+      "figure_annotation_count": 1,
+      "captioned_visual_count": 3,
+      "essential_high_section_count": 3,
+      "enriched_essential_high_section_count": 3,
+      "uniformly_sparse_section_count": 1,
+      "grounded_title_ratio": 1.0,
+      "grounded_block_ratio": 1.0
+    },
+    "warnings": [
+      {
+        "code": "CORRUPT_TEXT_BLOCKS_DROPPED",
+        "severity": "warning",
+        "message": "{\"code\": \"CORRUPT_TEXT_BLOCKS_DROPPED\", \"component\": \"text\"}",
+        "source_ids": []
+      },
+      {
+        "code": "POSTER_IDENTITY_AFFILIATIONS_MISSING",
+        "severity": "warning",
+        "message": "Immutable semantic metadata contains no affiliations; AffiliationBlock will be omitted without inventing institutions.",
+        "source_ids": []
+      }
+    ]
+  }
+}

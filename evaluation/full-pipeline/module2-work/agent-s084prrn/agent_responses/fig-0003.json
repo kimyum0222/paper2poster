@@ -1,0 +1,53 @@
+{
+  "source_id": "fig-0003",
+  "analysis": {
+    "semantic_role": {
+      "primary": "result",
+      "secondary": [
+        "evidence"
+      ]
+    },
+    "content_type": "comparison",
+    "semantic_description": "Scaling plots compare prompting and fine-tuning for Standard, CoT, Act, and ReAct across PaLM model sizes on HotpotQA.",
+    "key_message": "Fine-tuned ReAct scales strongly and can outperform much larger prompted models.",
+    "importance": {
+      "score": 0.77,
+      "level": "high",
+      "rationale": "Agent-authored evaluation annotation grounded in the source."
+    },
+    "claim_ids": [
+      "clm-0002"
+    ],
+    "evidence_ids": [
+      "evd-0001"
+    ],
+    "confidence": {
+      "score": 0.9,
+      "basis": "explicit",
+      "uncertainties": []
+    },
+    "audience_question": "How does ReAct performance change with model scale and fine-tuning?",
+    "communication_role": "highlight_result"
+  },
+  "figure_analysis": {
+    "analysis_id": "fig-analysis-0003",
+    "source_id": "fig-0003",
+    "visual_form": "plot",
+    "scientific_role": "result",
+    "experiment_role": "main_result",
+    "explanation": "Scaling plots compare prompting and fine-tuning for Standard, CoT, Act, and ReAct across PaLM model sizes on HotpotQA.",
+    "audience_question": "How does ReAct performance change with model scale and fine-tuning?",
+    "communication_role": "highlight_result",
+    "claim_ids": [
+      "clm-0002"
+    ],
+    "evidence_ids": [
+      "evd-0001"
+    ],
+    "confidence": {
+      "score": 0.9,
+      "basis": "explicit",
+      "uncertainties": []
+    }
+  }
+}

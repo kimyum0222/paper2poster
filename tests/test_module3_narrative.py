@@ -294,56 +294,112 @@ def make_semantic() -> dict[str, object]:
 
 def make_narrative_response() -> dict[str, object]:
     paragraph_id = "sec-0001-p0001"
-    stage_sources = {
-        "problem": [paragraph_id],
-        "gap": [paragraph_id],
-        "insight": [paragraph_id],
-        "solution": ["fig-0001"],
-        "evidence": ["tbl-0001"],
-    }
+    section_plans = [
+        {
+            "role": "problem",
+            "sources": [paragraph_id],
+            "importance": "high",
+            "visual_requirement": "none",
+            "preferred_composition": "text_only",
+            "no_visual_reason": (
+                "The available visuals explain the method and evidence, not "
+                "the motivating problem."
+            ),
+            "evidence_ids": [],
+            "contribution_ids": [],
+        },
+        {
+            "role": "insight",
+            "sources": [paragraph_id],
+            "importance": "high",
+            "visual_requirement": "optional",
+            "preferred_composition": "highlight_with_evidence",
+            "no_visual_reason": (
+                "The insight is stated directly in the grounded source text."
+            ),
+            "evidence_ids": [],
+            "contribution_ids": ["con-0001"],
+        },
+        {
+            "role": "method",
+            "sources": ["fig-0001"],
+            "importance": "essential",
+            "visual_requirement": "required",
+            "preferred_composition": "visual_lead",
+            "no_visual_reason": None,
+            "evidence_ids": ["evd-0001"],
+            "contribution_ids": ["con-0001"],
+        },
+        {
+            "role": "evidence",
+            "sources": ["tbl-0001"],
+            "importance": "essential",
+            "visual_requirement": "required",
+            "preferred_composition": "highlight_with_evidence",
+            "no_visual_reason": None,
+            "evidence_ids": ["evd-0001"],
+            "contribution_ids": [],
+        },
+        {
+            "role": "takeaway",
+            "sources": [paragraph_id],
+            "importance": "medium",
+            "visual_requirement": "none",
+            "preferred_composition": "text_only",
+            "no_visual_reason": (
+                "The takeaway synthesizes grounded claims without adding a "
+                "new visual source."
+            ),
+            "evidence_ids": [],
+            "contribution_ids": ["con-0001"],
+        },
+    ]
     sections = []
-    story_flow = []
-    stages = ["problem", "gap", "insight", "solution", "evidence"]
-    for index, stage in enumerate(stages, start=1):
-        section_id = f"poster-sec-{index:03d}"
-        evidence_ids = ["evd-0001"] if stage in {
-            "solution",
-            "evidence",
-        } else []
-        contribution_ids = ["con-0001"] if stage in {
-            "insight",
-            "solution",
-        } else []
-        story_flow.append(
-            {
-                "beat_id": f"beat-{index:03d}",
-                "stage": stage,
-                "purpose": f"Establish the {stage} in the paper's story.",
-                "key_question": f"What should the audience know about {stage}?",
-                "narrative_intent": (
-                    f"Ground the audience's understanding of {stage}."
-                ),
-                "section_ids": [section_id],
-                "source_ids": stage_sources[stage],
-                "claim_ids": ["clm-0001"],
-                "evidence_ids": evidence_ids,
-                "contribution_ids": contribution_ids,
-            }
-        )
+    for index, plan in enumerate(section_plans, start=1):
         sections.append(
             {
-                "id": section_id,
-                "purpose": f"Explain the {stage} narrative function.",
-                "key_question": f"How does {stage} advance the story?",
-                "importance": "essential",
-                "source_ids": stage_sources[stage],
+                "id": f"poster-sec-{index:03d}",
+                "purpose": (
+                    f"Serve the {plan['role']} function in the poster story."
+                ),
+                "narrative_role": plan["role"],
+                "key_question": (
+                    f"What should the audience understand about "
+                    f"{plan['role']}?"
+                ),
+                "visual_requirement": plan["visual_requirement"],
+                "preferred_composition": plan["preferred_composition"],
+                "importance": plan["importance"],
+                "no_visual_reason": plan["no_visual_reason"],
+                "source_ids": plan["sources"],
                 "claim_ids": ["clm-0001"],
-                "evidence_ids": evidence_ids,
-                "contribution_ids": contribution_ids,
+                "evidence_ids": plan["evidence_ids"],
+                "contribution_ids": plan["contribution_ids"],
+            }
+        )
+    flow_order = [2, 0, 1, 3, 4]
+    story_flow = []
+    for beat_index, section_index in enumerate(flow_order, start=1):
+        section = sections[section_index]
+        story_flow.append(
+            {
+                "beat_id": f"beat-{beat_index:03d}",
+                "narrative_role": section["narrative_role"],
+                "purpose": section["purpose"],
+                "key_question": section["key_question"],
+                "narrative_intent": (
+                    f"Guide the audience through {section['narrative_role']}."
+                ),
+                "section_ids": [section["id"]],
+                "source_ids": section["source_ids"],
+                "claim_ids": section["claim_ids"],
+                "evidence_ids": section["evidence_ids"],
+                "contribution_ids": section["contribution_ids"],
             }
         )
     return {
         "poster_story": {
+            "story_archetype": "method_first",
             "main_message": (
                 "The proposed method addresses the identified problem and "
                 "is supported by the reported evaluation."
@@ -358,9 +414,9 @@ def make_narrative_response() -> dict[str, object]:
         "visual_story": [
             {
                 "source_id": "fig-0001",
-                "role": "explain_solution",
+                "role": "explain_method",
                 "reason": "It grounds how the proposed method works.",
-                "section_ids": ["poster-sec-004"],
+                "section_ids": ["poster-sec-003"],
                 "importance": "essential",
                 "claim_ids": ["clm-0001"],
                 "evidence_ids": ["evd-0001"],
@@ -369,7 +425,7 @@ def make_narrative_response() -> dict[str, object]:
                 "source_id": "tbl-0001",
                 "role": "show_evidence",
                 "reason": "It provides the result supporting the main claim.",
-                "section_ids": ["poster-sec-005"],
+                "section_ids": ["poster-sec-004"],
                 "importance": "essential",
                 "claim_ids": ["clm-0001"],
                 "evidence_ids": ["evd-0001"],
@@ -406,16 +462,27 @@ class Module3NarrativeWorkflowTest(unittest.TestCase):
         write_json_atomic(path, value or make_narrative_response())
         return path
 
-    def test_schema_fixes_required_story_flow(self) -> None:
+    def test_schema_supports_paper_specific_story_flow(self) -> None:
         response = make_narrative_response()
         self.assertEqual(
             validation_errors(response, narrative_response_schema()),
             [],
         )
         invalid = copy.deepcopy(response)
-        invalid["poster_story"]["story_flow"][0]["stage"] = "gap"
+        invalid["poster_story"]["story_flow"][0][
+            "narrative_role"
+        ] = "fixed_stage"
         self.assertTrue(
             validation_errors(invalid, narrative_response_schema())
+        )
+        shortened = copy.deepcopy(response)
+        shortened["poster_story"]["story_flow"] = shortened[
+            "poster_story"
+        ]["story_flow"][:4]
+        shortened["sections"] = shortened["sections"][:4]
+        self.assertEqual(
+            validation_errors(shortened, narrative_response_schema()),
+            [],
         )
 
     def test_prepare_renders_prompt_and_semantic_context(self) -> None:
@@ -427,7 +494,8 @@ class Module3NarrativeWorkflowTest(unittest.TestCase):
         )
         prompt = prompt_path.read_text(encoding="utf-8")
         self.assertIn("# Poster Narrative Planning", prompt)
-        self.assertIn("problem → gap → insight → solution → evidence", prompt)
+        self.assertIn("method_first", prompt)
+        self.assertIn("benchmark_evidence", prompt)
         self.assertIn("fig-0001", prompt)
         self.assertIn("tbl-0001", prompt)
         self.assertIn("narrativePlanningOutput", prompt)
@@ -497,10 +565,10 @@ class Module3NarrativeWorkflowTest(unittest.TestCase):
         )
         self.assertEqual(
             [
-                beat["stage"]
+                beat["narrative_role"]
                 for beat in narrative["poster_story"]["story_flow"]
             ],
-            ["problem", "gap", "insight", "solution", "evidence"],
+            ["method", "problem", "insight", "evidence", "takeaway"],
         )
         self.assertEqual(
             narrative["quality"]["coverage"]["selected_figure_count"],
@@ -555,7 +623,7 @@ class Module3NarrativeWorkflowTest(unittest.TestCase):
 
     def test_validator_rejects_visual_story_inconsistency(self) -> None:
         response = make_narrative_response()
-        response["visual_story"][0]["section_ids"] = ["poster-sec-005"]
+        response["visual_story"][0]["section_ids"] = ["poster-sec-004"]
         report = validate_narrative_payload(
             response,
             semantic=self.semantic,
@@ -565,8 +633,27 @@ class Module3NarrativeWorkflowTest(unittest.TestCase):
             "VISUAL_NOT_IN_SECTION_SOURCES",
             {error["code"] for error in report["errors"]},
         )
+
+    def test_validator_requires_visual_or_no_visual_reason(self) -> None:
+        missing_visual = make_narrative_response()
+        missing_visual["visual_story"] = missing_visual["visual_story"][1:]
+        report = validate_narrative_payload(
+            missing_visual,
+            semantic=self.semantic,
+        )
         self.assertIn(
-            "VISUAL_ROLE_STAGE_MISMATCH",
+            "REQUIRED_VISUAL_MISSING",
+            {error["code"] for error in report["errors"]},
+        )
+
+        missing_reason = make_narrative_response()
+        missing_reason["sections"][0]["no_visual_reason"] = None
+        report = validate_narrative_payload(
+            missing_reason,
+            semantic=self.semantic,
+        )
+        self.assertIn(
+            "NO_VISUAL_REASON_REQUIRED",
             {error["code"] for error in report["errors"]},
         )
 

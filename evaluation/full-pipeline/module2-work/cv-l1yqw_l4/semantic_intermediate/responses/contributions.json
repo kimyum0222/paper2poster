@@ -1,0 +1,50 @@
+{
+  "contributions": [
+    {
+      "contribution_id": "con-0001",
+      "description": "The residual-learning parameterization and identity-shortcut building block for optimizing very deep neural networks.",
+      "type": "method",
+      "importance": {
+        "score": 0.99,
+        "level": "essential",
+        "rationale": "Importance among the paper's claimed contributions."
+      },
+      "source_ids": [
+        "sec-0002-p0030",
+        "fig-0002"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "confidence": {
+        "score": 0.9,
+        "basis": "explicit",
+        "uncertainties": []
+      }
+    },
+    {
+      "contribution_id": "con-0002",
+      "description": "Controlled optimization and layer-response analyses that explain why residual networks benefit from increased depth.",
+      "type": "analysis",
+      "importance": {
+        "score": 0.82,
+        "level": "essential",
+        "rationale": "Importance among the paper's claimed contributions."
+      },
+      "source_ids": [
+        "sec-0002-p0032",
+        "sec-0011-p0052",
+        "fig-0007"
+      ],
+      "claim_ids": [
+        "clm-0001",
+        "clm-0002"
+      ],
+      "confidence": {
+        "score": 0.9,
+        "basis": "explicit",
+        "uncertainties": []
+      }
+    }
+  ]
+}

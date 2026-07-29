@@ -1,0 +1,35 @@
+{
+  "valid": true,
+  "schema_version": "2.0.0",
+  "text_layout_path": "text_layout.json",
+  "errors": [],
+  "warnings": [
+    {
+      "code": "LOW_CONTENT_OCCUPANCY",
+      "severity": "warning",
+      "path": "$.sections.poster-sec-003.estimated_occupancy_ratio",
+      "message": "estimated occupancy 0.255 is below 0.300",
+      "section_id": "poster-sec-003",
+      "component_id": "poster-sec-003"
+    },
+    {
+      "code": "LOW_CONTENT_OCCUPANCY",
+      "severity": "warning",
+      "path": "$.sections.poster-sec-004.estimated_occupancy_ratio",
+      "message": "estimated occupancy 0.219 is below 0.300",
+      "section_id": "poster-sec-004",
+      "component_id": "poster-sec-004"
+    }
+  ],
+  "checks": {
+    "source_text_preserved": true,
+    "content_coverage_complete": true,
+    "wrapping_reproducible": true,
+    "layout_typography_feasible": true,
+    "minimum_font_sizes": "passed",
+    "text_region_capacity": "passed",
+    "visual_caption_capacity": "passed",
+    "section_component_capacity": "passed",
+    "content_occupancy": "warning"
+  }
+}

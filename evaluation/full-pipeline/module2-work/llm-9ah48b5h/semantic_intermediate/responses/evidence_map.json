@@ -1,0 +1,166 @@
+{
+  "evidence_map": {
+    "claims": [
+      {
+        "claim_id": "clm-0001",
+        "statement": "For a target inference budget, smaller language models trained on more tokens can offer a better performance-efficiency trade-off.",
+        "claim_type": "key_insight",
+        "source_ids": [
+          "sec-0002-p0002",
+          "sec-0002-p0006"
+        ],
+        "importance": {
+          "score": 0.94,
+          "level": "essential",
+          "rationale": "Importance of the claim to the paper's central story."
+        },
+        "support_status": "supported",
+        "confidence": {
+          "score": 0.9,
+          "basis": "explicit",
+          "uncertainties": []
+        }
+      },
+      {
+        "claim_id": "clm-0002",
+        "statement": "LLaMA-13B outperforms GPT-3 175B on most reported benchmarks, while LLaMA-65B is competitive with leading larger models.",
+        "claim_type": "result",
+        "source_ids": [
+          "sec-0001-p0001",
+          "sec-0025-p0001"
+        ],
+        "importance": {
+          "score": 0.97,
+          "level": "essential",
+          "rationale": "Importance of the claim to the paper's central story."
+        },
+        "support_status": "supported",
+        "confidence": {
+          "score": 0.9,
+          "basis": "explicit",
+          "uncertainties": []
+        }
+      },
+      {
+        "claim_id": "clm-0003",
+        "statement": "Competitive foundation models can be trained exclusively on documented publicly available data and released for research.",
+        "claim_type": "impact",
+        "source_ids": [
+          "sec-0002-p0007",
+          "sec-0025-p0001"
+        ],
+        "importance": {
+          "score": 0.91,
+          "level": "essential",
+          "rationale": "Importance of the claim to the paper's central story."
+        },
+        "support_status": "supported",
+        "confidence": {
+          "score": 0.9,
+          "basis": "explicit",
+          "uncertainties": []
+        }
+      }
+    ],
+    "evidence": [
+      {
+        "evidence_id": "evd-0001",
+        "description": "Benchmark tables compare LLaMA model sizes with closed and open foundation models across multiple task families.",
+        "evidence_type": "benchmark_result",
+        "origin": "this_paper",
+        "key_result": "The reported results support the headline size-efficiency comparisons, including LLaMA-13B versus GPT-3.",
+        "observations": [],
+        "source_ids": [
+          "tbl-0003",
+          "tbl-0004",
+          "tbl-0008",
+          "tbl-0007",
+          "tbl-0009"
+        ],
+        "importance": {
+          "score": 0.96,
+          "level": "essential",
+          "rationale": "Scientific significance of this supporting evidence."
+        },
+        "confidence": {
+          "score": 0.9,
+          "basis": "explicit",
+          "uncertainties": []
+        }
+      },
+      {
+        "evidence_id": "evd-0002",
+        "description": "The pre-training mixture table documents public data sources, proportions, epochs, and disk sizes.",
+        "evidence_type": "dataset_statistic",
+        "origin": "this_paper",
+        "key_result": "The training corpus is assembled from documented public sources and totals roughly 1.4 trillion tokens.",
+        "observations": [],
+        "source_ids": [
+          "tbl-0001",
+          "sec-0002-p0007"
+        ],
+        "importance": {
+          "score": 0.9,
+          "level": "essential",
+          "rationale": "Scientific significance of this supporting evidence."
+        },
+        "confidence": {
+          "score": 0.9,
+          "basis": "explicit",
+          "uncertainties": []
+        }
+      },
+      {
+        "evidence_id": "evd-0003",
+        "description": "Loss and downstream-performance curves track how model quality evolves over the training-token budget.",
+        "evidence_type": "quantitative_result",
+        "origin": "this_paper",
+        "key_result": "Model performance continues to improve during long training, including for smaller model sizes.",
+        "observations": [],
+        "source_ids": [
+          "fig-0001",
+          "fig-0002"
+        ],
+        "importance": {
+          "score": 0.88,
+          "level": "essential",
+          "rationale": "Scientific significance of this supporting evidence."
+        },
+        "confidence": {
+          "score": 0.9,
+          "basis": "explicit",
+          "uncertainties": []
+        }
+      }
+    ],
+    "links": [
+      {
+        "link_id": "link-0001",
+        "claim_id": "clm-0001",
+        "evidence_id": "evd-0003",
+        "relation": "supports",
+        "directness": "direct",
+        "strength": 0.88,
+        "explanation": "Training-token curves directly show continued loss and task-performance improvement."
+      },
+      {
+        "link_id": "link-0002",
+        "claim_id": "clm-0002",
+        "evidence_id": "evd-0001",
+        "relation": "supports",
+        "directness": "direct",
+        "strength": 0.96,
+        "explanation": "The benchmark tables directly compare the named model sizes and baselines."
+      },
+      {
+        "link_id": "link-0003",
+        "claim_id": "clm-0003",
+        "evidence_id": "evd-0002",
+        "relation": "supports",
+        "directness": "direct",
+        "strength": 0.91,
+        "explanation": "The documented corpus composition directly supports the public-data training claim."
+      }
+    ]
+  }
+}

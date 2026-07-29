@@ -1,0 +1,22 @@
+{
+  "valid": true,
+  "schema_version": "3.0.0",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "counts": {
+    "sections": 4,
+    "content_blocks": 8,
+    "selected_visuals": 3,
+    "captioned_visuals": 3,
+    "annotated_visuals": 1
+  },
+  "input_hashes_checked": true,
+  "errors": [],
+  "warnings": [
+    {
+      "code": "POSTER_IDENTITY_AFFILIATIONS_MISSING",
+      "path": "$.poster_identity",
+      "message": "poster identity metadata is incomplete; no values were invented",
+      "source_ids": []
+    }
+  ]
+}

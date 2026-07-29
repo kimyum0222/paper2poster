@@ -15,11 +15,12 @@ instruction.
    - `central_method`
    - `story_flow`
 2. Assign every content section to one compatible template position.
-3. Assign every selected Figure/Table a display role and relative size.
-4. Produce non-geometric rendering hints required by Module 4.
+3. Define each section's internal text/visual composition and content order.
+4. Assign every selected Figure/Table a display role and relative size.
+5. Produce non-geometric rendering hints required by Module 4.
 
-This stage organizes frozen content. It must not rewrite section titles,
-headlines, bullets, captions, or result highlights.
+This stage organizes frozen content. It must not rewrite section titles or any
+content block.
 
 ## Layout positions
 
@@ -27,7 +28,8 @@ Use only the positions compatible with the selected layout:
 
 - `three_column`: `column_1`, `column_2`, `column_3`
 - `two_column`: `column_1`, `column_2`
-- `central_method`: `left_support`, `center_focus`, `right_support`
+- `central_method`: `left_support`, `center_focus`, `right_support`,
+  `bottom_evidence`
 - `story_flow`: `flow_start`, `flow_middle`, `flow_end`
 
 Use `order_in_position` to sequence multiple sections sharing a position.
@@ -42,10 +44,28 @@ in `reading_order`.
 
 It is not a coordinate, percentage, physical dimension, or rendered size.
 
+## Section composition
+
+For every section choose:
+
+- `composition`: `text_only`, `visual_lead`, `text_visual_split`,
+  `comparison_pair`, `result_grid`, or `highlight_with_evidence`;
+- `visual_text_relation`: `stacked`, `side_by_side`, `overlay_callout`, or
+  `grid`;
+- `target_visual_share`: `dominant`, `balanced`, `supporting`, or `none`;
+- `density_target`: `low`, `medium`, or `high`;
+- `allow_span`: 1, 2, or 3 abstract template tracks;
+- `content_order`: every content block ID and selected visual source ID
+  belonging to that section, exactly once, in intended audience order.
+
+These are composition constraints, not coordinates or dimensions. A
+`text_only` section must use `target_visual_share: none`. A section containing
+visuals must not use `text_only` or `none`.
+
 ## Visual planning
 
 - Include exactly one `visual_element` for every Figure/Table selected by the
-  narrative.
+  narrative. The number is paper-specific and may be zero, one, or many.
 - Link it to the existing section and exact caption content block.
 - Use `size_level` only as a relative class: `small`, `medium`, `large`, or
   `hero`.

@@ -1,0 +1,53 @@
+{
+  "source_id": "fig-0002",
+  "analysis": {
+    "semantic_role": {
+      "primary": "key_insight",
+      "secondary": [
+        "method"
+      ]
+    },
+    "content_type": "method_description",
+    "semantic_description": "A residual block routes x through two weight layers to learn F(x) while an identity shortcut adds x before the final activation.",
+    "key_message": "The block learns a residual F(x) and reconstructs the mapping as F(x)+x.",
+    "importance": {
+      "score": 0.99,
+      "level": "essential",
+      "rationale": "Agent-authored evaluation annotation grounded in the source."
+    },
+    "claim_ids": [
+      "clm-0001"
+    ],
+    "evidence_ids": [
+      "evd-0001"
+    ],
+    "confidence": {
+      "score": 0.9,
+      "basis": "explicit",
+      "uncertainties": []
+    },
+    "audience_question": "How does a residual block learn F(x) while preserving the identity path?",
+    "communication_role": "explain_method"
+  },
+  "figure_analysis": {
+    "analysis_id": "fig-analysis-0002",
+    "source_id": "fig-0002",
+    "visual_form": "diagram",
+    "scientific_role": "key_insight",
+    "experiment_role": null,
+    "explanation": "A residual block routes x through two weight layers to learn F(x) while an identity shortcut adds x before the final activation.",
+    "audience_question": "How does a residual block learn F(x) while preserving the identity path?",
+    "communication_role": "explain_method",
+    "claim_ids": [
+      "clm-0001"
+    ],
+    "evidence_ids": [
+      "evd-0001"
+    ],
+    "confidence": {
+      "score": 0.9,
+      "basis": "explicit",
+      "uncertainties": []
+    }
+  }
+}

@@ -1,0 +1,561 @@
+{
+  "document_id": "sha256:1e0651b6810ecba34a3dbc5b5b0209226f889004607c1f203540a48d64e5a93a",
+  "poster_story": {
+    "story_archetype": "method_first",
+    "main_message": "Residual learning makes very deep networks easier to optimize by learning changes around an identity path.",
+    "main_message_source_ids": [
+      "sec-0002-p0030",
+      "fig-0002",
+      "sec-0002-p0020",
+      "fig-0001"
+    ],
+    "main_message_claim_ids": [
+      "clm-0001",
+      "clm-0002"
+    ],
+    "main_message_evidence_ids": [
+      "evd-0001",
+      "evd-0002"
+    ],
+    "main_message_contribution_ids": [
+      "con-0001",
+      "con-0002"
+    ],
+    "story_flow": [
+      {
+        "beat_id": "beat-001",
+        "narrative_role": "method",
+        "purpose": "Explain how the proposed method realizes the insight.",
+        "key_question": "How does the proposed method implement that idea?",
+        "narrative_intent": "Explain how the proposed method realizes the insight.",
+        "section_ids": [
+          "poster-sec-001"
+        ],
+        "source_ids": [
+          "sec-0002-p0030",
+          "fig-0002"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [
+          "evd-0001"
+        ],
+        "contribution_ids": [
+          "con-0001"
+        ]
+      },
+      {
+        "beat_id": "beat-002",
+        "narrative_role": "problem",
+        "purpose": "Establish the concrete problem the paper addresses.",
+        "key_question": "What prevents the existing approach from succeeding?",
+        "narrative_intent": "Establish the concrete problem the paper addresses.",
+        "section_ids": [
+          "poster-sec-002"
+        ],
+        "source_ids": [
+          "sec-0002-p0020",
+          "fig-0001"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [
+          "evd-0001"
+        ],
+        "contribution_ids": []
+      },
+      {
+        "beat_id": "beat-003",
+        "narrative_role": "concept",
+        "purpose": "Introduce the conceptual shift behind the contribution.",
+        "key_question": "What new idea changes the framing?",
+        "narrative_intent": "Introduce the conceptual shift behind the contribution.",
+        "section_ids": [
+          "poster-sec-003"
+        ],
+        "source_ids": [
+          "sec-0002-p0030"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [
+          "evd-0001"
+        ],
+        "contribution_ids": [
+          "con-0001"
+        ]
+      },
+      {
+        "beat_id": "beat-004",
+        "narrative_role": "evidence",
+        "purpose": "Show the source-grounded evidence for the central claim.",
+        "key_question": "What evidence supports the paper's main claim?",
+        "narrative_intent": "Show the source-grounded evidence for the central claim.",
+        "section_ids": [
+          "poster-sec-004"
+        ],
+        "source_ids": [
+          "sec-0002-p0032",
+          "fig-0004",
+          "tbl-0003"
+        ],
+        "claim_ids": [
+          "clm-0001",
+          "clm-0002"
+        ],
+        "evidence_ids": [
+          "evd-0001",
+          "evd-0002"
+        ],
+        "contribution_ids": [
+          "con-0002"
+        ]
+      }
+    ]
+  },
+  "narrative_sections": [
+    {
+      "id": "poster-sec-001",
+      "purpose": "Explain how the proposed method realizes the insight.",
+      "narrative_role": "method",
+      "key_question": "How does the proposed method implement that idea?",
+      "visual_requirement": "required",
+      "preferred_composition": "visual_lead",
+      "importance": "essential",
+      "no_visual_reason": null,
+      "source_ids": [
+        "sec-0002-p0030",
+        "fig-0002"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0001"
+      ],
+      "contribution_ids": [
+        "con-0001"
+      ]
+    },
+    {
+      "id": "poster-sec-002",
+      "purpose": "Establish the concrete problem the paper addresses.",
+      "narrative_role": "problem",
+      "key_question": "What prevents the existing approach from succeeding?",
+      "visual_requirement": "required",
+      "preferred_composition": "text_visual_split",
+      "importance": "high",
+      "no_visual_reason": null,
+      "source_ids": [
+        "sec-0002-p0020",
+        "fig-0001"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0001"
+      ],
+      "contribution_ids": []
+    },
+    {
+      "id": "poster-sec-003",
+      "purpose": "Introduce the conceptual shift behind the contribution.",
+      "narrative_role": "concept",
+      "key_question": "What new idea changes the framing?",
+      "visual_requirement": "none",
+      "preferred_composition": "text_only",
+      "importance": "medium",
+      "no_visual_reason": "No available Figure/Table has a distinct grounded role for this concept section.",
+      "source_ids": [
+        "sec-0002-p0030"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0001"
+      ],
+      "contribution_ids": [
+        "con-0001"
+      ]
+    },
+    {
+      "id": "poster-sec-004",
+      "purpose": "Show the source-grounded evidence for the central claim.",
+      "narrative_role": "evidence",
+      "key_question": "What evidence supports the paper's main claim?",
+      "visual_requirement": "required",
+      "preferred_composition": "result_grid",
+      "importance": "essential",
+      "no_visual_reason": null,
+      "source_ids": [
+        "sec-0002-p0032",
+        "fig-0004",
+        "tbl-0003"
+      ],
+      "claim_ids": [
+        "clm-0001",
+        "clm-0002"
+      ],
+      "evidence_ids": [
+        "evd-0001",
+        "evd-0002"
+      ],
+      "contribution_ids": [
+        "con-0002"
+      ]
+    }
+  ],
+  "visual_story": [
+    {
+      "source_id": "fig-0002",
+      "role": "explain_method",
+      "reason": "The residual block directly exposes the learned residual and identity shortcut.",
+      "section_ids": [
+        "poster-sec-001"
+      ],
+      "importance": "essential",
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0001"
+      ]
+    },
+    {
+      "source_id": "fig-0001",
+      "role": "establish_problem",
+      "reason": "The curves expose optimization degradation.",
+      "section_ids": [
+        "poster-sec-002"
+      ],
+      "importance": "high",
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0001"
+      ]
+    },
+    {
+      "source_id": "fig-0004",
+      "role": "compare_results",
+      "reason": "Matched-depth curves compare plain and residual optimization behavior.",
+      "section_ids": [
+        "poster-sec-004"
+      ],
+      "importance": "essential",
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0001"
+      ]
+    },
+    {
+      "source_id": "tbl-0003",
+      "role": "highlight_result",
+      "reason": "The table grounds the reported ImageNet results.",
+      "section_ids": [
+        "poster-sec-004"
+      ],
+      "importance": "essential",
+      "claim_ids": [
+        "clm-0002"
+      ],
+      "evidence_ids": [
+        "evd-0002"
+      ]
+    }
+  ],
+  "content_sections": [
+    {
+      "id": "poster-sec-001",
+      "title": "Identity Shortcuts",
+      "title_source_ids": [
+        "sec-0002-p0030"
+      ],
+      "content_blocks": [
+        {
+          "block_id": "content-0001",
+          "type": "method_steps",
+          "text": "The block learns a residual and adds the unchanged input through a shortcut.",
+          "source_ids": [
+            "sec-0002-p0030",
+            "fig-0002"
+          ],
+          "claim_ids": [],
+          "evidence_ids": []
+        },
+        {
+          "block_id": "content-0002",
+          "type": "figure_caption",
+          "text": "The residual block learns a change while the identity path carries the input forward.",
+          "source_ids": [
+            "fig-0002"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "evidence_ids": [
+            "evd-0001"
+          ],
+          "visual_source_id": "fig-0002"
+        },
+        {
+          "block_id": "content-0003",
+          "type": "figure_annotation",
+          "text": "The residual block directly exposes the learned residual and identity shortcut.",
+          "source_ids": [
+            "fig-0002"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "evidence_ids": [
+            "evd-0001"
+          ],
+          "visual_source_id": "fig-0002"
+        }
+      ]
+    },
+    {
+      "id": "poster-sec-002",
+      "title": "Depth Creates Degradation",
+      "title_source_ids": [
+        "sec-0002-p0020"
+      ],
+      "content_blocks": [
+        {
+          "block_id": "content-0004",
+          "type": "problem_statement",
+          "text": "Simply stacking layers can make optimization harder even when overfitting is not the cause.",
+          "source_ids": [
+            "sec-0002-p0020",
+            "fig-0001"
+          ],
+          "claim_ids": [],
+          "evidence_ids": []
+        },
+        {
+          "block_id": "content-0005",
+          "type": "figure_caption",
+          "text": "The deeper plain network has higher training error, revealing degradation rather than overfitting.",
+          "source_ids": [
+            "fig-0001"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "evidence_ids": [
+            "evd-0001"
+          ],
+          "visual_source_id": "fig-0001"
+        }
+      ]
+    },
+    {
+      "id": "poster-sec-003",
+      "title": "Learn the Residual",
+      "title_source_ids": [
+        "sec-0002-p0030"
+      ],
+      "content_blocks": [
+        {
+          "block_id": "content-0006",
+          "type": "section_lede",
+          "text": "Learning a change around identity is easier than learning the full mapping from scratch.",
+          "source_ids": [
+            "sec-0002-p0030"
+          ],
+          "claim_ids": [],
+          "evidence_ids": []
+        }
+      ]
+    },
+    {
+      "id": "poster-sec-004",
+      "title": "Depth Becomes an Advantage",
+      "title_source_ids": [
+        "sec-0002-p0032"
+      ],
+      "content_blocks": [
+        {
+          "block_id": "content-0007",
+          "type": "result_highlight",
+          "text": "Controlled comparisons show deeper residual networks optimize effectively and improve recognition.",
+          "source_ids": [
+            "sec-0002-p0032",
+            "fig-0004",
+            "tbl-0003"
+          ],
+          "claim_ids": [
+            "clm-0001",
+            "clm-0002"
+          ],
+          "evidence_ids": [
+            "evd-0001",
+            "evd-0002"
+          ]
+        },
+        {
+          "block_id": "content-0008",
+          "type": "figure_caption",
+          "text": "Residual networks reverse the degradation pattern in a matched plain-versus-residual comparison.",
+          "source_ids": [
+            "fig-0004"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "evidence_ids": [
+            "evd-0001"
+          ],
+          "visual_source_id": "fig-0004"
+        },
+        {
+          "block_id": "content-0009",
+          "type": "figure_caption",
+          "text": "ImageNet error rates summarize the reported gains across deeper residual models.",
+          "source_ids": [
+            "tbl-0003"
+          ],
+          "claim_ids": [
+            "clm-0002"
+          ],
+          "evidence_ids": [
+            "evd-0002"
+          ],
+          "visual_source_id": "tbl-0003"
+        }
+      ]
+    }
+  ],
+  "content_summary": [
+    {
+      "section_id": "poster-sec-001",
+      "content_block_count": 3,
+      "content_block_types": [
+        "method_steps",
+        "figure_caption",
+        "figure_annotation"
+      ],
+      "character_count": 258
+    },
+    {
+      "section_id": "poster-sec-002",
+      "content_block_count": 2,
+      "content_block_types": [
+        "problem_statement",
+        "figure_caption"
+      ],
+      "character_count": 214
+    },
+    {
+      "section_id": "poster-sec-003",
+      "content_block_count": 1,
+      "content_block_types": [
+        "section_lede"
+      ],
+      "character_count": 106
+    },
+    {
+      "section_id": "poster-sec-004",
+      "content_block_count": 3,
+      "content_block_types": [
+        "result_highlight",
+        "figure_caption",
+        "figure_caption"
+      ],
+      "character_count": 300
+    }
+  ],
+  "input_quality": {
+    "content": {
+      "status": "degraded",
+      "input_validation": {
+        "semantic_valid": true,
+        "narrative_valid": true,
+        "source_checked": true,
+        "assets_checked": true
+      },
+      "coverage": {
+        "section_count": 4,
+        "content_block_count": 9,
+        "block_type_counts": {
+          "section_lede": 1,
+          "problem_statement": 1,
+          "bullet_list": 0,
+          "method_steps": 1,
+          "equation_callout": 0,
+          "key_number": 0,
+          "comparison": 0,
+          "result_highlight": 1,
+          "figure_annotation": 1,
+          "figure_caption": 4,
+          "takeaway": 0
+        },
+        "selected_visual_count": 4,
+        "figure_caption_count": 4,
+        "figure_annotation_count": 1,
+        "captioned_visual_count": 4,
+        "essential_high_section_count": 3,
+        "enriched_essential_high_section_count": 3,
+        "uniformly_sparse_section_count": 1,
+        "grounded_title_ratio": 1.0,
+        "grounded_block_ratio": 1.0
+      },
+      "warnings": [
+        {
+          "code": "CORRUPT_TEXT_BLOCKS_DROPPED",
+          "severity": "warning",
+          "message": "{\"code\": \"CORRUPT_TEXT_BLOCKS_DROPPED\", \"component\": \"text\"}",
+          "source_ids": []
+        },
+        {
+          "code": "POSTER_IDENTITY_AFFILIATIONS_MISSING",
+          "severity": "warning",
+          "message": "Immutable semantic metadata contains no affiliations; AffiliationBlock will be omitted without inventing institutions.",
+          "source_ids": []
+        }
+      ]
+    },
+    "narrative": {
+      "status": "degraded",
+      "input_validation": {
+        "semantic_schema_valid": true,
+        "semantic_graph_valid": true,
+        "source_checked": true,
+        "assets_checked": true
+      },
+      "coverage": {
+        "story_archetype": "method_first",
+        "story_beat_count": 4,
+        "distinct_narrative_role_count": 4,
+        "section_count": 4,
+        "essential_section_count": 2,
+        "visual_count": 4,
+        "selected_figure_count": 3,
+        "selected_table_count": 1,
+        "required_visual_section_count": 3,
+        "satisfied_required_visual_section_count": 3,
+        "required_visual_satisfaction_ratio": 1.0,
+        "grounded_beat_ratio": 1.0,
+        "grounded_section_ratio": 1.0,
+        "grounded_visual_ratio": 1.0
+      },
+      "warnings": [
+        {
+          "code": "CORRUPT_TEXT_BLOCKS_DROPPED",
+          "severity": "warning",
+          "message": "{\"code\": \"CORRUPT_TEXT_BLOCKS_DROPPED\", \"component\": \"text\"}",
+          "source_ids": []
+        }
+      ]
+    }
+  }
+}

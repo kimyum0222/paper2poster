@@ -76,6 +76,15 @@ def make_spec_response() -> dict[str, object]:
                     "space_weight": 2,
                     "order_in_position": 1,
                     "keep_together": True,
+                    "composition": "text_only",
+                    "visual_text_relation": "stacked",
+                    "target_visual_share": "none",
+                    "density_target": "medium",
+                    "allow_span": 1,
+                    "content_order": [
+                        "content-0001",
+                        "content-0002",
+                    ],
                 },
                 {
                     "id": "poster-sec-002",
@@ -84,6 +93,15 @@ def make_spec_response() -> dict[str, object]:
                     "space_weight": 2,
                     "order_in_position": 2,
                     "keep_together": True,
+                    "composition": "highlight_with_evidence",
+                    "visual_text_relation": "stacked",
+                    "target_visual_share": "none",
+                    "density_target": "medium",
+                    "allow_span": 1,
+                    "content_order": [
+                        "content-0003",
+                        "content-0004",
+                    ],
                 },
                 {
                     "id": "poster-sec-003",
@@ -92,14 +110,36 @@ def make_spec_response() -> dict[str, object]:
                     "space_weight": 3,
                     "order_in_position": 1,
                     "keep_together": True,
+                    "composition": "visual_lead",
+                    "visual_text_relation": "side_by_side",
+                    "target_visual_share": "dominant",
+                    "density_target": "high",
+                    "allow_span": 2,
+                    "content_order": [
+                        "content-0005",
+                        "fig-0001",
+                        "content-0007",
+                        "content-0006",
+                    ],
                 },
                 {
                     "id": "poster-sec-004",
-                    "position": "center_focus",
+                    "position": "bottom_evidence",
                     "priority": "primary",
                     "space_weight": 3,
-                    "order_in_position": 2,
+                    "order_in_position": 1,
                     "keep_together": True,
+                    "composition": "highlight_with_evidence",
+                    "visual_text_relation": "side_by_side",
+                    "target_visual_share": "balanced",
+                    "density_target": "high",
+                    "allow_span": 2,
+                    "content_order": [
+                        "content-0008",
+                        "tbl-0001",
+                        "content-0010",
+                        "content-0009",
+                    ],
                 },
                 {
                     "id": "poster-sec-005",
@@ -108,14 +148,22 @@ def make_spec_response() -> dict[str, object]:
                     "space_weight": 2,
                     "order_in_position": 1,
                     "keep_together": True,
+                    "composition": "text_only",
+                    "visual_text_relation": "stacked",
+                    "target_visual_share": "none",
+                    "density_target": "low",
+                    "allow_span": 1,
+                    "content_order": [
+                        "content-0011",
+                    ],
                 },
             ],
         },
         "visual_elements": [
             {
                 "source_id": "fig-0001",
-                "section_id": "poster-sec-004",
-                "caption_block_id": "content-0005",
+                "section_id": "poster-sec-003",
+                "caption_block_id": "content-0006",
                 "display_role": "focal_method",
                 "size_level": "hero",
                 "caption_position": "below",
@@ -123,8 +171,8 @@ def make_spec_response() -> dict[str, object]:
             },
             {
                 "source_id": "tbl-0001",
-                "section_id": "poster-sec-005",
-                "caption_block_id": "content-0006",
+                "section_id": "poster-sec-004",
+                "caption_block_id": "content-0009",
                 "display_role": "primary_evidence",
                 "size_level": "large",
                 "caption_position": "below",
@@ -252,6 +300,7 @@ class Module3SpecWorkflowTest(unittest.TestCase):
         self.assertIn("# Poster Layout Planning", prompt)
         self.assertIn("central_method", prompt)
         self.assertIn("content-0005", prompt)
+        self.assertIn("target_visual_share", prompt)
         self.assertIn("poster-sec-005", prompt)
         self.assertIn("layoutPlanningOutput", prompt)
         self.assertNotIn("$LAYOUT_CONTEXT_JSON", prompt)
@@ -289,7 +338,7 @@ class Module3SpecWorkflowTest(unittest.TestCase):
         response = make_spec_response()
         response["visual_elements"][0]["size_level"] = "small"
         response["visual_elements"][0]["display_role"] = "context"
-        response["visual_elements"][1]["caption_block_id"] = "content-0005"
+        response["visual_elements"][1]["caption_block_id"] = "content-0006"
         report = validate_spec_payload(
             response,
             content=self.content,
@@ -300,6 +349,22 @@ class Module3SpecWorkflowTest(unittest.TestCase):
         self.assertIn("ESSENTIAL_VISUAL_TOO_SMALL", codes)
         self.assertIn("DISPLAY_ROLE_MISMATCH", codes)
         self.assertIn("CAPTION_BLOCK_MISMATCH", codes)
+
+    def test_validator_checks_section_composition_and_content_order(self) -> None:
+        response = make_spec_response()
+        response["layout"]["sections"][2]["composition"] = "text_only"
+        response["layout"]["sections"][2]["content_order"] = [
+            "content-0005"
+        ]
+        report = validate_spec_payload(
+            response,
+            content=self.content,
+            narrative=self.narrative,
+        )
+        self.assertFalse(report["valid"])
+        codes = {error["code"] for error in report["errors"]}
+        self.assertIn("TEXT_ONLY_SECTION_HAS_VISUAL", codes)
+        self.assertIn("SECTION_CONTENT_ORDER_MISMATCH", codes)
 
     def test_input_loader_rejects_tampered_narrative_hash(self) -> None:
         tampered = copy.deepcopy(self.content)
@@ -374,6 +439,7 @@ class Module3SpecWorkflowTest(unittest.TestCase):
                 str(self.content_path),
                 "--workspace",
                 str(self.workspace),
+                "--skip-poster-assets",
             ]
         )
         self.assertEqual(build_exit, 0)

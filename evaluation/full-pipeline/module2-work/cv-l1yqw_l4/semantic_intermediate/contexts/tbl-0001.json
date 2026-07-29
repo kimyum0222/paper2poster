@@ -1,0 +1,4921 @@
+{
+  "table": {
+    "document_id": "sha256:1e0651b6810ecba34a3dbc5b5b0209226f889004607c1f203540a48d64e5a93a",
+    "paper_title": "Deep Residual Learning for Image Recognition",
+    "table": {
+      "source_id": "tbl-0001",
+      "source_type": "table",
+      "source_payload": {
+        "label": "Table 1",
+        "caption": "Table 1. Architectures for ImageNet. Building blocks are shown in brackets (see also Fig. 5), with the numbers of blocks stacked. Downsampling is performed by conv3 1, conv4 1, and conv5 1 with a stride of 2.",
+        "content": [
+          [
+            "",
+            "3 3× ×3 3, 6 64 ×3 , 4",
+            " 1×1, 64   3×3, 64 × 1×1, 256",
+            " 1×1, 64  3 3×3, 64 ×3  1×1, 256"
+          ],
+          [
+            "28×28 3 3× ×3 3, 1 12 28 ×2 , 8",
+            "3 3× ×33 ,, 1 1228 ×4 8",
+            " 1×1, 128   3×3, 128 × 1×1, 512",
+            " 1×1, 128  4 3×3, 128 ×4  1×1, 512"
+          ],
+          [
+            "14×14 3 3× ×3 3, 2 25 56 ×2 , 6",
+            "3 3× ×33 ,, 2 2556 ×6 6",
+            " 1×1, 256   3×3, 256 × 1×1, 1024",
+            " 1×1, 256  6 3×3, 256 ×23  1×1, 1024"
+          ],
+          [
+            "7×7 3 3× ×3 3, 5 51 12 ×2 , 2",
+            "3 3× ×33 ,, 5 5112 ×3 2",
+            " 1×1, 512   3×3, 512 × 1×1, 2048",
+            " 1×1, 512  3 3×3, 512 ×3  1×1, 2048"
+          ]
+        ],
+        "section_id": null,
+        "page": 4,
+        "asset": {
+          "path": "tables/table-1-p0005-001.png",
+          "media_type": "image/png",
+          "sha256": "e6daaf099b80e8ddaa0129097993893962eebf40fdfa3e7b1ef5dda68dc3a7d9",
+          "width_px": 715,
+          "height_px": 310
+        }
+      },
+      "inspection_path": "/Users/jin/.codex/skills/paper2poster/evaluation/full-pipeline/resnet/output/tables/table-1-p0005-001.png",
+      "source_quality": {
+        "extraction": 0.94,
+        "caption_match": 0.97,
+        "layout_match": 1.0
+      }
+    },
+    "nearby_paragraphs": [
+      {
+        "source_id": "sec-0007-p0004",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "VGG-19 34-layer plain",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0007-p0005",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "image 34-layer residual",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0007-p0006",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "image",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0007-p0007",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "image",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0007-p0008",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "output size: 224",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0007-p0009",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 64",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0007-p0010",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 64",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0007-p0011",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "pool, /2",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0007-p0012",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "output size: 112",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0007-p0013",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 128",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0007-p0014",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 128",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0007-p0015",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "7x7 conv, 64, /2",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0007-p0016",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "7x7 conv, 64, /2",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0007-p0017",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "pool, /2",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0007-p0018",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "pool, /2",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0007-p0019",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "pool, /2",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0007-p0020",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "output size: 56",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0007-p0021",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 256",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0007-p0022",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 64",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0007-p0023",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 64",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0007-p0024",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 256",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0007-p0025",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 64",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0007-p0026",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 64",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0007-p0027",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 256",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0007-p0028",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 64",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0007-p0029",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 64",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0007-p0030",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 256",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0007-p0031",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 64",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0007-p0032",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 64",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0007-p0033",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 64",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0007-p0034",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 64",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0007-p0035",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 64",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0036",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 64",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0037",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "pool, /2",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0038",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 128, /2",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0039",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 128, /2",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0040",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "output size: 28",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0041",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 512",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0042",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 128",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0043",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 128",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0044",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 512",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0045",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 128",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0046",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 128",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0047",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 512",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0048",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 128",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0049",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 128",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0050",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 512",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0051",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 128",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0052",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 128",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0053",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 128",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0054",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 128",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0055",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 128",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0056",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 128",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0057",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 128",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0058",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 128",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0059",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "output size: 14",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0060",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "pool, /2",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0061",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 256, /2",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0062",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 256, /2",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0063",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 512",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0064",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 256",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0065",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 256",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0066",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 512",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0067",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 256",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0068",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 256",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0069",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 512",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0070",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 256",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0071",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 256",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0072",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 512",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0073",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 256",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0074",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 256",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0075",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 256",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0076",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 256",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0077",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 256",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0078",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 256",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0079",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 256",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0080",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 256",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0081",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 256",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0082",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 256",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0083",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 256",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0084",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 256",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0085",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 256",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0086",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 256",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0087",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 256",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0088",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 256",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0089",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "output",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0090",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "pool, /2",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0091",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 512, /2",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0092",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 512, /2",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0093",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "size: 7",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0094",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 512",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0095",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 512",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0096",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 512",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0097",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 512",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0098",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 512",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0099",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 512",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0100",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 512",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0101",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 512",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0102",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 512",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0103",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3 conv, 512",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0104",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "output",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0105",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "fc 4096",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0106",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "avg pool",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0107",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "avg pool",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0108",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "size: 1",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0109",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "fc 4096",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0110",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "fc 1000",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0111",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "fc 1000",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0112",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "fc 1000",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0007-p0113",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Figure 3. Example network architectures for ImageNet. Left: the VGG-19 model [41] (19.6 billion FLOPs) as a reference. Middle: a plain network with 34 parameter layers (3.6 billion FLOPs). Right: a residual network with 34 parameter layers (3.6 billion FLOPs). The dotted shortcuts increase dimensions. Table 1 shows more details and other variants.",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "caption"
+      },
+      {
+        "source_id": "sec-0007-p0114",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Residual Network. Based on the above plain network, we insert shortcut connections (Fig. 3, right) which turn the network into its counterpart residual version. The identity shortcuts (Eqn.(1)) can be directly used when the input and output are of the same dimensions (solid line shortcuts in Fig. 3). When the dimensions increase (dotted line shortcuts in Fig. 3), we consider two options: (A) The shortcut still performs identity mapping, with extra zero entries padded for increasing dimensions. This option introduces no extra parameter; (B) The projection shortcut in Eqn.(2) is used to match dimensions (done by 1×1 convolutions). For both options, when the shortcuts go across feature maps of two sizes, they are performed with a stride of 2.",
+          "section_id": "sec-0007",
+          "section_title": "3.3. Network Architectures",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0008-p0001",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Our implementation for ImageNet follows the practice in [21, 41]. The image is resized with its shorter side randomly sampled in [256, 480] for scale augmentation [41]. A 224×224 crop is randomly sampled from an image or its horizontal ﬂip, with the per-pixel mean subtracted [21]. The standard color augmentation in [21] is used. We adopt batch normalization (BN) [16] right after each convolution and before activation, following [16]. We initialize the weights as in [13] and train all plain/residual nets from scratch. We use SGD with a mini-batch size of 256. The learning rate starts from 0.1 and is divided by 10 when the error plateaus, and the models are trained for up to 60 × 104 iterations. We use a weight decay of 0.0001 and a momentum of 0.9. We do not use dropout [14], following the practice in [16].",
+          "section_id": "sec-0008",
+          "section_title": "3.4. Implementation",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0008-p0002",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "In testing, for comparison studies we adopt the standard 10-crop testing [21]. For best results, we adopt the fullyconvolutional form as in [41, 13], and average the scores at multiple scales (images are resized such that the shorter side is in {224, 256, 384, 480, 640}).",
+          "section_id": "sec-0008",
+          "section_title": "3.4. Implementation",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0010-p0001",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "We evaluate our method on the ImageNet 2012 classiﬁcation dataset [36] that consists of 1000 classes. The models are trained on the 1.28 million training images, and evaluated on the 50k validation images. We also obtain a ﬁnal result on the 100k test images, reported by the test server. We evaluate both top-1 and top-5 error rates.",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0010-p0002",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Plain Networks. We ﬁrst evaluate 18-layer and 34-layer plain nets. The 34-layer plain net is in Fig. 3 (middle). The 18-layer plain net is of a similar form. See Table 1 for detailed architectures.",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0010-p0003",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "The results in Table 2 show that the deeper 34-layer plain net has higher validation error than the shallower 18-layer plain net. To reveal the reasons, in Fig. 4 (left) we compare their training/validation errors during the training procedure. We have observed the degradation problem - the",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.84,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0010-p0004",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "layer name output size 18-layer 34-layer 50-layer 101-layer 152-layer conv1 112×112 7×7, 64, stride 2",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0010-p0005",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0006",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "conv2 x 56×56",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0010-p0007",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3×3, 64 3×3, 64",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0008",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3×3, 64 3×3, 64",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0009",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "×2",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0010",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "×3",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0011",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0012",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0013",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3×3, 128 3×3, 128",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0014",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3×3, 128 3×3, 128",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0015",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "×2",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0016",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "×4",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0017",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0018",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0019",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3×3, 256 3×3, 256",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0020",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3×3, 256 3×3, 256",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0021",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "×2",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0022",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "×6",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0023",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0024",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0025",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3×3, 512 3×3, 512",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0026",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3×3, 512 3×3, 512",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0027",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "×2",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0028",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "×3",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0029",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0030",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0031",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0032",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0033",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0010-p0034",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0010-p0035",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "1×1, 64 3×3, 64 1×1, 256",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0036",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "1×1, 64 3×3, 64 1×1, 256",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0037",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "1×1, 64 3×3, 64 1×1, 256",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0010-p0038",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "×3",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0039",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "×3",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0040",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "×3",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0010-p0041",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0042",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0010-p0043",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0044",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0045",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0046",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0010-p0047",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0010-p0048",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "1×1, 128 3×3, 128 1×1, 512",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0049",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "1×1, 128 3×3, 128 1×1, 512",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0050",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "1×1, 128 3×3, 128 1×1, 512",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0010-p0051",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "×4",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0052",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "×4",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0053",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "×8",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0010-p0054",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0055",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0010-p0056",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0057",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0058",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0059",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0010-p0060",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0010-p0061",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "1×1, 256 3×3, 256 1×1, 1024",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0062",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "1×1, 256 3×3, 256 1×1, 1024",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0063",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "1×1, 256 3×3, 256 1×1, 1024",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0010-p0064",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "×6",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0065",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "×23",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0066",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "×36",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0010-p0067",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0068",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0010-p0069",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0070",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0071",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0072",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0010-p0073",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0010-p0074",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "1×1, 512 3×3, 512 1×1, 2048",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0075",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "1×1, 512 3×3, 512 1×1, 2048",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0076",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "1×1, 512 3×3, 512 1×1, 2048",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0010-p0077",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "×3",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0078",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "×3",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0079",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "×3",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0010-p0080",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0081",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0010-p0082",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "1×1 average pool, 1000-d fc, softmax FLOPs 1.8×109 3.6×109 3.8×109 7.6×109 11.3×109",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0010-p0083",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Table 1. Architectures for ImageNet. Building blocks are shown in brackets (see also Fig. 5), with the numbers of blocks stacked. Downsampling is performed by conv3 1, conv4 1, and conv5 1 with a stride of 2.",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "caption"
+      },
+      {
+        "source_id": "sec-0010-p0084",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "60",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0010-p0085",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "50",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0010-p0086",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "error (%)",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0010-p0087",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "40",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0010-p0088",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "60",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0010-p0089",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "50",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0010-p0090",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "error (%)",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0010-p0091",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "40",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0010-p0092",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "34-layer 18-layer",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0010-p0093",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "30",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0010-p0094",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "18-layer",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0010-p0095",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "plain-18 plain-34",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0010-p0096",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "0 10 20 30 40 50 20",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0010-p0097",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "iter. (1e4)",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0010-p0098",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "30",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0010-p0099",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "ResNet-18 ResNet-34",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0010-p0100",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "34-layer",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0010-p0101",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "0 10 20 30 40 50 20",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0010-p0102",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "iter. (1e4)",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0010-p0103",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Figure 4. Training on ImageNet. Thin curves denote training error, and bold curves denote validation error of the center crops. Left: plain networks of 18 and 34 layers. Right: ResNets of 18 and 34 layers. In this plot, the residual networks have no extra parameter compared to their plain counterparts.",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "caption"
+      },
+      {
+        "source_id": "sec-0010-p0104",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "plain ResNet 18 layers 27.94 27.88 34 layers 28.54 25.03",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0010-p0105",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Table 2. Top-1 error (%, 10-crop testing) on ImageNet validation. Here the ResNets have no extra parameter compared to their plain counterparts. Fig. 4 shows the training procedures.",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "caption"
+      },
+      {
+        "source_id": "sec-0010-p0106",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "34-layer plain net has higher training error throughout the whole training procedure, even though the solution space of the 18-layer plain network is a subspace of that of the 34-layer one.",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0010-p0107",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "We argue that this optimization difﬁculty is unlikely to be caused by vanishing gradients. These plain networks are trained with BN [16], which ensures forward propagated signals to have non-zero variances. We also verify that the backward propagated gradients exhibit healthy norms with BN. So neither forward nor backward signals vanish. In fact, the 34-layer plain net is still able to achieve competitive accuracy (Table 3), suggesting that the solver works to some extent. We conjecture that the deep plain nets may have exponentially low convergence rates, which impact the",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0010-p0108",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "reducing of the training error3. The reason for such optimization difﬁculties will be studied in the future.",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0010-p0109",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Residual Networks. Next we evaluate 18-layer and 34layer residual nets (ResNets). The baseline architectures are the same as the above plain nets, expect that a shortcut connection is added to each pair of 3×3 ﬁlters as in Fig. 3 (right). In the ﬁrst comparison (Table 2 and Fig. 4 right), we use identity mapping for all shortcuts and zero-padding for increasing dimensions (option A). So they have no extra parameter compared to the plain counterparts.",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0010-p0110",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "We have three major observations from Table 2 and Fig. 4. First, the situation is reversed with residual learning – the 34-layer ResNet is better than the 18-layer ResNet (by 2.8%). More importantly, the 34-layer ResNet exhibits considerably lower training error and is generalizable to the validation data. This indicates that the degradation problem is well addressed in this setting and we manage to obtain accuracy gains from increased depth.",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0010-p0111",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Second, compared to its plain counterpart, the 34-layer",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0010-p0112",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3We have experimented with more training iterations (3×) and still observed the degradation problem, suggesting that this problem cannot be feasibly addressed by simply using more iterations.",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0010-p0113",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "model top-1 err. top-5 err.",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0114",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "VGG-16 [41] 28.07 9.33",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0115",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "GoogLeNet [44] - 9.15",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0116",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "PReLU-net [13] 24.27 7.38",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0117",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "plain-34 28.54 10.02",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0118",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "ResNet-34 A 25.03 7.76",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0119",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "ResNet-34 B 24.52 7.46",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0120",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "ResNet-34 C 24.19 7.40",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0121",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "ResNet-50 22.85 6.71",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0122",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "ResNet-101 21.75 6.05",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0123",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "ResNet-152 21.43 5.71",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0124",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Table 3. Error rates (%, 10-crop testing) on ImageNet validation. VGG-16 is based on our test. ResNet-50/101/152 are of option B that only uses projections for increasing dimensions.",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "caption"
+      },
+      {
+        "source_id": "sec-0010-p0125",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "method top-1 err. top-5 err. VGG [41] (ILSVRC’14) - 8.43†",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0126",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "GoogLeNet [44] (ILSVRC’14) - 7.89 VGG [41] (v5) 24.4 7.1 PReLU-net [13] 21.59 5.71 BN-inception [16] 21.99 5.81 ResNet-34 B 21.84 5.71 ResNet-34 C 21.53 5.60 ResNet-50 20.74 5.25 ResNet-101 19.87 4.60 ResNet-152 19.38 4.49",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0127",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Table 4. Error rates (%) of single-model results on the ImageNet validation set (except † reported on the test set).",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "caption"
+      },
+      {
+        "source_id": "sec-0010-p0128",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "method top-5 err. (test) VGG [41] (ILSVRC’14) 7.32 GoogLeNet [44] (ILSVRC’14) 6.66 VGG [41] (v5) 6.8 PReLU-net [13] 4.94 BN-inception [16] 4.82 ResNet (ILSVRC’15) 3.57",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0010-p0129",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Table 5. Error rates (%) of ensembles. The top-5 error is on the test set of ImageNet and reported by the test server.",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "caption"
+      },
+      {
+        "source_id": "sec-0010-p0130",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "ResNet reduces the top-1 error by 3.5% (Table 2), resulting from the successfully reduced training error (Fig. 4 right vs. left). This comparison veriﬁes the effectiveness of residual learning on extremely deep systems.",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0010-p0131",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Last, we also note that the 18-layer plain/residual nets are comparably accurate (Table 2), but the 18-layer ResNet converges faster (Fig. 4 right vs. left). When the net is “not overly deep” (18 layers here), the current SGD solver is still able to ﬁnd good solutions to the plain net. In this case, the ResNet eases the optimization by providing faster convergence at the early stage.",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0010-p0132",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Identity vs. Projection Shortcuts. We have shown that",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0010-p0133",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "64-d 256-d",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0010-p0134",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "1x1, 64 relu",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0010-p0135",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3, 64",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0010-p0136",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "relu",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0010-p0137",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3, 64",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0010-p0138",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "1x1, 256 relu",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0010-p0139",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3x3, 64",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0010-p0140",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "relu",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0010-p0141",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "relu",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0010-p0142",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Figure 5. A deeper residual function F for ImageNet. Left: a building block (on 56×56 feature maps) as in Fig. 3 for ResNet- 34. Right: a “bottleneck” building block for ResNet-50/101/152.",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "caption"
+      },
+      {
+        "source_id": "sec-0010-p0143",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "parameter-free, identity shortcuts help with training. Next we investigate projection shortcuts (Eqn.(2)). In Table 3 we compare three options: (A) zero-padding shortcuts are used for increasing dimensions, and all shortcuts are parameterfree (the same as Table 2 and Fig. 4 right); (B) projection shortcuts are used for increasing dimensions, and other shortcuts are identity; and (C) all shortcuts are projections.",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0010-p0144",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Table 3 shows that all three options are considerably better than the plain counterpart. B is slightly better than A. We argue that this is because the zero-padded dimensions in A indeed have no residual learning. C is marginally better than B, and we attribute this to the extra parameters introduced by many (thirteen) projection shortcuts. But the small differences among A/B/C indicate that projection shortcuts are not essential for addressing the degradation problem. So we do not use option C in the rest of this paper, to reduce memory/time complexity and model sizes. Identity shortcuts are particularly important for not increasing the complexity of the bottleneck architectures that are introduced below.",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "caption"
+      },
+      {
+        "source_id": "sec-0010-p0145",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Deeper Bottleneck Architectures. Next we describe our deeper nets for ImageNet. Because of concerns on the training time that we can afford, we modify the building block as a bottleneck design4. For each residual function F, we use a stack of 3 layers instead of 2 (Fig. 5). The three layers are 1×1, 3×3, and 1×1 convolutions, where the 1×1 layers are responsible for reducing and then increasing (restoring) dimensions, leaving the 3×3 layer a bottleneck with smaller input/output dimensions. Fig. 5 shows an example, where both designs have similar time complexity.",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0010-p0146",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "The parameter-free identity shortcuts are particularly important for the bottleneck architectures. If the identity shortcut in Fig. 5 (right) is replaced with projection, one can show that the time complexity and model size are doubled, as the shortcut is connected to the two high-dimensional ends. So identity shortcuts lead to more efﬁcient models for the bottleneck designs.",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0010-p0147",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "50-layer ResNet: We replace each 2-layer block in the",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0010-p0148",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "4Deeper non-bottleneck ResNets (e.g., Fig. 5 left) also gain accuracy from increased depth (as shown on CIFAR-10), but are not as economical as the bottleneck ResNets. So the usage of bottleneck designs is mainly due to practical considerations. We further note that the degradation problem of plain nets is also witnessed for the bottleneck designs.",
+          "section_id": "sec-0010",
+          "section_title": "4.1. ImageNet Classiﬁcation",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.92,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      }
+    ]
+  },
+  "prior_analyses": {
+    "story": {
+      "metadata_enrichment": {
+        "language": "en",
+        "keywords": [
+          "computer vision",
+          "residual networks",
+          "image recognition",
+          "deep learning"
+        ]
+      },
+      "paper_story": {
+        "motivation": {
+          "status": "present",
+          "items": [
+            {
+              "story_id": "story-motivation-001",
+              "description": "Greater depth enriches learned visual representations and had driven progress in image recognition.",
+              "key_message": "Depth is valuable only if deeper models remain trainable.",
+              "importance": {
+                "score": 0.88,
+                "level": "essential",
+                "rationale": "Importance to the paper's semantic narrative."
+              },
+              "source_ids": [
+                "sec-0001-p0001"
+              ],
+              "claim_ids": [],
+              "confidence": {
+                "score": 0.9,
+                "basis": "explicit",
+                "uncertainties": []
+              }
+            }
+          ]
+        },
+        "problem": {
+          "status": "present",
+          "items": [
+            {
+              "story_id": "story-problem-001",
+              "description": "Plain networks exhibit degradation: adding layers can increase training error even when gradients converge.",
+              "key_message": "The barrier is optimization degradation, not simply overfitting.",
+              "importance": {
+                "score": 0.96,
+                "level": "essential",
+                "rationale": "Importance to the paper's semantic narrative."
+              },
+              "source_ids": [
+                "sec-0002-p0020"
+              ],
+              "claim_ids": [
+                "clm-0001"
+              ],
+              "confidence": {
+                "score": 0.9,
+                "basis": "explicit",
+                "uncertainties": []
+              }
+            }
+          ]
+        },
+        "research_gap": {
+          "status": "present",
+          "items": [
+            {
+              "story_id": "story-research_gap-001",
+              "description": "Existing deep architectures did not provide a simple construction that made identity-like solutions easy for much deeper networks to learn.",
+              "key_message": "A deeper model needs a parameterization that does not make a good shallow solution harder to reach.",
+              "importance": {
+                "score": 0.85,
+                "level": "essential",
+                "rationale": "Importance to the paper's semantic narrative."
+              },
+              "source_ids": [
+                "sec-0002-p0020",
+                "sec-0002-p0030"
+              ],
+              "claim_ids": [
+                "clm-0001"
+              ],
+              "confidence": {
+                "score": 0.9,
+                "basis": "explicit",
+                "uncertainties": []
+              }
+            }
+          ]
+        },
+        "key_insight": {
+          "status": "present",
+          "items": [
+            {
+              "story_id": "story-key_insight-001",
+              "description": "Parameterize stacked layers as a residual F(x) around an identity shortcut so a near-identity mapping corresponds to a near-zero residual.",
+              "key_message": "Optimize F(x), then add x back.",
+              "importance": {
+                "score": 0.99,
+                "level": "essential",
+                "rationale": "Importance to the paper's semantic narrative."
+              },
+              "source_ids": [
+                "sec-0002-p0030",
+                "fig-0002"
+              ],
+              "claim_ids": [
+                "clm-0001"
+              ],
+              "confidence": {
+                "score": 0.9,
+                "basis": "explicit",
+                "uncertainties": []
+              }
+            }
+          ]
+        },
+        "solution": {
+          "status": "present",
+          "items": [
+            {
+              "story_id": "story-solution-001",
+              "description": "Residual blocks add identity shortcut connections around stacked nonlinear layers and train the resulting deep network end to end.",
+              "key_message": "Identity shortcuts implement residual learning without adding parameters or substantial computation.",
+              "importance": {
+                "score": 0.98,
+                "level": "essential",
+                "rationale": "Importance to the paper's semantic narrative."
+              },
+              "source_ids": [
+                "sec-0002-p0030",
+                "fig-0002",
+                "fig-0003"
+              ],
+              "claim_ids": [
+                "clm-0001"
+              ],
+              "confidence": {
+                "score": 0.9,
+                "basis": "explicit",
+                "uncertainties": []
+              }
+            }
+          ]
+        },
+        "evidence": {
+          "status": "present",
+          "items": [
+            {
+              "story_id": "story-evidence-001",
+              "description": "Controlled plain-versus-residual training curves, ImageNet and CIFAR results, and transfer experiments test optimization, classification accuracy, and downstream detection.",
+              "key_message": "Evidence links the parameterization to easier optimization, depth gains, and transfer.",
+              "importance": {
+                "score": 0.95,
+                "level": "essential",
+                "rationale": "Importance to the paper's semantic narrative."
+              },
+              "source_ids": [
+                "sec-0002-p0032",
+                "fig-0004",
+                "tbl-0003"
+              ],
+              "claim_ids": [
+                "clm-0001",
+                "clm-0002",
+                "clm-0003"
+              ],
+              "confidence": {
+                "score": 0.9,
+                "basis": "explicit",
+                "uncertainties": []
+              }
+            }
+          ]
+        },
+        "impact": {
+          "status": "present",
+          "items": [
+            {
+              "story_id": "story-impact-001",
+              "description": "Residual networks enabled substantially deeper backbones and improved classification, detection, localization, and segmentation.",
+              "key_message": "Residual learning became a broadly useful visual representation backbone.",
+              "importance": {
+                "score": 0.9,
+                "level": "essential",
+                "rationale": "Importance to the paper's semantic narrative."
+              },
+              "source_ids": [
+                "sec-0001-p0002"
+              ],
+              "claim_ids": [
+                "clm-0003"
+              ],
+              "confidence": {
+                "score": 0.9,
+                "basis": "explicit",
+                "uncertainties": []
+              }
+            }
+          ]
+        }
+      },
+      "content_analyses": [
+        {
+          "source_id": "sec-0001-p0001",
+          "analysis": {
+            "semantic_role": {
+              "primary": "contribution",
+              "secondary": []
+            },
+            "content_type": "claim",
+            "semantic_description": "The abstract presents residual learning as a way to optimize substantially deeper image-recognition networks and summarizes ImageNet and CIFAR evidence.",
+            "key_message": "Residual learning makes very deep networks easier to optimize and more accurate.",
+            "importance": {
+              "score": 0.97,
+              "level": "essential",
+              "rationale": "Agent-authored evaluation annotation grounded in the source."
+            },
+            "claim_ids": [
+              "clm-0001",
+              "clm-0002"
+            ],
+            "evidence_ids": [
+              "evd-0001",
+              "evd-0002"
+            ],
+            "confidence": {
+              "score": 0.9,
+              "basis": "explicit",
+              "uncertainties": []
+            }
+          }
+        },
+        {
+          "source_id": "sec-0001-p0002",
+          "analysis": {
+            "semantic_role": {
+              "primary": "impact",
+              "secondary": []
+            },
+            "content_type": "claim",
+            "semantic_description": "The residual representations transfer to detection and segmentation, producing a reported relative COCO detection improvement and multiple competition wins.",
+            "key_message": "Residual networks generalize beyond classification to major visual recognition tasks.",
+            "importance": {
+              "score": 0.86,
+              "level": "essential",
+              "rationale": "Agent-authored evaluation annotation grounded in the source."
+            },
+            "claim_ids": [
+              "clm-0003"
+            ],
+            "evidence_ids": [
+              "evd-0003"
+            ],
+            "confidence": {
+              "score": 0.9,
+              "basis": "explicit",
+              "uncertainties": []
+            }
+          }
+        },
+        {
+          "source_id": "sec-0002-p0020",
+          "analysis": {
+            "semantic_role": {
+              "primary": "problem",
+              "secondary": []
+            },
+            "content_type": "background_context",
+            "semantic_description": "Increasing depth in plain networks can increase training error even after vanishing gradients are controlled, exposing an optimization degradation problem rather than overfitting.",
+            "key_message": "Simply stacking layers can make the training objective harder, not just generalization worse.",
+            "importance": {
+              "score": 0.94,
+              "level": "essential",
+              "rationale": "Agent-authored evaluation annotation grounded in the source."
+            },
+            "claim_ids": [
+              "clm-0001"
+            ],
+            "evidence_ids": [
+              "evd-0001"
+            ],
+            "confidence": {
+              "score": 0.9,
+              "basis": "explicit",
+              "uncertainties": []
+            }
+          }
+        },
+        {
+          "source_id": "sec-0002-p0030",
+          "analysis": {
+            "semantic_role": {
+              "primary": "key_insight",
+              "secondary": []
+            },
+            "content_type": "method_description",
+            "semantic_description": "Instead of directly fitting H(x), stacked layers fit the residual F(x)=H(x)-x and recover the target through F(x)+x.",
+            "key_message": "Learning a residual around identity is easier than learning an unconstrained mapping from scratch.",
+            "importance": {
+              "score": 0.99,
+              "level": "essential",
+              "rationale": "Agent-authored evaluation annotation grounded in the source."
+            },
+            "claim_ids": [
+              "clm-0001"
+            ],
+            "evidence_ids": [
+              "evd-0001"
+            ],
+            "confidence": {
+              "score": 0.9,
+              "basis": "explicit",
+              "uncertainties": []
+            }
+          }
+        },
+        {
+          "source_id": "sec-0002-p0032",
+          "analysis": {
+            "semantic_role": {
+              "primary": "evidence",
+              "secondary": []
+            },
+            "content_type": "quantitative_result",
+            "semantic_description": "The authors summarize controlled ImageNet experiments showing that residual counterparts optimize better than equally sized plain networks and gain accuracy from depth.",
+            "key_message": "Controlled plain-versus-residual comparisons isolate the value of residual learning.",
+            "importance": {
+              "score": 0.92,
+              "level": "essential",
+              "rationale": "Agent-authored evaluation annotation grounded in the source."
+            },
+            "claim_ids": [
+              "clm-0001",
+              "clm-0002"
+            ],
+            "evidence_ids": [
+              "evd-0001",
+              "evd-0002"
+            ],
+            "confidence": {
+              "score": 0.9,
+              "basis": "explicit",
+              "uncertainties": []
+            }
+          }
+        },
+        {
+          "source_id": "sec-0011-p0052",
+          "analysis": {
+            "semantic_role": {
+              "primary": "evidence",
+              "secondary": []
+            },
+            "content_type": "quantitative_result",
+            "semantic_description": "Layer-response magnitudes are smaller in residual networks, supporting the motivating hypothesis that residual functions tend to be closer to zero than unreferenced mappings.",
+            "key_message": "Internal response analysis is consistent with the residual-learning hypothesis.",
+            "importance": {
+              "score": 0.71,
+              "level": "high",
+              "rationale": "Agent-authored evaluation annotation grounded in the source."
+            },
+            "claim_ids": [
+              "clm-0001"
+            ],
+            "evidence_ids": [
+              "evd-0001"
+            ],
+            "confidence": {
+              "score": 0.9,
+              "basis": "explicit",
+              "uncertainties": []
+            }
+          }
+        }
+      ]
+    },
+    "contributions": {
+      "contributions": [
+        {
+          "contribution_id": "con-0001",
+          "description": "The residual-learning parameterization and identity-shortcut building block for optimizing very deep neural networks.",
+          "type": "method",
+          "importance": {
+            "score": 0.99,
+            "level": "essential",
+            "rationale": "Importance among the paper's claimed contributions."
+          },
+          "source_ids": [
+            "sec-0002-p0030",
+            "fig-0002"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "confidence": {
+            "score": 0.9,
+            "basis": "explicit",
+            "uncertainties": []
+          }
+        },
+        {
+          "contribution_id": "con-0002",
+          "description": "Controlled optimization and layer-response analyses that explain why residual networks benefit from increased depth.",
+          "type": "analysis",
+          "importance": {
+            "score": 0.82,
+            "level": "essential",
+            "rationale": "Importance among the paper's claimed contributions."
+          },
+          "source_ids": [
+            "sec-0002-p0032",
+            "sec-0011-p0052",
+            "fig-0007"
+          ],
+          "claim_ids": [
+            "clm-0001",
+            "clm-0002"
+          ],
+          "confidence": {
+            "score": 0.9,
+            "basis": "explicit",
+            "uncertainties": []
+          }
+        }
+      ]
+    }
+  }
+}

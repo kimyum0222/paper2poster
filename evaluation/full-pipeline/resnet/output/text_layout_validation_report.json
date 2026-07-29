@@ -1,0 +1,18 @@
+{
+  "valid": true,
+  "schema_version": "2.0.0",
+  "text_layout_path": "text_layout.json",
+  "errors": [],
+  "warnings": [],
+  "checks": {
+    "source_text_preserved": true,
+    "content_coverage_complete": true,
+    "wrapping_reproducible": true,
+    "layout_typography_feasible": true,
+    "minimum_font_sizes": "passed",
+    "text_region_capacity": "passed",
+    "visual_caption_capacity": "passed",
+    "section_component_capacity": "passed",
+    "content_occupancy": "passed"
+  }
+}

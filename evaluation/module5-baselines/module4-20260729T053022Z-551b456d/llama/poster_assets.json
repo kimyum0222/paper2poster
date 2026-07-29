@@ -1,0 +1,57 @@
+{
+  "artifact_type": "paper2poster.poster_assets",
+  "schema_version": "1.0.0",
+  "document_id": "sha256:2e663675ae36ad12adb2f5a05281bac2747ecf8d23d92bedd9f937a89fee7136",
+  "source": {
+    "poster_spec_path": "poster_spec.json",
+    "poster_spec_sha256": "310c118de84c623a67897bd0217cf0964466c29981c7bb3e17ca1f4a368cb17b",
+    "poster_spec_schema_version": "2.0.0",
+    "semantic_representation_path": "semantic_representation.eval.json",
+    "semantic_representation_sha256": "4bd410c20107c70a3d8541739ab39cf8cad43ca3974bca114a245edb383036a7",
+    "semantic_schema_version": "4.0.0"
+  },
+  "provenance": {
+    "method": "deterministic_metadata_copy",
+    "module": "poster_asset_handoff",
+    "skill": "paper2poster",
+    "skill_version": "1.0.0",
+    "generated_at": "2026-07-29T05:21:19.410798Z"
+  },
+  "assets": [
+    {
+      "source_id": "fig-0002",
+      "asset_type": "figure",
+      "path": "figures/figure-2-p0008-002.png",
+      "media_type": "image/png",
+      "sha256": "d532631cfbf7221bccb29092ad53980dc65c954d1b213ab979d1b9ec7d2bf79f",
+      "width_px": 1268,
+      "height_px": 792,
+      "aspect_ratio": 1.60101
+    },
+    {
+      "source_id": "tbl-0003",
+      "asset_type": "table",
+      "path": "tables/table-3-p0004-003.png",
+      "media_type": "image/png",
+      "sha256": "8cb0eab009b908ef4784e4a01415f032331625682001cfec51f36eb1c018f49c",
+      "width_px": 1195,
+      "height_px": 460,
+      "aspect_ratio": 2.597826
+    }
+  ],
+  "quality": {
+    "status": "complete",
+    "input_validation": {
+      "poster_spec_valid": true,
+      "semantic_valid": true,
+      "source_hashes_checked": true,
+      "asset_files_checked": true
+    },
+    "coverage": {
+      "selected_visual_count": 2,
+      "registered_asset_count": 2,
+      "registered_visual_ratio": 1.0
+    },
+    "warnings": []
+  }
+}

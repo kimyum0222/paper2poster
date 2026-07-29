@@ -1,0 +1,174 @@
+{
+  "evidence_map": {
+    "claims": [
+      {
+        "claim_id": "clm-0001",
+        "statement": "Interleaving reasoning traces, actions, and observations lets reasoning guide interaction while external feedback grounds later reasoning.",
+        "claim_type": "key_insight",
+        "source_ids": [
+          "sec-0002-p0007",
+          "fig-0001"
+        ],
+        "importance": {
+          "score": 0.96,
+          "level": "essential",
+          "rationale": "Importance of the claim to the paper's central story."
+        },
+        "support_status": "supported",
+        "confidence": {
+          "score": 0.9,
+          "basis": "explicit",
+          "uncertainties": []
+        }
+      },
+      {
+        "claim_id": "clm-0002",
+        "statement": "ReAct and ReAct hybrids improve performance over action-only or reasoning-only baselines across the evaluated tasks and sampling budgets.",
+        "claim_type": "result",
+        "source_ids": [
+          "sec-0002-p0008",
+          "sec-0007-p0013"
+        ],
+        "importance": {
+          "score": 0.92,
+          "level": "essential",
+          "rationale": "Importance of the claim to the paper's central story."
+        },
+        "support_status": "supported",
+        "confidence": {
+          "score": 0.9,
+          "basis": "explicit",
+          "uncertainties": []
+        }
+      },
+      {
+        "claim_id": "clm-0003",
+        "statement": "ReAct trajectories are more grounded and interpretable, while retaining identifiable reasoning and retrieval failure modes.",
+        "claim_type": "impact",
+        "source_ids": [
+          "sec-0010-p0001",
+          "tbl-0002"
+        ],
+        "importance": {
+          "score": 0.8,
+          "level": "essential",
+          "rationale": "Importance of the claim to the paper's central story."
+        },
+        "support_status": "supported",
+        "confidence": {
+          "score": 0.9,
+          "basis": "explicit",
+          "uncertainties": []
+        }
+      }
+    ],
+    "evidence": [
+      {
+        "evidence_id": "evd-0001",
+        "description": "Benchmark tables report ReAct against baselines on HotpotQA, FEVER, ALFWorld, and WebShop.",
+        "evidence_type": "benchmark_result",
+        "origin": "this_paper",
+        "key_result": "ReAct consistently improves over action-only baselines and is competitive or stronger in the broader comparisons.",
+        "observations": [],
+        "source_ids": [
+          "tbl-0001",
+          "tbl-0003",
+          "tbl-0004"
+        ],
+        "importance": {
+          "score": 0.93,
+          "level": "essential",
+          "rationale": "Scientific significance of this supporting evidence."
+        },
+        "confidence": {
+          "score": 0.9,
+          "basis": "explicit",
+          "uncertainties": []
+        }
+      },
+      {
+        "evidence_id": "evd-0002",
+        "description": "The CoT self-consistency sample-count plot varies the number of samples and compares hybrid strategies.",
+        "evidence_type": "ablation",
+        "origin": "this_paper",
+        "key_result": "ReAct hybrids stay above self-consistency alone across multiple sample budgets.",
+        "observations": [],
+        "source_ids": [
+          "fig-0002",
+          "sec-0007-p0013"
+        ],
+        "importance": {
+          "score": 0.84,
+          "level": "essential",
+          "rationale": "Scientific significance of this supporting evidence."
+        },
+        "confidence": {
+          "score": 0.9,
+          "basis": "explicit",
+          "uncertainties": []
+        }
+      },
+      {
+        "evidence_id": "evd-0003",
+        "description": "Trajectory comparisons and human-coded failure modes expose grounding, hallucination, reasoning, and search behavior.",
+        "evidence_type": "qualitative_result",
+        "origin": "this_paper",
+        "key_result": "ReAct grounds decisions through observations and produces inspectable traces, although it introduces its own reasoning and search failures.",
+        "observations": [],
+        "source_ids": [
+          "fig-0001",
+          "tbl-0002",
+          "fig-0005"
+        ],
+        "importance": {
+          "score": 0.82,
+          "level": "essential",
+          "rationale": "Scientific significance of this supporting evidence."
+        },
+        "confidence": {
+          "score": 0.9,
+          "basis": "explicit",
+          "uncertainties": []
+        }
+      }
+    ],
+    "links": [
+      {
+        "link_id": "link-0001",
+        "claim_id": "clm-0001",
+        "evidence_id": "evd-0003",
+        "relation": "supports",
+        "directness": "direct",
+        "strength": 0.88,
+        "explanation": "The side-by-side trajectories directly illustrate how thoughts guide actions and observations update the trajectory."
+      },
+      {
+        "link_id": "link-0002",
+        "claim_id": "clm-0002",
+        "evidence_id": "evd-0001",
+        "relation": "supports",
+        "directness": "direct",
+        "strength": 0.94,
+        "explanation": "The benchmark tables directly compare ReAct with the relevant baselines."
+      },
+      {
+        "link_id": "link-0003",
+        "claim_id": "clm-0002",
+        "evidence_id": "evd-0002",
+        "relation": "supports",
+        "directness": "direct",
+        "strength": 0.84,
+        "explanation": "The sample-budget analysis supports robustness of the hybrid advantage."
+      },
+      {
+        "link_id": "link-0004",
+        "claim_id": "clm-0003",
+        "evidence_id": "evd-0003",
+        "relation": "supports",
+        "directness": "direct",
+        "strength": 0.82,
+        "explanation": "The qualitative traces and failure-mode coding directly expose grounding and interpretability properties."
+      }
+    ]
+  }
+}

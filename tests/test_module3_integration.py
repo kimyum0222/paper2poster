@@ -2,11 +2,13 @@ from __future__ import annotations
 
 import copy
 import hashlib
+import json
 from pathlib import Path
 import sys
 import tempfile
 import unittest
 
+import fitz
 from jsonschema import Draft202012Validator
 
 
@@ -20,6 +22,9 @@ from module2.validate_semantic import (  # noqa: E402
 )
 from module3.build_poster_content import (  # noqa: E402
     assemble as assemble_content,
+)
+from module3.build_poster_assets import (  # noqa: E402
+    assemble as assemble_assets,
 )
 from module3.build_poster_narrative import (  # noqa: E402
     assemble as assemble_narrative,
@@ -36,6 +41,7 @@ from module3.common import (  # noqa: E402
     narrative_schema,
     spec_response_schema,
     spec_schema,
+    validation_errors,
     write_json_atomic,
 )
 from module3.generate_content import save as save_content  # noqa: E402
@@ -49,6 +55,7 @@ from module3.validate_spec import (  # noqa: E402
     load_layout_inputs,
     validate_spec_payload,
 )
+from module3.validate_poster_assets import poster_assets_schema  # noqa: E402
 from tests.test_module3_content import make_content_response  # noqa: E402
 from tests.test_module3_narrative import (  # noqa: E402
     make_narrative_response,
@@ -77,6 +84,7 @@ PAPER_PROFILES = {
         "figure_caption": "A ReAct reasoning-and-acting trajectory.",
         "table_caption": "ReAct evaluation against reported baselines.",
         "layout_type": "story_flow",
+        "story_archetype": "system_pipeline",
     },
     "cv": {
         "paper_kind": "CV 论文",
@@ -97,6 +105,7 @@ PAPER_PROFILES = {
         "figure_caption": "The residual block used by the proposed network.",
         "table_caption": "Image-recognition comparison with reported models.",
         "layout_type": "central_method",
+        "story_archetype": "method_first",
     },
     "llm": {
         "paper_kind": "LLM 论文",
@@ -117,6 +126,7 @@ PAPER_PROFILES = {
         "figure_caption": "Overview of the efficient language-model design.",
         "table_caption": "Language benchmark comparison with reported models.",
         "layout_type": "three_column",
+        "story_archetype": "benchmark_evidence",
     },
 }
 
@@ -170,6 +180,24 @@ def make_profile_narrative(
     narrative["poster_story"]["main_message"] = (
         f"{profile['method']} {profile['evidence']}"
     )
+    narrative["poster_story"]["story_archetype"] = profile[
+        "story_archetype"
+    ]
+    if profile["story_archetype"] == "system_pipeline":
+        order = [0, 2, 1, 3, 4]
+    elif profile["story_archetype"] == "benchmark_evidence":
+        order = [3, 0, 1, 2, 4]
+    else:
+        order = [2, 0, 1, 3, 4]
+    flow = narrative["poster_story"]["story_flow"]
+    narrative["poster_story"]["story_flow"] = [
+        flow[index] for index in order
+    ]
+    for index, beat in enumerate(
+        narrative["poster_story"]["story_flow"],
+        start=1,
+    ):
+        beat["beat_id"] = f"beat-{index:03d}"
     narrative["visual_story"][0]["reason"] = profile["figure_caption"]
     narrative["visual_story"][1]["reason"] = profile["table_caption"]
     return narrative
@@ -178,13 +206,12 @@ def make_profile_narrative(
 def make_profile_content(profile: dict[str, str]) -> dict[str, object]:
     content = make_content_response()
     content["sections"][0]["content_blocks"][0]["text"] = profile["problem"]
-    content["sections"][2]["content_blocks"][0]["text"] = profile["method"]
-    method_section = content["sections"][3]
+    method_section = content["sections"][2]
     method_section["content_blocks"][0]["text"] = profile["method"]
     method_section["content_blocks"][1]["text"] = profile["figure_caption"]
-    evidence_section = content["sections"][4]
-    evidence_section["content_blocks"][0]["text"] = profile["table_caption"]
-    evidence_section["content_blocks"][1]["text"] = profile["evidence"]
+    evidence_section = content["sections"][3]
+    evidence_section["content_blocks"][0]["text"] = profile["evidence"]
+    evidence_section["content_blocks"][1]["text"] = profile["table_caption"]
     return content
 
 
@@ -241,8 +268,40 @@ class Module3IntegrationTest(unittest.TestCase):
         narrative_path = root / "poster_narrative.json"
         content_path = root / "poster_content.json"
         spec_path = root / "poster_spec.json"
+        assets_path = root / "poster_assets.json"
 
         semantic = make_profile_semantic(profile)
+        for element, relative_path, width, height in (
+            (
+                semantic["content_elements"][1],
+                "figures/figure-1.png",
+                120,
+                80,
+            ),
+            (
+                semantic["content_elements"][2],
+                "tables/table-1.png",
+                90,
+                60,
+            ),
+        ):
+            asset_path = root / relative_path
+            asset_path.parent.mkdir(parents=True, exist_ok=True)
+            pixmap = fitz.Pixmap(
+                fitz.csRGB,
+                fitz.IRect(0, 0, width, height),
+                False,
+            )
+            pixmap.clear_with(255)
+            pixmap.save(asset_path)
+            element["source_payload"]["asset"] = {
+                "path": relative_path,
+                "media_type": "image/png",
+                "sha256": file_sha256(asset_path),
+                "width_px": width,
+                "height_px": height,
+            }
+        semantic["quality"]["input_validation"]["asset_integrity_valid"] = True
         write_json_atomic(semantic_path, semantic)
         semantic_report = validate_semantic_representation(
             semantic,
@@ -330,16 +389,28 @@ class Module3IntegrationTest(unittest.TestCase):
         )
         self.assertTrue(spec_report["valid"], spec_report["errors"])
         write_json_atomic(spec_path, spec)
+        assets, assets_report = assemble_assets(
+            spec_path,
+            output_path=assets_path,
+            check_source=False,
+            check_assets=True,
+            generated_at="2026-01-01T00:00:00Z",
+            skill_version="1.0.0",
+        )
+        self.assertTrue(assets_report["valid"], assets_report["errors"])
+        write_json_atomic(assets_path, assets)
         return {
             "root": root,
             "semantic_path": semantic_path,
             "narrative_path": narrative_path,
             "content_path": content_path,
             "spec_path": spec_path,
+            "assets_path": assets_path,
             "semantic": semantic,
             "narrative": narrative,
             "content": content,
             "spec": spec,
+            "assets": assets,
         }
 
     def test_module3_schemas_are_valid_draft_2020_12(self) -> None:
@@ -347,6 +418,7 @@ class Module3IntegrationTest(unittest.TestCase):
             ("narrative", narrative_schema()),
             ("content", content_schema()),
             ("spec", spec_schema()),
+            ("poster_assets", poster_assets_schema()),
         ):
             with self.subTest(schema=label):
                 Draft202012Validator.check_schema(schema)
@@ -359,6 +431,7 @@ class Module3IntegrationTest(unittest.TestCase):
                 narrative = artifacts["narrative"]
                 content = artifacts["content"]
                 spec = artifacts["spec"]
+                assets = artifacts["assets"]
 
                 known_sources = {
                     item["source_id"]
@@ -397,6 +470,17 @@ class Module3IntegrationTest(unittest.TestCase):
                     profile["layout_type"],
                 )
                 self.assertEqual(
+                    narrative["poster_story"]["story_archetype"],
+                    profile["story_archetype"],
+                )
+                self.assertEqual(
+                    [asset["source_id"] for asset in assets["assets"]],
+                    [
+                        visual["source_id"]
+                        for visual in spec["visual_elements"]
+                    ],
+                )
+                self.assertEqual(
                     {
                         section["id"]
                         for section in spec["layout"]["sections"]
@@ -407,6 +491,52 @@ class Module3IntegrationTest(unittest.TestCase):
                     list(artifacts["root"].rglob("*.svg")),
                     "Module 1-3 must not generate SVG",
                 )
+
+    def test_real_fixtures_vary_archetype_flow_and_visual_count(self) -> None:
+        fixture_root = PROJECT_ROOT / "evaluation" / "full-pipeline"
+        expected = {
+            "react": ("system_pipeline", 3),
+            "resnet": ("method_first", 4),
+            "llama": ("benchmark_evidence", 2),
+        }
+        observed_flows: set[tuple[str, ...]] = set()
+        observed_visual_counts: set[int] = set()
+
+        for case, (archetype, visual_count) in expected.items():
+            with self.subTest(case=case):
+                output = fixture_root / case / "output"
+                narrative = json.loads(
+                    (output / "poster_narrative.json").read_text()
+                )
+                content = json.loads(
+                    (output / "poster_content.json").read_text()
+                )
+                spec = json.loads((output / "poster_spec.json").read_text())
+
+                self.assertEqual(
+                    validation_errors(narrative, narrative_schema()),
+                    [],
+                )
+                self.assertEqual(
+                    validation_errors(content, content_schema()),
+                    [],
+                )
+                self.assertEqual(validation_errors(spec, spec_schema()), [])
+                self.assertEqual(
+                    narrative["poster_story"]["story_archetype"],
+                    archetype,
+                )
+                self.assertEqual(len(spec["visual_elements"]), visual_count)
+                observed_flows.add(
+                    tuple(
+                        beat["narrative_role"]
+                        for beat in narrative["poster_story"]["story_flow"]
+                    )
+                )
+                observed_visual_counts.add(visual_count)
+
+        self.assertEqual(len(observed_flows), len(expected))
+        self.assertGreater(len(observed_visual_counts), 1)
 
     def test_source_grounding_rejects_unknown_source(self) -> None:
         semantic = make_semantic()

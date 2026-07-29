@@ -27,6 +27,8 @@ from module3.common import (  # noqa: E402
     load_json_object,
     load_validated_narrative,
     load_validated_semantic,
+    poster_identity_from_semantic,
+    poster_identity_warning_codes,
     validation_errors,
     write_json_atomic,
 )
@@ -37,6 +39,20 @@ NUMBER_PATTERN = re.compile(
     r"[-+]?(?:\d+(?:[.,]\d+)*|\.\d+)"
     r"(?:[eE][-+]?\d+)?(?:\s?(?:%|×|x))?"
     r"(?![A-Za-z0-9_])"
+)
+
+CONTENT_BLOCK_TYPES = (
+    "section_lede",
+    "problem_statement",
+    "bullet_list",
+    "method_steps",
+    "equation_callout",
+    "key_number",
+    "comparison",
+    "result_highlight",
+    "figure_annotation",
+    "figure_caption",
+    "takeaway",
 )
 
 
@@ -288,7 +304,7 @@ def validate_content_payload(
         )
 
     captioned_visuals: list[str] = []
-    block_types: list[str] = []
+    annotated_visuals: list[str] = []
     for section_index, section in enumerate(sections):
         section_path = f"$.sections[{section_index}]"
         narrative_section = narrative_by_section.get(section["id"])
@@ -334,7 +350,6 @@ def validate_content_payload(
 
         for block_index, block in enumerate(section["content_blocks"]):
             block_path = f"{section_path}.content_blocks[{block_index}]"
-            block_types.append(block["type"])
             _check_refs(
                 block["source_ids"],
                 known_sources,
@@ -437,15 +452,21 @@ def validate_content_payload(
                     token,
                 )
 
-            if block["type"] != "caption":
+            if block["type"] not in {
+                "figure_caption",
+                "figure_annotation",
+            }:
                 continue
             visual_id = block["visual_source_id"]
-            captioned_visuals.append(visual_id)
+            if block["type"] == "figure_caption":
+                captioned_visuals.append(visual_id)
+            else:
+                annotated_visuals.append(visual_id)
             visual = selected_visuals.get(visual_id)
             if visual is None:
                 _error(
                     errors,
-                    "CAPTION_FOR_UNSELECTED_VISUAL",
+                    "VISUAL_BLOCK_FOR_UNSELECTED_VISUAL",
                     f"{block_path}.visual_source_id",
                     visual_id,
                 )
@@ -453,14 +474,14 @@ def validate_content_payload(
             if visual_id not in block["source_ids"]:
                 _error(
                     errors,
-                    "CAPTION_MISSING_VISUAL_SOURCE",
+                    "VISUAL_BLOCK_MISSING_VISUAL_SOURCE",
                     f"{block_path}.source_ids",
                     visual_id,
                 )
             if section["id"] not in visual["section_ids"]:
                 _error(
                     errors,
-                    "CAPTION_SECTION_MISMATCH",
+                    "VISUAL_BLOCK_SECTION_MISMATCH",
                     f"{block_path}.visual_source_id",
                     (
                         f"{visual_id} is not selected for "
@@ -496,19 +517,60 @@ def validate_content_payload(
             visual_id,
         )
 
-    if "bullet" not in block_types:
+    visuals_by_section: dict[str, set[str]] = {
+        section["id"]: set() for section in narrative_sections
+    }
+    for visual in narrative["visual_story"]:
+        for section_id in visual["section_ids"]:
+            if section_id in visuals_by_section:
+                visuals_by_section[section_id].add(visual["source_id"])
+
+    for section_index, section in enumerate(sections):
+        narrative_section = narrative_by_section.get(section["id"])
+        if narrative_section is None:
+            continue
+        section_path = f"$.sections[{section_index}]"
+        blocks = section["content_blocks"]
+        complementary_types = {block["type"] for block in blocks}
+        if (
+            narrative_section["importance"] in {"essential", "high"}
+            and (
+                len(blocks) < 2
+                or len(complementary_types) < 2
+            )
+        ):
+            _warning(
+                warnings,
+                "SPARSE_HIGH_IMPORTANCE_SECTION",
+                f"{section_path}.content_blocks",
+                (
+                    f"{section['id']} should use multiple complementary "
+                    "grounded block types when sources support them"
+                ),
+                source_ids=narrative_section["source_ids"],
+            )
+        if (
+            narrative_section["visual_requirement"] == "required"
+            and not visuals_by_section[section["id"]]
+        ):
+            _error(
+                errors,
+                "REQUIRED_VISUAL_CONTENT_MISSING",
+                section_path,
+                section["id"],
+            )
+
+    if sections and all(
+        len(section["content_blocks"]) <= 1 for section in sections
+    ):
         _warning(
             warnings,
-            "NO_BULLET_CONTENT",
+            "UNIFORMLY_SPARSE_SECTIONS",
             "$.sections",
-            "No concise bullet content was generated",
-        )
-    if "result_highlight" not in block_types:
-        _warning(
-            warnings,
-            "NO_RESULT_HIGHLIGHT",
-            "$.sections",
-            "No result highlight was generated",
+            (
+                "Every section contains only one content block; preserve "
+                "grounding but add complementary blocks where supported"
+            ),
         )
 
     return {
@@ -518,6 +580,7 @@ def validate_content_payload(
             "content_blocks": len(block_ids),
             "selected_visuals": len(selected_visuals),
             "captioned_visuals": len(set(captioned_visuals)),
+            "annotated_visuals": len(set(annotated_visuals)),
         },
         "errors": errors,
         "warnings": warnings,
@@ -538,25 +601,51 @@ def content_coverage(
     captions = [
         block["visual_source_id"]
         for block in blocks
-        if block["type"] == "caption"
+        if block["type"] == "figure_caption"
+    ]
+    annotations = [
+        block["visual_source_id"]
+        for block in blocks
+        if block["type"] == "figure_annotation"
+    ]
+    narrative_by_section = {
+        section["id"]: section for section in narrative["sections"]
+    }
+    essential_high_sections = [
+        section
+        for section in sections
+        if narrative_by_section[section["id"]]["importance"]
+        in {"essential", "high"}
     ]
     return {
         "section_count": len(sections),
         "content_block_count": len(blocks),
-        "headline_count": sum(
-            block["type"] == "headline" for block in blocks
-        ),
-        "bullet_count": sum(
-            block["type"] == "bullet" for block in blocks
-        ),
-        "caption_count": sum(
-            block["type"] == "caption" for block in blocks
-        ),
-        "result_highlight_count": sum(
-            block["type"] == "result_highlight" for block in blocks
-        ),
+        "block_type_counts": {
+            block_type: sum(
+                block["type"] == block_type for block in blocks
+            )
+            for block_type in CONTENT_BLOCK_TYPES
+        },
         "selected_visual_count": len(narrative["visual_story"]),
+        "figure_caption_count": len(captions),
+        "figure_annotation_count": len(annotations),
         "captioned_visual_count": len(set(captions)),
+        "essential_high_section_count": len(essential_high_sections),
+        "enriched_essential_high_section_count": sum(
+            len(section["content_blocks"]) >= 2
+            and len(
+                {
+                    block["type"]
+                    for block in section["content_blocks"]
+                }
+            )
+            >= 2
+            for section in essential_high_sections
+        ),
+        "uniformly_sparse_section_count": sum(
+            len(section["content_blocks"]) <= 1
+            for section in sections
+        ),
         "grounded_title_ratio": _ratio(
             bool(section["title_source_ids"]) for section in sections
         ),
@@ -599,6 +688,29 @@ def validate_poster_content(
                 "$.document_id",
                 f"{label}: expected {value['document_id']}",
             )
+
+    identity = content["poster_identity"]
+    expected_identity = poster_identity_from_semantic(semantic)
+    for field in (
+        "source_title",
+        "authors",
+        "affiliations",
+        "source_refs",
+    ):
+        if identity[field] != expected_identity[field]:
+            _error(
+                errors,
+                f"POSTER_IDENTITY_{field.upper()}_MISMATCH",
+                f"$.poster_identity.{field}",
+                "must exactly match immutable semantic metadata",
+            )
+    if identity["display_title"] != identity["source_title"]:
+        _error(
+            errors,
+            "POSTER_IDENTITY_DISPLAY_TITLE_MISMATCH",
+            "$.poster_identity.display_title",
+            "default display_title must exactly equal source_title",
+        )
 
     source = content["source"]
     if source["semantic_schema_version"] != semantic["schema_version"]:
@@ -679,6 +791,20 @@ def validate_poster_content(
     artifact_warning_codes = {
         value["code"] for value in content["quality"]["warnings"]
     }
+    for code in poster_identity_warning_codes(expected_identity):
+        _warning(
+            warnings,
+            code,
+            "$.poster_identity",
+            "poster identity metadata is incomplete; no values were invented",
+        )
+        if code not in artifact_warning_codes:
+            _error(
+                errors,
+                "MISSING_QUALITY_WARNING",
+                "$.quality.warnings",
+                code,
+            )
     for warning in payload_report["warnings"]:
         if warning["code"] not in artifact_warning_codes:
             _error(

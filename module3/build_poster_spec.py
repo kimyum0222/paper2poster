@@ -27,6 +27,10 @@ from module3.common import (  # noqa: E402
     workspace_path,
     write_json_atomic,
 )
+from module3.build_poster_assets import build_poster_assets  # noqa: E402
+from module3.validate_poster_assets import (  # noqa: E402
+    DEFAULT_POSTER_ASSETS_SCHEMA,
+)
 from module3.validate_spec import (  # noqa: E402
     load_layout_inputs,
     spec_coverage,
@@ -227,6 +231,40 @@ def build_argument_parser() -> argparse.ArgumentParser:
         type=Path,
         default=DEFAULT_NARRATIVE_SCHEMA,
     )
+    parser.add_argument("--poster-assets-output", type=Path)
+    parser.add_argument(
+        "--poster-assets-validation-report",
+        type=Path,
+    )
+    parser.add_argument(
+        "--poster-assets-schema",
+        type=Path,
+        default=DEFAULT_POSTER_ASSETS_SCHEMA,
+    )
+    parser.add_argument(
+        "--skip-asset-source",
+        action="store_true",
+        help=(
+            "Do not revalidate the semantic artifact's Module 1 source "
+            "while building poster_assets.json"
+        ),
+    )
+    parser.add_argument(
+        "--skip-asset-files",
+        action="store_true",
+        help=(
+            "Copy selected asset metadata without rechecking local files, "
+            "hashes, and decoded dimensions"
+        ),
+    )
+    parser.add_argument(
+        "--skip-poster-assets",
+        action="store_true",
+        help=(
+            "Do not build the deterministic poster_assets.json companion "
+            "artifact"
+        ),
+    )
     parser.add_argument("--skill-version", default="1.0.0")
     return parser
 
@@ -244,6 +282,16 @@ def main(argv: list[str] | None = None) -> int:
         if args.validation_report
         else output_path.parent / "poster_spec_validation_report.json"
     )
+    poster_assets_path = (
+        args.poster_assets_output.expanduser().resolve()
+        if args.poster_assets_output
+        else output_path.parent / "poster_assets.json"
+    )
+    poster_assets_report_path = (
+        args.poster_assets_validation_report.expanduser().resolve()
+        if args.poster_assets_validation_report
+        else output_path.parent / "poster_assets_validation_report.json"
+    )
     try:
         spec, report = assemble(
             content_path,
@@ -256,12 +304,29 @@ def main(argv: list[str] | None = None) -> int:
         )
         write_json_atomic(output_path, spec)
         write_json_atomic(report_path, report)
+        assets_report = {"valid": True}
+        if not args.skip_poster_assets:
+            _, assets_report = build_poster_assets(
+                output_path,
+                output_path=poster_assets_path,
+                validation_report_path=poster_assets_report_path,
+                assets_schema_path=args.poster_assets_schema,
+                spec_schema_path=args.spec_schema,
+                content_schema_path=args.content_schema,
+                narrative_schema_path=args.narrative_schema,
+                check_source=not args.skip_asset_source,
+                check_assets=not args.skip_asset_files,
+                skill_version=args.skill_version,
+            )
     except (Module3Error, OSError, ValueError) as exc:
         print(f"paper2poster module3 spec build: {exc}", file=sys.stderr)
         return 2
     print(str(output_path))
     print(str(report_path))
-    return 0 if report["valid"] else 1
+    if not args.skip_poster_assets:
+        print(str(poster_assets_path))
+        print(str(poster_assets_report_path))
+    return 0 if report["valid"] and assets_report["valid"] else 1
 
 
 if __name__ == "__main__":

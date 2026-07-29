@@ -1,0 +1,126 @@
+{
+  "layout": {
+    "type": "three_column",
+    "rationale": "The three_column developer template matches the paper's planned narrative emphasis.",
+    "reading_order": [
+      "poster-sec-001",
+      "poster-sec-002",
+      "poster-sec-003",
+      "poster-sec-004",
+      "poster-sec-005"
+    ],
+    "sections": [
+      {
+        "id": "poster-sec-001",
+        "position": "column_1",
+        "priority": "primary",
+        "space_weight": 3,
+        "order_in_position": 1,
+        "keep_together": true,
+        "composition": "comparison_pair",
+        "visual_text_relation": "grid",
+        "target_visual_share": "dominant",
+        "density_target": "high",
+        "allow_span": 2,
+        "content_order": [
+          "content-0001",
+          "fig-0002",
+          "content-0002",
+          "tbl-0003",
+          "content-0003"
+        ]
+      },
+      {
+        "id": "poster-sec-002",
+        "position": "column_1",
+        "priority": "supporting",
+        "space_weight": 1,
+        "order_in_position": 2,
+        "keep_together": true,
+        "composition": "text_only",
+        "visual_text_relation": "stacked",
+        "target_visual_share": "none",
+        "density_target": "low",
+        "allow_span": 1,
+        "content_order": [
+          "content-0004"
+        ]
+      },
+      {
+        "id": "poster-sec-003",
+        "position": "column_2",
+        "priority": "primary",
+        "space_weight": 3,
+        "order_in_position": 1,
+        "keep_together": true,
+        "composition": "text_only",
+        "visual_text_relation": "stacked",
+        "target_visual_share": "none",
+        "density_target": "low",
+        "allow_span": 2,
+        "content_order": [
+          "content-0005"
+        ]
+      },
+      {
+        "id": "poster-sec-004",
+        "position": "column_2",
+        "priority": "supporting",
+        "space_weight": 1,
+        "order_in_position": 2,
+        "keep_together": true,
+        "composition": "text_only",
+        "visual_text_relation": "stacked",
+        "target_visual_share": "none",
+        "density_target": "low",
+        "allow_span": 1,
+        "content_order": [
+          "content-0006"
+        ]
+      },
+      {
+        "id": "poster-sec-005",
+        "position": "column_3",
+        "priority": "supporting",
+        "space_weight": 1,
+        "order_in_position": 1,
+        "keep_together": true,
+        "composition": "text_only",
+        "visual_text_relation": "stacked",
+        "target_visual_share": "none",
+        "density_target": "low",
+        "allow_span": 1,
+        "content_order": [
+          "content-0007"
+        ]
+      }
+    ]
+  },
+  "visual_elements": [
+    {
+      "source_id": "fig-0002",
+      "section_id": "poster-sec-001",
+      "caption_block_id": "content-0002",
+      "display_role": "primary_evidence",
+      "size_level": "hero",
+      "caption_position": "below",
+      "order_in_section": 1
+    },
+    {
+      "source_id": "tbl-0003",
+      "section_id": "poster-sec-001",
+      "caption_block_id": "content-0003",
+      "display_role": "comparison",
+      "size_level": "large",
+      "caption_position": "below",
+      "order_in_section": 2
+    }
+  ],
+  "rendering_hints": {
+    "orientation": "landscape",
+    "reading_direction": "left_to_right",
+    "density": "balanced",
+    "section_gap_level": "medium",
+    "content_overflow_policy": "fail"
+  }
+}

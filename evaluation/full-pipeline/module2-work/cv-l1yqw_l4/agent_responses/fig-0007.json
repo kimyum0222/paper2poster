@@ -1,0 +1,53 @@
+{
+  "source_id": "fig-0007",
+  "analysis": {
+    "semantic_role": {
+      "primary": "evidence",
+      "secondary": [
+        "key_insight"
+      ]
+    },
+    "content_type": "quantitative_result",
+    "semantic_description": "Layer-response standard deviations are plotted by layer and rank for plain and residual networks of different depths.",
+    "key_message": "Residual responses are generally smaller, consistent with learning perturbations around identity.",
+    "importance": {
+      "score": 0.66,
+      "level": "high",
+      "rationale": "Agent-authored evaluation annotation grounded in the source."
+    },
+    "claim_ids": [
+      "clm-0001"
+    ],
+    "evidence_ids": [
+      "evd-0001"
+    ],
+    "confidence": {
+      "score": 0.9,
+      "basis": "explicit",
+      "uncertainties": []
+    },
+    "audience_question": "Are learned residual responses smaller than responses in comparable plain networks?",
+    "communication_role": "show_evidence"
+  },
+  "figure_analysis": {
+    "analysis_id": "fig-analysis-0007",
+    "source_id": "fig-0007",
+    "visual_form": "plot",
+    "scientific_role": "analysis",
+    "experiment_role": null,
+    "explanation": "Layer-response standard deviations are plotted by layer and rank for plain and residual networks of different depths.",
+    "audience_question": "Are learned residual responses smaller than responses in comparable plain networks?",
+    "communication_role": "show_evidence",
+    "claim_ids": [
+      "clm-0001"
+    ],
+    "evidence_ids": [
+      "evd-0001"
+    ],
+    "confidence": {
+      "score": 0.9,
+      "basis": "explicit",
+      "uncertainties": []
+    }
+  }
+}

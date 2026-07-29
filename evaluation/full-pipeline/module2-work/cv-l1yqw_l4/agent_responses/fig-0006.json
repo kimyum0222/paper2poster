@@ -1,0 +1,55 @@
+{
+  "source_id": "fig-0006",
+  "analysis": {
+    "semantic_role": {
+      "primary": "evidence",
+      "secondary": [
+        "result"
+      ]
+    },
+    "content_type": "ablation",
+    "semantic_description": "CIFAR-10 curves vary depth for plain and residual networks, then compare 110- and 1202-layer residual models.",
+    "key_message": "Residual optimization continues to very large depth, although the 1202-layer model exposes a generalization limit.",
+    "importance": {
+      "score": 0.82,
+      "level": "essential",
+      "rationale": "Agent-authored evaluation annotation grounded in the source."
+    },
+    "claim_ids": [
+      "clm-0001",
+      "clm-0002"
+    ],
+    "evidence_ids": [
+      "evd-0002"
+    ],
+    "confidence": {
+      "score": 0.9,
+      "basis": "explicit",
+      "uncertainties": []
+    },
+    "audience_question": "How does network depth affect plain and residual models on CIFAR-10?",
+    "communication_role": "show_evidence"
+  },
+  "figure_analysis": {
+    "analysis_id": "fig-analysis-0006",
+    "source_id": "fig-0006",
+    "visual_form": "plot",
+    "scientific_role": "analysis",
+    "experiment_role": "ablation",
+    "explanation": "CIFAR-10 curves vary depth for plain and residual networks, then compare 110- and 1202-layer residual models.",
+    "audience_question": "How does network depth affect plain and residual models on CIFAR-10?",
+    "communication_role": "show_evidence",
+    "claim_ids": [
+      "clm-0001",
+      "clm-0002"
+    ],
+    "evidence_ids": [
+      "evd-0002"
+    ],
+    "confidence": {
+      "score": 0.9,
+      "basis": "explicit",
+      "uncertainties": []
+    }
+  }
+}

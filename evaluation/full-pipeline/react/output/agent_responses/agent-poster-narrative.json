@@ -1,0 +1,253 @@
+{
+  "poster_story": {
+    "story_archetype": "system_pipeline",
+    "main_message": "ReAct closes the loop between planning and the environment by interleaving reasoning, actions, and observations.",
+    "main_message_source_ids": [
+      "sec-0002-p0007",
+      "fig-0001",
+      "sec-0002-p0008",
+      "tbl-0001"
+    ],
+    "main_message_claim_ids": [
+      "clm-0001",
+      "clm-0002"
+    ],
+    "main_message_evidence_ids": [
+      "evd-0003",
+      "evd-0001"
+    ],
+    "main_message_contribution_ids": [
+      "con-0001",
+      "con-0002"
+    ],
+    "story_flow": [
+      {
+        "beat_id": "beat-001",
+        "narrative_role": "pipeline",
+        "purpose": "Explain how the proposed method realizes the insight.",
+        "key_question": "How does the proposed method implement that idea?",
+        "narrative_intent": "Explain how the proposed method realizes the insight.",
+        "section_ids": [
+          "poster-sec-001"
+        ],
+        "source_ids": [
+          "sec-0002-p0007",
+          "fig-0001"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ],
+        "contribution_ids": [
+          "con-0001"
+        ]
+      },
+      {
+        "beat_id": "beat-002",
+        "narrative_role": "concept",
+        "purpose": "Introduce the conceptual shift behind the contribution.",
+        "key_question": "What new idea changes the framing?",
+        "narrative_intent": "Introduce the conceptual shift behind the contribution.",
+        "section_ids": [
+          "poster-sec-002"
+        ],
+        "source_ids": [
+          "sec-0002-p0007"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ],
+        "contribution_ids": [
+          "con-0001"
+        ]
+      },
+      {
+        "beat_id": "beat-003",
+        "narrative_role": "evidence",
+        "purpose": "Show the source-grounded evidence for the central claim.",
+        "key_question": "What evidence supports the paper's main claim?",
+        "narrative_intent": "Show the source-grounded evidence for the central claim.",
+        "section_ids": [
+          "poster-sec-003"
+        ],
+        "source_ids": [
+          "sec-0002-p0008",
+          "tbl-0001"
+        ],
+        "claim_ids": [
+          "clm-0002"
+        ],
+        "evidence_ids": [
+          "evd-0001"
+        ],
+        "contribution_ids": [
+          "con-0002"
+        ]
+      },
+      {
+        "beat_id": "beat-004",
+        "narrative_role": "problem",
+        "purpose": "Establish the concrete problem the paper addresses.",
+        "key_question": "What prevents the existing approach from succeeding?",
+        "narrative_intent": "Establish the concrete problem the paper addresses.",
+        "section_ids": [
+          "poster-sec-004"
+        ],
+        "source_ids": [
+          "sec-0002-p0006",
+          "tbl-0002"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ],
+        "contribution_ids": []
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "poster-sec-001",
+      "purpose": "Explain how the proposed method realizes the insight.",
+      "narrative_role": "pipeline",
+      "key_question": "How does the proposed method implement that idea?",
+      "visual_requirement": "required",
+      "preferred_composition": "visual_lead",
+      "importance": "essential",
+      "no_visual_reason": null,
+      "source_ids": [
+        "sec-0002-p0007",
+        "fig-0001"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0001"
+      ]
+    },
+    {
+      "id": "poster-sec-002",
+      "purpose": "Introduce the conceptual shift behind the contribution.",
+      "narrative_role": "concept",
+      "key_question": "What new idea changes the framing?",
+      "visual_requirement": "none",
+      "preferred_composition": "text_only",
+      "importance": "medium",
+      "no_visual_reason": "No available Figure/Table has a distinct grounded role for this concept section.",
+      "source_ids": [
+        "sec-0002-p0007"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0001"
+      ]
+    },
+    {
+      "id": "poster-sec-003",
+      "purpose": "Show the source-grounded evidence for the central claim.",
+      "narrative_role": "evidence",
+      "key_question": "What evidence supports the paper's main claim?",
+      "visual_requirement": "required",
+      "preferred_composition": "highlight_with_evidence",
+      "importance": "essential",
+      "no_visual_reason": null,
+      "source_ids": [
+        "sec-0002-p0008",
+        "tbl-0001"
+      ],
+      "claim_ids": [
+        "clm-0002"
+      ],
+      "evidence_ids": [
+        "evd-0001"
+      ],
+      "contribution_ids": [
+        "con-0002"
+      ]
+    },
+    {
+      "id": "poster-sec-004",
+      "purpose": "Establish the concrete problem the paper addresses.",
+      "narrative_role": "problem",
+      "key_question": "What prevents the existing approach from succeeding?",
+      "visual_requirement": "required",
+      "preferred_composition": "text_visual_split",
+      "importance": "high",
+      "no_visual_reason": null,
+      "source_ids": [
+        "sec-0002-p0006",
+        "tbl-0002"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0003"
+      ],
+      "contribution_ids": []
+    }
+  ],
+  "visual_story": [
+    {
+      "source_id": "fig-0001",
+      "role": "illustrate_pipeline",
+      "reason": "The trajectory makes the reasoning-action-observation loop directly inspectable.",
+      "section_ids": [
+        "poster-sec-001"
+      ],
+      "importance": "essential",
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0003"
+      ]
+    },
+    {
+      "source_id": "tbl-0001",
+      "role": "show_evidence",
+      "reason": "The table grounds cross-task baseline comparisons.",
+      "section_ids": [
+        "poster-sec-003"
+      ],
+      "importance": "essential",
+      "claim_ids": [
+        "clm-0002"
+      ],
+      "evidence_ids": [
+        "evd-0001"
+      ]
+    },
+    {
+      "source_id": "tbl-0002",
+      "role": "compare_results",
+      "reason": "The failure-mode comparison makes complementary agent weaknesses concrete.",
+      "section_ids": [
+        "poster-sec-004"
+      ],
+      "importance": "high",
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0003"
+      ]
+    }
+  ]
+}

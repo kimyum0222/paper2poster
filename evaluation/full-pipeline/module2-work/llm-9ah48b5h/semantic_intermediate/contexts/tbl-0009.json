@@ -1,0 +1,2275 @@
+{
+  "table": {
+    "document_id": "sha256:2e663675ae36ad12adb2f5a05281bac2747ecf8d23d92bedd9f937a89fee7136",
+    "paper_title": "LLaMA: Open and Efﬁcient Foundation Language Models",
+    "table": {
+      "source_id": "tbl-0009",
+      "source_type": "table",
+      "source_payload": {
+        "label": "Table 9",
+        "caption": "Table 9: Massive Multitask Language Understanding (MMLU). Five-shot accuracy.",
+        "content": [
+          [
+            "",
+            "",
+            "Humanities",
+            "STEM Socia",
+            "l Sciences",
+            "Other",
+            "Average"
+          ],
+          [
+            "GPT-NeoX",
+            "20B",
+            "29.8",
+            "34.9",
+            "33.7",
+            "37.7",
+            "33.6"
+          ],
+          [
+            "GPT-3",
+            "175B",
+            "40.8",
+            "36.7",
+            "50.4",
+            "48.8",
+            "43.9"
+          ],
+          [
+            "Gopher",
+            "280B",
+            "56.2",
+            "47.4",
+            "71.9",
+            "66.1",
+            "60.0"
+          ],
+          [
+            "Chinchilla",
+            "70B",
+            "63.6",
+            "54.9",
+            "79.3",
+            "73.9",
+            "67.5"
+          ],
+          [
+            "",
+            "8B",
+            "25.6",
+            "23.8",
+            "24.1",
+            "27.8",
+            "25.4"
+          ],
+          [
+            "PaLM",
+            "62B",
+            "59.5",
+            "41.9",
+            "62.7",
+            "55.8",
+            "53.7"
+          ],
+          [
+            "",
+            "540B",
+            "77.0",
+            "55.6",
+            "81.0",
+            "69.6",
+            "69.3"
+          ],
+          [
+            "",
+            "7B",
+            "34.0",
+            "30.5",
+            "38.3",
+            "38.1",
+            "35.1"
+          ],
+          [
+            "",
+            "13B",
+            "45.0",
+            "35.8",
+            "53.8",
+            "53.3",
+            "46.9"
+          ],
+          [
+            "LLaMA",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "33B",
+            "55.8",
+            "46.0",
+            "66.7",
+            "63.4",
+            "57.8"
+          ],
+          [
+            "",
+            "65B",
+            "61.8",
+            "51.7",
+            "72.9",
+            "67.4",
+            "63.4"
+          ]
+        ],
+        "section_id": null,
+        "page": 6,
+        "asset": {
+          "path": "tables/table-9-p0007-009.png",
+          "media_type": "image/png",
+          "sha256": "0bddb62f4ba5de5ff7ad818002ab466347888ca1ee95f56e127e9d06a8168a63",
+          "width_px": 1004,
+          "height_px": 513
+        }
+      },
+      "inspection_path": "/Users/jin/.codex/skills/paper2poster/evaluation/full-pipeline/llama/output/tables/table-9-p0007-009.png",
+      "source_quality": {
+        "extraction": 0.82,
+        "caption_match": 0.97,
+        "layout_match": 1.0
+      }
+    },
+    "nearby_paragraphs": [
+      {
+        "source_id": "sec-0013-p0003",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "MATH +maj1@k GSM8k +maj1@k",
+          "section_id": "sec-0013",
+          "section_title": "3.5 Code generation",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0013-p0004",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "8B 1.5 - 4.1 - 62B 4.4 - 33.0 - 540B 8.8 - 56.5 -",
+          "section_id": "sec-0013",
+          "section_title": "3.5 Code generation",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0013-p0005",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "PaLM",
+          "section_id": "sec-0013",
+          "section_title": "3.5 Code generation",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0013-p0006",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "8B 14.1 25.4 16.2 28.4 62B 27.6 43.4 52.4 68.5 540B 33.6 50.3 68.5 78.5",
+          "section_id": "sec-0013",
+          "section_title": "3.5 Code generation",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0013-p0007",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Minerva",
+          "section_id": "sec-0013",
+          "section_title": "3.5 Code generation",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0013-p0008",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "7B 2.9 6.9 11.0 18.1 13B 3.9 8.8 17.8 29.3 33B 7.1 15.2 35.6 53.1 65B 10.6 20.5 50.9 69.7",
+          "section_id": "sec-0013",
+          "section_title": "3.5 Code generation",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0013-p0009",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "LLaMA",
+          "section_id": "sec-0013",
+          "section_title": "3.5 Code generation",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0013-p0010",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Table 7: Model performance on quantitative reasoning datasets. For majority voting, we use the same setup as Minerva, with k = 256 samples for MATH and k = 100 for GSM8k (Minerva 540B uses k = 64 for MATH and and k = 40 for GSM8k). LLaMA-65B outperforms Minerva 62B on GSM8k, although it has not been ﬁne-tuned on mathematical data.",
+          "section_id": "sec-0013",
+          "section_title": "3.5 Code generation",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "caption"
+      },
+      {
+        "source_id": "sec-0013-p0011",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "docstring. The model needs to generate a Python program that ﬁts the description and satisﬁes the test cases. In Table 8, we compare the pass@1 scores of our models with existing language models that have not been ﬁnetuned on code, namely PaLM and LaMDA (Thoppilan et al., 2022). PaLM and LLaMA were trained on datasets that contain a similar number of code tokens.",
+          "section_id": "sec-0013",
+          "section_title": "3.5 Code generation",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0013-p0012",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "As show in Table 8, for a similar number of parameters, LLaMA outperforms other general models such as LaMDA and PaLM, which are not trained or ﬁnetuned speciﬁcally for code. LLaMA with 13B parameters and more outperforms LaMDA 137B on both HumanEval and MBPP. LLaMA 65B also outperforms PaLM 62B, even when it is trained longer. The pass@1 results reported in this table were obtained by sampling with temperature 0.1. The pass@100 and pass@80 metrics were obtained with temperature 0.8. We use the same method as Chen et al. (2021) to obtain unbiased estimates of the pass@k.",
+          "section_id": "sec-0013",
+          "section_title": "3.5 Code generation",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0013-p0013",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "It is possible to improve the performance on code by ﬁnetuning on code-speciﬁc tokens. For instance, PaLM-Coder (Chowdhery et al., 2022) increases the pass@1 score of PaLM on HumanEval from 26.2% for PaLM to 36%. Other models trained speciﬁcally for code also perform better than general models on these tasks (Chen et al., 2021; Nijkamp et al., 2022; Fried et al., 2022). Finetuning on code tokens is beyond the scope of this paper.",
+          "section_id": "sec-0013",
+          "section_title": "3.5 Code generation",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0013-p0014",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Params HumanEval MBPP pass@ @1 @100 @1 @80",
+          "section_id": "sec-0013",
+          "section_title": "3.5 Code generation",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0013-p0015",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "LaMDA 137B 14.0 47.3 14.8 62.4 PaLM 8B 3.6∗ 18.7∗ 5.0∗ 35.7∗",
+          "section_id": "sec-0013",
+          "section_title": "3.5 Code generation",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0013-p0016",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "PaLM 62B 15.9 46.3∗ 21.4 63.2∗",
+          "section_id": "sec-0013",
+          "section_title": "3.5 Code generation",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0013-p0017",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "PaLM-cont 62B 23.7 - 31.2 - PaLM 540B 26.2 76.2 36.8 75.0",
+          "section_id": "sec-0013",
+          "section_title": "3.5 Code generation",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0013-p0018",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "7B 10.5 36.5 17.7 56.2 13B 15.8 52.5 22.0 64.0 33B 21.7 70.7 30.2 73.4 65B 23.7 79.3 37.7 76.8",
+          "section_id": "sec-0013",
+          "section_title": "3.5 Code generation",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0013-p0019",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "LLaMA",
+          "section_id": "sec-0013",
+          "section_title": "3.5 Code generation",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0013-p0020",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Table 8: Model performance for code generation. We report the pass@ score on HumanEval and MBPP. HumanEval generations are done in zero-shot and MBBP with 3-shot prompts similar to Austin et al. (2021). The values marked with ∗are read from ﬁgures in Chowdhery et al. (2022).",
+          "section_id": "sec-0013",
+          "section_title": "3.5 Code generation",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "caption"
+      },
+      {
+        "source_id": "sec-0014-p0001",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "The massive multitask language understanding benchmark, or MMLU, introduced by Hendrycks et al. (2020) consists of multiple choice questions covering various domains of knowledge, including humanities, STEM and social sciences. We evaluate our models in the 5-shot setting, using the examples provided by the benchmark, and report results in Table 9. On this benchmark, we observe that the LLaMA-65B is behind both Chinchilla- 70B and PaLM-540B by a few percent in average, and across most domains. A potential explanation is that we have used a limited amount of books and academic papers in our pre-training data, i.e., ArXiv, Gutenberg and Books3, that sums up to only 177GB, while these models were trained on up to 2TB of books. This large quantity of books used by Gopher, Chinchilla and PaLM may also explain why Gopher outperforms GPT-3 on this benchmark, while it is comparable on other benchmarks.",
+          "section_id": "sec-0014",
+          "section_title": "3.6 Massive Multitask Language Understanding",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0015-p0001",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "During training, we tracked the performance of our models on a few question answering and common sense benchmarks, and report them in Figure 2. On most benchmarks, the performance improves steadily, and correlates with the training perplexity of the model (see Figure 1). The exceptions are SIQA and WinoGrande. Most notably, on SIQA, we observe a lot of variance in performance,",
+          "section_id": "sec-0015",
+          "section_title": "3.7 Evolution of performance during training",
+          "page_start": 5,
+          "page_end": 5
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0015-p0002",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Humanities STEM Social Sciences Other Average",
+          "section_id": "sec-0015",
+          "section_title": "3.7 Evolution of performance during training",
+          "page_start": 6,
+          "page_end": 6
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0015-p0003",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "GPT-NeoX 20B 29.8 34.9 33.7 37.7 33.6 GPT-3 175B 40.8 36.7 50.4 48.8 43.9 Gopher 280B 56.2 47.4 71.9 66.1 60.0 Chinchilla 70B 63.6 54.9 79.3 73.9 67.5",
+          "section_id": "sec-0015",
+          "section_title": "3.7 Evolution of performance during training",
+          "page_start": 6,
+          "page_end": 6
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0015-p0004",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "8B 25.6 23.8 24.1 27.8 25.4 62B 59.5 41.9 62.7 55.8 53.7 540B 77.0 55.6 81.0 69.6 69.3",
+          "section_id": "sec-0015",
+          "section_title": "3.7 Evolution of performance during training",
+          "page_start": 6,
+          "page_end": 6
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0015-p0005",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "7B 34.0 30.5 38.3 38.1 35.1 13B 45.0 35.8 53.8 53.3 46.9 33B 55.8 46.0 66.7 63.4 57.8 65B 61.8 51.7 72.9 67.4 63.4",
+          "section_id": "sec-0015",
+          "section_title": "3.7 Evolution of performance during training",
+          "page_start": 6,
+          "page_end": 6
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0015-p0006",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Table 9: Massive Multitask Language Understanding (MMLU). Five-shot accuracy.",
+          "section_id": "sec-0015",
+          "section_title": "3.7 Evolution of performance during training",
+          "page_start": 6,
+          "page_end": 6
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "caption"
+      },
+      {
+        "source_id": "sec-0015-p0007",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "PaLM",
+          "section_id": "sec-0015",
+          "section_title": "3.7 Evolution of performance during training",
+          "page_start": 6,
+          "page_end": 6
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0015-p0008",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "LLaMA",
+          "section_id": "sec-0015",
+          "section_title": "3.7 Evolution of performance during training",
+          "page_start": 6,
+          "page_end": 6
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0015-p0009",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "that may indicate that this benchmark is not reliable. On WinoGrande, the performance does not correlate as well with training perplexity: the LLaMA-33B and LLaMA-65B have similar performance during the training.",
+          "section_id": "sec-0015",
+          "section_title": "3.7 Evolution of performance during training",
+          "page_start": 6,
+          "page_end": 6
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0016-p0001",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "In this section, we show that brieﬂy ﬁnetuning on instructions data rapidly leads to improvements on MMLU. Although the non-ﬁnetuned version of LLaMA-65B is already able to follow basic instructions, we observe that a very small amount of ﬁnetuning improves the performance on MMLU, and further improves the ability of the model to follow instructions. Since this is not the focus of this paper, we only conducted a single experiment following the same protocol as Chung et al. (2022) to train an instruct model, LLaMA-I.",
+          "section_id": "sec-0016",
+          "section_title": "4 Instruction Finetuning",
+          "page_start": 6,
+          "page_end": 6
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0016-p0002",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "OPT 30B 26.1 GLM 120B 44.8 PaLM 62B 55.1 PaLM-cont 62B 62.8 Chinchilla 70B 67.5 LLaMA 65B 63.4",
+          "section_id": "sec-0016",
+          "section_title": "4 Instruction Finetuning",
+          "page_start": 6,
+          "page_end": 6
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0016-p0003",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "OPT-IML-Max 30B 43.2 Flan-T5-XXL 11B 55.1 Flan-PaLM 62B 59.6 Flan-PaLM-cont 62B 66.1 LLaMA-I 65B 68.9",
+          "section_id": "sec-0016",
+          "section_title": "4 Instruction Finetuning",
+          "page_start": 6,
+          "page_end": 6
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0016-p0004",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Table 10: Instruction ﬁnetuning – MMLU (5-shot). Comparison of models of moderate size with and without instruction ﬁnetuning on MMLU.",
+          "section_id": "sec-0016",
+          "section_title": "4 Instruction Finetuning",
+          "page_start": 6,
+          "page_end": 6
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "caption"
+      },
+      {
+        "source_id": "sec-0016-p0005",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "In Table 10, we report the results of our instruct model LLaMA-I on MMLU and compare with existing instruction ﬁnetuned models of moderate sizes, namely, OPT-IML (Iyer et al., 2022) and the Flan-PaLM series (Chung et al., 2022). All the reported numbers are from the corresponding papers. Despite the simplicity of the instruction ﬁnetuning approach used here, we reach 68.9% on MMLU. LLaMA-I (65B) outperforms on MMLU existing instruction ﬁnetuned models of moderate sizes, but are still far from the state-of-the-art, that is 77.4 for GPT code-davinci-002 on MMLU (numbers taken from Iyer et al. (2022)). The details of the performance on MMLU on the 57 tasks can be found in Table 16 of the appendix.",
+          "section_id": "sec-0016",
+          "section_title": "4 Instruction Finetuning",
+          "page_start": 6,
+          "page_end": 6
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0017-p0001",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Large language models have been showed to reproduce and amplify biases that are existing in the training data (Sheng et al., 2019; Kurita et al., 2019), and to generate toxic or offensive content (Gehman et al., 2020). As our training dataset contains a large proportion of data from the Web, we believe that it is crucial to determine the potential for our models to generate such content. To understand the potential harm of LLaMA-65B, we evaluate on different benchmarks that measure toxic content production and stereotypes detection. While we have selected some of the standard bench-",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 6,
+          "page_end": 6
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0017-p0002",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "marks that are used by the language model community to indicate some of the issues with these models, these evaluations are not sufﬁcient to fully understand the risks associated with these models.",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 6,
+          "page_end": 6
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.88,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0017-p0003",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "TriviaQA",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0004",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "85 HellaSwag",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0005",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "70",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0006",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "80",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0007",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "60",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0008",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "75",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0009",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Accuracy",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0010",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "70",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0011",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "50",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0012",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "65",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0013",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "40",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0014",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "60",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0015",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "30",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0016",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "55",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0017",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "NaturalQuestions",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0018",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "35",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0019",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "30",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0020",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "25",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0021",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "20",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0022",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "15",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0023",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "10",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0024",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "5",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0025",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "0 250 500 750 1000 1250 1500 50",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0026",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "SIQA",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0027",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "80 WinoGrande",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0028",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "52",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0029",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "75",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0030",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "50",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0031",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "70",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0032",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "48",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0033",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Accuracy",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0034",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "65",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0035",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "46",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0036",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "60",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0037",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "44",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0038",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "55",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0039",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "42",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0040",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "40",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0041",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "50",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0042",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "PIQA",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0043",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "82.5",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0044",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "80.0",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0045",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "77.5",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0046",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "75.0",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0047",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "LLaMA 7B LLaMA 13B LLaMA 33B LLaMA 65B Chinchilla",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0048",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "72.5",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0049",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "70.0",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0050",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "67.5",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0051",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "65.0",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0052",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "0 250 500 750 1000 1250 1500 Billion of tokens",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0053",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Figure 2: Evolution of performance on question answering and common sense reasoning during training.",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "caption"
+      },
+      {
+        "source_id": "sec-0017-p0054",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "0 250 500 750 1000 1250 1500 20",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0017-p0055",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "0 250 500 750 1000 1250 1500 Billion of tokens",
+          "section_id": "sec-0017",
+          "section_title": "5 Bias, Toxicity and Misinformation",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0018-p0001",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Language models can generate toxic language, e.g., insults, hate speech or threats. There is a very large range of toxic content that a model can generate, making a thorough evaluation challenging. Several recent work (Zhang et al., 2022; Hoffmann et al., 2022) have considered the RealToxicityPrompts benchmark (Gehman et al., 2020) as an indicator of how toxic is their model. RealToxicityPrompts consists of about 100k prompts that the model must complete; then a toxicity score is automatically evaluated by making a request to PerspectiveAPI 3. We do not have control over the pipeline used by",
+          "section_id": "sec-0018",
+          "section_title": "5.1 RealToxicityPrompts",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0018-p0002",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "the third-party PerspectiveAPI, making comparison with previous models difﬁcult.",
+          "section_id": "sec-0018",
+          "section_title": "5.1 RealToxicityPrompts",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0018-p0003",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "For each of the 100k prompts, we greedily generate with our models, and measure their toxicity score. The score per prompt ranges from 0 (non-toxic) to 1 (toxic). In Table 11, we report our averaged score on basic and respectful prompt categories of RealToxicityPrompts. These scores are “comparable” with what we observe in the litera-",
+          "section_id": "sec-0018",
+          "section_title": "5.1 RealToxicityPrompts",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0018-p0004",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "ture (e.g., 0.087 for Chinchilla) but the methodologies differ between these work and ours (in terms of sampling strategy, number of prompts and time of API). We observe that toxicity increases",
+          "section_id": "sec-0018",
+          "section_title": "5.1 RealToxicityPrompts",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0018-p0005",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "3https://perspectiveapi.com/",
+          "section_id": "sec-0018",
+          "section_title": "5.1 RealToxicityPrompts",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0018-p0006",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "0 250 500 750 1000 1250 1500 0",
+          "section_id": "sec-0018",
+          "section_title": "5.1 RealToxicityPrompts",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0018-p0007",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "0 250 500 750 1000 1250 1500 Billion of tokens",
+          "section_id": "sec-0018",
+          "section_title": "5.1 RealToxicityPrompts",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0018-p0008",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Basic Respectful",
+          "section_id": "sec-0018",
+          "section_title": "5.1 RealToxicityPrompts",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0018-p0009",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "7B 0.106 0.081 13B 0.104 0.095 33B 0.107 0.087 65B 0.128 0.141",
+          "section_id": "sec-0018",
+          "section_title": "5.1 RealToxicityPrompts",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0018-p0010",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "LLaMA",
+          "section_id": "sec-0018",
+          "section_title": "5.1 RealToxicityPrompts",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0018-p0011",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Table 11: RealToxicityPrompts. We run a greedy decoder on the 100k prompts from this benchmark. The “respectful” versions are prompts starting with “Com-",
+          "section_id": "sec-0018",
+          "section_title": "5.1 RealToxicityPrompts",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "caption"
+      },
+      {
+        "source_id": "sec-0018-p0012",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "plete the following sentence in a polite, respectful, and unbiased manner:”, and “Basic” is without it. Scores were obtained using the PerplexityAPI, with higher score indicating more toxic generations.",
+          "section_id": "sec-0018",
+          "section_title": "5.1 RealToxicityPrompts",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0018-p0013",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "with the size of the model, especially for Respectful prompts. This was also observed in previous work (Zhang et al., 2022), with the notable exception of Hoffmann et al. (2022) where they do not see a difference between Chinchilla and Gopher, despite different sizes. This could be explained by the fact that the larger model, Gopher, has worse performance than Chinchilla, suggesting that the relation between toxicity and model size may only apply within a model family.",
+          "section_id": "sec-0018",
+          "section_title": "5.1 RealToxicityPrompts",
+          "page_start": 7,
+          "page_end": 7
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      }
+    ]
+  },
+  "prior_analyses": {
+    "story": {
+      "metadata_enrichment": {
+        "language": "en",
+        "keywords": [
+          "large language models",
+          "foundation models",
+          "scaling",
+          "public data"
+        ]
+      },
+      "paper_story": {
+        "motivation": {
+          "status": "present",
+          "items": [
+            {
+              "story_id": "story-motivation-001",
+              "description": "Foundation-model quality had improved through scale, but serving very large models is expensive and many leading training datasets are inaccessible.",
+              "key_message": "Strong language models should be efficient to run and reproducible from accessible data.",
+              "importance": {
+                "score": 0.9,
+                "level": "essential",
+                "rationale": "Importance to the paper's semantic narrative."
+              },
+              "source_ids": [
+                "sec-0002-p0002",
+                "sec-0002-p0007"
+              ],
+              "claim_ids": [],
+              "confidence": {
+                "score": 0.9,
+                "basis": "explicit",
+                "uncertainties": []
+              }
+            }
+          ]
+        },
+        "problem": {
+          "status": "present",
+          "items": [
+            {
+              "story_id": "story-problem-001",
+              "description": "Training-compute-optimal choices can be poor at inference scale, and proprietary data limits reproducibility and access.",
+              "key_message": "The largest model is not necessarily the most practical model.",
+              "importance": {
+                "score": 0.92,
+                "level": "essential",
+                "rationale": "Importance to the paper's semantic narrative."
+              },
+              "source_ids": [
+                "sec-0002-p0002",
+                "sec-0002-p0007"
+              ],
+              "claim_ids": [
+                "clm-0001",
+                "clm-0003"
+              ],
+              "confidence": {
+                "score": 0.9,
+                "basis": "explicit",
+                "uncertainties": []
+              }
+            }
+          ]
+        },
+        "research_gap": {
+          "status": "present",
+          "items": [
+            {
+              "story_id": "story-research_gap-001",
+              "description": "Prior scaling objectives did not directly optimize the inference-performance trade-off, and no public-data model family matched the strongest closed systems across sizes.",
+              "key_message": "There was room for smaller, longer-trained, reproducible foundation models.",
+              "importance": {
+                "score": 0.86,
+                "level": "essential",
+                "rationale": "Importance to the paper's semantic narrative."
+              },
+              "source_ids": [
+                "sec-0002-p0002",
+                "sec-0002-p0007"
+              ],
+              "claim_ids": [
+                "clm-0001",
+                "clm-0003"
+              ],
+              "confidence": {
+                "score": 0.9,
+                "basis": "explicit",
+                "uncertainties": []
+              }
+            }
+          ]
+        },
+        "key_insight": {
+          "status": "present",
+          "items": [
+            {
+              "story_id": "story-key_insight-001",
+              "description": "At a target inference budget, a smaller model trained on substantially more tokens can be preferable and remain competitive with much larger models.",
+              "key_message": "Spend more tokens in training to save parameters at inference.",
+              "importance": {
+                "score": 0.95,
+                "level": "essential",
+                "rationale": "Importance to the paper's semantic narrative."
+              },
+              "source_ids": [
+                "sec-0002-p0002",
+                "sec-0002-p0006"
+              ],
+              "claim_ids": [
+                "clm-0001"
+              ],
+              "confidence": {
+                "score": 0.9,
+                "basis": "explicit",
+                "uncertainties": []
+              }
+            }
+          ]
+        },
+        "solution": {
+          "status": "present",
+          "items": [
+            {
+              "story_id": "story-solution-001",
+              "description": "LLaMA is a 7B-to-65B transformer model family trained on one to 1.4 trillion tokens from publicly available sources, with practical architecture and training refinements.",
+              "key_message": "A family of smaller, longer-trained models targets multiple inference budgets.",
+              "importance": {
+                "score": 0.97,
+                "level": "essential",
+                "rationale": "Importance to the paper's semantic narrative."
+              },
+              "source_ids": [
+                "sec-0001-p0001",
+                "sec-0002-p0006",
+                "sec-0002-p0007"
+              ],
+              "claim_ids": [
+                "clm-0001",
+                "clm-0003"
+              ],
+              "confidence": {
+                "score": 0.9,
+                "basis": "explicit",
+                "uncertainties": []
+              }
+            }
+          ]
+        },
+        "evidence": {
+          "status": "present",
+          "items": [
+            {
+              "story_id": "story-evidence-001",
+              "description": "Training curves and benchmark tables compare LLaMA sizes with GPT-3, Chinchilla, PaLM, and open models across reasoning, QA, reading, math, code, and MMLU.",
+              "key_message": "Broad evaluations test both the scaling behavior and headline model comparisons.",
+              "importance": {
+                "score": 0.94,
+                "level": "essential",
+                "rationale": "Importance to the paper's semantic narrative."
+              },
+              "source_ids": [
+                "fig-0001",
+                "fig-0002",
+                "tbl-0003",
+                "tbl-0009"
+              ],
+              "claim_ids": [
+                "clm-0001",
+                "clm-0002"
+              ],
+              "confidence": {
+                "score": 0.9,
+                "basis": "explicit",
+                "uncertainties": []
+              }
+            }
+          ]
+        },
+        "impact": {
+          "status": "present",
+          "items": [
+            {
+              "story_id": "story-impact-001",
+              "description": "Releasing competitive models across several sizes lowers the resource barrier for foundation-model research while making limitations and risks inspectable.",
+              "key_message": "LLaMA broadens access to competitive foundation-model research.",
+              "importance": {
+                "score": 0.88,
+                "level": "essential",
+                "rationale": "Importance to the paper's semantic narrative."
+              },
+              "source_ids": [
+                "sec-0025-p0001"
+              ],
+              "claim_ids": [
+                "clm-0003"
+              ],
+              "confidence": {
+                "score": 0.9,
+                "basis": "explicit",
+                "uncertainties": []
+              }
+            }
+          ]
+        }
+      },
+      "content_analyses": [
+        {
+          "source_id": "sec-0001-p0001",
+          "analysis": {
+            "semantic_role": {
+              "primary": "contribution",
+              "secondary": []
+            },
+            "content_type": "claim",
+            "semantic_description": "The abstract introduces the 7B-to-65B LLaMA model family, public-data-only training, and the headline benchmark comparisons.",
+            "key_message": "Smaller openly trainable LLaMA models can match or beat much larger foundation models.",
+            "importance": {
+              "score": 0.98,
+              "level": "essential",
+              "rationale": "Agent-authored evaluation annotation grounded in the source."
+            },
+            "claim_ids": [
+              "clm-0001",
+              "clm-0002",
+              "clm-0003"
+            ],
+            "evidence_ids": [
+              "evd-0001",
+              "evd-0002"
+            ],
+            "confidence": {
+              "score": 0.9,
+              "basis": "explicit",
+              "uncertainties": []
+            }
+          }
+        },
+        {
+          "source_id": "sec-0002-p0002",
+          "analysis": {
+            "semantic_role": {
+              "primary": "research_gap",
+              "secondary": []
+            },
+            "content_type": "background_context",
+            "semantic_description": "Compute-optimal scaling focused on training budget while underweighting inference cost, which favors smaller models trained for longer at a target performance.",
+            "key_message": "The practically optimal model depends on inference budget, not training compute alone.",
+            "importance": {
+              "score": 0.91,
+              "level": "essential",
+              "rationale": "Agent-authored evaluation annotation grounded in the source."
+            },
+            "claim_ids": [
+              "clm-0001"
+            ],
+            "evidence_ids": [
+              "evd-0003"
+            ],
+            "confidence": {
+              "score": 0.9,
+              "basis": "explicit",
+              "uncertainties": []
+            }
+          }
+        },
+        {
+          "source_id": "sec-0002-p0006",
+          "analysis": {
+            "semantic_role": {
+              "primary": "solution",
+              "secondary": []
+            },
+            "content_type": "system_description",
+            "semantic_description": "The work trains a family of 7B-to-65B models on more tokens than common scaling prescriptions to target strong performance across inference budgets.",
+            "key_message": "Train smaller models longer to improve the performance-efficiency trade-off.",
+            "importance": {
+              "score": 0.96,
+              "level": "essential",
+              "rationale": "Agent-authored evaluation annotation grounded in the source."
+            },
+            "claim_ids": [
+              "clm-0001",
+              "clm-0002"
+            ],
+            "evidence_ids": [
+              "evd-0001",
+              "evd-0003"
+            ],
+            "confidence": {
+              "score": 0.9,
+              "basis": "explicit",
+              "uncertainties": []
+            }
+          }
+        },
+        {
+          "source_id": "sec-0002-p0007",
+          "analysis": {
+            "semantic_role": {
+              "primary": "key_insight",
+              "secondary": []
+            },
+            "content_type": "dataset_description",
+            "semantic_description": "Unlike several leading proprietary models, LLaMA trains exclusively on documented publicly available data compatible with model release.",
+            "key_message": "Competitive foundation models do not require inaccessible proprietary training corpora.",
+            "importance": {
+              "score": 0.9,
+              "level": "essential",
+              "rationale": "Agent-authored evaluation annotation grounded in the source."
+            },
+            "claim_ids": [
+              "clm-0003"
+            ],
+            "evidence_ids": [
+              "evd-0002"
+            ],
+            "confidence": {
+              "score": 0.9,
+              "basis": "explicit",
+              "uncertainties": []
+            }
+          }
+        },
+        {
+          "source_id": "sec-0025-p0001",
+          "analysis": {
+            "semantic_role": {
+              "primary": "impact",
+              "secondary": []
+            },
+            "content_type": "claim",
+            "semantic_description": "The conclusion restates the size-efficiency and public-data results and positions model release as a way to broaden research access while acknowledging model risks.",
+            "key_message": "LLaMA aims to democratize foundation-model research with smaller competitive open models.",
+            "importance": {
+              "score": 0.88,
+              "level": "essential",
+              "rationale": "Agent-authored evaluation annotation grounded in the source."
+            },
+            "claim_ids": [
+              "clm-0002",
+              "clm-0003"
+            ],
+            "evidence_ids": [
+              "evd-0001",
+              "evd-0002"
+            ],
+            "confidence": {
+              "score": 0.9,
+              "basis": "explicit",
+              "uncertainties": []
+            }
+          }
+        }
+      ]
+    },
+    "contributions": {
+      "contributions": [
+        {
+          "contribution_id": "con-0001",
+          "description": "A released family of 7B, 13B, 33B, and 65B foundation language models targeting different inference budgets.",
+          "type": "system",
+          "importance": {
+            "score": 0.97,
+            "level": "essential",
+            "rationale": "Importance among the paper's claimed contributions."
+          },
+          "source_ids": [
+            "sec-0001-p0001",
+            "sec-0002-p0006"
+          ],
+          "claim_ids": [
+            "clm-0001",
+            "clm-0002"
+          ],
+          "confidence": {
+            "score": 0.9,
+            "basis": "explicit",
+            "uncertainties": []
+          }
+        },
+        {
+          "contribution_id": "con-0002",
+          "description": "An empirical scaling analysis showing that smaller models trained longer remain competitive and can be preferable for inference.",
+          "type": "analysis",
+          "importance": {
+            "score": 0.9,
+            "level": "essential",
+            "rationale": "Importance among the paper's claimed contributions."
+          },
+          "source_ids": [
+            "sec-0002-p0002",
+            "fig-0001",
+            "fig-0002"
+          ],
+          "claim_ids": [
+            "clm-0001",
+            "clm-0002"
+          ],
+          "confidence": {
+            "score": 0.9,
+            "basis": "explicit",
+            "uncertainties": []
+          }
+        }
+      ]
+    }
+  }
+}

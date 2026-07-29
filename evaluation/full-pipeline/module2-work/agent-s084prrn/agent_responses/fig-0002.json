@@ -1,0 +1,54 @@
+{
+  "source_id": "fig-0002",
+  "analysis": {
+    "semantic_role": {
+      "primary": "evidence",
+      "secondary": [
+        "result",
+        "comparison"
+      ]
+    },
+    "content_type": "ablation",
+    "semantic_description": "Two line charts vary the number of chain-of-thought self-consistency trials and compare ReAct hybrids against fixed ReAct, CoT, and self-consistency baselines on HotpotQA and FEVER.",
+    "key_message": "The ReAct hybrids retain an advantage across sampling budgets and can match many-sample self-consistency with fewer trials.",
+    "importance": {
+      "score": 0.83,
+      "level": "essential",
+      "rationale": "Agent-authored evaluation annotation grounded in the source."
+    },
+    "claim_ids": [
+      "clm-0002"
+    ],
+    "evidence_ids": [
+      "evd-0002"
+    ],
+    "confidence": {
+      "score": 0.9,
+      "basis": "explicit",
+      "uncertainties": []
+    },
+    "audience_question": "Does ReAct retain its advantage across different self-consistency sampling budgets?",
+    "communication_role": "show_evidence"
+  },
+  "figure_analysis": {
+    "analysis_id": "fig-analysis-0002",
+    "source_id": "fig-0002",
+    "visual_form": "plot",
+    "scientific_role": "analysis",
+    "experiment_role": "ablation",
+    "explanation": "Two line charts vary the number of chain-of-thought self-consistency trials and compare ReAct hybrids against fixed ReAct, CoT, and self-consistency baselines on HotpotQA and FEVER.",
+    "audience_question": "Does ReAct retain its advantage across different self-consistency sampling budgets?",
+    "communication_role": "show_evidence",
+    "claim_ids": [
+      "clm-0002"
+    ],
+    "evidence_ids": [
+      "evd-0002"
+    ],
+    "confidence": {
+      "score": 0.9,
+      "basis": "explicit",
+      "uncertainties": []
+    }
+  }
+}

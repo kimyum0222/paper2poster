@@ -1,0 +1,1596 @@
+{
+  "figure": {
+    "document_id": "sha256:2e663675ae36ad12adb2f5a05281bac2747ecf8d23d92bedd9f937a89fee7136",
+    "paper_title": "LLaMA: Open and Efﬁcient Foundation Language Models",
+    "figure": {
+      "source_id": "fig-0001",
+      "source_type": "figure",
+      "source_payload": {
+        "label": "Figure 1",
+        "caption": "Figure 1: Training loss over train tokens for the 7B, 13B, 33B, and 65 models. LLaMA-33B and LLaMA- 65B were trained on 1.4T tokens. The smaller models were trained on 1.0T tokens. All models are trained with a batch size of 4M tokens.",
+        "context": "Pre-normalization [GPT3]. To improve the training stability, we normalize the input of each transformer sub-layer, instead of normalizing the output. We use the RMSNorm normalizing function, introduced by Zhang and Sennrich (2019). Table 2: Model sizes, architectures, and optimization hyper-parameters.",
+        "section_id": null,
+        "page": 2,
+        "asset": {
+          "path": "figures/figure-1-p0003-001.png",
+          "media_type": "image/png",
+          "sha256": "ab905fe0b55af6d791edf2d3103e444637d8c83727ab8bd2fe04a58fd6650a29",
+          "width_px": 586,
+          "height_px": 455
+        }
+      },
+      "inspection_path": "/Users/jin/.codex/skills/paper2poster/evaluation/full-pipeline/llama/output/figures/figure-1-p0003-001.png",
+      "source_quality": {
+        "extraction": 0.9,
+        "caption_match": 0.97,
+        "layout_match": 1.0
+      }
+    },
+    "nearby_paragraphs": [
+      {
+        "source_id": "sec-0003-p0001",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Our training approach is similar to the methods described in previous work (Brown et al., 2020; Chowdhery et al., 2022), and is inspired by the Chinchilla scaling laws (Hoffmann et al., 2022). We train large transformers on a large quantity of",
+          "section_id": "sec-0003",
+          "section_title": "2 Approach",
+          "page_start": 1,
+          "page_end": 1
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0003-p0002",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "textual data using a standard optimizer.",
+          "section_id": "sec-0003",
+          "section_title": "2 Approach",
+          "page_start": 1,
+          "page_end": 1
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0004-p0001",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Our training dataset is a mixture of several sources, reported in Table 1, that cover a diverse set of domains. For the most part, we reuse data sources that have been leveraged to train other LLMs, with the restriction of only using data that is publicly available, and compatible with open sourcing. This leads to the following mixture of data and the percentage they represent in the training set:",
+          "section_id": "sec-0004",
+          "section_title": "2.1 Pre-training Data",
+          "page_start": 1,
+          "page_end": 1
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0004-p0002",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "English CommonCrawl [67%]. We preprocess ﬁve CommonCrawl dumps, ranging from 2017 to 2020, with the CCNet pipeline (Wenzek et al., 2020). This process deduplicates the data at the line level, performs language identiﬁcation with a fastText linear classiﬁer to remove non-English pages and ﬁlters low quality content with an ngram language model. In addition, we trained a linear model to classify pages used as references in Wikipedia v.s. randomly sampled pages, and discarded pages not classiﬁed as references.",
+          "section_id": "sec-0004",
+          "section_title": "2.1 Pre-training Data",
+          "page_start": 1,
+          "page_end": 1
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0004-p0003",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "C4 [15%]. During exploratory experiments, we observed that using diverse pre-processed CommonCrawl datasets improves performance. We thus included the publicly available C4 dataset (Raffel et al., 2020) in our data. The preprocessing of C4 also contains deduplication and language identiﬁcation steps: the main difference with CCNet is the quality ﬁltering, which mostly relies on heuristics such as presence of punctuation marks or the number of words and sentences in a webpage.",
+          "section_id": "sec-0004",
+          "section_title": "2.1 Pre-training Data",
+          "page_start": 1,
+          "page_end": 1
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0004-p0004",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Github [4.5%]. We use the public GitHub dataset available on Google BigQuery. We only kept projects that are distributed under the Apache, BSD and MIT licenses. Additionally, we ﬁltered low quality ﬁles with heuristics based on the line length or proportion of alphanumeric characters, and removed boilerplate, such as headers, with regular expressions. Finally, we deduplicate the resulting dataset at the ﬁle level, with exact matches.",
+          "section_id": "sec-0004",
+          "section_title": "2.1 Pre-training Data",
+          "page_start": 1,
+          "page_end": 1
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0004-p0005",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Wikipedia [4.5%]. We add Wikipedia dumps from the June-August 2022 period, covering 20",
+          "section_id": "sec-0004",
+          "section_title": "2.1 Pre-training Data",
+          "page_start": 1,
+          "page_end": 1
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0004-p0006",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Dataset Sampling prop. Epochs Disk size",
+          "section_id": "sec-0004",
+          "section_title": "2.1 Pre-training Data",
+          "page_start": 1,
+          "page_end": 1
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0004-p0007",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "CommonCrawl 67.0% 1.10 3.3 TB C4 15.0% 1.06 783 GB Github 4.5% 0.64 328 GB Wikipedia 4.5% 2.45 83 GB Books 4.5% 2.23 85 GB ArXiv 2.5% 1.06 92 GB StackExchange 2.0% 1.03 78 GB",
+          "section_id": "sec-0004",
+          "section_title": "2.1 Pre-training Data",
+          "page_start": 1,
+          "page_end": 1
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0004-p0008",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Table 1: Pre-training data. Data mixtures used for pretraining, for each subset we list the sampling proportion, number of epochs performed on the subset when training on 1.4T tokens, and disk size. The pre-training runs on 1T tokens have the same sampling proportion.",
+          "section_id": "sec-0004",
+          "section_title": "2.1 Pre-training Data",
+          "page_start": 1,
+          "page_end": 1
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "caption"
+      },
+      {
+        "source_id": "sec-0004-p0009",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "languages, which use either the Latin or Cyrillic scripts: bg, ca, cs, da, de, en, es, fr, hr, hu, it, nl, pl, pt, ro, ru, sl, sr, sv, uk. We process the data to remove hyperlinks, comments and other formatting boilerplate.",
+          "section_id": "sec-0004",
+          "section_title": "2.1 Pre-training Data",
+          "page_start": 1,
+          "page_end": 1
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0004-p0010",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Gutenberg and Books3 [4.5%]. We include two book corpora in our training dataset: the Gutenberg Project, which contains books that are in the public domain, and the Books3 section of ThePile (Gao et al., 2020), a publicly available dataset for training large language models. We perform deduplication at the book level, removing books with more than 90% content overlap.",
+          "section_id": "sec-0004",
+          "section_title": "2.1 Pre-training Data",
+          "page_start": 1,
+          "page_end": 1
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0004-p0011",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "ArXiv [2.5%]. We process arXiv Latex ﬁles to add scientiﬁc data to our dataset. Following Lewkowycz et al. (2022), we removed everything before the ﬁrst section, as well as the bibliography. We also removed the comments from the .tex ﬁles,",
+          "section_id": "sec-0004",
+          "section_title": "2.1 Pre-training Data",
+          "page_start": 1,
+          "page_end": 1
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0004-p0012",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "and inline-expanded deﬁnitions and macros written by users to increase consistency across papers.",
+          "section_id": "sec-0004",
+          "section_title": "2.1 Pre-training Data",
+          "page_start": 1,
+          "page_end": 1
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0004-p0013",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Stack Exchange [2%]. We include a dump of Stack Exchange, a website of high quality questions and answers that covers a diverse set of domains, ranging from computer science to chemistry. We kept the data from the 28 largest websites, re-",
+          "section_id": "sec-0004",
+          "section_title": "2.1 Pre-training Data",
+          "page_start": 1,
+          "page_end": 1
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0004-p0014",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "moved the HTML tags from text and sorted the answers by score (from highest to lowest).",
+          "section_id": "sec-0004",
+          "section_title": "2.1 Pre-training Data",
+          "page_start": 1,
+          "page_end": 1
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0004-p0015",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Tokenizer. We tokenize the data with the bytepair encoding (BPE) algorithm (Sennrich et al., 2015), using the implementation from Sentence- Piece (Kudo and Richardson, 2018). Notably, we split all numbers into individual digits, and fallback to bytes to decompose unknown UTF-8 characters.",
+          "section_id": "sec-0004",
+          "section_title": "2.1 Pre-training Data",
+          "page_start": 1,
+          "page_end": 1
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0004-p0016",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "params dimension n heads n layers learning rate batch size n tokens",
+          "section_id": "sec-0004",
+          "section_title": "2.1 Pre-training Data",
+          "page_start": 2,
+          "page_end": 2
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0004-p0017",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "6.7B 4096 32 32 3.0e−4 4M 1.0T 13.0B 5120 40 40 3.0e−4 4M 1.0T 32.5B 6656 52 60 1.5e−4 4M 1.4T 65.2B 8192 64 80 1.5e−4 4M 1.4T",
+          "section_id": "sec-0004",
+          "section_title": "2.1 Pre-training Data",
+          "page_start": 2,
+          "page_end": 2
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0004-p0018",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Table 2: Model sizes, architectures, and optimization hyper-parameters.",
+          "section_id": "sec-0004",
+          "section_title": "2.1 Pre-training Data",
+          "page_start": 2,
+          "page_end": 2
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "caption"
+      },
+      {
+        "source_id": "sec-0004-p0019",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Overall, our entire training dataset contains roughly 1.4T tokens after tokenization. For most of our training data, each token is used only once during training, with the exception of the Wikipedia and Books domains, over which we perform approximately two epochs.",
+          "section_id": "sec-0004",
+          "section_title": "2.1 Pre-training Data",
+          "page_start": 2,
+          "page_end": 2
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0005-p0001",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Following recent work on large language models, our network is based on the transformer architecture (Vaswani et al., 2017). We leverage various improvements that were subsequently proposed, and used in different models such as PaLM. Here are the main difference with the original architecture, and where we were found the inspiration for this change (in bracket):",
+          "section_id": "sec-0005",
+          "section_title": "2.2 Architecture",
+          "page_start": 2,
+          "page_end": 2
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0005-p0002",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Pre-normalization [GPT3]. To improve the training stability, we normalize the input of each transformer sub-layer, instead of normalizing the output. We use the RMSNorm normalizing function, introduced by Zhang and Sennrich (2019).",
+          "section_id": "sec-0005",
+          "section_title": "2.2 Architecture",
+          "page_start": 2,
+          "page_end": 2
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0005-p0003",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "SwiGLU activation function [PaLM]. We replace the ReLU non-linearity by the SwiGLU activation function, introduced by Shazeer (2020) to improve the performance. We use a dimension of",
+          "section_id": "sec-0005",
+          "section_title": "2.2 Architecture",
+          "page_start": 2,
+          "page_end": 2
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0005-p0004",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "2 34d instead of 4d as in PaLM.",
+          "section_id": "sec-0005",
+          "section_title": "2.2 Architecture",
+          "page_start": 2,
+          "page_end": 2
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0005-p0005",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Rotary Embeddings [GPTNeo]. We remove the absolute positional embeddings, and instead, add rotary positional embeddings (RoPE), introduced by Su et al. (2021), at each layer of the network.",
+          "section_id": "sec-0005",
+          "section_title": "2.2 Architecture",
+          "page_start": 2,
+          "page_end": 2
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0005-p0006",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "The details of the hyper-parameters for our different models are given in Table 2.",
+          "section_id": "sec-0005",
+          "section_title": "2.2 Architecture",
+          "page_start": 2,
+          "page_end": 2
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0006-p0001",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Our models are trained using the AdamW optimizer (Loshchilov and Hutter, 2017), with the following hyper-parameters: β1 = 0.9, β2 = 0.95. We use a cosine learning rate schedule, such that",
+          "section_id": "sec-0006",
+          "section_title": "2.3 Optimizer",
+          "page_start": 2,
+          "page_end": 2
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0006-p0002",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "the ﬁnal learning rate is equal to 10% of the maximal learning rate. We use a weight decay of 0.1 and gradient clipping of 1.0. We use 2, 000 warmup",
+          "section_id": "sec-0006",
+          "section_title": "2.3 Optimizer",
+          "page_start": 2,
+          "page_end": 2
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0006-p0003",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "2.2",
+          "section_id": "sec-0006",
+          "section_title": "2.3 Optimizer",
+          "page_start": 2,
+          "page_end": 2
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0006-p0004",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "LLaMA 7B LLaMA 13B LLaMA 33B LLaMA 65B",
+          "section_id": "sec-0006",
+          "section_title": "2.3 Optimizer",
+          "page_start": 2,
+          "page_end": 2
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0006-p0005",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "2.1",
+          "section_id": "sec-0006",
+          "section_title": "2.3 Optimizer",
+          "page_start": 2,
+          "page_end": 2
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0006-p0006",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "2.0",
+          "section_id": "sec-0006",
+          "section_title": "2.3 Optimizer",
+          "page_start": 2,
+          "page_end": 2
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0006-p0007",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Training loss",
+          "section_id": "sec-0006",
+          "section_title": "2.3 Optimizer",
+          "page_start": 2,
+          "page_end": 2
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0006-p0008",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "1.9",
+          "section_id": "sec-0006",
+          "section_title": "2.3 Optimizer",
+          "page_start": 2,
+          "page_end": 2
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0006-p0009",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "1.8",
+          "section_id": "sec-0006",
+          "section_title": "2.3 Optimizer",
+          "page_start": 2,
+          "page_end": 2
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0006-p0010",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "1.7",
+          "section_id": "sec-0006",
+          "section_title": "2.3 Optimizer",
+          "page_start": 2,
+          "page_end": 2
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0006-p0011",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "1.6",
+          "section_id": "sec-0006",
+          "section_title": "2.3 Optimizer",
+          "page_start": 2,
+          "page_end": 2
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0006-p0012",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "1.5",
+          "section_id": "sec-0006",
+          "section_title": "2.3 Optimizer",
+          "page_start": 2,
+          "page_end": 2
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0006-p0013",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "0 200 400 600 800 1000 1200 1400 Billion of tokens",
+          "section_id": "sec-0006",
+          "section_title": "2.3 Optimizer",
+          "page_start": 2,
+          "page_end": 2
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "figure_text"
+      },
+      {
+        "source_id": "sec-0006-p0014",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Figure 1: Training loss over train tokens for the 7B, 13B, 33B, and 65 models. LLaMA-33B and LLaMA- 65B were trained on 1.4T tokens. The smaller models were trained on 1.0T tokens. All models are trained with a batch size of 4M tokens.",
+          "section_id": "sec-0006",
+          "section_title": "2.3 Optimizer",
+          "page_start": 2,
+          "page_end": 2
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "caption"
+      },
+      {
+        "source_id": "sec-0006-p0015",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "steps, and vary the learning rate and batch size with the size of the model (see Table 2 for details).",
+          "section_id": "sec-0006",
+          "section_title": "2.3 Optimizer",
+          "page_start": 2,
+          "page_end": 2
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0007-p0001",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "We make several optimizations to improve the train-",
+          "section_id": "sec-0007",
+          "section_title": "2.4 Efﬁcient implementation",
+          "page_start": 2,
+          "page_end": 2
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0007-p0002",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "ing speed of our models. First, we use an efﬁcient implementation of the causal multi-head attention to reduce memory usage and runtime. This implementation, available in the xformers library,2 is inspired by Rabe and Staats (2021) and uses the backward from Dao et al. (2022). This is achieved by not storing the attention weights and not computing the key/query scores that are masked due to the causal nature of the language modeling task.",
+          "section_id": "sec-0007",
+          "section_title": "2.4 Efﬁcient implementation",
+          "page_start": 2,
+          "page_end": 2
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0007-p0003",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "To further improve training efﬁciency, we reduced the amount of activations that are recomputed during the backward pass with checkpointing. More precisely, we save the activations that are expensive to compute, such as the outputs of linear layers. This is achieved by manually implementing the backward function for the transformer layers, instead of relying on the PyTorch autograd. To fully beneﬁt from this optimization, we need to",
+          "section_id": "sec-0007",
+          "section_title": "2.4 Efﬁcient implementation",
+          "page_start": 2,
+          "page_end": 2
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0007-p0004",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "2https://github.com/facebookresearch/xformers",
+          "section_id": "sec-0007",
+          "section_title": "2.4 Efﬁcient implementation",
+          "page_start": 2,
+          "page_end": 2
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.94,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0007-p0005",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "BoolQ PIQA SIQA HellaSwag WinoGrande ARC-e ARC-c OBQA",
+          "section_id": "sec-0007",
+          "section_title": "2.4 Efﬁcient implementation",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.9,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0007-p0006",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "GPT-3 175B 60.5 81.0 - 78.9 70.2 68.8 51.4 57.6 Gopher 280B 79.3 81.8 50.6 79.2 70.1 - - - Chinchilla 70B 83.7 81.8 51.3 80.8 74.9 - - - PaLM 62B 84.8 80.5 - 79.7 77.0 75.2 52.5 50.4 PaLM-cont 62B 83.9 81.4 - 80.6 77.0 - - - PaLM 540B 88.0 82.3 - 83.4 81.1 76.6 53.0 53.4",
+          "section_id": "sec-0007",
+          "section_title": "2.4 Efﬁcient implementation",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.9,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0007-p0007",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "7B 76.5 79.8 48.9 76.1 70.1 72.8 47.6 57.2 13B 78.1 80.1 50.4 79.2 73.0 74.8 52.7 56.4 33B 83.1 82.3 50.4 82.8 76.0 80.0 57.8 58.6 65B 85.3 82.8 52.3 84.2 77.0 78.9 56.0 60.2",
+          "section_id": "sec-0007",
+          "section_title": "2.4 Efﬁcient implementation",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.9,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0007-p0008",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Table 3: Zero-shot performance on Common Sense Reasoning tasks.",
+          "section_id": "sec-0007",
+          "section_title": "2.4 Efﬁcient implementation",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.9,
+          "layout_match": 1.0
+        },
+        "source_role": "caption"
+      },
+      {
+        "source_id": "sec-0007-p0009",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "LLaMA",
+          "section_id": "sec-0007",
+          "section_title": "2.4 Efﬁcient implementation",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.9,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0007-p0010",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "reduce the memory usage of the model by using model and sequence parallelism, as described by Korthikanti et al. (2022). Moreover, we also overlap the computation of activations and the communication between GPUs over the network (due to all_reduce operations) as much as possible.",
+          "section_id": "sec-0007",
+          "section_title": "2.4 Efﬁcient implementation",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.9,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0007-p0011",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "When training a 65B-parameter model, our code processes around 380 tokens/sec/GPU on 2048 A100 GPU with 80GB of RAM. This means that training over our dataset containing 1.4T tokens takes approximately 21 days.",
+          "section_id": "sec-0007",
+          "section_title": "2.4 Efﬁcient implementation",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.9,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0008-p0001",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Following previous work (Brown et al., 2020), we consider zero-shot and few-shot tasks, and report results on a total of 20 benchmarks:",
+          "section_id": "sec-0008",
+          "section_title": "3 Main results",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.9,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0008-p0002",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "• Zero-shot. We provide a textual description of the task and a test example. The model either provides an answer using open-ended generation, or ranks the proposed answers.",
+          "section_id": "sec-0008",
+          "section_title": "3 Main results",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.9,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0008-p0003",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "• Few-shot. We provide a few examples of the task (between 1 and 64) and a test example. The model takes this text as input and generates the answer or ranks different options.",
+          "section_id": "sec-0008",
+          "section_title": "3 Main results",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.9,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0008-p0004",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "We compare LLaMA with other foundation models, namely the non-publicly available language models GPT-3 (Brown et al., 2020), Gopher (Rae et al., 2021), Chinchilla (Hoffmann et al., 2022) and PaLM (Chowdhery et al., 2022), as well as the open-sourced OPT models (Zhang et al., 2022), GPT-J (Wang and Komatsuzaki, 2021), and GPT- Neo (Black et al., 2022). In Section 4, we also brieﬂy compare LLaMA with instruction-tuned models such as OPT-IML (Iyer et al., 2022) and Flan-PaLM (Chung et al., 2022).",
+          "section_id": "sec-0008",
+          "section_title": "3 Main results",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.9,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0008-p0005",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "We evaluate LLaMA on free-form generation tasks and multiple choice tasks. In the multiple choice tasks, the objective is to select the most appropriate completion among a set of given options, based on a provided context. We select the completion with the highest likelihood given the provided context. We follow Gao et al. (2021) and use the likelihood normalized by the number of characters in the completion, except for certain datasets (OpenBookQA, BoolQ), for which we follow Brown et al. (2020), and select a completion based on the likelihood normalized by the likelihood of the completion given “Answer:” as context:",
+          "section_id": "sec-0008",
+          "section_title": "3 Main results",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.9,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0008-p0006",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "P(completion|context)/P(completion|“Answer:”).",
+          "section_id": "sec-0008",
+          "section_title": "3 Main results",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.9,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0008-p0007",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "0-shot 1-shot 5-shot 64-shot",
+          "section_id": "sec-0008",
+          "section_title": "3 Main results",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.9,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0008-p0008",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "GPT-3 175B 14.6 23.0 - 29.9 Gopher 280B 10.1 - 24.5 28.2 Chinchilla 70B 16.6 - 31.5 35.5",
+          "section_id": "sec-0008",
+          "section_title": "3 Main results",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.9,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0008-p0009",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "8B 8.4 10.6 - 14.6 62B 18.1 26.5 - 27.6 540B 21.2 29.3 - 39.6",
+          "section_id": "sec-0008",
+          "section_title": "3 Main results",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.9,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0008-p0010",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "PaLM",
+          "section_id": "sec-0008",
+          "section_title": "3 Main results",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.9,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0008-p0011",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "7B 16.8 18.7 22.0 26.1 13B 20.1 23.4 28.1 31.9 33B 24.9 28.3 32.9 36.0 65B 23.8 31.0 35.0 39.9",
+          "section_id": "sec-0008",
+          "section_title": "3 Main results",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.9,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0008-p0012",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "LLaMA",
+          "section_id": "sec-0008",
+          "section_title": "3 Main results",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.9,
+          "layout_match": 1.0
+        },
+        "source_role": "table_text"
+      },
+      {
+        "source_id": "sec-0008-p0013",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "Table 4: NaturalQuestions. Exact match performance.",
+          "section_id": "sec-0008",
+          "section_title": "3 Main results",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.9,
+          "layout_match": 1.0
+        },
+        "source_role": "caption"
+      },
+      {
+        "source_id": "sec-0009-p0001",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "We consider eight standard common sense rea-",
+          "section_id": "sec-0009",
+          "section_title": "3.1 Common Sense Reasoning",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.9,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      },
+      {
+        "source_id": "sec-0009-p0002",
+        "source_type": "paragraph",
+        "source_payload": {
+          "text": "soning benchmarks: BoolQ (Clark et al., 2019), PIQA (Bisk et al., 2020), SIQA (Sap et al., 2019),",
+          "section_id": "sec-0009",
+          "section_title": "3.1 Common Sense Reasoning",
+          "page_start": 3,
+          "page_end": 3
+        },
+        "source_quality": {
+          "extraction": 0.99,
+          "reading_order": 0.9,
+          "layout_match": 1.0
+        },
+        "source_role": "body"
+      }
+    ]
+  },
+  "prior_analyses": {
+    "story": {
+      "metadata_enrichment": {
+        "language": "en",
+        "keywords": [
+          "large language models",
+          "foundation models",
+          "scaling",
+          "public data"
+        ]
+      },
+      "paper_story": {
+        "motivation": {
+          "status": "present",
+          "items": [
+            {
+              "story_id": "story-motivation-001",
+              "description": "Foundation-model quality had improved through scale, but serving very large models is expensive and many leading training datasets are inaccessible.",
+              "key_message": "Strong language models should be efficient to run and reproducible from accessible data.",
+              "importance": {
+                "score": 0.9,
+                "level": "essential",
+                "rationale": "Importance to the paper's semantic narrative."
+              },
+              "source_ids": [
+                "sec-0002-p0002",
+                "sec-0002-p0007"
+              ],
+              "claim_ids": [],
+              "confidence": {
+                "score": 0.9,
+                "basis": "explicit",
+                "uncertainties": []
+              }
+            }
+          ]
+        },
+        "problem": {
+          "status": "present",
+          "items": [
+            {
+              "story_id": "story-problem-001",
+              "description": "Training-compute-optimal choices can be poor at inference scale, and proprietary data limits reproducibility and access.",
+              "key_message": "The largest model is not necessarily the most practical model.",
+              "importance": {
+                "score": 0.92,
+                "level": "essential",
+                "rationale": "Importance to the paper's semantic narrative."
+              },
+              "source_ids": [
+                "sec-0002-p0002",
+                "sec-0002-p0007"
+              ],
+              "claim_ids": [
+                "clm-0001",
+                "clm-0003"
+              ],
+              "confidence": {
+                "score": 0.9,
+                "basis": "explicit",
+                "uncertainties": []
+              }
+            }
+          ]
+        },
+        "research_gap": {
+          "status": "present",
+          "items": [
+            {
+              "story_id": "story-research_gap-001",
+              "description": "Prior scaling objectives did not directly optimize the inference-performance trade-off, and no public-data model family matched the strongest closed systems across sizes.",
+              "key_message": "There was room for smaller, longer-trained, reproducible foundation models.",
+              "importance": {
+                "score": 0.86,
+                "level": "essential",
+                "rationale": "Importance to the paper's semantic narrative."
+              },
+              "source_ids": [
+                "sec-0002-p0002",
+                "sec-0002-p0007"
+              ],
+              "claim_ids": [
+                "clm-0001",
+                "clm-0003"
+              ],
+              "confidence": {
+                "score": 0.9,
+                "basis": "explicit",
+                "uncertainties": []
+              }
+            }
+          ]
+        },
+        "key_insight": {
+          "status": "present",
+          "items": [
+            {
+              "story_id": "story-key_insight-001",
+              "description": "At a target inference budget, a smaller model trained on substantially more tokens can be preferable and remain competitive with much larger models.",
+              "key_message": "Spend more tokens in training to save parameters at inference.",
+              "importance": {
+                "score": 0.95,
+                "level": "essential",
+                "rationale": "Importance to the paper's semantic narrative."
+              },
+              "source_ids": [
+                "sec-0002-p0002",
+                "sec-0002-p0006"
+              ],
+              "claim_ids": [
+                "clm-0001"
+              ],
+              "confidence": {
+                "score": 0.9,
+                "basis": "explicit",
+                "uncertainties": []
+              }
+            }
+          ]
+        },
+        "solution": {
+          "status": "present",
+          "items": [
+            {
+              "story_id": "story-solution-001",
+              "description": "LLaMA is a 7B-to-65B transformer model family trained on one to 1.4 trillion tokens from publicly available sources, with practical architecture and training refinements.",
+              "key_message": "A family of smaller, longer-trained models targets multiple inference budgets.",
+              "importance": {
+                "score": 0.97,
+                "level": "essential",
+                "rationale": "Importance to the paper's semantic narrative."
+              },
+              "source_ids": [
+                "sec-0001-p0001",
+                "sec-0002-p0006",
+                "sec-0002-p0007"
+              ],
+              "claim_ids": [
+                "clm-0001",
+                "clm-0003"
+              ],
+              "confidence": {
+                "score": 0.9,
+                "basis": "explicit",
+                "uncertainties": []
+              }
+            }
+          ]
+        },
+        "evidence": {
+          "status": "present",
+          "items": [
+            {
+              "story_id": "story-evidence-001",
+              "description": "Training curves and benchmark tables compare LLaMA sizes with GPT-3, Chinchilla, PaLM, and open models across reasoning, QA, reading, math, code, and MMLU.",
+              "key_message": "Broad evaluations test both the scaling behavior and headline model comparisons.",
+              "importance": {
+                "score": 0.94,
+                "level": "essential",
+                "rationale": "Importance to the paper's semantic narrative."
+              },
+              "source_ids": [
+                "fig-0001",
+                "fig-0002",
+                "tbl-0003",
+                "tbl-0009"
+              ],
+              "claim_ids": [
+                "clm-0001",
+                "clm-0002"
+              ],
+              "confidence": {
+                "score": 0.9,
+                "basis": "explicit",
+                "uncertainties": []
+              }
+            }
+          ]
+        },
+        "impact": {
+          "status": "present",
+          "items": [
+            {
+              "story_id": "story-impact-001",
+              "description": "Releasing competitive models across several sizes lowers the resource barrier for foundation-model research while making limitations and risks inspectable.",
+              "key_message": "LLaMA broadens access to competitive foundation-model research.",
+              "importance": {
+                "score": 0.88,
+                "level": "essential",
+                "rationale": "Importance to the paper's semantic narrative."
+              },
+              "source_ids": [
+                "sec-0025-p0001"
+              ],
+              "claim_ids": [
+                "clm-0003"
+              ],
+              "confidence": {
+                "score": 0.9,
+                "basis": "explicit",
+                "uncertainties": []
+              }
+            }
+          ]
+        }
+      },
+      "content_analyses": [
+        {
+          "source_id": "sec-0001-p0001",
+          "analysis": {
+            "semantic_role": {
+              "primary": "contribution",
+              "secondary": []
+            },
+            "content_type": "claim",
+            "semantic_description": "The abstract introduces the 7B-to-65B LLaMA model family, public-data-only training, and the headline benchmark comparisons.",
+            "key_message": "Smaller openly trainable LLaMA models can match or beat much larger foundation models.",
+            "importance": {
+              "score": 0.98,
+              "level": "essential",
+              "rationale": "Agent-authored evaluation annotation grounded in the source."
+            },
+            "claim_ids": [
+              "clm-0001",
+              "clm-0002",
+              "clm-0003"
+            ],
+            "evidence_ids": [
+              "evd-0001",
+              "evd-0002"
+            ],
+            "confidence": {
+              "score": 0.9,
+              "basis": "explicit",
+              "uncertainties": []
+            }
+          }
+        },
+        {
+          "source_id": "sec-0002-p0002",
+          "analysis": {
+            "semantic_role": {
+              "primary": "research_gap",
+              "secondary": []
+            },
+            "content_type": "background_context",
+            "semantic_description": "Compute-optimal scaling focused on training budget while underweighting inference cost, which favors smaller models trained for longer at a target performance.",
+            "key_message": "The practically optimal model depends on inference budget, not training compute alone.",
+            "importance": {
+              "score": 0.91,
+              "level": "essential",
+              "rationale": "Agent-authored evaluation annotation grounded in the source."
+            },
+            "claim_ids": [
+              "clm-0001"
+            ],
+            "evidence_ids": [
+              "evd-0003"
+            ],
+            "confidence": {
+              "score": 0.9,
+              "basis": "explicit",
+              "uncertainties": []
+            }
+          }
+        },
+        {
+          "source_id": "sec-0002-p0006",
+          "analysis": {
+            "semantic_role": {
+              "primary": "solution",
+              "secondary": []
+            },
+            "content_type": "system_description",
+            "semantic_description": "The work trains a family of 7B-to-65B models on more tokens than common scaling prescriptions to target strong performance across inference budgets.",
+            "key_message": "Train smaller models longer to improve the performance-efficiency trade-off.",
+            "importance": {
+              "score": 0.96,
+              "level": "essential",
+              "rationale": "Agent-authored evaluation annotation grounded in the source."
+            },
+            "claim_ids": [
+              "clm-0001",
+              "clm-0002"
+            ],
+            "evidence_ids": [
+              "evd-0001",
+              "evd-0003"
+            ],
+            "confidence": {
+              "score": 0.9,
+              "basis": "explicit",
+              "uncertainties": []
+            }
+          }
+        },
+        {
+          "source_id": "sec-0002-p0007",
+          "analysis": {
+            "semantic_role": {
+              "primary": "key_insight",
+              "secondary": []
+            },
+            "content_type": "dataset_description",
+            "semantic_description": "Unlike several leading proprietary models, LLaMA trains exclusively on documented publicly available data compatible with model release.",
+            "key_message": "Competitive foundation models do not require inaccessible proprietary training corpora.",
+            "importance": {
+              "score": 0.9,
+              "level": "essential",
+              "rationale": "Agent-authored evaluation annotation grounded in the source."
+            },
+            "claim_ids": [
+              "clm-0003"
+            ],
+            "evidence_ids": [
+              "evd-0002"
+            ],
+            "confidence": {
+              "score": 0.9,
+              "basis": "explicit",
+              "uncertainties": []
+            }
+          }
+        },
+        {
+          "source_id": "sec-0025-p0001",
+          "analysis": {
+            "semantic_role": {
+              "primary": "impact",
+              "secondary": []
+            },
+            "content_type": "claim",
+            "semantic_description": "The conclusion restates the size-efficiency and public-data results and positions model release as a way to broaden research access while acknowledging model risks.",
+            "key_message": "LLaMA aims to democratize foundation-model research with smaller competitive open models.",
+            "importance": {
+              "score": 0.88,
+              "level": "essential",
+              "rationale": "Agent-authored evaluation annotation grounded in the source."
+            },
+            "claim_ids": [
+              "clm-0002",
+              "clm-0003"
+            ],
+            "evidence_ids": [
+              "evd-0001",
+              "evd-0002"
+            ],
+            "confidence": {
+              "score": 0.9,
+              "basis": "explicit",
+              "uncertainties": []
+            }
+          }
+        }
+      ]
+    },
+    "contributions": {
+      "contributions": [
+        {
+          "contribution_id": "con-0001",
+          "description": "A released family of 7B, 13B, 33B, and 65B foundation language models targeting different inference budgets.",
+          "type": "system",
+          "importance": {
+            "score": 0.97,
+            "level": "essential",
+            "rationale": "Importance among the paper's claimed contributions."
+          },
+          "source_ids": [
+            "sec-0001-p0001",
+            "sec-0002-p0006"
+          ],
+          "claim_ids": [
+            "clm-0001",
+            "clm-0002"
+          ],
+          "confidence": {
+            "score": 0.9,
+            "basis": "explicit",
+            "uncertainties": []
+          }
+        },
+        {
+          "contribution_id": "con-0002",
+          "description": "An empirical scaling analysis showing that smaller models trained longer remain competitive and can be preferable for inference.",
+          "type": "analysis",
+          "importance": {
+            "score": 0.9,
+            "level": "essential",
+            "rationale": "Importance among the paper's claimed contributions."
+          },
+          "source_ids": [
+            "sec-0002-p0002",
+            "fig-0001",
+            "fig-0002"
+          ],
+          "claim_ids": [
+            "clm-0001",
+            "clm-0002"
+          ],
+          "confidence": {
+            "score": 0.9,
+            "basis": "explicit",
+            "uncertainties": []
+          }
+        }
+      ]
+    }
+  }
+}

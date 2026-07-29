@@ -1,0 +1,250 @@
+{
+  "schema_version": "3.0.0",
+  "template_id": "example_three_column",
+  "template_version": "2.0.0",
+  "metadata": {
+    "display_name": "Example Three Column Template",
+    "description": "Schema example for a developer-provided three-column academic poster template.",
+    "recommended_usage": [
+      "schema_example"
+    ],
+    "visual_style_tag": "column_based"
+  },
+  "compatibility": {
+    "poster_spec_schema_version": "2.0.0",
+    "layout_type": "three_column"
+  },
+  "canvas": {
+    "width": 1189,
+    "height": 841,
+    "unit": "mm",
+    "orientation": "landscape"
+  },
+  "spacing": {
+    "page_margin": {
+      "top": 35,
+      "right": 35,
+      "bottom": 35,
+      "left": 35
+    },
+    "band_gap": 12,
+    "region_gap": 18,
+    "element_gap": 10,
+    "section_padding": 8,
+    "section_gap_levels": {
+      "small": 8,
+      "medium": 12,
+      "large": 16
+    }
+  },
+  "layout": {
+    "root_axis": "vertical",
+    "topology": {
+      "kind": "asymmetric_columns",
+      "reading_axis": "horizontal",
+      "connector_policy": "none",
+      "span_groups": [
+        {
+          "id": "left_center_span",
+          "region_ids": [
+            "left_column",
+            "center_column"
+          ],
+          "allowed_span": 2
+        },
+        {
+          "id": "center_right_span",
+          "region_ids": [
+            "center_column",
+            "right_column"
+          ],
+          "allowed_span": 2
+        }
+      ]
+    },
+    "bands": [
+      {
+        "id": "content_band",
+        "track_weight": 1,
+        "axis": "horizontal",
+        "region_ids": [
+          "left_column",
+          "center_column",
+          "right_column"
+        ]
+      }
+    ]
+  },
+  "regions": [
+    {
+      "id": "left_column",
+      "role": "content",
+      "track_weight": 28,
+      "accepts_positions": [
+        "column_1"
+      ],
+      "flow": {
+        "direction": "vertical",
+        "horizontal_alignment": "stretch",
+        "vertical_alignment": "top"
+      },
+      "allowed_components": [
+        "section",
+        "text",
+        "figure",
+        "table",
+        "caption"
+      ],
+      "constraints": {
+        "max_sections": 4,
+        "min_section_extent": 55,
+        "supported_compositions": [
+          "text_only",
+          "visual_lead",
+          "text_visual_split"
+        ],
+        "allowed_span": [
+          1,
+          2
+        ]
+      },
+      "preferences": {
+        "emphasis": "normal",
+        "preferred_visual_forms": [],
+        "allow_connector": false,
+        "supported_node_kinds": [
+          "standard",
+          "visual"
+        ]
+      }
+    },
+    {
+      "id": "center_column",
+      "role": "content",
+      "track_weight": 44,
+      "accepts_positions": [
+        "column_2"
+      ],
+      "flow": {
+        "direction": "vertical",
+        "horizontal_alignment": "stretch",
+        "vertical_alignment": "top"
+      },
+      "allowed_components": [
+        "section",
+        "text",
+        "figure",
+        "table",
+        "caption"
+      ],
+      "constraints": {
+        "max_sections": 4,
+        "min_section_extent": 55,
+        "supported_compositions": [
+          "visual_lead",
+          "text_visual_split",
+          "result_grid"
+        ],
+        "allowed_span": [
+          1,
+          2
+        ]
+      },
+      "preferences": {
+        "emphasis": "focal",
+        "preferred_visual_forms": [
+          "figure",
+          "diagram"
+        ],
+        "allow_connector": false,
+        "supported_node_kinds": [
+          "standard",
+          "visual",
+          "evidence"
+        ]
+      }
+    },
+    {
+      "id": "right_column",
+      "role": "content",
+      "track_weight": 28,
+      "accepts_positions": [
+        "column_3"
+      ],
+      "flow": {
+        "direction": "vertical",
+        "horizontal_alignment": "stretch",
+        "vertical_alignment": "top"
+      },
+      "allowed_components": [
+        "section",
+        "text",
+        "figure",
+        "table",
+        "caption"
+      ],
+      "constraints": {
+        "max_sections": 4,
+        "min_section_extent": 55,
+        "supported_compositions": [
+          "text_only",
+          "text_visual_split",
+          "result_grid"
+        ],
+        "allowed_span": [
+          1,
+          2
+        ]
+      },
+      "preferences": {
+        "emphasis": "normal",
+        "preferred_visual_forms": [],
+        "allow_connector": false,
+        "supported_node_kinds": [
+          "standard",
+          "evidence"
+        ]
+      }
+    }
+  ],
+  "component_constraints": {
+    "title": {
+      "max_lines": 2,
+      "overflow_policy": "fail"
+    },
+    "text": {
+      "min_height": 16,
+      "supported_density": [
+        "airy",
+        "balanced",
+        "compact"
+      ],
+      "min_body_font_size_pt": 24,
+      "max_text_measure_width": 460
+    },
+    "visual": {
+      "size_level_fractions": {
+        "small": 0.22,
+        "medium": 0.34,
+        "large": 0.46,
+        "hero": 0.6
+      },
+      "caption_fraction": 0.18,
+      "min_visual_extent": 24,
+      "min_caption_extent": 8,
+      "min_caption_font_size_pt": 18,
+      "preferred_visual_aspect_ratio": {
+        "min": 0.65,
+        "max": 2.2
+      },
+      "min_effective_image_coverage": 0.35,
+      "min_focal_visual_area_ratio": 0.24,
+      "supported_caption_positions": [
+        "below",
+        "side",
+        "adaptive"
+      ],
+      "preserve_source_aspect_ratio": true
+    }
+  }
+}

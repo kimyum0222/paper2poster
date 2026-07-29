@@ -1,0 +1,28 @@
+{
+  "source_id": "tbl-0016",
+  "analysis": {
+    "semantic_role": {
+      "primary": "evidence",
+      "secondary": [
+        "result"
+      ]
+    },
+    "content_type": "quantitative_result",
+    "semantic_description": "Table semantics grounded in its caption: Table 16: MMLU. Detailed 5-shot results per domain on the test sets.",
+    "key_message": "Table 16: MMLU. Detailed 5-shot results per domain on the test sets.",
+    "importance": {
+      "score": 0.38,
+      "level": "low",
+      "rationale": "Agent-authored evaluation annotation grounded in the source."
+    },
+    "claim_ids": [],
+    "evidence_ids": [],
+    "confidence": {
+      "score": 0.9,
+      "basis": "explicit",
+      "uncertainties": []
+    },
+    "audience_question": "What scientific information does tbl-0016 provide about Table 16: MMLU. Detailed 5-shot results per domain on the test sets?",
+    "communication_role": "show_evidence"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "source_id": "tbl-0010",
+  "analysis": {
+    "semantic_role": {
+      "primary": "evidence",
+      "secondary": [
+        "result"
+      ]
+    },
+    "content_type": "comparison",
+    "semantic_description": "Table semantics grounded in its caption: Table 10: Instruction ﬁnetuning – MMLU (5-shot). Comparison of models of moderate size with and without instruction ﬁnetuning on MMLU.",
+    "key_message": "Table 10: Instruction ﬁnetuning – MMLU (5-shot). Comparison of models of moderate size with and without instruction ﬁnetuning on MMLU.",
+    "importance": {
+      "score": 0.38,
+      "level": "low",
+      "rationale": "Agent-authored evaluation annotation grounded in the source."
+    },
+    "claim_ids": [],
+    "evidence_ids": [],
+    "confidence": {
+      "score": 0.9,
+      "basis": "explicit",
+      "uncertainties": []
+    },
+    "audience_question": "What scientific information does tbl-0010 provide about Table 10: Instruction ﬁnetuning – MMLU (5-shot). Comparison of models of moderate size with and without instruction ﬁnetuning on MMLU?",
+    "communication_role": "compare_baseline"
+  }
+}

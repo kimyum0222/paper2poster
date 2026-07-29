@@ -1,0 +1,55 @@
+{
+  "source_id": "fig-0004",
+  "analysis": {
+    "semantic_role": {
+      "primary": "evidence",
+      "secondary": [
+        "result"
+      ]
+    },
+    "content_type": "comparison",
+    "semantic_description": "ImageNet training and validation curves contrast 18- and 34-layer plain networks with equally sized ResNets.",
+    "key_message": "Depth hurts the plain network but helps the residual network under the matched setup.",
+    "importance": {
+      "score": 0.95,
+      "level": "essential",
+      "rationale": "Agent-authored evaluation annotation grounded in the source."
+    },
+    "claim_ids": [
+      "clm-0001",
+      "clm-0002"
+    ],
+    "evidence_ids": [
+      "evd-0001"
+    ],
+    "confidence": {
+      "score": 0.9,
+      "basis": "explicit",
+      "uncertainties": []
+    },
+    "audience_question": "Do residual networks optimize better than matched plain networks as depth increases?",
+    "communication_role": "compare_baseline"
+  },
+  "figure_analysis": {
+    "analysis_id": "fig-analysis-0004",
+    "source_id": "fig-0004",
+    "visual_form": "plot",
+    "scientific_role": "evidence",
+    "experiment_role": "main_result",
+    "explanation": "ImageNet training and validation curves contrast 18- and 34-layer plain networks with equally sized ResNets.",
+    "audience_question": "Do residual networks optimize better than matched plain networks as depth increases?",
+    "communication_role": "compare_baseline",
+    "claim_ids": [
+      "clm-0001",
+      "clm-0002"
+    ],
+    "evidence_ids": [
+      "evd-0001"
+    ],
+    "confidence": {
+      "score": 0.9,
+      "basis": "explicit",
+      "uncertainties": []
+    }
+  }
+}

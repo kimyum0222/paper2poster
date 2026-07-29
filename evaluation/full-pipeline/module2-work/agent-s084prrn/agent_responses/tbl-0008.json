@@ -1,0 +1,26 @@
+{
+  "source_id": "tbl-0008",
+  "analysis": {
+    "semantic_role": {
+      "primary": "method",
+      "secondary": []
+    },
+    "content_type": "method_description",
+    "semantic_description": "Table semantics grounded in its caption: Table 8: An ReAct prompt on the ALFWorld clean task.",
+    "key_message": "Table 8: An ReAct prompt on the ALFWorld clean task.",
+    "importance": {
+      "score": 0.38,
+      "level": "low",
+      "rationale": "Agent-authored evaluation annotation grounded in the source."
+    },
+    "claim_ids": [],
+    "evidence_ids": [],
+    "confidence": {
+      "score": 0.9,
+      "basis": "explicit",
+      "uncertainties": []
+    },
+    "audience_question": "What scientific information does tbl-0008 provide about Table 8: An ReAct prompt on the ALFWorld clean task?",
+    "communication_role": "explain_method"
+  }
+}

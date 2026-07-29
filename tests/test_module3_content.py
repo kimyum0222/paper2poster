@@ -61,7 +61,7 @@ def make_content_response() -> dict[str, object]:
                 "content_blocks": [
                     {
                         "block_id": "content-0001",
-                        "type": "headline",
+                        "type": "problem_statement",
                         "text": (
                             "The paper identifies a concrete problem that "
                             "motivates a new method."
@@ -69,53 +69,57 @@ def make_content_response() -> dict[str, object]:
                         "source_ids": [paragraph_id],
                         "claim_ids": ["clm-0001"],
                         "evidence_ids": [],
-                    }
-                ],
-            },
-            {
-                "id": "poster-sec-002",
-                "title": "What Is Still Missing",
-                "title_source_ids": [paragraph_id],
-                "content_blocks": [
+                    },
                     {
                         "block_id": "content-0002",
-                        "type": "bullet",
+                        "type": "section_lede",
                         "text": (
-                            "The identified problem remains unresolved in "
-                            "the paper's motivating setting."
+                            "The audience first needs the grounded motivation "
+                            "for changing the current approach."
                         ),
                         "source_ids": [paragraph_id],
                         "claim_ids": ["clm-0001"],
                         "evidence_ids": [],
-                    }
+                    },
                 ],
             },
             {
-                "id": "poster-sec-003",
+                "id": "poster-sec-002",
                 "title": "The Core Insight",
                 "title_source_ids": [paragraph_id],
                 "content_blocks": [
                     {
                         "block_id": "content-0003",
-                        "type": "bullet",
+                        "type": "section_lede",
                         "text": (
-                            "A grounded method contribution targets the "
-                            "identified problem."
+                            "A grounded contribution reframes how the method "
+                            "addresses the motivating problem."
                         ),
                         "source_ids": [paragraph_id],
                         "claim_ids": ["clm-0001"],
                         "evidence_ids": [],
-                    }
+                    },
+                    {
+                        "block_id": "content-0004",
+                        "type": "takeaway",
+                        "text": (
+                            "The contribution connects the identified problem "
+                            "to a concrete method."
+                        ),
+                        "source_ids": [paragraph_id],
+                        "claim_ids": ["clm-0001"],
+                        "evidence_ids": [],
+                    },
                 ],
             },
             {
-                "id": "poster-sec-004",
+                "id": "poster-sec-003",
                 "title": "How the Method Works",
                 "title_source_ids": ["fig-0001"],
                 "content_blocks": [
                     {
-                        "block_id": "content-0004",
-                        "type": "bullet",
+                        "block_id": "content-0005",
+                        "type": "method_steps",
                         "text": (
                             "The proposed system directly implements the "
                             "paper's method contribution."
@@ -125,8 +129,8 @@ def make_content_response() -> dict[str, object]:
                         "evidence_ids": ["evd-0001"],
                     },
                     {
-                        "block_id": "content-0005",
-                        "type": "caption",
+                        "block_id": "content-0006",
+                        "type": "figure_caption",
                         "text": (
                             "Method overview: the system components work "
                             "together to address the stated problem."
@@ -136,16 +140,39 @@ def make_content_response() -> dict[str, object]:
                         "evidence_ids": ["evd-0001"],
                         "visual_source_id": "fig-0001",
                     },
+                    {
+                        "block_id": "content-0007",
+                        "type": "figure_annotation",
+                        "text": (
+                            "The visual connects the method components to the "
+                            "paper's central claim."
+                        ),
+                        "source_ids": ["fig-0001"],
+                        "claim_ids": ["clm-0001"],
+                        "evidence_ids": ["evd-0001"],
+                        "visual_source_id": "fig-0001",
+                    },
                 ],
             },
             {
-                "id": "poster-sec-005",
+                "id": "poster-sec-004",
                 "title": "Evidence That It Works",
                 "title_source_ids": ["tbl-0001"],
                 "content_blocks": [
                     {
-                        "block_id": "content-0006",
-                        "type": "caption",
+                        "block_id": "content-0008",
+                        "type": "comparison",
+                        "text": (
+                            "The reported evaluation compares the proposed "
+                            "method with the stated alternatives."
+                        ),
+                        "source_ids": ["tbl-0001"],
+                        "claim_ids": ["clm-0001"],
+                        "evidence_ids": ["evd-0001"],
+                    },
+                    {
+                        "block_id": "content-0009",
+                        "type": "figure_caption",
                         "text": (
                             "Main evaluation results compare the proposed "
                             "method with the reported alternatives."
@@ -156,8 +183,8 @@ def make_content_response() -> dict[str, object]:
                         "visual_source_id": "tbl-0001",
                     },
                     {
-                        "block_id": "content-0007",
-                        "type": "result_highlight",
+                        "block_id": "content-0010",
+                        "type": "key_number",
                         "text": (
                             "The proposed method reaches a score of 90 in "
                             "the reported test setting."
@@ -166,6 +193,24 @@ def make_content_response() -> dict[str, object]:
                         "claim_ids": ["clm-0001"],
                         "evidence_ids": ["evd-0001"],
                     },
+                ],
+            },
+            {
+                "id": "poster-sec-005",
+                "title": "What to Remember",
+                "title_source_ids": [paragraph_id],
+                "content_blocks": [
+                    {
+                        "block_id": "content-0011",
+                        "type": "takeaway",
+                        "text": (
+                            "The proposed method connects the grounded problem "
+                            "to the paper's supported contribution."
+                        ),
+                        "source_ids": [paragraph_id],
+                        "claim_ids": ["clm-0001"],
+                        "evidence_ids": [],
+                    }
                 ],
             },
         ],
@@ -242,8 +287,16 @@ class Module3ContentWorkflowTest(unittest.TestCase):
             validation_errors(layout, content_response_schema())
         )
 
+        agent_identity = copy.deepcopy(response)
+        agent_identity["poster_identity"] = {
+            "source_title": "Invented",
+        }
+        self.assertTrue(
+            validation_errors(agent_identity, content_response_schema())
+        )
+
         verbose = copy.deepcopy(response)
-        verbose["sections"][1]["content_blocks"][0]["text"] = "x" * 221
+        verbose["sections"][0]["content_blocks"][0]["text"] = "x" * 221
         self.assertTrue(
             validation_errors(verbose, content_response_schema())
         )
@@ -300,7 +353,7 @@ class Module3ContentWorkflowTest(unittest.TestCase):
 
     def test_validator_rejects_ungrounded_numbers(self) -> None:
         response = make_content_response()
-        response["sections"][4]["content_blocks"][1]["text"] = (
+        response["sections"][3]["content_blocks"][2]["text"] = (
             "The proposed method reaches a score of 95."
         )
         report = validate_content_payload(
@@ -316,8 +369,9 @@ class Module3ContentWorkflowTest(unittest.TestCase):
 
     def test_validator_requires_one_caption_per_selected_visual(self) -> None:
         response = make_content_response()
-        response["sections"][3]["content_blocks"] = [
-            response["sections"][3]["content_blocks"][0]
+        response["sections"][2]["content_blocks"] = [
+            response["sections"][2]["content_blocks"][0],
+            response["sections"][2]["content_blocks"][2],
         ]
         report = validate_content_payload(
             response,
@@ -360,7 +414,36 @@ class Module3ContentWorkflowTest(unittest.TestCase):
             content["artifact_type"],
             "paper2poster.poster_content",
         )
+        self.assertEqual(content["schema_version"], "3.0.0")
         self.assertEqual(content["document_id"], self.semantic["document_id"])
+        self.assertEqual(
+            content["poster_identity"],
+            {
+                "source_title": self.semantic["metadata"]["title"],
+                "display_title": self.semantic["metadata"]["title"],
+                "authors": [
+                    {
+                        "name": name,
+                        "affiliation_ids": [],
+                    }
+                    for name in self.semantic["metadata"]["authors"]
+                ],
+                "affiliations": [],
+                "logos": [],
+                "source_refs": [
+                    "semantic_representation#/metadata/title",
+                    "semantic_representation#/metadata/authors",
+                ],
+            },
+        )
+        self.assertEqual(content["quality"]["status"], "degraded")
+        self.assertIn(
+            "POSTER_IDENTITY_AFFILIATIONS_MISSING",
+            {
+                warning["code"]
+                for warning in content["quality"]["warnings"]
+            },
+        )
         self.assertEqual(
             content["source"]["semantic_representation_sha256"],
             file_sha256(self.semantic_path),
@@ -374,7 +457,7 @@ class Module3ContentWorkflowTest(unittest.TestCase):
             2,
         )
         self.assertEqual(
-            content["quality"]["coverage"]["result_highlight_count"],
+            content["quality"]["coverage"]["block_type_counts"]["key_number"],
             1,
         )
 
@@ -387,6 +470,76 @@ class Module3ContentWorkflowTest(unittest.TestCase):
             schema=content_schema(),
         )
         self.assertTrue(second_report["valid"], second_report["errors"])
+
+        tampered = copy.deepcopy(content)
+        tampered["poster_identity"]["authors"][0]["name"] = "Invented Author"
+        tampered_report = validate_poster_content(
+            tampered,
+            semantic=self.semantic,
+            narrative=self.narrative,
+            semantic_path=self.semantic_path,
+            narrative_path=self.narrative_path,
+            schema=content_schema(),
+        )
+        self.assertFalse(tampered_report["valid"])
+        self.assertIn(
+            "POSTER_IDENTITY_AUTHORS_MISMATCH",
+            {error["code"] for error in tampered_report["errors"]},
+        )
+
+        tampered_title = copy.deepcopy(content)
+        tampered_title["poster_identity"]["source_title"] = "Invented Title"
+        title_report = validate_poster_content(
+            tampered_title,
+            semantic=self.semantic,
+            narrative=self.narrative,
+            semantic_path=self.semantic_path,
+            narrative_path=self.narrative_path,
+            schema=content_schema(),
+        )
+        self.assertIn(
+            "POSTER_IDENTITY_SOURCE_TITLE_MISMATCH",
+            {error["code"] for error in title_report["errors"]},
+        )
+
+        tampered_affiliation = copy.deepcopy(content)
+        tampered_affiliation["poster_identity"]["affiliations"] = [
+            {
+                "id": "aff-0001",
+                "name": "Invented Institution",
+            }
+        ]
+        affiliation_report = validate_poster_content(
+            tampered_affiliation,
+            semantic=self.semantic,
+            narrative=self.narrative,
+            semantic_path=self.semantic_path,
+            narrative_path=self.narrative_path,
+            schema=content_schema(),
+        )
+        self.assertIn(
+            "POSTER_IDENTITY_AFFILIATIONS_MISMATCH",
+            {error["code"] for error in affiliation_report["errors"]},
+        )
+
+    def test_sparse_high_importance_sections_emit_soft_warnings(self) -> None:
+        response = make_content_response()
+        for index, section in enumerate(response["sections"]):
+            if index in {2, 3}:
+                section["content_blocks"] = [
+                    section["content_blocks"][1]
+                ]
+            else:
+                section["content_blocks"] = section["content_blocks"][:1]
+        report = validate_content_payload(
+            response,
+            semantic=self.semantic,
+            narrative=self.narrative,
+        )
+        self.assertTrue(report["valid"], report["errors"])
+        codes = {warning["code"] for warning in report["warnings"]}
+        self.assertIn("SPARSE_HIGH_IMPORTANCE_SECTION", codes)
+        self.assertIn("UNIFORMLY_SPARSE_SECTIONS", codes)
 
     def test_build_and_validate_cli(self) -> None:
         save(

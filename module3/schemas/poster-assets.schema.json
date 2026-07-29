@@ -1,0 +1,280 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://paper2poster.dev/schemas/poster-assets-1.0.0.json",
+  "title": "Paper2Poster selected visual asset registry",
+  "description": "Deterministic Module 3 to Module 4 handoff for only the Figure/Table assets selected in poster_spec.json. Asset fields are copied from semantic_representation.json by code and are never Agent-authored.",
+  "type": "object",
+  "required": [
+    "artifact_type",
+    "schema_version",
+    "document_id",
+    "source",
+    "provenance",
+    "assets",
+    "quality"
+  ],
+  "properties": {
+    "artifact_type": {
+      "const": "paper2poster.poster_assets"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "document_id": {
+      "$ref": "#/$defs/documentId"
+    },
+    "source": {
+      "$ref": "#/$defs/source"
+    },
+    "provenance": {
+      "$ref": "#/$defs/provenance"
+    },
+    "assets": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/asset"
+      }
+    },
+    "quality": {
+      "$ref": "#/$defs/quality"
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "documentId": {
+      "type": "string",
+      "pattern": "^sha256:[a-f0-9]{64}$"
+    },
+    "relativePath": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^(?!/)(?![A-Za-z]:[\\\\/])(?!.*(?:^|[\\\\/])\\.\\.(?:[\\\\/]|$)).+"
+    },
+    "visualSourceId": {
+      "type": "string",
+      "pattern": "^(fig|tbl)-[0-9]{4}$"
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "poster_spec_path",
+        "poster_spec_sha256",
+        "poster_spec_schema_version",
+        "semantic_representation_path",
+        "semantic_representation_sha256",
+        "semantic_schema_version"
+      ],
+      "properties": {
+        "poster_spec_path": {
+          "$ref": "#/$defs/relativePath"
+        },
+        "poster_spec_sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "poster_spec_schema_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "semantic_representation_path": {
+          "$ref": "#/$defs/relativePath"
+        },
+        "semantic_representation_sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "semantic_schema_version": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "provenance": {
+      "type": "object",
+      "required": [
+        "method",
+        "module",
+        "skill",
+        "skill_version",
+        "generated_at"
+      ],
+      "properties": {
+        "method": {
+          "const": "deterministic_metadata_copy"
+        },
+        "module": {
+          "const": "poster_asset_handoff"
+        },
+        "skill": {
+          "const": "paper2poster"
+        },
+        "skill_version": {
+          "type": "string",
+          "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+        },
+        "generated_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "additionalProperties": false
+    },
+    "asset": {
+      "type": "object",
+      "required": [
+        "source_id",
+        "asset_type",
+        "path",
+        "media_type",
+        "sha256",
+        "width_px",
+        "height_px",
+        "aspect_ratio"
+      ],
+      "properties": {
+        "source_id": {
+          "$ref": "#/$defs/visualSourceId"
+        },
+        "asset_type": {
+          "enum": [
+            "figure",
+            "table"
+          ]
+        },
+        "path": {
+          "$ref": "#/$defs/relativePath"
+        },
+        "media_type": {
+          "enum": [
+            "image/png",
+            "image/jpeg",
+            "image/svg+xml"
+          ]
+        },
+        "sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "width_px": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "height_px": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "aspect_ratio": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        }
+      },
+      "additionalProperties": false
+    },
+    "warning": {
+      "type": "object",
+      "required": [
+        "code",
+        "message",
+        "source_ids"
+      ],
+      "properties": {
+        "code": {
+          "type": "string",
+          "pattern": "^[A-Z][A-Z0-9_]*$"
+        },
+        "message": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/visualSourceId"
+          },
+          "uniqueItems": true
+        }
+      },
+      "additionalProperties": false
+    },
+    "inputValidation": {
+      "type": "object",
+      "required": [
+        "poster_spec_valid",
+        "semantic_valid",
+        "source_hashes_checked",
+        "asset_files_checked"
+      ],
+      "properties": {
+        "poster_spec_valid": {
+          "const": true
+        },
+        "semantic_valid": {
+          "const": true
+        },
+        "source_hashes_checked": {
+          "type": "boolean"
+        },
+        "asset_files_checked": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    },
+    "coverage": {
+      "type": "object",
+      "required": [
+        "selected_visual_count",
+        "registered_asset_count",
+        "registered_visual_ratio"
+      ],
+      "properties": {
+        "selected_visual_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "registered_asset_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "registered_visual_ratio": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "quality": {
+      "type": "object",
+      "required": [
+        "status",
+        "input_validation",
+        "coverage",
+        "warnings"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "complete",
+            "degraded"
+          ]
+        },
+        "input_validation": {
+          "$ref": "#/$defs/inputValidation"
+        },
+        "coverage": {
+          "$ref": "#/$defs/coverage"
+        },
+        "warnings": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/warning"
+          }
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

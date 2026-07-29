@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://paper2poster.dev/schemas/poster-spec-1.0.0.json",
+  "$id": "https://paper2poster.dev/schemas/poster-spec-2.0.0.json",
   "title": "Paper2Poster poster layout specification",
   "description": "Template-level spatial organization for grounded poster content. It contains no coordinates, font rendering, drawing commands, or SVG.",
   "type": "object",
@@ -20,7 +20,7 @@
       "const": "paper2poster.poster_spec"
     },
     "schema_version": {
-      "const": "1.0.0"
+      "const": "2.0.0"
     },
     "document_id": {
       "$ref": "#/$defs/documentId"
@@ -82,6 +82,43 @@
       "type": "string",
       "pattern": "^content-[0-9]{4}$"
     },
+    "contentOrderId": {
+      "type": "string",
+      "pattern": "^(content-[0-9]{4}|fig-[0-9]{4}|tbl-[0-9]{4})$"
+    },
+    "composition": {
+      "enum": [
+        "text_only",
+        "visual_lead",
+        "text_visual_split",
+        "comparison_pair",
+        "result_grid",
+        "highlight_with_evidence"
+      ]
+    },
+    "visualTextRelation": {
+      "enum": [
+        "stacked",
+        "side_by_side",
+        "overlay_callout",
+        "grid"
+      ]
+    },
+    "targetVisualShare": {
+      "enum": [
+        "dominant",
+        "balanced",
+        "supporting",
+        "none"
+      ]
+    },
+    "densityTarget": {
+      "enum": [
+        "low",
+        "medium",
+        "high"
+      ]
+    },
     "layoutType": {
       "enum": [
         "three_column",
@@ -98,6 +135,7 @@
         "left_support",
         "center_focus",
         "right_support",
+        "bottom_evidence",
         "flow_start",
         "flow_middle",
         "flow_end"
@@ -118,7 +156,13 @@
         "priority",
         "space_weight",
         "order_in_position",
-        "keep_together"
+        "keep_together",
+        "composition",
+        "visual_text_relation",
+        "target_visual_share",
+        "density_target",
+        "allow_span",
+        "content_order"
       ],
       "properties": {
         "id": {
@@ -142,6 +186,36 @@
         },
         "keep_together": {
           "type": "boolean"
+        },
+        "composition": {
+          "$ref": "#/$defs/composition"
+        },
+        "visual_text_relation": {
+          "$ref": "#/$defs/visualTextRelation"
+        },
+        "target_visual_share": {
+          "$ref": "#/$defs/targetVisualShare"
+        },
+        "density_target": {
+          "$ref": "#/$defs/densityTarget"
+        },
+        "allow_span": {
+          "description": "Maximum abstract template-track span allowed for this section; not a coordinate or physical width.",
+          "type": "integer",
+          "enum": [
+            1,
+            2,
+            3
+          ]
+        },
+        "content_order": {
+          "description": "Ordered content block and selected visual IDs inside the section. This is semantic composition order, not geometry.",
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/contentOrderId"
+          },
+          "uniqueItems": true
         }
       },
       "additionalProperties": false
@@ -410,6 +484,8 @@
         "allocated_visual_count",
         "positions_used",
         "hero_visual_count",
+        "multi_visual_section_count",
+        "content_order_complete_ratio",
         "allocated_section_ratio",
         "allocated_visual_ratio"
       ],
@@ -439,6 +515,15 @@
         },
         "hero_visual_count": {
           "type": "integer",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "multi_visual_section_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "content_order_complete_ratio": {
+          "type": "number",
           "minimum": 0,
           "maximum": 1
         },

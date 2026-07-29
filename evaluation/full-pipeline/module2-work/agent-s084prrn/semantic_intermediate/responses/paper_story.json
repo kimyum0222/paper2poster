@@ -1,0 +1,399 @@
+{
+  "metadata_enrichment": {
+    "language": "en",
+    "keywords": [
+      "language agents",
+      "reasoning and acting",
+      "ReAct",
+      "tool use"
+    ]
+  },
+  "paper_story": {
+    "motivation": {
+      "status": "present",
+      "items": [
+        {
+          "story_id": "story-motivation-001",
+          "description": "Language models can reason and can act, but agent systems benefit when these abilities cooperate during task execution.",
+          "key_message": "Useful language agents must connect deliberation to environmental interaction.",
+          "importance": {
+            "score": 0.9,
+            "level": "essential",
+            "rationale": "Importance to the paper's semantic narrative."
+          },
+          "source_ids": [
+            "sec-0001-p0001"
+          ],
+          "claim_ids": [],
+          "confidence": {
+            "score": 0.9,
+            "basis": "explicit",
+            "uncertainties": []
+          }
+        }
+      ]
+    },
+    "problem": {
+      "status": "present",
+      "items": [
+        {
+          "story_id": "story-problem-001",
+          "description": "Reason-only traces can hallucinate because they are not grounded, while action-only trajectories lack high-level planning and recovery.",
+          "key_message": "Reason-only and action-only agents fail for different, complementary reasons.",
+          "importance": {
+            "score": 0.92,
+            "level": "essential",
+            "rationale": "Importance to the paper's semantic narrative."
+          },
+          "source_ids": [
+            "sec-0002-p0006"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "confidence": {
+            "score": 0.9,
+            "basis": "explicit",
+            "uncertainties": []
+          }
+        }
+      ]
+    },
+    "research_gap": {
+      "status": "present",
+      "items": [
+        {
+          "story_id": "story-research_gap-001",
+          "description": "Prior work largely studies reasoning traces and action generation separately rather than as a unified, general prompting paradigm.",
+          "key_message": "The missing piece is a general closed loop between reasoning and action.",
+          "importance": {
+            "score": 0.83,
+            "level": "essential",
+            "rationale": "Importance to the paper's semantic narrative."
+          },
+          "source_ids": [
+            "sec-0001-p0001",
+            "sec-0002-p0006"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "confidence": {
+            "score": 0.9,
+            "basis": "explicit",
+            "uncertainties": []
+          }
+        }
+      ]
+    },
+    "key_insight": {
+      "status": "present",
+      "items": [
+        {
+          "story_id": "story-key_insight-001",
+          "description": "Language thoughts can be treated as internal actions that update context without changing the environment, allowing thoughts to guide actions and observations to revise thoughts.",
+          "key_message": "Make reasoning part of the trajectory rather than a separate preprocessing step.",
+          "importance": {
+            "score": 0.97,
+            "level": "essential",
+            "rationale": "Importance to the paper's semantic narrative."
+          },
+          "source_ids": [
+            "sec-0002-p0007"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "confidence": {
+            "score": 0.9,
+            "basis": "explicit",
+            "uncertainties": []
+          }
+        }
+      ]
+    },
+    "solution": {
+      "status": "present",
+      "items": [
+        {
+          "story_id": "story-solution-001",
+          "description": "ReAct prompts an LLM to generate interleaved Thought, Act, and Observation steps for reasoning and decision-making tasks.",
+          "key_message": "ReAct unifies planning, tool interaction, and feedback in one textual trajectory.",
+          "importance": {
+            "score": 0.98,
+            "level": "essential",
+            "rationale": "Importance to the paper's semantic narrative."
+          },
+          "source_ids": [
+            "sec-0002-p0007"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "confidence": {
+            "score": 0.9,
+            "basis": "explicit",
+            "uncertainties": []
+          }
+        }
+      ]
+    },
+    "evidence": {
+      "status": "present",
+      "items": [
+        {
+          "story_id": "story-evidence-001",
+          "description": "Experiments across HotpotQA, FEVER, ALFWorld, and WebShop, together with sample-count and failure-mode analyses, compare ReAct with reasoning-only and action-only baselines.",
+          "key_message": "Broad benchmark results and targeted analyses support the claimed synergy.",
+          "importance": {
+            "score": 0.91,
+            "level": "essential",
+            "rationale": "Importance to the paper's semantic narrative."
+          },
+          "source_ids": [
+            "sec-0002-p0008",
+            "sec-0007-p0013"
+          ],
+          "claim_ids": [
+            "clm-0002",
+            "clm-0003"
+          ],
+          "confidence": {
+            "score": 0.9,
+            "basis": "explicit",
+            "uncertainties": []
+          }
+        }
+      ]
+    },
+    "impact": {
+      "status": "present",
+      "items": [
+        {
+          "story_id": "story-impact-001",
+          "description": "ReAct provides a reusable language-agent pattern with interpretable trajectories and a path to human correction and grounded tool use.",
+          "key_message": "The method improves both agent capability and inspectability.",
+          "importance": {
+            "score": 0.84,
+            "level": "essential",
+            "rationale": "Importance to the paper's semantic narrative."
+          },
+          "source_ids": [
+            "sec-0010-p0001"
+          ],
+          "claim_ids": [
+            "clm-0003"
+          ],
+          "confidence": {
+            "score": 0.9,
+            "basis": "explicit",
+            "uncertainties": []
+          }
+        }
+      ]
+    }
+  },
+  "content_analyses": [
+    {
+      "source_id": "sec-0001-p0001",
+      "analysis": {
+        "semantic_role": {
+          "primary": "contribution",
+          "secondary": []
+        },
+        "content_type": "claim",
+        "semantic_description": "The abstract introduces ReAct as an interleaved reasoning-and-acting paradigm and summarizes evaluations on knowledge-intensive reasoning and interactive decision-making tasks.",
+        "key_message": "ReAct combines reasoning traces, actions, and observations in one agent trajectory.",
+        "importance": {
+          "score": 0.95,
+          "level": "essential",
+          "rationale": "Agent-authored evaluation annotation grounded in the source."
+        },
+        "claim_ids": [
+          "clm-0001",
+          "clm-0002"
+        ],
+        "evidence_ids": [
+          "evd-0001"
+        ],
+        "confidence": {
+          "score": 0.9,
+          "basis": "explicit",
+          "uncertainties": []
+        }
+      }
+    },
+    {
+      "source_id": "sec-0002-p0006",
+      "analysis": {
+        "semantic_role": {
+          "primary": "problem",
+          "secondary": []
+        },
+        "content_type": "background_context",
+        "semantic_description": "Chain-of-thought is internally generated and ungrounded, while action-only agents lack reasoning that can guide interaction, creating hallucination and error-propagation failure modes.",
+        "key_message": "Reason-only and action-only approaches have complementary weaknesses.",
+        "importance": {
+          "score": 0.86,
+          "level": "essential",
+          "rationale": "Agent-authored evaluation annotation grounded in the source."
+        },
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ],
+        "confidence": {
+          "score": 0.9,
+          "basis": "explicit",
+          "uncertainties": []
+        }
+      }
+    },
+    {
+      "source_id": "sec-0002-p0007",
+      "analysis": {
+        "semantic_role": {
+          "primary": "solution",
+          "secondary": []
+        },
+        "content_type": "method_description",
+        "semantic_description": "ReAct prompts a language model to interleave verbal reasoning traces with task actions so that reasoning guides plans and observations ground later reasoning.",
+        "key_message": "Interleaving Thought, Act, and Observation closes the loop between planning and the environment.",
+        "importance": {
+          "score": 0.97,
+          "level": "essential",
+          "rationale": "Agent-authored evaluation annotation grounded in the source."
+        },
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ],
+        "confidence": {
+          "score": 0.9,
+          "basis": "explicit",
+          "uncertainties": []
+        }
+      }
+    },
+    {
+      "source_id": "sec-0002-p0008",
+      "analysis": {
+        "semantic_role": {
+          "primary": "evidence",
+          "secondary": []
+        },
+        "content_type": "benchmark_description",
+        "semantic_description": "The paper evaluates ReAct and baselines on HotpotQA, FEVER, ALFWorld, and WebShop, covering both knowledge reasoning and interactive decision making.",
+        "key_message": "The evaluation spans four benchmarks and two distinct agent capability regimes.",
+        "importance": {
+          "score": 0.84,
+          "level": "essential",
+          "rationale": "Agent-authored evaluation annotation grounded in the source."
+        },
+        "claim_ids": [
+          "clm-0002"
+        ],
+        "evidence_ids": [
+          "evd-0001"
+        ],
+        "confidence": {
+          "score": 0.9,
+          "basis": "explicit",
+          "uncertainties": []
+        }
+      }
+    },
+    {
+      "source_id": "sec-0002-p0009",
+      "analysis": {
+        "semantic_role": {
+          "primary": "contribution",
+          "secondary": []
+        },
+        "content_type": "claim",
+        "semantic_description": "The authors explicitly list the ReAct paradigm, broad benchmark evaluation, and systematic ablations and analyses as the paper's contributions.",
+        "key_message": "The contribution is a method plus cross-task empirical analysis, not a new dataset.",
+        "importance": {
+          "score": 0.9,
+          "level": "essential",
+          "rationale": "Agent-authored evaluation annotation grounded in the source."
+        },
+        "claim_ids": [
+          "clm-0001",
+          "clm-0002",
+          "clm-0003"
+        ],
+        "evidence_ids": [
+          "evd-0001",
+          "evd-0002",
+          "evd-0003"
+        ],
+        "confidence": {
+          "score": 0.9,
+          "basis": "explicit",
+          "uncertainties": []
+        }
+      }
+    },
+    {
+      "source_id": "sec-0007-p0013",
+      "analysis": {
+        "semantic_role": {
+          "primary": "result",
+          "secondary": []
+        },
+        "content_type": "ablation",
+        "semantic_description": "The sample-count study shows that hybrid ReAct and self-consistency prompting remains stronger than self-consistency alone across multiple sampling budgets.",
+        "key_message": "ReAct hybrids achieve strong results with fewer self-consistency samples.",
+        "importance": {
+          "score": 0.8,
+          "level": "essential",
+          "rationale": "Agent-authored evaluation annotation grounded in the source."
+        },
+        "claim_ids": [
+          "clm-0002"
+        ],
+        "evidence_ids": [
+          "evd-0002"
+        ],
+        "confidence": {
+          "score": 0.9,
+          "basis": "explicit",
+          "uncertainties": []
+        }
+      }
+    },
+    {
+      "source_id": "sec-0010-p0001",
+      "analysis": {
+        "semantic_role": {
+          "primary": "impact",
+          "secondary": []
+        },
+        "content_type": "claim",
+        "semantic_description": "The conclusion frames ReAct as a simple general method that improves task performance while exposing interpretable decision traces, and records remaining scaling limitations.",
+        "key_message": "ReAct offers performance and interpretability, but complex action spaces still need more demonstrations.",
+        "importance": {
+          "score": 0.82,
+          "level": "essential",
+          "rationale": "Agent-authored evaluation annotation grounded in the source."
+        },
+        "claim_ids": [
+          "clm-0003"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ],
+        "confidence": {
+          "score": 0.9,
+          "basis": "explicit",
+          "uncertainties": []
+        }
+      }
+    }
+  ]
+}

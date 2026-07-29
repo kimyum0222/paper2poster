@@ -1,0 +1,696 @@
+{
+  "artifact_type": "paper2poster.text_layout",
+  "schema_version": "2.0.0",
+  "document_id": "sha256:2e663675ae36ad12adb2f5a05281bac2747ecf8d23d92bedd9f937a89fee7136",
+  "source": {
+    "layout_path": "evaluation/full-pipeline/llama/output/layout.json",
+    "layout_sha256": "6826ecb64f7019ed45bb1ac955b99cdea72bf515f4e56bf04c2c1be7205b532d",
+    "layout_schema_version": "2.1.0",
+    "poster_content_path": "evaluation/full-pipeline/llama/output/poster_content.json",
+    "poster_content_sha256": "1a1c5a45d18ead427c6a7e98d088f0ee7dc85750e53895e343ad3081bd89c445",
+    "poster_content_schema_version": "3.0.0"
+  },
+  "provenance": {
+    "method": "deterministic_typography",
+    "module": "poster_typography_engine",
+    "skill": "paper2poster",
+    "skill_version": "1.0.0",
+    "generated_at": "2026-07-29T05:21:45.553990Z"
+  },
+  "language": "en",
+  "coordinate_system": {
+    "origin": "top_left",
+    "geometry_unit": "mm",
+    "font_unit": "pt"
+  },
+  "measurement": {
+    "engine": "unicode_width_estimator",
+    "engine_version": "1.0.0",
+    "mode": "estimated",
+    "font_dependency": "none",
+    "design_system_id": "paper2poster.a0",
+    "design_system_version": "1.0.0",
+    "max_text_measure_width": 460.0,
+    "max_text_measure_width_unit": "mm",
+    "font_roles": {
+      "poster_title": {
+        "default_size_pt": 80.0,
+        "minimum_size_pt": 72.0
+      },
+      "section_header": {
+        "default_size_pt": 36.0,
+        "minimum_size_pt": 32.0
+      },
+      "body": {
+        "default_size_pt": 24.0,
+        "minimum_size_pt": 24.0
+      },
+      "bullet": {
+        "default_size_pt": 24.0,
+        "minimum_size_pt": 24.0
+      },
+      "caption": {
+        "default_size_pt": 18.0,
+        "minimum_size_pt": 18.0
+      }
+    }
+  },
+  "text_blocks": [
+    {
+      "id": "text-block-0001",
+      "section_id": "poster-sec-001",
+      "region_id": "layout-text-0001",
+      "content_kind": "section_title",
+      "order_in_section": 0,
+      "text": "Quality Keeps Improving",
+      "x": 62.0,
+      "y": 160.44,
+      "width": 162.46602,
+      "height": 14.986,
+      "typography": {
+        "font_family": "Noto Sans",
+        "font_role": "section_header",
+        "font_size": 36.0,
+        "default_size": 36.0,
+        "minimum_size": 32.0,
+        "size_source": "design_system_default",
+        "font_weight": 700,
+        "line_height": 42.48,
+        "alignment": "left",
+        "unit": "pt"
+      },
+      "lines": [
+        "Quality Keeps Improving"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Quality Keeps Improving",
+          "x": 62.0,
+          "y": 160.44,
+          "width": 162.46602,
+          "height": 14.986
+        }
+      ],
+      "overflow": {
+        "overflow": false,
+        "reason": null,
+        "required_width": 162.46602,
+        "required_height": 14.986,
+        "available_width": 460.0,
+        "available_height": 29.873333
+      }
+    },
+    {
+      "id": "text-block-0002",
+      "section_id": "poster-sec-001",
+      "region_id": "layout-text-0001",
+      "content_kind": "comparison",
+      "order_in_section": 1,
+      "text": "Downstream quality continues improving late in training, supporting longer training at fixed model size.",
+      "x": 62.0,
+      "y": 178.953778,
+      "width": 450.172667,
+      "height": 10.837333,
+      "typography": {
+        "font_family": "Noto Sans",
+        "font_role": "body",
+        "font_size": 24.0,
+        "default_size": 24.0,
+        "minimum_size": 24.0,
+        "size_source": "design_system_default",
+        "font_weight": 400,
+        "line_height": 30.72,
+        "alignment": "left",
+        "unit": "pt"
+      },
+      "lines": [
+        "Downstream quality continues improving late in training, supporting longer training at fixed model size."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Downstream quality continues improving late in training, supporting longer training at fixed model size.",
+          "x": 62.0,
+          "y": 178.953778,
+          "width": 450.172667,
+          "height": 10.837333
+        }
+      ],
+      "overflow": {
+        "overflow": false,
+        "reason": null,
+        "required_width": 450.172667,
+        "required_height": 10.837333,
+        "available_width": 460.0,
+        "available_height": 11.359555
+      },
+      "content_block_id": "content-0001"
+    },
+    {
+      "id": "text-block-0003",
+      "section_id": "poster-sec-001",
+      "region_id": "layout-text-0002",
+      "content_kind": "figure_caption",
+      "order_in_section": 2,
+      "text": "Downstream performance keeps improving as training continues.",
+      "x": 62.0,
+      "y": 563.16098,
+      "width": 200.7235,
+      "height": 7.747,
+      "typography": {
+        "font_family": "Noto Sans",
+        "font_role": "caption",
+        "font_size": 18.0,
+        "default_size": 18.0,
+        "minimum_size": 18.0,
+        "size_source": "design_system_default",
+        "font_weight": 400,
+        "line_height": 21.96,
+        "alignment": "left",
+        "unit": "pt"
+      },
+      "lines": [
+        "Downstream performance keeps improving as training continues."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Downstream performance keeps improving as training continues.",
+          "x": 62.0,
+          "y": 563.16098,
+          "width": 200.7235,
+          "height": 7.747
+        }
+      ],
+      "overflow": {
+        "overflow": false,
+        "reason": null,
+        "required_width": 200.7235,
+        "required_height": 7.747,
+        "available_width": 457.507895,
+        "available_height": 12.0
+      },
+      "content_block_id": "content-0002",
+      "visual_source_id": "fig-0002"
+    },
+    {
+      "id": "text-block-0004",
+      "section_id": "poster-sec-001",
+      "region_id": "layout-text-0003",
+      "content_kind": "figure_caption",
+      "order_in_section": 3,
+      "text": "Zero-shot common-sense results compare the model family with reported baselines.",
+      "x": 528.507895,
+      "y": 563.16098,
+      "width": 261.366,
+      "height": 7.747,
+      "typography": {
+        "font_family": "Noto Sans",
+        "font_role": "caption",
+        "font_size": 18.0,
+        "default_size": 18.0,
+        "minimum_size": 18.0,
+        "size_source": "design_system_default",
+        "font_weight": 400,
+        "line_height": 21.96,
+        "alignment": "left",
+        "unit": "pt"
+      },
+      "lines": [
+        "Zero-shot common-sense results compare the model family with reported baselines."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Zero-shot common-sense results compare the model family with reported baselines.",
+          "x": 528.507895,
+          "y": 563.16098,
+          "width": 261.366,
+          "height": 7.747
+        }
+      ],
+      "overflow": {
+        "overflow": false,
+        "reason": null,
+        "required_width": 261.366,
+        "required_height": 7.747,
+        "available_width": 282.292105,
+        "available_height": 12.0
+      },
+      "content_block_id": "content-0003",
+      "visual_source_id": "tbl-0003"
+    },
+    {
+      "id": "text-block-0005",
+      "section_id": "poster-sec-002",
+      "region_id": "layout-text-0004",
+      "content_kind": "section_title",
+      "order_in_section": 0,
+      "text": "Scale Is Not the Goal",
+      "x": 62.0,
+      "y": 605.16098,
+      "width": 144.32661,
+      "height": 14.986,
+      "typography": {
+        "font_family": "Noto Sans",
+        "font_role": "section_header",
+        "font_size": 36.0,
+        "default_size": 36.0,
+        "minimum_size": 32.0,
+        "size_source": "design_system_default",
+        "font_weight": 700,
+        "line_height": 42.48,
+        "alignment": "left",
+        "unit": "pt"
+      },
+      "lines": [
+        "Scale Is Not the Goal"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Scale Is Not the Goal",
+          "x": 62.0,
+          "y": 605.16098,
+          "width": 144.32661,
+          "height": 14.986
+        }
+      ],
+      "overflow": {
+        "overflow": false,
+        "reason": null,
+        "required_width": 144.32661,
+        "required_height": 14.986,
+        "available_width": 262.2,
+        "available_height": 46.41016
+      }
+    },
+    {
+      "id": "text-block-0006",
+      "section_id": "poster-sec-002",
+      "region_id": "layout-text-0004",
+      "content_kind": "problem_statement",
+      "order_in_section": 1,
+      "text": "The practically useful model depends on inference budget, not training compute alone.",
+      "x": 62.0,
+      "y": 623.674758,
+      "width": 252.51664,
+      "height": 21.674667,
+      "typography": {
+        "font_family": "Noto Sans",
+        "font_role": "body",
+        "font_size": 24.0,
+        "default_size": 24.0,
+        "minimum_size": 24.0,
+        "size_source": "design_system_default",
+        "font_weight": 600,
+        "line_height": 30.72,
+        "alignment": "left",
+        "unit": "pt"
+      },
+      "lines": [
+        "The practically useful model depends on inference budget,",
+        "not training compute alone."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "The practically useful model depends on inference budget,",
+          "x": 62.0,
+          "y": 623.674758,
+          "width": 252.51664,
+          "height": 10.837333
+        },
+        {
+          "line_index": 2,
+          "text": "not training compute alone.",
+          "x": 62.0,
+          "y": 634.512091,
+          "width": 118.83136,
+          "height": 10.837333
+        }
+      ],
+      "overflow": {
+        "overflow": false,
+        "reason": null,
+        "required_width": 252.51664,
+        "required_height": 21.674667,
+        "available_width": 262.2,
+        "available_height": 27.896382
+      },
+      "content_block_id": "content-0004"
+    },
+    {
+      "id": "text-block-0007",
+      "section_id": "poster-sec-003",
+      "region_id": "layout-text-0005",
+      "content_kind": "section_title",
+      "order_in_section": 0,
+      "text": "A Family for Inference Budgets",
+      "x": 378.2,
+      "y": 605.16098,
+      "width": 208.20888,
+      "height": 14.986,
+      "typography": {
+        "font_family": "Noto Sans",
+        "font_role": "section_header",
+        "font_size": 36.0,
+        "default_size": 36.0,
+        "minimum_size": 32.0,
+        "size_source": "design_system_default",
+        "font_weight": 700,
+        "line_height": 42.48,
+        "alignment": "left",
+        "unit": "pt"
+      },
+      "lines": [
+        "A Family for Inference Budgets"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "A Family for Inference Budgets",
+          "x": 378.2,
+          "y": 605.16098,
+          "width": 208.20888,
+          "height": 14.986
+        }
+      ],
+      "overflow": {
+        "overflow": false,
+        "reason": null,
+        "required_width": 208.20888,
+        "required_height": 14.986,
+        "available_width": 432.6,
+        "available_height": 46.0
+      }
+    },
+    {
+      "id": "text-block-0008",
+      "section_id": "poster-sec-003",
+      "region_id": "layout-text-0005",
+      "content_kind": "method_steps",
+      "order_in_section": 1,
+      "text": "LLaMA combines longer training with documented public data across a family of model sizes.",
+      "x": 378.2,
+      "y": 623.674758,
+      "width": 390.821333,
+      "height": 10.837333,
+      "typography": {
+        "font_family": "Noto Sans",
+        "font_role": "bullet",
+        "font_size": 24.0,
+        "default_size": 24.0,
+        "minimum_size": 24.0,
+        "size_source": "design_system_default",
+        "font_weight": 400,
+        "line_height": 30.72,
+        "alignment": "left",
+        "unit": "pt"
+      },
+      "lines": [
+        "LLaMA combines longer training with documented public data across a family of model sizes."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "LLaMA combines longer training with documented public data across a family of model sizes.",
+          "x": 378.2,
+          "y": 623.674758,
+          "width": 390.821333,
+          "height": 10.837333
+        }
+      ],
+      "overflow": {
+        "overflow": false,
+        "reason": null,
+        "required_width": 390.821333,
+        "required_height": 10.837333,
+        "available_width": 432.6,
+        "available_height": 27.486222
+      },
+      "content_block_id": "content-0005"
+    },
+    {
+      "id": "text-block-0009",
+      "section_id": "poster-sec-004",
+      "region_id": "layout-text-0006",
+      "content_kind": "section_title",
+      "order_in_section": 0,
+      "text": "Spend Tokens, Save Parameters",
+      "x": 378.2,
+      "y": 681.16098,
+      "width": 201.37374,
+      "height": 14.986,
+      "typography": {
+        "font_family": "Noto Sans",
+        "font_role": "section_header",
+        "font_size": 36.0,
+        "default_size": 36.0,
+        "minimum_size": 32.0,
+        "size_source": "design_system_default",
+        "font_weight": 700,
+        "line_height": 42.48,
+        "alignment": "left",
+        "unit": "pt"
+      },
+      "lines": [
+        "Spend Tokens, Save Parameters"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Spend Tokens, Save Parameters",
+          "x": 378.2,
+          "y": 681.16098,
+          "width": 201.37374,
+          "height": 14.986
+        }
+      ],
+      "overflow": {
+        "overflow": false,
+        "reason": null,
+        "required_width": 201.37374,
+        "required_height": 14.986,
+        "available_width": 432.6,
+        "available_height": 46.0
+      }
+    },
+    {
+      "id": "text-block-0010",
+      "section_id": "poster-sec-004",
+      "region_id": "layout-text-0006",
+      "content_kind": "section_lede",
+      "order_in_section": 1,
+      "text": "Training a smaller model longer can improve its deployment trade-off.",
+      "x": 378.2,
+      "y": 699.674758,
+      "width": 304.50536,
+      "height": 10.837333,
+      "typography": {
+        "font_family": "Noto Sans",
+        "font_role": "body",
+        "font_size": 24.0,
+        "default_size": 24.0,
+        "minimum_size": 24.0,
+        "size_source": "design_system_default",
+        "font_weight": 600,
+        "line_height": 30.72,
+        "alignment": "left",
+        "unit": "pt"
+      },
+      "lines": [
+        "Training a smaller model longer can improve its deployment trade-off."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Training a smaller model longer can improve its deployment trade-off.",
+          "x": 378.2,
+          "y": 699.674758,
+          "width": 304.50536,
+          "height": 10.837333
+        }
+      ],
+      "overflow": {
+        "overflow": false,
+        "reason": null,
+        "required_width": 304.50536,
+        "required_height": 10.837333,
+        "available_width": 432.6,
+        "available_height": 27.486222
+      },
+      "content_block_id": "content-0006"
+    },
+    {
+      "id": "text-block-0011",
+      "section_id": "poster-sec-005",
+      "region_id": "layout-text-0007",
+      "content_kind": "section_title",
+      "order_in_section": 0,
+      "text": "Accessible Models Were Missing",
+      "x": 864.8,
+      "y": 160.44,
+      "width": 210.969225,
+      "height": 14.986,
+      "typography": {
+        "font_family": "Noto Sans",
+        "font_role": "section_header",
+        "font_size": 36.0,
+        "default_size": 36.0,
+        "minimum_size": 32.0,
+        "size_source": "design_system_default",
+        "font_weight": 700,
+        "line_height": 42.48,
+        "alignment": "left",
+        "unit": "pt"
+      },
+      "lines": [
+        "Accessible Models Were Missing"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Accessible Models Were Missing",
+          "x": 864.8,
+          "y": 160.44,
+          "width": 210.969225,
+          "height": 14.986
+        }
+      ],
+      "overflow": {
+        "overflow": false,
+        "reason": null,
+        "required_width": 210.969225,
+        "required_height": 14.986,
+        "available_width": 262.2,
+        "available_height": 46.41016
+      }
+    },
+    {
+      "id": "text-block-0012",
+      "section_id": "poster-sec-005",
+      "region_id": "layout-text-0007",
+      "content_kind": "section_lede",
+      "order_in_section": 1,
+      "text": "Competitive foundation models should not depend on inaccessible proprietary training corpora.",
+      "x": 864.8,
+      "y": 178.953778,
+      "width": 223.32696,
+      "height": 21.674667,
+      "typography": {
+        "font_family": "Noto Sans",
+        "font_role": "body",
+        "font_size": 24.0,
+        "default_size": 24.0,
+        "minimum_size": 24.0,
+        "size_source": "design_system_default",
+        "font_weight": 600,
+        "line_height": 30.72,
+        "alignment": "left",
+        "unit": "pt"
+      },
+      "lines": [
+        "Competitive foundation models should not depend on",
+        "inaccessible proprietary training corpora."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Competitive foundation models should not depend on",
+          "x": 864.8,
+          "y": 178.953778,
+          "width": 223.32696,
+          "height": 10.837333
+        },
+        {
+          "line_index": 2,
+          "text": "inaccessible proprietary training corpora.",
+          "x": 864.8,
+          "y": 189.791111,
+          "width": 188.78296,
+          "height": 10.837333
+        }
+      ],
+      "overflow": {
+        "overflow": false,
+        "reason": null,
+        "required_width": 223.32696,
+        "required_height": 21.674667,
+        "available_width": 262.2,
+        "available_height": 27.896382
+      },
+      "content_block_id": "content-0007"
+    }
+  ],
+  "quality": {
+    "status": "complete",
+    "input_validation": {
+      "layout_valid": true,
+      "poster_content_valid": true,
+      "document_id_match": true,
+      "content_coverage_complete": true
+    },
+    "coverage": {
+      "section_title_count": 5,
+      "content_block_count": 7,
+      "laid_out_section_title_count": 5,
+      "laid_out_content_block_count": 7
+    },
+    "overflow": {
+      "any_overflow": false,
+      "overflow_block_count": 0,
+      "overflow_block_ids": []
+    },
+    "feasibility": {
+      "status": "passed",
+      "checks": {
+        "minimum_font_sizes": "passed",
+        "text_region_capacity": "passed",
+        "visual_caption_capacity": "passed",
+        "section_component_capacity": "passed",
+        "content_occupancy": "warning"
+      },
+      "error_count": 0,
+      "warning_count": 2,
+      "issues": [
+        {
+          "code": "LOW_CONTENT_OCCUPANCY",
+          "severity": "warning",
+          "path": "$.sections.poster-sec-003.estimated_occupancy_ratio",
+          "message": "estimated occupancy 0.255 is below 0.300",
+          "section_id": "poster-sec-003",
+          "component_id": "poster-sec-003"
+        },
+        {
+          "code": "LOW_CONTENT_OCCUPANCY",
+          "severity": "warning",
+          "path": "$.sections.poster-sec-004.estimated_occupancy_ratio",
+          "message": "estimated occupancy 0.219 is below 0.300",
+          "section_id": "poster-sec-004",
+          "component_id": "poster-sec-004"
+        }
+      ]
+    },
+    "errors": [],
+    "warnings": [
+      {
+        "code": "LOW_CONTENT_OCCUPANCY",
+        "severity": "warning",
+        "path": "$.sections.poster-sec-003.estimated_occupancy_ratio",
+        "message": "estimated occupancy 0.255 is below 0.300",
+        "section_id": "poster-sec-003",
+        "component_id": "poster-sec-003"
+      },
+      {
+        "code": "LOW_CONTENT_OCCUPANCY",
+        "severity": "warning",
+        "path": "$.sections.poster-sec-004.estimated_occupancy_ratio",
+        "message": "estimated occupancy 0.219 is below 0.300",
+        "section_id": "poster-sec-004",
+        "component_id": "poster-sec-004"
+      }
+    ]
+  }
+}

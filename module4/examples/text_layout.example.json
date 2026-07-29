@@ -1,0 +1,241 @@
+{
+  "artifact_type": "paper2poster.text_layout",
+  "schema_version": "2.0.0",
+  "document_id": "sha256:dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+  "source": {
+    "layout_path": "layout.json",
+    "layout_sha256": "4540db8eb0401f943df23ebd25d7e1b9367ef06943b5073097e076c4e1529331",
+    "layout_schema_version": "2.1.0",
+    "poster_content_path": "poster_content.json",
+    "poster_content_sha256": "bb5cf598d1f234016d32a337fab5538c477319b85a8423ee640ecb16a7cc3c1a",
+    "poster_content_schema_version": "3.0.0"
+  },
+  "provenance": {
+    "method": "deterministic_typography",
+    "module": "poster_typography_engine",
+    "skill": "paper2poster",
+    "skill_version": "1.0.0",
+    "generated_at": "2026-01-01T00:00:00Z"
+  },
+  "language": "en",
+  "coordinate_system": {
+    "origin": "top_left",
+    "geometry_unit": "mm",
+    "font_unit": "pt"
+  },
+  "measurement": {
+    "engine": "unicode_width_estimator",
+    "engine_version": "1.0.0",
+    "mode": "estimated",
+    "font_dependency": "none",
+    "design_system_id": "paper2poster.a0",
+    "design_system_version": "1.0.0",
+    "max_text_measure_width": 460.0,
+    "max_text_measure_width_unit": "mm",
+    "font_roles": {
+      "poster_title": {
+        "default_size_pt": 80.0,
+        "minimum_size_pt": 72.0
+      },
+      "section_header": {
+        "default_size_pt": 36.0,
+        "minimum_size_pt": 32.0
+      },
+      "body": {
+        "default_size_pt": 24.0,
+        "minimum_size_pt": 24.0
+      },
+      "bullet": {
+        "default_size_pt": 24.0,
+        "minimum_size_pt": 24.0
+      },
+      "caption": {
+        "default_size_pt": 18.0,
+        "minimum_size_pt": 18.0
+      }
+    }
+  },
+  "text_blocks": [
+    {
+      "id": "text-block-0001",
+      "section_id": "poster-sec-001",
+      "region_id": "layout-text-0001",
+      "content_kind": "section_title",
+      "order_in_section": 0,
+      "text": "Memory Augmented Agents",
+      "x": 20.0,
+      "y": 20.0,
+      "width": 135.38835,
+      "height": 12.7,
+      "typography": {
+        "font_family": "Noto Sans",
+        "font_role": "section_header",
+        "font_size": 36.0,
+        "default_size": 36.0,
+        "minimum_size": 32.0,
+        "size_source": "design_system_default",
+        "font_weight": 700,
+        "line_height": 42.48,
+        "alignment": "left",
+        "unit": "pt"
+      },
+      "lines": [
+        "Memory Augmented Agents"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Memory Augmented Agents",
+          "x": 20.0,
+          "y": 20.0,
+          "width": 135.38835,
+          "height": 12.7
+        }
+      ],
+      "overflow": {
+        "overflow": false,
+        "reason": null,
+        "required_width": 135.38835,
+        "required_height": 12.7,
+        "available_width": 170.0,
+        "available_height": 100.0
+      }
+    },
+    {
+      "id": "text-block-0002",
+      "section_id": "poster-sec-001",
+      "region_id": "layout-text-0001",
+      "content_kind": "headline",
+      "order_in_section": 1,
+      "text": "Memory augmented agents improve reasoning",
+      "x": 20.0,
+      "y": 36.227778,
+      "width": 140.16228,
+      "height": 20.461111,
+      "typography": {
+        "font_family": "Noto Sans",
+        "font_role": "body",
+        "font_size": 24.0,
+        "default_size": 24.0,
+        "minimum_size": 24.0,
+        "size_source": "design_system_default",
+        "font_weight": 600,
+        "line_height": 30.72,
+        "alignment": "left",
+        "unit": "pt"
+      },
+      "lines": [
+        "Memory augmented agents improve",
+        "reasoning"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Memory augmented agents improve",
+          "x": 20.0,
+          "y": 36.227778,
+          "width": 140.16228,
+          "height": 10.230556
+        },
+        {
+          "line_index": 2,
+          "text": "reasoning",
+          "x": 20.0,
+          "y": 46.458333,
+          "width": 41.97096,
+          "height": 10.230556
+        }
+      ],
+      "overflow": {
+        "overflow": false,
+        "reason": null,
+        "required_width": 140.16228,
+        "required_height": 20.461111,
+        "available_width": 170.0,
+        "available_height": 83.772222
+      },
+      "content_block_id": "content-0001"
+    },
+    {
+      "id": "text-block-0003",
+      "section_id": "poster-sec-001",
+      "region_id": "layout-text-0001",
+      "content_kind": "bullet",
+      "order_in_section": 2,
+      "text": "Retrieved evidence supports structured decisions.",
+      "x": 20.0,
+      "y": 59.511111,
+      "width": 162.2425,
+      "height": 8.466667,
+      "typography": {
+        "font_family": "Noto Sans",
+        "font_role": "bullet",
+        "font_size": 24.0,
+        "default_size": 24.0,
+        "minimum_size": 24.0,
+        "size_source": "design_system_default",
+        "font_weight": 400,
+        "line_height": 30.72,
+        "alignment": "left",
+        "unit": "pt"
+      },
+      "lines": [
+        "Retrieved evidence supports structured decisions."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Retrieved evidence supports structured decisions.",
+          "x": 20.0,
+          "y": 59.511111,
+          "width": 162.2425,
+          "height": 8.466667
+        }
+      ],
+      "overflow": {
+        "overflow": false,
+        "reason": null,
+        "required_width": 162.2425,
+        "required_height": 8.466667,
+        "available_width": 170.0,
+        "available_height": 60.488889
+      },
+      "content_block_id": "content-0002"
+    }
+  ],
+  "quality": {
+    "status": "complete",
+    "input_validation": {
+      "layout_valid": true,
+      "poster_content_valid": true,
+      "document_id_match": true,
+      "content_coverage_complete": true
+    },
+    "coverage": {
+      "section_title_count": 1,
+      "content_block_count": 2,
+      "laid_out_section_title_count": 1,
+      "laid_out_content_block_count": 2
+    },
+    "overflow": {
+      "any_overflow": false,
+      "overflow_block_count": 0,
+      "overflow_block_ids": []
+    },
+    "feasibility": {
+      "status": "passed",
+      "checks": {
+        "minimum_font_sizes": "passed",
+        "text_region_capacity": "passed",
+        "visual_caption_capacity": "passed",
+        "section_component_capacity": "passed",
+        "content_occupancy": "passed"
+      },
+      "error_count": 0,
+      "warning_count": 0,
+      "issues": []
+    },
+    "errors": [],
+    "warnings": []
+  }
+}

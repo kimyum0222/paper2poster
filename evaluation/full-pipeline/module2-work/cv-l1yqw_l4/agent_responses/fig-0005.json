@@ -1,0 +1,47 @@
+{
+  "source_id": "fig-0005",
+  "analysis": {
+    "semantic_role": {
+      "primary": "method",
+      "secondary": []
+    },
+    "content_type": "method_description",
+    "semantic_description": "The figure compares the basic two-layer residual block with the three-layer bottleneck block used by deeper ResNet-50/101/152 models.",
+    "key_message": "Bottleneck blocks preserve residual learning while making very deep networks computationally practical.",
+    "importance": {
+      "score": 0.73,
+      "level": "high",
+      "rationale": "Agent-authored evaluation annotation grounded in the source."
+    },
+    "claim_ids": [
+      "clm-0001"
+    ],
+    "evidence_ids": [],
+    "confidence": {
+      "score": 0.9,
+      "basis": "explicit",
+      "uncertainties": []
+    },
+    "audience_question": "How does the bottleneck residual block enable deeper ResNet models?",
+    "communication_role": "explain_method"
+  },
+  "figure_analysis": {
+    "analysis_id": "fig-analysis-0005",
+    "source_id": "fig-0005",
+    "visual_form": "architecture",
+    "scientific_role": "method",
+    "experiment_role": null,
+    "explanation": "The figure compares the basic two-layer residual block with the three-layer bottleneck block used by deeper ResNet-50/101/152 models.",
+    "audience_question": "How does the bottleneck residual block enable deeper ResNet models?",
+    "communication_role": "explain_method",
+    "claim_ids": [
+      "clm-0001"
+    ],
+    "evidence_ids": [],
+    "confidence": {
+      "score": 0.9,
+      "basis": "explicit",
+      "uncertainties": []
+    }
+  }
+}

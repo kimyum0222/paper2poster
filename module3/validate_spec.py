@@ -39,6 +39,7 @@ LAYOUT_POSITIONS = {
         "left_support",
         "center_focus",
         "right_support",
+        "bottom_evidence",
     },
     "story_flow": {"flow_start", "flow_middle", "flow_end"},
 }
@@ -46,17 +47,26 @@ LAYOUT_POSITIONS = {
 REQUIRED_LAYOUT_POSITIONS = {
     "three_column": {"column_1", "column_2", "column_3"},
     "two_column": {"column_1", "column_2"},
-    "central_method": {"center_focus"},
+    "central_method": {"center_focus", "bottom_evidence"},
     "story_flow": {"flow_start", "flow_middle", "flow_end"},
 }
 
 NARRATIVE_VISUAL_DISPLAY_ROLES = {
+    "establish_context": {"context"},
     "establish_problem": {"context"},
-    "reveal_gap": {"context"},
-    "explain_insight": {"focal_insight", "context"},
-    "explain_solution": {"focal_method"},
+    "explain_concept": {"focal_insight", "context"},
+    "explain_method": {"focal_method"},
+    "illustrate_pipeline": {"focal_method"},
+    "show_system": {"focal_method"},
+    "support_argument": {
+        "focal_insight",
+        "primary_evidence",
+        "supporting_evidence",
+    },
     "show_evidence": {"primary_evidence", "supporting_evidence"},
+    "highlight_result": {"primary_evidence"},
     "compare_results": {"comparison", "primary_evidence"},
+    "illustrate_example": {"context", "supporting_evidence"},
 }
 
 HERO_DISPLAY_ROLES = {
@@ -250,7 +260,7 @@ def load_layout_inputs(
         block["visual_source_id"]
         for section in content["sections"]
         for block in section["content_blocks"]
-        if block["type"] == "caption"
+        if block["type"] == "figure_caption"
     ]
     if set(captioned_visuals) != selected_visuals:
         _error(
@@ -301,7 +311,7 @@ def _caption_index(
     result: dict[str, dict[str, str]] = {}
     for section in content["sections"]:
         for block in section["content_blocks"]:
-            if block["type"] != "caption":
+            if block["type"] != "figure_caption":
                 continue
             result[block["visual_source_id"]] = {
                 "section_id": section["id"],
@@ -369,6 +379,12 @@ def validate_spec_payload(
     narrative_sections = {
         section["id"]: section for section in narrative["sections"]
     }
+    content_sections = {
+        section["id"]: section for section in content["sections"]
+    }
+    visuals_by_section: dict[str, list[dict[str, Any]]] = {}
+    for visual in visuals:
+        visuals_by_section.setdefault(visual["section_id"], []).append(visual)
     allowed_positions = LAYOUT_POSITIONS[layout_type]
     used_positions: set[str] = set()
     positions_to_orders: dict[str, list[int]] = {}
@@ -410,20 +426,124 @@ def validate_spec_payload(
                     f"{base}.space_weight",
                     "essential narrative section requires weight 2 or 3",
                 )
-        elif importance == "supporting":
-            if section["priority"] == "primary":
+        elif importance == "high":
+            if section["space_weight"] < 2:
                 _error(
                     errors,
-                    "SUPPORTING_SECTION_PRIORITY",
-                    f"{base}.priority",
-                    "supporting narrative section cannot be primary",
+                    "HIGH_IMPORTANCE_SECTION_SPACE",
+                    f"{base}.space_weight",
+                    "high-importance section requires weight 2 or 3",
                 )
-        elif section["priority"] != "supporting":
+        elif importance == "low" and section["priority"] != "supporting":
             _error(
                 errors,
-                "OPTIONAL_SECTION_PRIORITY",
+                "LOW_IMPORTANCE_SECTION_PRIORITY",
                 f"{base}.priority",
-                "optional narrative section must be supporting",
+                "low-importance narrative section must be supporting",
+            )
+
+        section_visuals = visuals_by_section.get(section["id"], [])
+        section_visual_ids = {
+            visual["source_id"] for visual in section_visuals
+        }
+        content_section = content_sections.get(section["id"])
+        content_block_ids = (
+            {
+                block["block_id"]
+                for block in content_section["content_blocks"]
+            }
+            if content_section is not None
+            else set()
+        )
+        expected_order_ids = content_block_ids | section_visual_ids
+        actual_order_ids = set(section["content_order"])
+        if actual_order_ids != expected_order_ids:
+            _error(
+                errors,
+                "SECTION_CONTENT_ORDER_MISMATCH",
+                f"{base}.content_order",
+                (
+                    f"expected IDs {sorted(expected_order_ids)}, got "
+                    f"{sorted(actual_order_ids)}"
+                ),
+            )
+
+        if section_visuals:
+            if section["composition"] == "text_only":
+                _error(
+                    errors,
+                    "TEXT_ONLY_SECTION_HAS_VISUAL",
+                    f"{base}.composition",
+                    sorted(section_visual_ids).__repr__(),
+                )
+            if section["target_visual_share"] == "none":
+                _error(
+                    errors,
+                    "VISUAL_SECTION_SHARE_NONE",
+                    f"{base}.target_visual_share",
+                    sorted(section_visual_ids).__repr__(),
+                )
+        else:
+            if section["target_visual_share"] != "none":
+                _error(
+                    errors,
+                    "TEXT_SECTION_VISUAL_SHARE",
+                    f"{base}.target_visual_share",
+                    "section without visuals must use none",
+                )
+            if section["visual_text_relation"] != "stacked":
+                _error(
+                    errors,
+                    "TEXT_SECTION_RELATION",
+                    f"{base}.visual_text_relation",
+                    "section without visuals must use stacked",
+                )
+
+        if (
+            section["composition"] in {"comparison_pair", "result_grid"}
+            and len(section_visuals) < 2
+        ):
+            _warning(
+                warnings,
+                "COMPOSITION_HAS_FEW_VISUALS",
+                f"{base}.composition",
+                (
+                    f"{section['composition']} normally benefits from "
+                    "multiple selected visuals"
+                ),
+                source_ids=section_visual_ids,
+            )
+        has_annotation = (
+            content_section is not None
+            and any(
+                block["type"] == "figure_annotation"
+                for block in content_section["content_blocks"]
+            )
+        )
+        if (
+            section["visual_text_relation"] == "overlay_callout"
+            and not has_annotation
+        ):
+            _warning(
+                warnings,
+                "OVERLAY_CALLOUT_WITHOUT_ANNOTATION",
+                f"{base}.visual_text_relation",
+                "overlay_callout has no grounded figure_annotation block",
+                source_ids=section_visual_ids,
+            )
+        if (
+            section["composition"]
+            != narrative_section["preferred_composition"]
+        ):
+            _warning(
+                warnings,
+                "PREFERRED_COMPOSITION_OVERRIDDEN",
+                f"{base}.composition",
+                (
+                    f"narrative preferred "
+                    f"{narrative_section['preferred_composition']}"
+                ),
+                source_ids=section_visual_ids,
             )
 
     if primary_count == 0:
@@ -546,10 +666,10 @@ def validate_spec_payload(
                 f"{base}.size_level",
                 source_id,
             )
-        if importance == "optional" and size_level in {"large", "hero"}:
+        if importance == "low" and size_level in {"large", "hero"}:
             _error(
                 errors,
-                "OPTIONAL_VISUAL_TOO_LARGE",
+                "LOW_IMPORTANCE_VISUAL_TOO_LARGE",
                 f"{base}.size_level",
                 source_id,
             )
@@ -632,6 +752,25 @@ def spec_coverage(
     allocated_visuals = {
         visual["source_id"] for visual in visuals
     }
+    visuals_per_section = Counter(
+        visual["section_id"] for visual in visuals
+    )
+    content_sections = {
+        section["id"]: section for section in content["sections"]
+    }
+
+    def content_order_complete(section: Mapping[str, Any]) -> bool:
+        section_id = section["id"]
+        expected = {
+            block["block_id"]
+            for block in content_sections[section_id]["content_blocks"]
+        } | {
+            visual["source_id"]
+            for visual in visuals
+            if visual["section_id"] == section_id
+        }
+        return set(section["content_order"]) == expected
+
     return {
         "section_count": len(expected_sections),
         "allocated_section_count": len(allocated_sections),
@@ -642,6 +781,12 @@ def spec_coverage(
         ),
         "hero_visual_count": sum(
             visual["size_level"] == "hero" for visual in visuals
+        ),
+        "multi_visual_section_count": sum(
+            count > 1 for count in visuals_per_section.values()
+        ),
+        "content_order_complete_ratio": _ratio(
+            content_order_complete(section) for section in sections
         ),
         "allocated_section_ratio": _ratio(
             section_id in allocated_sections

@@ -1,0 +1,19 @@
+{
+  "artifact_type": "paper2poster.preview_manifest",
+  "schema_version": "1.0.0",
+  "source_svg_path": "poster.svg",
+  "source_svg_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "output_png_path": "preview.png",
+  "output_png_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+  "render_backend": "cairosvg",
+  "render_backend_version": "2.9.0",
+  "image_size": {
+    "width": 7022,
+    "height": 4967,
+    "unit": "px",
+    "color_mode": "RGBA"
+  },
+  "dpi": 150,
+  "timestamp": "2026-01-01T00:00:00Z",
+  "warnings": []
+}

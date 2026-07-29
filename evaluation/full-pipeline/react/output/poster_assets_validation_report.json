@@ -1,0 +1,12 @@
+{
+  "valid": true,
+  "schema_version": "1.0.0",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "source_hashes_checked": true,
+  "asset_files_checked": true,
+  "checked_asset_file_count": 3,
+  "selected_visual_count": 3,
+  "registered_asset_count": 3,
+  "errors": [],
+  "warnings": []
+}

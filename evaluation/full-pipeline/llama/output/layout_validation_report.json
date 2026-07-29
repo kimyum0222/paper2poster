@@ -1,0 +1,31 @@
+{
+  "valid": true,
+  "schema_version": "2.1.0",
+  "layout_path": "layout.json",
+  "errors": [],
+  "warnings": [
+    {
+      "code": "LOW_SECTION_OCCUPANCY",
+      "path": "$.sections.poster-sec-003",
+      "message": "estimated occupancy 0.255 is below 0.30; section extent was content-capped rather than stretched to fill its region",
+      "section_id": "poster-sec-003"
+    },
+    {
+      "code": "LOW_SECTION_OCCUPANCY",
+      "path": "$.sections.poster-sec-004",
+      "message": "estimated occupancy 0.219 is below 0.30; section extent was content-capped rather than stretched to fill its region",
+      "section_id": "poster-sec-004"
+    }
+  ],
+  "checks": {
+    "in_bounds": true,
+    "no_overlaps": true,
+    "template_rules_satisfied": true,
+    "asset_metadata_consistent": true,
+    "composition_feasible": true,
+    "visual_coverage_satisfied": true,
+    "hero_rules_satisfied": true,
+    "content_occupancy_estimated": true,
+    "overflow": false
+  }
+}

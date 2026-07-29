@@ -1,0 +1,45 @@
+{
+  "source_id": "fig-0003",
+  "analysis": {
+    "semantic_role": {
+      "primary": "method",
+      "secondary": [
+        "evidence"
+      ]
+    },
+    "content_type": "benchmark_description",
+    "semantic_description": "Formatted one-shot Natural Questions and TriviaQA examples show the context, question-answer demonstrations, and target expected by the evaluation protocol.",
+    "key_message": "The figure makes the closed-book QA prompting and answer format concrete.",
+    "importance": {
+      "score": 0.43,
+      "level": "low",
+      "rationale": "Agent-authored evaluation annotation grounded in the source."
+    },
+    "claim_ids": [],
+    "evidence_ids": [],
+    "confidence": {
+      "score": 0.9,
+      "basis": "explicit",
+      "uncertainties": []
+    },
+    "audience_question": "How are one-shot question-answering examples formatted for evaluation?",
+    "communication_role": "illustrate_example"
+  },
+  "figure_analysis": {
+    "analysis_id": "fig-analysis-0003",
+    "source_id": "fig-0003",
+    "visual_form": "illustration",
+    "scientific_role": "method",
+    "experiment_role": "qualitative",
+    "explanation": "Formatted one-shot Natural Questions and TriviaQA examples show the context, question-answer demonstrations, and target expected by the evaluation protocol.",
+    "audience_question": "How are one-shot question-answering examples formatted for evaluation?",
+    "communication_role": "illustrate_example",
+    "claim_ids": [],
+    "evidence_ids": [],
+    "confidence": {
+      "score": 0.9,
+      "basis": "explicit",
+      "uncertainties": []
+    }
+  }
+}

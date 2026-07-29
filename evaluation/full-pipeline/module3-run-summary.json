@@ -1,0 +1,47 @@
+[
+  {
+    "case": "react",
+    "layout_type": "story_flow",
+    "narrative_valid": true,
+    "content_valid": true,
+    "spec_valid": true,
+    "poster_assets_valid": true,
+    "registered_asset_count": 3,
+    "story_archetype": "system_pipeline",
+    "selected_visuals": [
+      "fig-0001",
+      "tbl-0001",
+      "tbl-0002"
+    ]
+  },
+  {
+    "case": "resnet",
+    "layout_type": "central_method",
+    "narrative_valid": true,
+    "content_valid": true,
+    "spec_valid": true,
+    "poster_assets_valid": true,
+    "registered_asset_count": 4,
+    "story_archetype": "method_first",
+    "selected_visuals": [
+      "fig-0002",
+      "fig-0001",
+      "fig-0004",
+      "tbl-0003"
+    ]
+  },
+  {
+    "case": "llama",
+    "layout_type": "three_column",
+    "narrative_valid": true,
+    "content_valid": true,
+    "spec_valid": true,
+    "poster_assets_valid": true,
+    "registered_asset_count": 2,
+    "story_archetype": "benchmark_evidence",
+    "selected_visuals": [
+      "fig-0002",
+      "tbl-0003"
+    ]
+  }
+]

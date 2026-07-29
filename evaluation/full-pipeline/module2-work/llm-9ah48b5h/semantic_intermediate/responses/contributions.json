@@ -1,0 +1,51 @@
+{
+  "contributions": [
+    {
+      "contribution_id": "con-0001",
+      "description": "A released family of 7B, 13B, 33B, and 65B foundation language models targeting different inference budgets.",
+      "type": "system",
+      "importance": {
+        "score": 0.97,
+        "level": "essential",
+        "rationale": "Importance among the paper's claimed contributions."
+      },
+      "source_ids": [
+        "sec-0001-p0001",
+        "sec-0002-p0006"
+      ],
+      "claim_ids": [
+        "clm-0001",
+        "clm-0002"
+      ],
+      "confidence": {
+        "score": 0.9,
+        "basis": "explicit",
+        "uncertainties": []
+      }
+    },
+    {
+      "contribution_id": "con-0002",
+      "description": "An empirical scaling analysis showing that smaller models trained longer remain competitive and can be preferable for inference.",
+      "type": "analysis",
+      "importance": {
+        "score": 0.9,
+        "level": "essential",
+        "rationale": "Importance among the paper's claimed contributions."
+      },
+      "source_ids": [
+        "sec-0002-p0002",
+        "fig-0001",
+        "fig-0002"
+      ],
+      "claim_ids": [
+        "clm-0001",
+        "clm-0002"
+      ],
+      "confidence": {
+        "score": 0.9,
+        "basis": "explicit",
+        "uncertainties": []
+      }
+    }
+  ]
+}

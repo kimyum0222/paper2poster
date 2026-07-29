@@ -1,0 +1,560 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://paper2poster.dev/schemas/render-report-2.0.0.json",
+  "title": "Paper2Poster deterministic render validation report",
+  "description": "Geometry-only compatibility validation or full template-aware validation of poster.svg and its immutable render inputs.",
+  "type": "object",
+  "required": [
+    "artifact_type",
+    "schema_version",
+    "document_id",
+    "validation_mode",
+    "source",
+    "provenance",
+    "valid",
+    "status",
+    "checks",
+    "issues",
+    "summary"
+  ],
+  "properties": {
+    "artifact_type": {
+      "const": "paper2poster.render_report"
+    },
+    "schema_version": {
+      "const": "2.0.0"
+    },
+    "document_id": {
+      "$ref": "#/$defs/documentId"
+    },
+    "validation_mode": {
+      "enum": [
+        "geometry_only",
+        "full"
+      ]
+    },
+    "source": {
+      "$ref": "#/$defs/source"
+    },
+    "provenance": {
+      "$ref": "#/$defs/provenance"
+    },
+    "valid": {
+      "type": "boolean"
+    },
+    "status": {
+      "enum": [
+        "passed",
+        "failed"
+      ]
+    },
+    "checks": {
+      "$ref": "#/$defs/checks"
+    },
+    "issues": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/issue"
+      }
+    },
+    "summary": {
+      "$ref": "#/$defs/summary"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "validation_mode": {
+            "const": "full"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "source": {
+            "required": [
+              "template_path",
+              "template_sha256",
+              "template_schema_version",
+              "template_id",
+              "template_version",
+              "text_layout_path",
+              "text_layout_sha256",
+              "text_layout_schema_version",
+              "poster_content_path",
+              "poster_content_sha256",
+              "poster_content_schema_version",
+              "poster_assets_path",
+              "poster_assets_sha256",
+              "poster_assets_schema_version",
+              "render_manifest_path",
+              "render_manifest_sha256",
+              "render_manifest_schema_version"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "documentId": {
+      "type": "string",
+      "pattern": "^sha256:[a-f0-9]{64}$"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "path": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "svg_path",
+        "svg_sha256",
+        "layout_path",
+        "layout_sha256",
+        "layout_schema_version"
+      ],
+      "properties": {
+        "svg_path": {
+          "$ref": "#/$defs/path"
+        },
+        "svg_sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "layout_path": {
+          "$ref": "#/$defs/path"
+        },
+        "layout_sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "layout_schema_version": {
+          "enum": [
+            "1.0.0",
+            "2.0.0",
+            "2.1.0"
+          ]
+        },
+        "template_path": {
+          "$ref": "#/$defs/path"
+        },
+        "template_sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "template_schema_version": {
+          "$ref": "#/$defs/version"
+        },
+        "template_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "template_version": {
+          "$ref": "#/$defs/version"
+        },
+        "text_layout_path": {
+          "$ref": "#/$defs/path"
+        },
+        "text_layout_sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "text_layout_schema_version": {
+          "$ref": "#/$defs/version"
+        },
+        "poster_content_path": {
+          "$ref": "#/$defs/path"
+        },
+        "poster_content_sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "poster_content_schema_version": {
+          "$ref": "#/$defs/version"
+        },
+        "poster_assets_path": {
+          "$ref": "#/$defs/path"
+        },
+        "poster_assets_sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "poster_assets_schema_version": {
+          "$ref": "#/$defs/version"
+        },
+        "render_manifest_path": {
+          "$ref": "#/$defs/path"
+        },
+        "render_manifest_sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "render_manifest_schema_version": {
+          "const": "3.0.0"
+        }
+      },
+      "additionalProperties": false
+    },
+    "provenance": {
+      "type": "object",
+      "required": [
+        "method",
+        "module",
+        "skill",
+        "skill_version",
+        "generated_at"
+      ],
+      "properties": {
+        "method": {
+          "const": "deterministic_render_validation"
+        },
+        "module": {
+          "const": "poster_render_validator"
+        },
+        "skill": {
+          "const": "paper2poster"
+        },
+        "skill_version": {
+          "$ref": "#/$defs/version"
+        },
+        "generated_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "additionalProperties": false
+    },
+    "checkStatus": {
+      "enum": [
+        "passed",
+        "failed",
+        "not_run"
+      ]
+    },
+    "issueCount": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "svgCheck": {
+      "type": "object",
+      "required": [
+        "status",
+        "parsed",
+        "tracked_element_count",
+        "issue_count"
+      ],
+      "properties": {
+        "status": {
+          "$ref": "#/$defs/checkStatus"
+        },
+        "parsed": {
+          "type": "boolean"
+        },
+        "tracked_element_count": {
+          "$ref": "#/$defs/issueCount"
+        },
+        "issue_count": {
+          "$ref": "#/$defs/issueCount"
+        }
+      },
+      "additionalProperties": false
+    },
+    "boundsCheck": {
+      "type": "object",
+      "required": [
+        "status",
+        "checked_element_count",
+        "out_of_bounds_count",
+        "issue_count"
+      ],
+      "properties": {
+        "status": {
+          "$ref": "#/$defs/checkStatus"
+        },
+        "checked_element_count": {
+          "$ref": "#/$defs/issueCount"
+        },
+        "out_of_bounds_count": {
+          "$ref": "#/$defs/issueCount"
+        },
+        "issue_count": {
+          "$ref": "#/$defs/issueCount"
+        }
+      },
+      "additionalProperties": false
+    },
+    "overlapCheck": {
+      "type": "object",
+      "required": [
+        "status",
+        "checked_pair_count",
+        "overlap_count",
+        "issue_count"
+      ],
+      "properties": {
+        "status": {
+          "$ref": "#/$defs/checkStatus"
+        },
+        "checked_pair_count": {
+          "$ref": "#/$defs/issueCount"
+        },
+        "overlap_count": {
+          "$ref": "#/$defs/issueCount"
+        },
+        "issue_count": {
+          "$ref": "#/$defs/issueCount"
+        }
+      },
+      "additionalProperties": false
+    },
+    "imageCheck": {
+      "type": "object",
+      "required": [
+        "status",
+        "expected_visual_count",
+        "rendered_visual_count",
+        "image_reference_count",
+        "missing_count",
+        "issue_count"
+      ],
+      "properties": {
+        "status": {
+          "$ref": "#/$defs/checkStatus"
+        },
+        "expected_visual_count": {
+          "$ref": "#/$defs/issueCount"
+        },
+        "rendered_visual_count": {
+          "$ref": "#/$defs/issueCount"
+        },
+        "image_reference_count": {
+          "$ref": "#/$defs/issueCount"
+        },
+        "missing_count": {
+          "$ref": "#/$defs/issueCount"
+        },
+        "issue_count": {
+          "$ref": "#/$defs/issueCount"
+        }
+      },
+      "additionalProperties": false
+    },
+    "textCheck": {
+      "type": "object",
+      "required": [
+        "status",
+        "expected_region_count",
+        "checked_text_element_count",
+        "overflow_count",
+        "issue_count"
+      ],
+      "properties": {
+        "status": {
+          "$ref": "#/$defs/checkStatus"
+        },
+        "expected_region_count": {
+          "$ref": "#/$defs/issueCount"
+        },
+        "checked_text_element_count": {
+          "$ref": "#/$defs/issueCount"
+        },
+        "overflow_count": {
+          "$ref": "#/$defs/issueCount"
+        },
+        "issue_count": {
+          "$ref": "#/$defs/issueCount"
+        }
+      },
+      "additionalProperties": false
+    },
+    "policyCheck": {
+      "type": "object",
+      "required": [
+        "status",
+        "checked_count",
+        "failed_count",
+        "issue_count"
+      ],
+      "properties": {
+        "status": {
+          "$ref": "#/$defs/checkStatus"
+        },
+        "checked_count": {
+          "$ref": "#/$defs/issueCount"
+        },
+        "failed_count": {
+          "$ref": "#/$defs/issueCount"
+        },
+        "issue_count": {
+          "$ref": "#/$defs/issueCount"
+        }
+      },
+      "additionalProperties": false
+    },
+    "checks": {
+      "type": "object",
+      "required": [
+        "svg_validity",
+        "bounds",
+        "overlaps",
+        "images",
+        "text_overflow",
+        "font_sizes",
+        "image_coverage",
+        "asset_hashes",
+        "section_occupancy",
+        "template_composition"
+      ],
+      "properties": {
+        "svg_validity": {
+          "$ref": "#/$defs/svgCheck"
+        },
+        "bounds": {
+          "$ref": "#/$defs/boundsCheck"
+        },
+        "overlaps": {
+          "$ref": "#/$defs/overlapCheck"
+        },
+        "images": {
+          "$ref": "#/$defs/imageCheck"
+        },
+        "text_overflow": {
+          "$ref": "#/$defs/textCheck"
+        },
+        "font_sizes": {
+          "$ref": "#/$defs/policyCheck"
+        },
+        "image_coverage": {
+          "$ref": "#/$defs/policyCheck"
+        },
+        "asset_hashes": {
+          "$ref": "#/$defs/policyCheck"
+        },
+        "section_occupancy": {
+          "$ref": "#/$defs/policyCheck"
+        },
+        "template_composition": {
+          "$ref": "#/$defs/policyCheck"
+        }
+      },
+      "additionalProperties": false
+    },
+    "box": {
+      "type": "object",
+      "required": [
+        "x",
+        "y",
+        "width",
+        "height"
+      ],
+      "properties": {
+        "x": {
+          "type": "number"
+        },
+        "y": {
+          "type": "number"
+        },
+        "width": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "height": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        }
+      },
+      "additionalProperties": false
+    },
+    "issue": {
+      "type": "object",
+      "required": [
+        "code",
+        "severity",
+        "check",
+        "message"
+      ],
+      "properties": {
+        "code": {
+          "type": "string",
+          "minLength": 1
+        },
+        "severity": {
+          "enum": [
+            "error",
+            "warning"
+          ]
+        },
+        "check": {
+          "enum": [
+            "svg_validity",
+            "bounds",
+            "overlaps",
+            "images",
+            "text_overflow",
+            "font_sizes",
+            "image_coverage",
+            "asset_hashes",
+            "section_occupancy",
+            "template_composition"
+          ]
+        },
+        "message": {
+          "type": "string",
+          "minLength": 1
+        },
+        "element_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "layout_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "related_element_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "section_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "content_block_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "bbox": {
+          "$ref": "#/$defs/box"
+        }
+      },
+      "additionalProperties": false
+    },
+    "summary": {
+      "type": "object",
+      "required": [
+        "error_count",
+        "warning_count",
+        "failed_check_count"
+      ],
+      "properties": {
+        "error_count": {
+          "$ref": "#/$defs/issueCount"
+        },
+        "warning_count": {
+          "$ref": "#/$defs/issueCount"
+        },
+        "failed_check_count": {
+          "$ref": "#/$defs/issueCount"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

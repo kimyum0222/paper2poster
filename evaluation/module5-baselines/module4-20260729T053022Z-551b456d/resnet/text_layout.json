@@ -1,0 +1,856 @@
+{
+  "artifact_type": "paper2poster.text_layout",
+  "schema_version": "2.0.0",
+  "document_id": "sha256:1e0651b6810ecba34a3dbc5b5b0209226f889004607c1f203540a48d64e5a93a",
+  "source": {
+    "layout_path": "evaluation/full-pipeline/resnet/output/layout.json",
+    "layout_sha256": "21383add495eefec41b091abb92a8d4fca052fc4e8d2bdfef7340a108de25cad",
+    "layout_schema_version": "2.1.0",
+    "poster_content_path": "evaluation/full-pipeline/resnet/output/poster_content.json",
+    "poster_content_sha256": "83db85ab9c0e8d470b1206ab5ddfb66b152cb257fbdb93032602c4c27d534af4",
+    "poster_content_schema_version": "3.0.0"
+  },
+  "provenance": {
+    "method": "deterministic_typography",
+    "module": "poster_typography_engine",
+    "skill": "paper2poster",
+    "skill_version": "1.0.0",
+    "generated_at": "2026-07-29T05:21:45.554306Z"
+  },
+  "language": "en",
+  "coordinate_system": {
+    "origin": "top_left",
+    "geometry_unit": "mm",
+    "font_unit": "pt"
+  },
+  "measurement": {
+    "engine": "unicode_width_estimator",
+    "engine_version": "1.0.0",
+    "mode": "estimated",
+    "font_dependency": "none",
+    "design_system_id": "paper2poster.a0",
+    "design_system_version": "1.0.0",
+    "max_text_measure_width": 430.0,
+    "max_text_measure_width_unit": "mm",
+    "font_roles": {
+      "poster_title": {
+        "default_size_pt": 80.0,
+        "minimum_size_pt": 72.0
+      },
+      "section_header": {
+        "default_size_pt": 36.0,
+        "minimum_size_pt": 32.0
+      },
+      "body": {
+        "default_size_pt": 24.0,
+        "minimum_size_pt": 24.0
+      },
+      "bullet": {
+        "default_size_pt": 24.0,
+        "minimum_size_pt": 24.0
+      },
+      "caption": {
+        "default_size_pt": 18.0,
+        "minimum_size_pt": 18.0
+      }
+    }
+  },
+  "text_blocks": [
+    {
+      "id": "text-block-0001",
+      "section_id": "poster-sec-001",
+      "region_id": "layout-text-0001",
+      "content_kind": "section_title",
+      "order_in_section": 0,
+      "text": "Identity Shortcuts",
+      "x": 700.76,
+      "y": 178.780581,
+      "width": 128.158875,
+      "height": 14.986,
+      "typography": {
+        "font_family": "Noto Sans",
+        "font_role": "section_header",
+        "font_size": 36.0,
+        "default_size": 36.0,
+        "minimum_size": 32.0,
+        "size_source": "design_system_default",
+        "font_weight": 700,
+        "line_height": 42.48,
+        "alignment": "left",
+        "unit": "pt"
+      },
+      "lines": [
+        "Identity Shortcuts"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Identity Shortcuts",
+          "x": 700.76,
+          "y": 178.780581,
+          "width": 128.158875,
+          "height": 14.986
+        }
+      ],
+      "overflow": {
+        "overflow": false,
+        "reason": null,
+        "required_width": 128.158875,
+        "required_height": 14.986,
+        "available_width": 152.64,
+        "available_height": 294.188838
+      }
+    },
+    {
+      "id": "text-block-0002",
+      "section_id": "poster-sec-001",
+      "region_id": "layout-text-0001",
+      "content_kind": "method_steps",
+      "order_in_section": 1,
+      "text": "The block learns a residual and adds the unchanged input through a shortcut.",
+      "x": 700.76,
+      "y": 197.294359,
+      "width": 146.558,
+      "height": 32.512,
+      "typography": {
+        "font_family": "Noto Sans",
+        "font_role": "bullet",
+        "font_size": 24.0,
+        "default_size": 24.0,
+        "minimum_size": 24.0,
+        "size_source": "design_system_default",
+        "font_weight": 400,
+        "line_height": 30.72,
+        "alignment": "left",
+        "unit": "pt"
+      },
+      "lines": [
+        "The block learns a residual and",
+        "adds the unchanged input through a",
+        "shortcut."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "The block learns a residual and",
+          "x": 700.76,
+          "y": 197.294359,
+          "width": 133.858,
+          "height": 10.837333
+        },
+        {
+          "line_index": 2,
+          "text": "adds the unchanged input through a",
+          "x": 700.76,
+          "y": 208.131692,
+          "width": 146.558,
+          "height": 10.837333
+        },
+        {
+          "line_index": 3,
+          "text": "shortcut.",
+          "x": 700.76,
+          "y": 218.969025,
+          "width": 39.539333,
+          "height": 10.837333
+        }
+      ],
+      "overflow": {
+        "overflow": false,
+        "reason": null,
+        "required_width": 146.558,
+        "required_height": 32.512,
+        "available_width": 152.64,
+        "available_height": 275.67506
+      },
+      "content_block_id": "content-0001"
+    },
+    {
+      "id": "text-block-0003",
+      "section_id": "poster-sec-001",
+      "region_id": "layout-text-0002",
+      "content_kind": "figure_caption",
+      "order_in_section": 2,
+      "text": "The residual block learns a change while the identity path carries the input forward.",
+      "x": 335.6,
+      "y": 460.969419,
+      "width": 273.685,
+      "height": 7.747,
+      "typography": {
+        "font_family": "Noto Sans",
+        "font_role": "caption",
+        "font_size": 18.0,
+        "default_size": 18.0,
+        "minimum_size": 18.0,
+        "size_source": "design_system_default",
+        "font_weight": 400,
+        "line_height": 21.96,
+        "alignment": "left",
+        "unit": "pt"
+      },
+      "lines": [
+        "The residual block learns a change while the identity path carries the input forward."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "The residual block learns a change while the identity path carries the input forward.",
+          "x": 335.6,
+          "y": 460.969419,
+          "width": 273.685,
+          "height": 7.747
+        }
+      ],
+      "overflow": {
+        "overflow": false,
+        "reason": null,
+        "required_width": 273.685,
+        "required_height": 7.747,
+        "available_width": 356.16,
+        "available_height": 12.0
+      },
+      "content_block_id": "content-0002",
+      "visual_source_id": "fig-0002"
+    },
+    {
+      "id": "text-block-0004",
+      "section_id": "poster-sec-001",
+      "region_id": "layout-text-0001",
+      "content_kind": "figure_annotation",
+      "order_in_section": 3,
+      "text": "The residual block directly exposes the learned residual and identity shortcut.",
+      "x": 700.76,
+      "y": 231.923025,
+      "width": 139.192,
+      "height": 32.512,
+      "typography": {
+        "font_family": "Noto Sans",
+        "font_role": "body",
+        "font_size": 24.0,
+        "default_size": 24.0,
+        "minimum_size": 24.0,
+        "size_source": "design_system_default",
+        "font_weight": 400,
+        "line_height": 30.72,
+        "alignment": "left",
+        "unit": "pt"
+      },
+      "lines": [
+        "The residual block directly",
+        "exposes the learned residual and",
+        "identity shortcut."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "The residual block directly",
+          "x": 700.76,
+          "y": 231.923025,
+          "width": 119.126,
+          "height": 10.837333
+        },
+        {
+          "line_index": 2,
+          "text": "exposes the learned residual and",
+          "x": 700.76,
+          "y": 242.760359,
+          "width": 139.192,
+          "height": 10.837333
+        },
+        {
+          "line_index": 3,
+          "text": "identity shortcut.",
+          "x": 700.76,
+          "y": 253.597692,
+          "width": 78.909333,
+          "height": 10.837333
+        }
+      ],
+      "overflow": {
+        "overflow": false,
+        "reason": null,
+        "required_width": 139.192,
+        "required_height": 32.512,
+        "available_width": 152.64,
+        "available_height": 241.046394
+      },
+      "content_block_id": "content-0003",
+      "visual_source_id": "fig-0002"
+    },
+    {
+      "id": "text-block-0005",
+      "section_id": "poster-sec-002",
+      "region_id": "layout-text-0003",
+      "content_kind": "section_title",
+      "order_in_section": 0,
+      "text": "Depth Creates Degradation",
+      "x": 62.0,
+      "y": 159.0,
+      "width": 92.668725,
+      "height": 29.972,
+      "typography": {
+        "font_family": "Noto Sans",
+        "font_role": "section_header",
+        "font_size": 36.0,
+        "default_size": 36.0,
+        "minimum_size": 32.0,
+        "size_source": "design_system_default",
+        "font_weight": 700,
+        "line_height": 42.48,
+        "alignment": "left",
+        "unit": "pt"
+      },
+      "lines": [
+        "Depth Creates",
+        "Degradation"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Depth Creates",
+          "x": 62.0,
+          "y": 159.0,
+          "width": 92.668725,
+          "height": 14.986
+        },
+        {
+          "line_index": 2,
+          "text": "Degradation",
+          "x": 62.0,
+          "y": 173.986,
+          "width": 79.65567,
+          "height": 14.986
+        }
+      ],
+      "overflow": {
+        "overflow": false,
+        "reason": null,
+        "required_width": 92.668725,
+        "required_height": 29.972,
+        "available_width": 101.088,
+        "available_height": 110.702679
+      }
+    },
+    {
+      "id": "text-block-0006",
+      "section_id": "poster-sec-002",
+      "region_id": "layout-text-0003",
+      "content_kind": "problem_statement",
+      "order_in_section": 1,
+      "text": "Simply stacking layers can make optimization harder even when overfitting is not the cause.",
+      "x": 62.0,
+      "y": 192.499778,
+      "width": 100.00488,
+      "height": 54.186667,
+      "typography": {
+        "font_family": "Noto Sans",
+        "font_role": "body",
+        "font_size": 24.0,
+        "default_size": 24.0,
+        "minimum_size": 24.0,
+        "size_source": "design_system_default",
+        "font_weight": 600,
+        "line_height": 30.72,
+        "alignment": "left",
+        "unit": "pt"
+      },
+      "lines": [
+        "Simply stacking layers",
+        "can make optimization",
+        "harder even when",
+        "overfitting is not the",
+        "cause."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Simply stacking layers",
+          "x": 62.0,
+          "y": 192.499778,
+          "width": 100.00488,
+          "height": 10.837333
+        },
+        {
+          "line_index": 2,
+          "text": "can make optimization",
+          "x": 62.0,
+          "y": 203.337111,
+          "width": 94.30512,
+          "height": 10.837333
+        },
+        {
+          "line_index": 3,
+          "text": "harder even when",
+          "x": 62.0,
+          "y": 214.174444,
+          "width": 70.98792,
+          "height": 10.837333
+        },
+        {
+          "line_index": 4,
+          "text": "overfitting is not the",
+          "x": 62.0,
+          "y": 225.011778,
+          "width": 97.155,
+          "height": 10.837333
+        },
+        {
+          "line_index": 5,
+          "text": "cause.",
+          "x": 62.0,
+          "y": 235.849111,
+          "width": 26.3398,
+          "height": 10.837333
+        }
+      ],
+      "overflow": {
+        "overflow": false,
+        "reason": null,
+        "required_width": 100.00488,
+        "required_height": 54.186667,
+        "available_width": 101.088,
+        "available_height": 77.202901
+      },
+      "content_block_id": "content-0004"
+    },
+    {
+      "id": "text-block-0007",
+      "section_id": "poster-sec-002",
+      "region_id": "layout-text-0004",
+      "content_kind": "figure_caption",
+      "order_in_section": 2,
+      "text": "The deeper plain network has higher training error, revealing degradation rather than overfitting.",
+      "x": 172.088,
+      "y": 238.714679,
+      "width": 104.521,
+      "height": 30.988,
+      "typography": {
+        "font_family": "Noto Sans",
+        "font_role": "caption",
+        "font_size": 18.0,
+        "default_size": 18.0,
+        "minimum_size": 18.0,
+        "size_source": "design_system_default",
+        "font_weight": 400,
+        "line_height": 21.96,
+        "alignment": "left",
+        "unit": "pt"
+      },
+      "lines": [
+        "The deeper plain network has",
+        "higher training error, revealing",
+        "degradation rather than",
+        "overfitting."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "The deeper plain network has",
+          "x": 172.088,
+          "y": 238.714679,
+          "width": 91.44,
+          "height": 7.747
+        },
+        {
+          "line_index": 2,
+          "text": "higher training error, revealing",
+          "x": 172.088,
+          "y": 246.461679,
+          "width": 104.521,
+          "height": 7.747
+        },
+        {
+          "line_index": 3,
+          "text": "degradation rather than",
+          "x": 172.088,
+          "y": 254.208679,
+          "width": 76.2,
+          "height": 7.747
+        },
+        {
+          "line_index": 4,
+          "text": "overfitting.",
+          "x": 172.088,
+          "y": 261.955679,
+          "width": 39.9415,
+          "height": 7.747
+        }
+      ],
+      "overflow": {
+        "overflow": false,
+        "reason": null,
+        "required_width": 104.521,
+        "required_height": 30.988,
+        "available_width": 109.512,
+        "available_height": 30.988
+      },
+      "content_block_id": "content-0005",
+      "visual_source_id": "fig-0001"
+    },
+    {
+      "id": "text-block-0008",
+      "section_id": "poster-sec-003",
+      "region_id": "layout-text-0005",
+      "content_kind": "section_title",
+      "order_in_section": 0,
+      "text": "Learn the Residual",
+      "x": 907.4,
+      "y": 159.0,
+      "width": 125.39853,
+      "height": 14.986,
+      "typography": {
+        "font_family": "Noto Sans",
+        "font_role": "section_header",
+        "font_size": 36.0,
+        "default_size": 36.0,
+        "minimum_size": 32.0,
+        "size_source": "design_system_default",
+        "font_weight": 700,
+        "line_height": 42.48,
+        "alignment": "left",
+        "unit": "pt"
+      },
+      "lines": [
+        "Learn the Residual"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Learn the Residual",
+          "x": 907.4,
+          "y": 159.0,
+          "width": 125.39853,
+          "height": 14.986
+        }
+      ],
+      "overflow": {
+        "overflow": false,
+        "reason": null,
+        "required_width": 125.39853,
+        "required_height": 14.986,
+        "available_width": 219.6,
+        "available_height": 54.0
+      }
+    },
+    {
+      "id": "text-block-0009",
+      "section_id": "poster-sec-003",
+      "region_id": "layout-text-0005",
+      "content_kind": "section_lede",
+      "order_in_section": 1,
+      "text": "Learning a change around identity is easier than learning the full mapping from scratch.",
+      "x": 907.4,
+      "y": 177.513778,
+      "width": 212.18652,
+      "height": 21.674667,
+      "typography": {
+        "font_family": "Noto Sans",
+        "font_role": "body",
+        "font_size": 24.0,
+        "default_size": 24.0,
+        "minimum_size": 24.0,
+        "size_source": "design_system_default",
+        "font_weight": 600,
+        "line_height": 30.72,
+        "alignment": "left",
+        "unit": "pt"
+      },
+      "lines": [
+        "Learning a change around identity is easier than",
+        "learning the full mapping from scratch."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Learning a change around identity is easier than",
+          "x": 907.4,
+          "y": 177.513778,
+          "width": 212.18652,
+          "height": 10.837333
+        },
+        {
+          "line_index": 2,
+          "text": "learning the full mapping from scratch.",
+          "x": 907.4,
+          "y": 188.351111,
+          "width": 171.16552,
+          "height": 10.837333
+        }
+      ],
+      "overflow": {
+        "overflow": false,
+        "reason": null,
+        "required_width": 212.18652,
+        "required_height": 21.674667,
+        "available_width": 219.6,
+        "available_height": 35.486222
+      },
+      "content_block_id": "content-0006"
+    },
+    {
+      "id": "text-block-0010",
+      "section_id": "poster-sec-004",
+      "region_id": "layout-text-0006",
+      "content_kind": "section_title",
+      "order_in_section": 0,
+      "text": "Depth Becomes an Advantage",
+      "x": 62.0,
+      "y": 540.75,
+      "width": 180.999765,
+      "height": 14.986,
+      "typography": {
+        "font_family": "Noto Sans",
+        "font_role": "section_header",
+        "font_size": 36.0,
+        "default_size": 36.0,
+        "minimum_size": 32.0,
+        "size_source": "design_system_default",
+        "font_weight": 700,
+        "line_height": 42.48,
+        "alignment": "left",
+        "unit": "pt"
+      },
+      "lines": [
+        "Depth Becomes an Advantage"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Depth Becomes an Advantage",
+          "x": 62.0,
+          "y": 540.75,
+          "width": 180.999765,
+          "height": 14.986
+        }
+      ],
+      "overflow": {
+        "overflow": false,
+        "reason": null,
+        "required_width": 180.999765,
+        "required_height": 14.986,
+        "available_width": 270.683998,
+        "available_height": 40.710667
+      }
+    },
+    {
+      "id": "text-block-0011",
+      "section_id": "poster-sec-004",
+      "region_id": "layout-text-0006",
+      "content_kind": "result_highlight",
+      "order_in_section": 1,
+      "text": "Controlled comparisons show deeper residual networks optimize effectively and improve recognition.",
+      "x": 62.0,
+      "y": 559.263778,
+      "width": 237.91545,
+      "height": 21.674667,
+      "typography": {
+        "font_family": "Noto Sans",
+        "font_role": "body",
+        "font_size": 24.0,
+        "default_size": 24.0,
+        "minimum_size": 24.0,
+        "size_source": "design_system_default",
+        "font_weight": 700,
+        "line_height": 30.72,
+        "alignment": "left",
+        "unit": "pt"
+      },
+      "lines": [
+        "Controlled comparisons show deeper residual networks",
+        "optimize effectively and improve recognition."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Controlled comparisons show deeper residual networks",
+          "x": 62.0,
+          "y": 559.263778,
+          "width": 237.91545,
+          "height": 10.837333
+        },
+        {
+          "line_index": 2,
+          "text": "optimize effectively and improve recognition.",
+          "x": 62.0,
+          "y": 570.101111,
+          "width": 203.91501,
+          "height": 10.837333
+        }
+      ],
+      "overflow": {
+        "overflow": false,
+        "reason": null,
+        "required_width": 237.91545,
+        "required_height": 21.674667,
+        "available_width": 270.683998,
+        "available_height": 22.196889
+      },
+      "content_block_id": "content-0007"
+    },
+    {
+      "id": "text-block-0012",
+      "section_id": "poster-sec-004",
+      "region_id": "layout-text-0007",
+      "content_kind": "figure_caption",
+      "order_in_section": 2,
+      "text": "Residual networks reverse the degradation pattern in a matched plain-versus-residual comparison.",
+      "x": 62.0,
+      "y": 713.509,
+      "width": 110.109,
+      "height": 23.241,
+      "typography": {
+        "font_family": "Noto Sans",
+        "font_role": "caption",
+        "font_size": 18.0,
+        "default_size": 18.0,
+        "minimum_size": 18.0,
+        "size_source": "design_system_default",
+        "font_weight": 400,
+        "line_height": 21.96,
+        "alignment": "left",
+        "unit": "pt"
+      },
+      "lines": [
+        "Residual networks reverse the",
+        "degradation pattern in a matched",
+        "plain-versus-residual comparison."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Residual networks reverse the",
+          "x": 62.0,
+          "y": 713.509,
+          "width": 96.2025,
+          "height": 7.747
+        },
+        {
+          "line_index": 2,
+          "text": "degradation pattern in a matched",
+          "x": 62.0,
+          "y": 721.256,
+          "width": 104.394,
+          "height": 7.747
+        },
+        {
+          "line_index": 3,
+          "text": "plain-versus-residual comparison.",
+          "x": 62.0,
+          "y": 729.003,
+          "width": 110.109,
+          "height": 7.747
+        }
+      ],
+      "overflow": {
+        "overflow": false,
+        "reason": null,
+        "required_width": 110.109,
+        "required_height": 23.241,
+        "available_width": 130.841999,
+        "available_height": 23.241
+      },
+      "content_block_id": "content-0008",
+      "visual_source_id": "fig-0004"
+    },
+    {
+      "id": "text-block-0013",
+      "section_id": "poster-sec-004",
+      "region_id": "layout-text-0008",
+      "content_kind": "figure_caption",
+      "order_in_section": 3,
+      "text": "ImageNet error rates summarize the reported gains across deeper residual models.",
+      "x": 201.841999,
+      "y": 713.509,
+      "width": 121.539,
+      "height": 23.241,
+      "typography": {
+        "font_family": "Noto Sans",
+        "font_role": "caption",
+        "font_size": 18.0,
+        "default_size": 18.0,
+        "minimum_size": 18.0,
+        "size_source": "design_system_default",
+        "font_weight": 400,
+        "line_height": 21.96,
+        "alignment": "left",
+        "unit": "pt"
+      },
+      "lines": [
+        "ImageNet error rates summarize the",
+        "reported gains across deeper residual",
+        "models."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "ImageNet error rates summarize the",
+          "x": 201.841999,
+          "y": 713.509,
+          "width": 112.776,
+          "height": 7.747
+        },
+        {
+          "line_index": 2,
+          "text": "reported gains across deeper residual",
+          "x": 201.841999,
+          "y": 721.256,
+          "width": 121.539,
+          "height": 7.747
+        },
+        {
+          "line_index": 3,
+          "text": "models.",
+          "x": 201.841999,
+          "y": 729.003,
+          "width": 22.7965,
+          "height": 7.747
+        }
+      ],
+      "overflow": {
+        "overflow": false,
+        "reason": null,
+        "required_width": 121.539,
+        "required_height": 23.241,
+        "available_width": 130.841999,
+        "available_height": 23.241
+      },
+      "content_block_id": "content-0009",
+      "visual_source_id": "tbl-0003"
+    }
+  ],
+  "quality": {
+    "status": "complete",
+    "input_validation": {
+      "layout_valid": true,
+      "poster_content_valid": true,
+      "document_id_match": true,
+      "content_coverage_complete": true
+    },
+    "coverage": {
+      "section_title_count": 4,
+      "content_block_count": 9,
+      "laid_out_section_title_count": 4,
+      "laid_out_content_block_count": 9
+    },
+    "overflow": {
+      "any_overflow": false,
+      "overflow_block_count": 0,
+      "overflow_block_ids": []
+    },
+    "feasibility": {
+      "status": "passed",
+      "checks": {
+        "minimum_font_sizes": "passed",
+        "text_region_capacity": "passed",
+        "visual_caption_capacity": "passed",
+        "section_component_capacity": "passed",
+        "content_occupancy": "passed"
+      },
+      "error_count": 0,
+      "warning_count": 0,
+      "issues": []
+    },
+    "errors": [],
+    "warnings": []
+  }
+}

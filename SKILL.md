@@ -1,6 +1,6 @@
 ---
 name: paper2poster
-description: Parse research-paper PDFs into paper_representation.json, build semantic_representation.json, plan poster_narrative.json, generate poster_content.json, and organize it into poster_spec.json. Use for paper extraction, understanding, narrative planning, concise content generation, or template-level Poster Layout Planning. Do not calculate coordinates, render fonts, draw, or generate SVG.
+description: Parse research-paper PDFs into structured poster artifacts, calculate layout.json and text_layout.json geometry, render verified template-aware poster.svg plus render_manifest.json, validate the complete render, and rasterize PNG previews. Use for paper extraction, poster planning, templates, typography, deterministic SVG rendering, asset embedding, SVG bounds/overlap, render validation, or preview export. Do not rewrite content, reselect visuals, visually evaluate output, or call a visual model.
 ---
 
 # Paper2Poster
@@ -8,12 +8,35 @@ description: Parse research-paper PDFs into paper_representation.json, build sem
 Module 1 parses a research paper PDF into grounded text structure and reusable
 visual assets. Module 2 lets the Agent running this Skill create a grounded
 semantic representation. Module 3.1 lets the Agent select a grounded poster
-message, story flow, semantic sections, and participating figures/tables.
+message, paper-specific story archetype, semantic sections, and participating
+figures/tables.
 Module 3.2 lets the Agent turn that frozen narrative into concise, traceable
-section titles, bullets, captions, and result highlights.
+section titles and complementary role-specific content blocks. Its
+deterministic builder also copies immutable paper identity metadata into the
+top-level `poster_identity` Header handoff.
 Module 3.3 lets the Agent organize the frozen content into template positions,
-relative section weights, and visual size classes for downstream rendering.
-Keep all LLM reasoning outside the Python tools.
+relative section weights, section compositions, and visual size classes for
+downstream rendering.
+After Module 3.3, a deterministic builder copies immutable metadata for only
+the final selected Figure/Table IDs into `poster_assets.json`. The Agent never
+authors this registry.
+Module 4.1 loads and validates developer-authored template JSON and exposes an
+immutable Template object. Module 4.2 is the first stage that calculates
+geometry: it deterministically combines `poster_spec.json`, immutable
+`poster_content.json`, deterministic `poster_assets.json`, and the selected
+Template into region, section, visual, fitted-image, and text bboxes in
+`layout.json`. It uses text only for coarse occupancy estimation and asset
+dimensions only for aspect-aware fitting.
+Module 4.3 preserves Module 3.2 text while selecting typography, estimating
+Unicode text metrics, wrapping lines, and reporting overflow in
+`text_layout.json`. Module 4.4 is the formal deterministic template-aware SVG
+Renderer: it consumes the selected template plus immutable layout, typography,
+content, and asset contracts, renders the fixed template Header from
+`poster_identity`, resolves and hash-checks every selected asset, then emits
+`poster.svg`, `render_manifest.json`, `render_report.json`, and `preview.png`.
+Module 4.5 remains the standalone immutable-SVG preview export
+utility and records `preview_manifest.json`. These stages do not rewrite text,
+reselect visuals, call an LLM, or visually evaluate output.
 
 ## Pipeline and routing
 
@@ -36,6 +59,39 @@ poster_content.json
     ↓
 Module 3.3: Poster Layout Planning
 poster_spec.json
+    ↓
+Module 3: Deterministic Visual Asset Handoff
+poster_spec.json + provenance-linked semantic_representation.json
+    ↓
+poster_assets.json
+    ↓
+Module 4.1: Template System
+template.json + poster_spec.layout.type
+    ↓
+Template object
+    ↓
+Module 4.2: Layout Engine
+poster_spec.json + poster_content.json + poster_assets.json + Template object
+    ↓
+layout.json
+    ↓
+Module 4.3: Typography Engine
+layout.json + poster_content.json
+    ↓
+text_layout.json
+    ↓
+Layout/Typography feasibility gate (report.valid must be true)
+    ↓
+Module 4.4: Formal Template-aware SVG Renderer and Validation
+template.json + layout.json + text_layout.json
+    + poster_content.json + poster_assets.json
+    ↓
+poster.svg + render_manifest.json + render_report.json
+    ↓
+Module 4.5: SVG Preview Renderer
+poster.svg
+    ↓
+preview.png + preview_manifest.json
 ```
 
 Route by the supplied input:
@@ -54,6 +110,32 @@ Route by the supplied input:
   explicit input. Resolve its declared local `poster_narrative.json` and
   validate the artifact hash chain automatically. Do not require another
   Module 3.3 CLI input.
+- For a developer-provided `template.json`, validate it with the Module 4
+  Draft 2020-12 Schema and load it as an immutable Template object. To select
+  by `poster_spec.layout.type`, use only
+  `template.compatibility.layout_type`; never synthesize a template.
+- For `poster_spec.json`, validate it, deterministically build or validate its
+  matching `poster_assets.json`, resolve its exact `poster_content.json`,
+  select the matching developer template, and run Module 4.2 with all four
+  inputs. The asset builder may follow declared local provenance only to copy
+  metadata for selected IDs; Module 4 must not reread paper semantics, rewrite
+  content, or reselect visuals.
+- For matching `layout.json` and `poster_content.json`, run Module 4.3. Preserve
+  every source string and fixed text region; return a failed feasibility
+  report and non-zero status on overflow instead of rewriting, deleting,
+  moving, or shrinking content below a readability minimum.
+- For matching `template.json`, `layout.json`, `text_layout.json`,
+  `poster_content.json`, and `poster_assets.json`, run the formal Module 4.4
+  Renderer. Require complete typography feasibility, exact artifact hashes,
+  and resolvable selected assets; publish no successful render when one fails.
+- For `poster.svg` plus its matching `layout.json`, run Module 4.4. Validate
+  XML/SVG structure and geometry in compatibility mode. For full validation,
+  also supply the template, text layout, content, assets, and render manifest
+  so font floors, asset hashes, effective coverage, occupancy, and
+  template-specific composition are checked.
+- For `poster.svg` alone, run Module 4.5 to rasterize the existing SVG to a
+  high-resolution PNG preview. Preserve the SVG byte-for-byte and perform no
+  layout, text, font, component, or visual-quality decisions.
 - For a poster request that starts from a PDF, complete Module 1 and Module 2
   in order before invoking Modules 3.1, 3.2, and 3.3.
 
@@ -62,8 +144,15 @@ Modules 3.1 and 3.2 must treat `semantic_representation.json` as their only
 paper-content source. Module 3.2 additionally consumes the validated Module
 3.1 narrative. Module 3.3 consumes only `poster_content.json` explicitly and
 uses its provenance to load the narrative needed for allocation validation.
-Coordinate calculation, font rendering, drawing, and SVG generation remain
-Module 4 responsibilities.
+The deterministic asset-handoff builder runs only after the final
+`poster_spec.json` exists and follows its validated local hash chain to copy
+selected asset metadata; this is not Agent reasoning.
+Coordinate calculation and coarse immutable-content occupancy estimation start
+only in Module 4.2. Final section-content typography selection, block layout,
+and line wrapping start only in Module 4.3. The formal Renderer applies fixed
+design-system roles inside the already allocated template Header band for
+`poster_identity` and fails rather than truncating an identity field. Drawing,
+HTML/CSS, and SVG generation remain later Module 4 responsibilities.
 
 ## Module contracts
 
@@ -71,9 +160,15 @@ Module 4 responsibilities.
 | --- | --- | --- | --- |
 | Module 1 | Local `paper.pdf` | `paper_representation.json`, visual assets, `validation_report.json` | Deterministic extraction only |
 | Module 2 | Validated `paper_representation.json` and its local assets | `semantic_representation.json`, `semantic_validation_report.json`, `semantic_intermediate/` | Agent-authored paper understanding |
-| Module 3.1 | Validated `semantic_representation.json` only | `poster_narrative.json`, `poster_narrative_validation_report.json`, `poster_intermediate/` | Agent-authored poster message, logical story, semantic sections, and visual participation |
-| Module 3.2 | Matching validated `poster_narrative.json` and `semantic_representation.json` | `poster_content.json`, `poster_content_validation_report.json`, `poster_intermediate/` | Agent-authored concise section titles, headlines, bullets, captions, and result highlights |
-| Module 3.3 | Validated `poster_content.json`; linked narrative resolved from provenance | `poster_spec.json`, `poster_spec_validation_report.json`, `poster_intermediate/` | Agent-authored layout type, abstract section positions, relative space/visual sizes, and rendering hints |
+| Module 3.1 | Validated `semantic_representation.json` only | `poster_narrative.json`, `poster_narrative_validation_report.json`, `poster_intermediate/` | Agent-authored archetype, variable logical story, semantic sections, and visual participation |
+| Module 3.2 | Matching validated `poster_narrative.json` and `semantic_representation.json` | `poster_content.json`, `poster_content_validation_report.json`, `poster_intermediate/` | Agent-authored concise section copy plus deterministic immutable `poster_identity` metadata copy |
+| Module 3.3 | Validated `poster_content.json`; linked narrative resolved from provenance | `poster_spec.json`, `poster_spec_validation_report.json`, `poster_intermediate/` | Agent-authored layout type, abstract section positions/compositions, relative space/visual sizes, and rendering hints |
+| Module 3 asset handoff | Validated `poster_spec.json`; linked content and semantics resolved from provenance | `poster_assets.json`, `poster_assets_validation_report.json` | Deterministic exact metadata copy for only selected Figure/Table IDs |
+| Module 4.1 | Developer-provided `template.json`; optionally `poster_spec.layout.type` for selection | Immutable in-memory `Template` object | Deterministic template loading, JSON Schema validation, and Layout Engine interface |
+| Module 4.2 | Matching `poster_spec.json`, `poster_content.json`, `poster_assets.json`, and developer Template | `layout.json`, `layout_validation_report.json` | Deterministic aspect-aware and composition-aware region, section, visual, fitted-image, and text geometry plus occupancy and feasibility checks |
+| Module 4.3 | Matching validated `layout.json` and `poster_content.json` | `text_layout.json`, `text_layout_validation_report.json` | Design-system typography, composition-aware measure widths, Unicode wrapping, text integrity, and the mandatory pre-render Layout/Typography feasibility gate |
+| Module 4.4 | Matching `template.json`, `layout.json`, `text_layout.json`, `poster_content.json`, and `poster_assets.json` | `poster.svg`, `render_manifest.json`, `render_report.json`, `preview.png` | Deterministic template-aware composition, exact asset resolution/embedding, immutable text rendering, full render validation, and preview export |
+| Module 4.5 | Existing `poster.svg` | `preview.png`, `preview_manifest.json` | CairoSVG rasterization and PNG preview export only |
 
 Never overwrite an upstream artifact. Preserve `document_id` across every
 module boundary.
@@ -255,9 +350,16 @@ Python never calls a model.
 
 ### Module 3.1 rules
 
-- Use the fixed logical flow `problem → gap → insight → solution → evidence`.
+- Select one grounded `story_archetype`: `problem_solution`, `method_first`,
+  `system_pipeline`, `benchmark_evidence`, `concept_explainer`, or
+  `theory_argument`.
+- Build a paper-specific sequence of two to eight narrative beats. Do not
+  force every paper into the same roles or order.
 - Treat `main_message`, beat intent, section purpose, audience question, and
   visual reason as internal planning statements, not final poster copy.
+- Give every section a `narrative_role`, `key_question`,
+  `visual_requirement`, `preferred_composition`, and `importance`. A section
+  without a selected visual must state a grounded `no_visual_reason`.
 - Make every beat and section traceable to Module 2 source, claim, evidence,
   and contribution IDs.
 - Select only existing Figure/Table IDs for `visual_story`.
@@ -312,15 +414,26 @@ grounding, and assembles the final artifact. Python never calls a model.
 - Preserve every narrative section ID and its logical order.
 - Generate concise, audience-facing section titles rather than copying paper
   headings mechanically.
-- Use atomic headlines, bullets, captions, and result highlights that are easy
-  to scan.
+- Choose among `section_lede`, `problem_statement`, `bullet_list`,
+  `method_steps`, `equation_callout`, `key_number`, `comparison`,
+  `result_highlight`, `figure_annotation`, `figure_caption`, and `takeaway`.
+- Prefer multiple complementary blocks for essential/high sections when the
+  sources support them. Never invent content merely to increase density.
 - Give every visible title and content block explicit Module 2 `source_ids`.
 - Use only sources, claims, and evidence selected for the corresponding
   narrative section.
 - Give every Figure/Table selected by `visual_story` exactly one grounded
-  caption.
+  `figure_caption`; add `figure_annotation` only when it expresses a grounded
+  relationship to that visual.
 - Preserve metrics, values, comparators, conditions, directions, and
   uncertainty. Never invent or strengthen a result.
+- Keep `poster_identity` outside the Agent response. Its deterministic builder
+  must copy `metadata.title` byte-for-byte into both `source_title` and the
+  default `display_title`, and copy every ordered `metadata.authors` string
+  byte-for-byte into one author record without parsing or normalization.
+- Preserve missing authors or affiliations as empty arrays and emit explicit
+  degradation warnings. Never infer a person, institution, author split, or
+  author-to-affiliation mapping.
 - Do not produce layout, rows, columns, coordinates, bounding boxes, sizes,
   fonts, typography, colors, crop/redraw instructions, rendering, or SVG.
 - Do not read `paper.pdf` or `paper_representation.json`.
@@ -362,6 +475,9 @@ does not read semantic content or call a model.
    ```
 
 5. Require `poster_spec_validation_report.json` to contain `"valid": true`.
+   The build command also writes `poster_assets.json` and
+   `poster_assets_validation_report.json` by default; require the latter to
+   contain `"valid": true`.
 
 ### Module 3.3 rules
 
@@ -374,6 +490,12 @@ does not read semantic content or call a model.
   physical dimensions.
 - Allocate every selected Figure/Table exactly once, reference its existing
   caption block, and choose a relative `size_level`.
+- For each section, declare `composition`, `visual_text_relation`,
+  `target_visual_share`, `density_target`, `allow_span`, and a complete
+  semantic `content_order`. These are abstract composition constraints, not
+  geometry.
+- Select as many grounded visuals as the paper needs for clear, distinct
+  purposes; do not impose a global visual-count target.
 - Treat Module 3.2 content as immutable; reference section and content IDs
   instead of copying or rewriting text.
 - Reject a missing, unsafe, hash-mismatched, or schema-incompatible narrative
@@ -385,10 +507,232 @@ does not read semantic content or call a model.
   instructions, SVG, HTML, or CSS.
 - Do not call an external LLM API, model server, or metadata service.
 
-Module 4 consumes `poster_spec.json` together with its referenced content
-artifact, maps template positions and relative size classes to concrete
-geometry, performs font/text measurement, draws, and generates the final SVG.
-Module 4 must not rewrite Module 3.2 content or change Module 3.3 priorities.
+The Module 3 narrative and specification artifact contracts remain version
+`2.0.0`. The required paper-level Header handoff makes
+`poster_content.json` version `3.0.0`; regenerate Module 3.2 and every
+hash-linked downstream artifact. Do not relabel a v2 content payload.
+
+## Module 3: Deterministic Visual Asset Handoff
+
+Run after a validated `poster_spec.json` exists:
+
+```bash
+python module3/build_poster_assets.py poster_spec.json
+python module3/validate_poster_assets.py poster_assets.json
+```
+
+The closed Draft 2020-12 contract is
+`module3/schemas/poster-assets.schema.json`.
+
+- Treat `poster_spec.visual_elements[*].source_id` in order as the complete
+  selection list. Include no unselected Figure/Table.
+- Resolve `poster_content.json` and `semantic_representation.json` only through
+  their declared safe local provenance and validate the hash chain.
+- Copy `source_id`, Figure/Table type, relative path, media type, SHA-256,
+  native pixel width, and native pixel height exactly from the matching
+  semantic source payload. Calculate only `aspect_ratio = width_px / height_px`.
+- Preserve `document_id`; reject unknown, duplicate, missing, null-asset,
+  path-unsafe, hash-mismatched, dimension-mismatched, or reordered sources.
+- Keep the registry outside every Agent response schema. Do not accept
+  Agent-authored asset metadata or repair a tampered registry.
+- Do not reinterpret science, change visual selection, calculate poster
+  geometry, crop, render, generate SVG, or call a model.
+
+Module 4.2 consumes matching `poster_spec.json`, `poster_content.json`,
+`poster_assets.json`, and a Template. It maps abstract positions and
+compositions to concrete geometry, uses native asset aspect ratios for
+`contain` fitting, and emits `layout.json`. Module 4.3 then performs final
+deterministic text measurement and wrapping. Module 4 must not rewrite Module
+3.2 content or change Module 3.3 priorities; drawing and final output
+generation remain downstream.
+
+## Module 4.1: Template System
+
+Use Module 4.1 only with developer-provided template JSON:
+
+```python
+from module4.template_loader import (
+    load_template,
+    load_template_for_layout,
+    review_template,
+)
+
+template = load_template("module4/templates/template.example.json")
+template = load_template_for_layout("three_column")
+```
+
+The formal Draft 2020-12 contract is
+`module4/schemas/template.schema.json`. The example input is
+`module4/templates/template.example.json`.
+
+### Module 4.1 rules
+
+- Load templates from disk; never generate, rewrite, or visually redesign
+  them.
+- Validate closed Canvas, Spacing, Band, Region, Compatibility, Component
+  Constraint, Topology, Span Group, and Metadata contracts before returning a
+  Template.
+- Require Template schema `3.0.0` production inputs to declare minimum
+  body/caption font sizes, maximum text measure, preferred visual aspect-ratio
+  range, minimum effective image coverage, minimum focal visual area,
+  supported compositions, and allowed spans.
+- Use `review_template()` for a deterministic, non-geometric summary of macro
+  ratios, focal/connector Regions, span routes, and capabilities.
+- Resolve `layout_type` only through `compatibility.layout_type`.
+- Expose immutable values and exact abstract-position lookup to the Layout
+  Engine.
+- Treat `accepts_positions` values as Module 3 abstract slots, never as
+  coordinates.
+- Reject fixed scientific sections, paper text, `source_id`, final geometry,
+  and drawing/rendering payloads in templates.
+- Do not consume or rewrite poster content.
+- Do not calculate x/y values, bounding boxes, or final geometry.
+- Do not render fonts, draw, emit SVG, or call an LLM API.
+
+## Module 4.2: Layout Engine
+
+Run with the validated Module 3 output:
+
+```bash
+python module4/layout_engine.py \
+  poster_spec.json \
+  poster_content.json \
+  poster_assets.json \
+  module4/templates/three_column/template.json
+```
+
+The engine requires all four explicit inputs. It writes `layout.json` and
+`layout_validation_report.json`. The formal Draft 2020-12 output contract is
+`module4/schemas/layout.schema.json`.
+
+### Module 4.2 rules
+
+- Treat all four inputs as immutable and validate document IDs, hash links,
+  section/block coverage, selected-asset order, dimensions, and aspect ratios
+  before geometry.
+- Allocate template bands and regions first, then content-aware sections in
+  global reading order, then composition-specific visual and text regions.
+- Resolve each section position through exactly one region's
+  `accepts_positions`.
+- Reject any section `composition` or `allow_span` not declared by its
+  resolved Region.
+- Combine `space_weight`, priority, composition, density target, permitted
+  span, and reading order with immutable-content estimates. Do not stretch a
+  sparse section merely to fill its macro Region.
+- Resolve multi-track geometry only through eligible Template span groups.
+- Read `width_px`, `height_px`, and `aspect_ratio` only from
+  `poster_assets.json`; preserve selection/order and default scientific
+  visuals to `contain`.
+- Adjust viewport aspect toward the source before accepting letterbox loss.
+  Emit viewport/fitted bboxes and effective coverage.
+- Fail with a feasibility error when a hero cannot satisfy focal-area,
+  effective-coverage, or focal Region/span constraints.
+- Emit allocated area, estimated content area, occupancy ratio, and explicit
+  low-occupancy warnings for every section.
+- Emit top-left-origin `x`, `y`, `width`, and `height` in the template canvas
+  unit.
+- Fail on out-of-bounds geometry, sibling overlap, unsupported template rules,
+  or insufficient space. Never truncate or silently drop an element.
+- Do not reread the paper, reinterpret science, modify Module 3 content/spec,
+  choose another Figure/Table, render fonts, draw, emit HTML/CSS/SVG, or call
+  an LLM API.
+
+## Module 4.3: Typography Engine
+
+Run:
+
+```bash
+python module4/typography_engine.py layout.json poster_content.json
+```
+
+Write `text_layout.json` and `text_layout_validation_report.json`. Use
+`module4/schemas/text-layout.schema.json` as the closed Draft 2020-12 contract
+and `module4/examples/text_layout.example.json` as the output example.
+
+- Preserve every section title and content block byte-for-byte in `text`.
+- Map section titles and non-caption content roles only to their fixed
+  `section_body` region; map `figure_caption` blocks by `visual_source_id`.
+- Source all font sizes from `module4/design_system.py`: poster title 80pt
+  (72pt minimum), section header 36pt (32pt minimum), body/bullet 24pt
+  (24pt minimum), and caption 18pt (18pt minimum).
+- Derive line measure from the section composition and cap it with the
+  template-provided `max_text_measure_width`; estimate Unicode widths without
+  a host font dependency and emit reproducible lines and line geometry.
+- Keep geometry in the layout canvas unit and font size/line height in points.
+- Run the joint Layout/Typography gate before any SVG generation. Require
+  minimum-font text fit, visual-plus-caption fit, complete section component
+  fit, and occupancy reporting. Each issue must name its section, component,
+  and visual source when applicable.
+- Write a failed artifact/report and exit non-zero when content does not fit.
+  The formal Renderer may proceed only when the validation report has
+  `valid: true`. Never shrink below a minimum, truncate, delete, summarize,
+  rewrite, reorder, or move content.
+- Do not draw, emit HTML/CSS/SVG, or call an LLM API in the Typography Engine.
+
+## Module 4.4: Formal Template-aware SVG Renderer and Validation
+
+Run:
+
+```bash
+python module4/svg_renderer.py \
+  template.json layout.json text_layout.json \
+  poster_content.json poster_assets.json
+```
+
+Write `poster.svg`, `render_manifest.json`, `render_report.json`, and
+`preview.png`. The Renderer consumes only the five explicit inputs; it must
+not reread semantic or paper representations.
+
+- Consume template topology, region emphasis, focal regions, connector policy,
+  visual style tag, section composition/display role, and caption placement.
+- Resolve each layout `source_id` only through `poster_assets.json`; require
+  safe local paths and exact registry/file/layout hashes before embedding the
+  asset as a data URI. An unresolved selected visual is a hard failure.
+- Preserve every `text_layout.json` line, bbox, role, font size, and minimum.
+- Render exactly one `TitleBlock` from `poster_identity.display_title`, an
+  `AuthorBlock` and `AffiliationBlock` when their immutable arrays are
+  non-empty, and an optional hash-verified `LogoBlock`. Record all four block
+  states, source hashes, values, bboxes, font roles, and SVG IDs in
+  `render_manifest.json`.
+- Treat a missing author or affiliation array as an explicit omitted block
+  with a warning. Never synthesize Header text, and fail if present identity
+  text cannot fit the fixed Header band without truncation.
+- Record every visual's source/path/hash, viewport and fitted bbox, fit mode,
+  coverage, caption placement, and embed status; record every text block's
+  content ID, font size, line count, bbox, and overflow status.
+- Run full validation before reporting success: safe SVG, canvas/bounds,
+  overlap, text overflow, design-system minimum fonts, selected-image
+  presence and hashes, effective coverage and focal-area rules, occupancy,
+  and template-specific composition.
+- Do not rewrite content, reselect assets, call a visual/LLM model, or use the
+  network.
+
+`module4/render_validator.py poster.svg layout.json` remains available as a
+geometry-only compatibility invocation. Add `--template`, `--text-layout`,
+`--poster-content`, `--poster-assets`, and `--render-manifest` together for
+standalone full validation.
+
+## Module 4.5: SVG Preview Renderer
+
+Run:
+
+```bash
+python module4/svg_preview_renderer.py poster.svg
+```
+
+Write `preview.png` and `preview_manifest.json`. Use CairoSVG from
+`requirements.txt`, default to 150 DPI, and use
+`module4/schemas/preview-manifest.schema.json` for the manifest.
+
+- Treat the input SVG as immutable and verify its hash before and after export.
+- Preserve the SVG viewport aspect ratio and derive physical output dimensions
+  from SVG width/height units; A0 landscape defaults to about `7022x4967`.
+- Validate the generated PNG signature, decoded dimensions, and format before
+  atomically publishing it.
+- Reject malformed/unsafe SVG, remote resources, invalid dimensions, and
+  outputs exceeding configured pixel or Cairo dimension limits.
+- Do not modify layout, text, fonts, components, or SVG; do not visually
+  evaluate the PNG or call an LLM/visual model.
 
 ## Invocation examples
 
@@ -430,7 +774,39 @@ For pre-generated content:
 ```text
 Input: paper2poster-output/poster_content.json
 Action: skip Modules 1 through 3.2; resolve the linked narrative, validate the hash chain, and execute Module 3.3
-Output: paper2poster-output/poster_spec.json
+Output: paper2poster-output/poster_spec.json and poster_assets.json with both validation reports
+```
+
+For a validated layout specification:
+
+```text
+Input: paper2poster-output/poster_spec.json
+Action: build or validate poster_assets.json, resolve the matching poster_content.json, select the developer template, and execute Module 4.2 with all four inputs
+Output: paper2poster-output/poster_assets.json, poster_assets_validation_report.json, layout.json, and layout_validation_report.json
+```
+
+For fixed geometry and content:
+
+```text
+Input: paper2poster-output/layout.json and poster_content.json
+Action: execute Module 4.3 without changing either input
+Output: paper2poster-output/text_layout.json and text_layout_validation_report.json
+```
+
+For formal rendering:
+
+```text
+Input: matching template.json, layout.json, text_layout.json, poster_content.json, and poster_assets.json
+Action: execute Module 4.4 deterministically after the typography feasibility gate passes
+Output: paper2poster-output/poster.svg, render_manifest.json, render_report.json, and preview.png
+```
+
+For a PNG preview:
+
+```text
+Input: paper2poster-output/poster.svg
+Action: execute Module 4.5 without changing or evaluating the SVG
+Output: paper2poster-output/preview.png and preview_manifest.json
 ```
 
 Read `README.md` for installation, all CLI commands, output contracts,

@@ -1,0 +1,355 @@
+{
+  "schema_version": "3.0.0",
+  "template_id": "central_method",
+  "template_version": "2.0.0",
+  "metadata": {
+    "display_name": "Central Focal Stage",
+    "description": "A true center-stage topology with lateral support regions, a wide and tall focal center, a lower evidence strip, header, and footer.",
+    "recommended_usage": [
+      "architecture_paper",
+      "algorithm_paper",
+      "framework_paper"
+    ],
+    "visual_style_tag": "center_stage"
+  },
+  "compatibility": {
+    "poster_spec_schema_version": "2.0.0",
+    "layout_type": "central_method"
+  },
+  "canvas": {
+    "width": 1189,
+    "height": 841,
+    "unit": "mm",
+    "orientation": "landscape"
+  },
+  "spacing": {
+    "page_margin": {
+      "top": 42,
+      "right": 44,
+      "bottom": 38,
+      "left": 44
+    },
+    "band_gap": 12,
+    "region_gap": 18,
+    "element_gap": 9,
+    "section_padding": 9,
+    "section_gap_levels": {
+      "small": 8,
+      "medium": 12,
+      "large": 18
+    }
+  },
+  "layout": {
+    "root_axis": "vertical",
+    "topology": {
+      "kind": "focal_center",
+      "reading_axis": "horizontal",
+      "connector_policy": "allowed",
+      "span_groups": []
+    },
+    "bands": [
+      {
+        "id": "header_band",
+        "track_weight": 12,
+        "axis": "horizontal",
+        "region_ids": [
+          "header"
+        ]
+      },
+      {
+        "id": "focal_stage",
+        "track_weight": 51,
+        "axis": "horizontal",
+        "region_ids": [
+          "left_support",
+          "hero_center",
+          "right_support"
+        ]
+      },
+      {
+        "id": "bottom_band",
+        "track_weight": 32,
+        "axis": "horizontal",
+        "region_ids": [
+          "bottom_evidence"
+        ]
+      },
+      {
+        "id": "footer_band",
+        "track_weight": 5,
+        "axis": "horizontal",
+        "region_ids": [
+          "footer"
+        ]
+      }
+    ]
+  },
+  "regions": [
+    {
+      "id": "header",
+      "role": "header",
+      "track_weight": 1,
+      "accepts_positions": [],
+      "flow": {
+        "direction": "vertical",
+        "horizontal_alignment": "stretch",
+        "vertical_alignment": "center"
+      },
+      "allowed_components": [
+        "title",
+        "text"
+      ],
+      "preferences": {
+        "emphasis": "high",
+        "preferred_visual_forms": [],
+        "allow_connector": false,
+        "supported_node_kinds": []
+      }
+    },
+    {
+      "id": "left_support",
+      "role": "content",
+      "track_weight": 24,
+      "accepts_positions": [
+        "left_support"
+      ],
+      "flow": {
+        "direction": "vertical",
+        "horizontal_alignment": "stretch",
+        "vertical_alignment": "top"
+      },
+      "allowed_components": [
+        "section",
+        "text",
+        "figure",
+        "table",
+        "caption",
+        "highlight"
+      ],
+      "constraints": {
+        "max_sections": 3,
+        "min_section_extent": 72,
+        "supported_compositions": [
+          "text_only",
+          "text_visual_split",
+          "highlight_with_evidence"
+        ],
+        "allowed_span": [
+          1
+        ]
+      },
+      "preferences": {
+        "emphasis": "normal",
+        "preferred_visual_forms": [
+          "figure",
+          "table"
+        ],
+        "allow_connector": true,
+        "supported_node_kinds": [
+          "standard",
+          "visual"
+        ]
+      }
+    },
+    {
+      "id": "hero_center",
+      "role": "content",
+      "track_weight": 52,
+      "accepts_positions": [
+        "center_focus"
+      ],
+      "flow": {
+        "direction": "vertical",
+        "horizontal_alignment": "stretch",
+        "vertical_alignment": "center"
+      },
+      "allowed_components": [
+        "section",
+        "text",
+        "figure",
+        "table",
+        "caption",
+        "highlight"
+      ],
+      "constraints": {
+        "max_sections": 2,
+        "min_section_extent": 150,
+        "supported_compositions": [
+          "visual_lead",
+          "text_visual_split",
+          "comparison_pair",
+          "result_grid",
+          "highlight_with_evidence"
+        ],
+        "allowed_span": [
+          1
+        ]
+      },
+      "preferences": {
+        "emphasis": "focal",
+        "preferred_visual_forms": [
+          "figure",
+          "diagram",
+          "visualization"
+        ],
+        "allow_connector": true,
+        "supported_node_kinds": [
+          "standard",
+          "visual"
+        ]
+      }
+    },
+    {
+      "id": "right_support",
+      "role": "content",
+      "track_weight": 24,
+      "accepts_positions": [
+        "right_support"
+      ],
+      "flow": {
+        "direction": "vertical",
+        "horizontal_alignment": "stretch",
+        "vertical_alignment": "top"
+      },
+      "allowed_components": [
+        "section",
+        "text",
+        "figure",
+        "table",
+        "caption",
+        "highlight"
+      ],
+      "constraints": {
+        "max_sections": 3,
+        "min_section_extent": 72,
+        "supported_compositions": [
+          "text_only",
+          "text_visual_split",
+          "highlight_with_evidence"
+        ],
+        "allowed_span": [
+          1
+        ]
+      },
+      "preferences": {
+        "emphasis": "normal",
+        "preferred_visual_forms": [
+          "figure",
+          "table"
+        ],
+        "allow_connector": true,
+        "supported_node_kinds": [
+          "standard",
+          "evidence"
+        ]
+      }
+    },
+    {
+      "id": "bottom_evidence",
+      "role": "content",
+      "track_weight": 1,
+      "accepts_positions": [
+        "bottom_evidence"
+      ],
+      "flow": {
+        "direction": "horizontal",
+        "horizontal_alignment": "stretch",
+        "vertical_alignment": "top"
+      },
+      "allowed_components": [
+        "section",
+        "text",
+        "figure",
+        "table",
+        "caption",
+        "highlight"
+      ],
+      "constraints": {
+        "max_sections": 3,
+        "min_section_extent": 180,
+        "supported_compositions": [
+          "text_visual_split",
+          "comparison_pair",
+          "result_grid",
+          "highlight_with_evidence"
+        ],
+        "allowed_span": [
+          1
+        ]
+      },
+      "preferences": {
+        "emphasis": "high",
+        "preferred_visual_forms": [
+          "table",
+          "visualization",
+          "figure"
+        ],
+        "allow_connector": false,
+        "supported_node_kinds": [
+          "standard",
+          "visual",
+          "evidence"
+        ]
+      }
+    },
+    {
+      "id": "footer",
+      "role": "footer",
+      "track_weight": 1,
+      "accepts_positions": [],
+      "flow": {
+        "direction": "horizontal",
+        "horizontal_alignment": "center",
+        "vertical_alignment": "center"
+      },
+      "allowed_components": [
+        "text"
+      ],
+      "preferences": {
+        "emphasis": "normal",
+        "preferred_visual_forms": [],
+        "allow_connector": false,
+        "supported_node_kinds": []
+      }
+    }
+  ],
+  "component_constraints": {
+    "title": {
+      "max_lines": 2,
+      "overflow_policy": "fail"
+    },
+    "text": {
+      "min_height": 22,
+      "supported_density": [
+        "airy",
+        "balanced"
+      ],
+      "min_body_font_size_pt": 24,
+      "max_text_measure_width": 430
+    },
+    "visual": {
+      "size_level_fractions": {
+        "small": 0.2,
+        "medium": 0.38,
+        "large": 0.58,
+        "hero": 0.78
+      },
+      "caption_fraction": 0.15,
+      "min_visual_extent": 54,
+      "min_caption_extent": 12,
+      "min_caption_font_size_pt": 18,
+      "preferred_visual_aspect_ratio": {
+        "min": 0.75,
+        "max": 2
+      },
+      "min_effective_image_coverage": 0.42,
+      "min_focal_visual_area_ratio": 0.22,
+      "supported_caption_positions": [
+        "below",
+        "side",
+        "adaptive"
+      ],
+      "preserve_source_aspect_ratio": true
+    }
+  }
+}

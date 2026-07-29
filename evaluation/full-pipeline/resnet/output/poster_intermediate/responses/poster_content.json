@@ -1,0 +1,166 @@
+{
+  "language": "en",
+  "sections": [
+    {
+      "id": "poster-sec-001",
+      "title": "Identity Shortcuts",
+      "title_source_ids": [
+        "sec-0002-p0030"
+      ],
+      "content_blocks": [
+        {
+          "block_id": "content-0001",
+          "type": "method_steps",
+          "text": "The block learns a residual and adds the unchanged input through a shortcut.",
+          "source_ids": [
+            "sec-0002-p0030",
+            "fig-0002"
+          ],
+          "claim_ids": [],
+          "evidence_ids": []
+        },
+        {
+          "block_id": "content-0002",
+          "type": "figure_caption",
+          "text": "The residual block learns a change while the identity path carries the input forward.",
+          "source_ids": [
+            "fig-0002"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "evidence_ids": [
+            "evd-0001"
+          ],
+          "visual_source_id": "fig-0002"
+        },
+        {
+          "block_id": "content-0003",
+          "type": "figure_annotation",
+          "text": "The residual block directly exposes the learned residual and identity shortcut.",
+          "source_ids": [
+            "fig-0002"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "evidence_ids": [
+            "evd-0001"
+          ],
+          "visual_source_id": "fig-0002"
+        }
+      ]
+    },
+    {
+      "id": "poster-sec-002",
+      "title": "Depth Creates Degradation",
+      "title_source_ids": [
+        "sec-0002-p0020"
+      ],
+      "content_blocks": [
+        {
+          "block_id": "content-0004",
+          "type": "problem_statement",
+          "text": "Simply stacking layers can make optimization harder even when overfitting is not the cause.",
+          "source_ids": [
+            "sec-0002-p0020",
+            "fig-0001"
+          ],
+          "claim_ids": [],
+          "evidence_ids": []
+        },
+        {
+          "block_id": "content-0005",
+          "type": "figure_caption",
+          "text": "The deeper plain network has higher training error, revealing degradation rather than overfitting.",
+          "source_ids": [
+            "fig-0001"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "evidence_ids": [
+            "evd-0001"
+          ],
+          "visual_source_id": "fig-0001"
+        }
+      ]
+    },
+    {
+      "id": "poster-sec-003",
+      "title": "Learn the Residual",
+      "title_source_ids": [
+        "sec-0002-p0030"
+      ],
+      "content_blocks": [
+        {
+          "block_id": "content-0006",
+          "type": "section_lede",
+          "text": "Learning a change around identity is easier than learning the full mapping from scratch.",
+          "source_ids": [
+            "sec-0002-p0030"
+          ],
+          "claim_ids": [],
+          "evidence_ids": []
+        }
+      ]
+    },
+    {
+      "id": "poster-sec-004",
+      "title": "Depth Becomes an Advantage",
+      "title_source_ids": [
+        "sec-0002-p0032"
+      ],
+      "content_blocks": [
+        {
+          "block_id": "content-0007",
+          "type": "result_highlight",
+          "text": "Controlled comparisons show deeper residual networks optimize effectively and improve recognition.",
+          "source_ids": [
+            "sec-0002-p0032",
+            "fig-0004",
+            "tbl-0003"
+          ],
+          "claim_ids": [
+            "clm-0001",
+            "clm-0002"
+          ],
+          "evidence_ids": [
+            "evd-0001",
+            "evd-0002"
+          ]
+        },
+        {
+          "block_id": "content-0008",
+          "type": "figure_caption",
+          "text": "Residual networks reverse the degradation pattern in a matched plain-versus-residual comparison.",
+          "source_ids": [
+            "fig-0004"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "evidence_ids": [
+            "evd-0001"
+          ],
+          "visual_source_id": "fig-0004"
+        },
+        {
+          "block_id": "content-0009",
+          "type": "figure_caption",
+          "text": "ImageNet error rates summarize the reported gains across deeper residual models.",
+          "source_ids": [
+            "tbl-0003"
+          ],
+          "claim_ids": [
+            "clm-0002"
+          ],
+          "evidence_ids": [
+            "evd-0002"
+          ],
+          "visual_source_id": "tbl-0003"
+        }
+      ]
+    }
+  ]
+}

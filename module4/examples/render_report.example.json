@@ -1,0 +1,93 @@
+{
+  "artifact_type": "paper2poster.render_report",
+  "schema_version": "2.0.0",
+  "document_id": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "validation_mode": "geometry_only",
+  "source": {
+    "svg_path": "poster.svg",
+    "svg_sha256": "c7852a6b4c29f6720ec4084733ee1291acae4b2e5b3dc8963bc3421644351083",
+    "layout_path": "layout.json",
+    "layout_sha256": "63638cf4f54d113cb6f4259898b60e9c48a8315fc1085cbdf4aad870c816d7f0",
+    "layout_schema_version": "1.0.0"
+  },
+  "provenance": {
+    "method": "deterministic_render_validation",
+    "module": "poster_render_validator",
+    "skill": "paper2poster",
+    "skill_version": "1.0.0",
+    "generated_at": "2026-01-01T00:00:00Z"
+  },
+  "valid": true,
+  "status": "passed",
+  "checks": {
+    "svg_validity": {
+      "status": "passed",
+      "parsed": true,
+      "tracked_element_count": 9,
+      "issue_count": 0
+    },
+    "bounds": {
+      "status": "passed",
+      "checked_element_count": 9,
+      "out_of_bounds_count": 0,
+      "issue_count": 0
+    },
+    "overlaps": {
+      "status": "passed",
+      "checked_pair_count": 36,
+      "overlap_count": 0,
+      "issue_count": 0
+    },
+    "images": {
+      "status": "passed",
+      "expected_visual_count": 2,
+      "rendered_visual_count": 2,
+      "image_reference_count": 1,
+      "missing_count": 0,
+      "issue_count": 0
+    },
+    "text_overflow": {
+      "status": "passed",
+      "expected_region_count": 7,
+      "checked_text_element_count": 7,
+      "overflow_count": 0,
+      "issue_count": 0
+    },
+    "font_sizes": {
+      "status": "not_run",
+      "checked_count": 0,
+      "failed_count": 0,
+      "issue_count": 0
+    },
+    "image_coverage": {
+      "status": "not_run",
+      "checked_count": 0,
+      "failed_count": 0,
+      "issue_count": 0
+    },
+    "asset_hashes": {
+      "status": "not_run",
+      "checked_count": 0,
+      "failed_count": 0,
+      "issue_count": 0
+    },
+    "section_occupancy": {
+      "status": "not_run",
+      "checked_count": 0,
+      "failed_count": 0,
+      "issue_count": 0
+    },
+    "template_composition": {
+      "status": "not_run",
+      "checked_count": 0,
+      "failed_count": 0,
+      "issue_count": 0
+    }
+  },
+  "issues": [],
+  "summary": {
+    "error_count": 0,
+    "warning_count": 0,
+    "failed_check_count": 0
+  }
+}

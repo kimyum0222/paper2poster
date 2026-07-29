@@ -1,0 +1,167 @@
+{
+  "evidence_map": {
+    "claims": [
+      {
+        "claim_id": "clm-0001",
+        "statement": "Residual parameterization with identity shortcuts makes substantially deeper networks easier to optimize than matched plain networks.",
+        "claim_type": "key_insight",
+        "source_ids": [
+          "sec-0002-p0030",
+          "fig-0002"
+        ],
+        "importance": {
+          "score": 0.98,
+          "level": "essential",
+          "rationale": "Importance of the claim to the paper's central story."
+        },
+        "support_status": "supported",
+        "confidence": {
+          "score": 0.9,
+          "basis": "explicit",
+          "uncertainties": []
+        }
+      },
+      {
+        "claim_id": "clm-0002",
+        "statement": "Residual networks gain recognition accuracy from increased depth and achieve strong ImageNet and CIFAR results.",
+        "claim_type": "result",
+        "source_ids": [
+          "sec-0001-p0001",
+          "sec-0002-p0032"
+        ],
+        "importance": {
+          "score": 0.95,
+          "level": "essential",
+          "rationale": "Importance of the claim to the paper's central story."
+        },
+        "support_status": "supported",
+        "confidence": {
+          "score": 0.9,
+          "basis": "explicit",
+          "uncertainties": []
+        }
+      },
+      {
+        "claim_id": "clm-0003",
+        "statement": "Residual representations transfer effectively to object detection and other visual recognition tasks.",
+        "claim_type": "impact",
+        "source_ids": [
+          "sec-0001-p0002"
+        ],
+        "importance": {
+          "score": 0.86,
+          "level": "essential",
+          "rationale": "Importance of the claim to the paper's central story."
+        },
+        "support_status": "supported",
+        "confidence": {
+          "score": 0.9,
+          "basis": "explicit",
+          "uncertainties": []
+        }
+      }
+    ],
+    "evidence": [
+      {
+        "evidence_id": "evd-0001",
+        "description": "Matched plain and residual training curves and validation tables compare optimization behavior with no extra parameters in the residual counterpart.",
+        "evidence_type": "comparison",
+        "origin": "this_paper",
+        "key_result": "Deeper plain networks degrade, whereas residual networks optimize and improve with depth.",
+        "observations": [],
+        "source_ids": [
+          "fig-0001",
+          "fig-0004",
+          "tbl-0002"
+        ],
+        "importance": {
+          "score": 0.97,
+          "level": "essential",
+          "rationale": "Scientific significance of this supporting evidence."
+        },
+        "confidence": {
+          "score": 0.9,
+          "basis": "explicit",
+          "uncertainties": []
+        }
+      },
+      {
+        "evidence_id": "evd-0002",
+        "description": "ImageNet and CIFAR tables report classification error across deep residual variants and prior systems.",
+        "evidence_type": "benchmark_result",
+        "origin": "this_paper",
+        "key_result": "Deep residual models achieve competitive or leading classification accuracy, including the reported 152-layer ensemble result.",
+        "observations": [],
+        "source_ids": [
+          "tbl-0003",
+          "tbl-0004",
+          "tbl-0005",
+          "tbl-0006"
+        ],
+        "importance": {
+          "score": 0.94,
+          "level": "essential",
+          "rationale": "Scientific significance of this supporting evidence."
+        },
+        "confidence": {
+          "score": 0.9,
+          "basis": "explicit",
+          "uncertainties": []
+        }
+      },
+      {
+        "evidence_id": "evd-0003",
+        "description": "PASCAL, COCO, and ImageNet detection and localization tables evaluate residual backbones downstream.",
+        "evidence_type": "benchmark_result",
+        "origin": "this_paper",
+        "key_result": "Residual backbones improve detection and localization over the compared VGG-based systems.",
+        "observations": [],
+        "source_ids": [
+          "tbl-0007",
+          "tbl-0008",
+          "tbl-0012",
+          "tbl-0014"
+        ],
+        "importance": {
+          "score": 0.84,
+          "level": "essential",
+          "rationale": "Scientific significance of this supporting evidence."
+        },
+        "confidence": {
+          "score": 0.9,
+          "basis": "explicit",
+          "uncertainties": []
+        }
+      }
+    ],
+    "links": [
+      {
+        "link_id": "link-0001",
+        "claim_id": "clm-0001",
+        "evidence_id": "evd-0001",
+        "relation": "supports",
+        "directness": "direct",
+        "strength": 0.97,
+        "explanation": "The matched training curves directly compare the optimization behavior of plain and residual networks."
+      },
+      {
+        "link_id": "link-0002",
+        "claim_id": "clm-0002",
+        "evidence_id": "evd-0002",
+        "relation": "supports",
+        "directness": "direct",
+        "strength": 0.95,
+        "explanation": "The classification benchmarks directly report accuracy across depths and architectures."
+      },
+      {
+        "link_id": "link-0003",
+        "claim_id": "clm-0003",
+        "evidence_id": "evd-0003",
+        "relation": "supports",
+        "directness": "direct",
+        "strength": 0.88,
+        "explanation": "The downstream benchmark tables directly compare residual and prior backbones."
+      }
+    ]
+  }
+}

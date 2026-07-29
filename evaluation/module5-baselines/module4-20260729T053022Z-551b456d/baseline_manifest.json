@@ -1,0 +1,399 @@
+{
+  "artifact_type": "paper2poster.module5_baseline_manifest",
+  "schema_version": "1.0.0",
+  "baseline_id": "module4-20260729T053022Z-551b456d",
+  "frozen_at": "2026-07-29T06:23:11Z",
+  "source_module": "Module 4",
+  "consumer_module": "Module 5",
+  "hash_algorithm": "sha256",
+  "git": {
+    "commit": "551b456dd3fc24752b421bf7f960bae400db50ea",
+    "worktree_dirty": true
+  },
+  "test_result": {
+    "command": "DYLD_FALLBACK_LIBRARY_PATH=/opt/homebrew/lib PYTHONDONTWRITEBYTECODE=1 python -m unittest discover -s tests -v",
+    "status": "passed",
+    "tests_run": 120,
+    "failures": 0,
+    "errors": 0,
+    "duration_seconds": 8.082
+  },
+  "required_artifacts": [
+    "preview.png",
+    "poster.svg",
+    "poster_spec.json",
+    "poster_content.json",
+    "poster_assets.json",
+    "layout.json",
+    "text_layout.json",
+    "render_manifest.json",
+    "render_report.json"
+  ],
+  "papers": [
+    {
+      "case_id": "react",
+      "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+      "paper_name": "REACT: SYNERGIZING REASONING AND ACTING IN LANGUAGE MODELS",
+      "source_directory": "evaluation/full-pipeline/react/output",
+      "baseline_directory": "react",
+      "artifact_completeness": {
+        "required_count": 9,
+        "present_count": 9,
+        "missing": []
+      },
+      "template": {
+        "template_id": "story_flow",
+        "template_version": "2.0.0",
+        "schema_version": "3.0.0",
+        "source_path": "module4/templates/story_flow/template.json",
+        "sha256": "ec6c1363d4906a3fab07f883f8bdd78cfb6097adc6dda6b835acd09982144024"
+      },
+      "render_validation": {
+        "mode": "full",
+        "status": "passed",
+        "valid": true,
+        "report_schema_version": "2.0.0",
+        "generated_at": "2026-07-29T05:30:22.278967Z",
+        "error_count": 0,
+        "warning_count": 1,
+        "failed_check_count": 0
+      },
+      "preview_png": {
+        "width_px": 4494,
+        "height_px": 3179
+      },
+      "artifacts": [
+        {
+          "name": "preview.png",
+          "path": "react/preview.png",
+          "source_path": "evaluation/full-pipeline/react/output/preview.png",
+          "sha256": "1ca1705bddcce1b9b6176bdfcd2febbc8857f040b3af2cf716c30d6171cadb94",
+          "size_bytes": 776700,
+          "artifact_type": "image/png",
+          "schema_version": null
+        },
+        {
+          "name": "poster.svg",
+          "path": "react/poster.svg",
+          "source_path": "evaluation/full-pipeline/react/output/poster.svg",
+          "sha256": "175126c6b8ae015b4b5abea99af4087108d5c5f03fd89652cc5e889b3b974373",
+          "size_bytes": 410190,
+          "artifact_type": "image/svg+xml",
+          "schema_version": null
+        },
+        {
+          "name": "poster_spec.json",
+          "path": "react/poster_spec.json",
+          "source_path": "evaluation/full-pipeline/react/output/poster_spec.json",
+          "sha256": "4cd9ce03d68958cfc7baa9865bbf6b4ecc015e78ee16a2e4cf02f0845e35732c",
+          "size_bytes": 5187,
+          "artifact_type": "paper2poster.poster_spec",
+          "schema_version": "2.0.0"
+        },
+        {
+          "name": "poster_content.json",
+          "path": "react/poster_content.json",
+          "source_path": "evaluation/full-pipeline/react/output/poster_content.json",
+          "sha256": "120eef4366c04376d969959b61857b085cd4e11c80004dc68ad9ad9d68ea1697",
+          "size_bytes": 6713,
+          "artifact_type": "paper2poster.poster_content",
+          "schema_version": "3.0.0"
+        },
+        {
+          "name": "poster_assets.json",
+          "path": "react/poster_assets.json",
+          "source_path": "evaluation/full-pipeline/react/output/poster_assets.json",
+          "sha256": "b792fd0474be0b16e194fb9ba9a08a4a6ee436f5ef41e1e9e40b2ba676c56d4f",
+          "size_bytes": 2134,
+          "artifact_type": "paper2poster.poster_assets",
+          "schema_version": "1.0.0"
+        },
+        {
+          "name": "layout.json",
+          "path": "react/layout.json",
+          "source_path": "evaluation/full-pipeline/react/output/layout.json",
+          "sha256": "3adb85a1e60651b0318feb0c2d33f5c10bdde2fa50bb186cb410e2e515cffff3",
+          "size_bytes": 11426,
+          "artifact_type": "paper2poster.layout",
+          "schema_version": "2.1.0"
+        },
+        {
+          "name": "text_layout.json",
+          "path": "react/text_layout.json",
+          "source_path": "evaluation/full-pipeline/react/output/text_layout.json",
+          "sha256": "24efdeb65d7617f32c8ff446e358b07173044af4f5b9e6f5cf3f796d3c400e7a",
+          "size_bytes": 23040,
+          "artifact_type": "paper2poster.text_layout",
+          "schema_version": "2.0.0"
+        },
+        {
+          "name": "render_manifest.json",
+          "path": "react/render_manifest.json",
+          "source_path": "evaluation/full-pipeline/react/output/render_manifest.json",
+          "sha256": "619de3b639429cb02790526cb4a9b3f402278eca0a32d7558ec642430767d0f4",
+          "size_bytes": 13753,
+          "artifact_type": "paper2poster.render_manifest",
+          "schema_version": "3.0.0"
+        },
+        {
+          "name": "render_report.json",
+          "path": "react/render_report.json",
+          "source_path": "evaluation/full-pipeline/react/output/render_report.json",
+          "sha256": "2553208ec905a099f9b2094a6978d8cb0a871157856a70bf86eacaf8a6f74e6b",
+          "size_bytes": 3876,
+          "artifact_type": "paper2poster.render_report",
+          "schema_version": "2.0.0"
+        }
+      ]
+    },
+    {
+      "case_id": "resnet",
+      "document_id": "sha256:1e0651b6810ecba34a3dbc5b5b0209226f889004607c1f203540a48d64e5a93a",
+      "paper_name": "Deep Residual Learning for Image Recognition",
+      "source_directory": "evaluation/full-pipeline/resnet/output",
+      "baseline_directory": "resnet",
+      "artifact_completeness": {
+        "required_count": 9,
+        "present_count": 9,
+        "missing": []
+      },
+      "template": {
+        "template_id": "central_method",
+        "template_version": "2.0.0",
+        "schema_version": "3.0.0",
+        "source_path": "module4/templates/central_method/template.json",
+        "sha256": "9618131e628e66d9fef169d4293954e46bbcd3b6b88eedd4d61f32310a23d51b"
+      },
+      "render_validation": {
+        "mode": "full",
+        "status": "passed",
+        "valid": true,
+        "report_schema_version": "2.0.0",
+        "generated_at": "2026-07-29T05:30:22.277090Z",
+        "error_count": 0,
+        "warning_count": 0,
+        "failed_check_count": 0
+      },
+      "preview_png": {
+        "width_px": 4494,
+        "height_px": 3179
+      },
+      "artifacts": [
+        {
+          "name": "preview.png",
+          "path": "resnet/preview.png",
+          "source_path": "evaluation/full-pipeline/resnet/output/preview.png",
+          "sha256": "264786df2b82fc95b239849b83d7039501fd52b5a2c3024032b2ee5eae77417c",
+          "size_bytes": 720938,
+          "artifact_type": "image/png",
+          "schema_version": null
+        },
+        {
+          "name": "poster.svg",
+          "path": "resnet/poster.svg",
+          "source_path": "evaluation/full-pipeline/resnet/output/poster.svg",
+          "sha256": "2d2849d8b918de1aef83132acf251e4165575da8aa10890657ef6db817e83d06",
+          "size_bytes": 232892,
+          "artifact_type": "image/svg+xml",
+          "schema_version": null
+        },
+        {
+          "name": "poster_spec.json",
+          "path": "resnet/poster_spec.json",
+          "source_path": "evaluation/full-pipeline/resnet/output/poster_spec.json",
+          "sha256": "216d6c33614521cc94759eeac22a9164e8309c28d065ef574456501316f62e75",
+          "size_bytes": 5516,
+          "artifact_type": "paper2poster.poster_spec",
+          "schema_version": "2.0.0"
+        },
+        {
+          "name": "poster_content.json",
+          "path": "resnet/poster_content.json",
+          "source_path": "evaluation/full-pipeline/resnet/output/poster_content.json",
+          "sha256": "83db85ab9c0e8d470b1206ab5ddfb66b152cb257fbdb93032602c4c27d534af4",
+          "size_bytes": 7211,
+          "artifact_type": "paper2poster.poster_content",
+          "schema_version": "3.0.0"
+        },
+        {
+          "name": "poster_assets.json",
+          "path": "resnet/poster_assets.json",
+          "source_path": "evaluation/full-pipeline/resnet/output/poster_assets.json",
+          "sha256": "6a99325dc94c0b5e3901575552982990019309a74f8949e271452732107e37ab",
+          "size_bytes": 2452,
+          "artifact_type": "paper2poster.poster_assets",
+          "schema_version": "1.0.0"
+        },
+        {
+          "name": "layout.json",
+          "path": "resnet/layout.json",
+          "source_path": "evaluation/full-pipeline/resnet/output/layout.json",
+          "sha256": "21383add495eefec41b091abb92a8d4fca052fc4e8d2bdfef7340a108de25cad",
+          "size_bytes": 12645,
+          "artifact_type": "paper2poster.layout",
+          "schema_version": "2.1.0"
+        },
+        {
+          "name": "text_layout.json",
+          "path": "resnet/text_layout.json",
+          "source_path": "evaluation/full-pipeline/resnet/output/text_layout.json",
+          "sha256": "78bcf3c06f63c7c89f2df7b02aed05d5b38803c81ae2dd0b30cf2ab6f7629ade",
+          "size_bytes": 23624,
+          "artifact_type": "paper2poster.text_layout",
+          "schema_version": "2.0.0"
+        },
+        {
+          "name": "render_manifest.json",
+          "path": "resnet/render_manifest.json",
+          "source_path": "evaluation/full-pipeline/resnet/output/render_manifest.json",
+          "sha256": "d1ed851aa375e0dbb0a4d369cc878943b67963682945775490819ee62f6bf1cd",
+          "size_bytes": 14953,
+          "artifact_type": "paper2poster.render_manifest",
+          "schema_version": "3.0.0"
+        },
+        {
+          "name": "render_report.json",
+          "path": "resnet/render_report.json",
+          "source_path": "evaluation/full-pipeline/resnet/output/render_report.json",
+          "sha256": "6561d748e93d19d0c2e25c961a2dd627ca113733c6503bec3f25e74589fba106",
+          "size_bytes": 3596,
+          "artifact_type": "paper2poster.render_report",
+          "schema_version": "2.0.0"
+        }
+      ]
+    },
+    {
+      "case_id": "llama",
+      "document_id": "sha256:2e663675ae36ad12adb2f5a05281bac2747ecf8d23d92bedd9f937a89fee7136",
+      "paper_name": "LLaMA: Open and Efﬁcient Foundation Language Models",
+      "source_directory": "evaluation/full-pipeline/llama/output",
+      "baseline_directory": "llama",
+      "artifact_completeness": {
+        "required_count": 9,
+        "present_count": 9,
+        "missing": []
+      },
+      "template": {
+        "template_id": "three_column",
+        "template_version": "2.0.0",
+        "schema_version": "3.0.0",
+        "source_path": "module4/templates/three_column/template.json",
+        "sha256": "bb5b4e10d97b1d25d478e191adf78e2fb20512ae1f598792a5f3c57d6deef22b"
+      },
+      "render_validation": {
+        "mode": "full",
+        "status": "passed",
+        "valid": true,
+        "report_schema_version": "2.0.0",
+        "generated_at": "2026-07-29T05:30:22.278199Z",
+        "error_count": 0,
+        "warning_count": 2,
+        "failed_check_count": 0
+      },
+      "preview_png": {
+        "width_px": 4494,
+        "height_px": 3179
+      },
+      "artifacts": [
+        {
+          "name": "preview.png",
+          "path": "llama/preview.png",
+          "source_path": "evaluation/full-pipeline/llama/output/preview.png",
+          "sha256": "4698d407a65ca730b40430ec80561fb1a3e716a639b5c856aa46fba51f91ba5a",
+          "size_bytes": 1022292,
+          "artifact_type": "image/png",
+          "schema_version": null
+        },
+        {
+          "name": "poster.svg",
+          "path": "llama/poster.svg",
+          "source_path": "evaluation/full-pipeline/llama/output/poster.svg",
+          "sha256": "38b5eb8caa6eae9ec831a1f477c2552befb08e83d12af6010ee01fb1488cc8f0",
+          "size_bytes": 366671,
+          "artifact_type": "image/svg+xml",
+          "schema_version": null
+        },
+        {
+          "name": "poster_spec.json",
+          "path": "llama/poster_spec.json",
+          "source_path": "evaluation/full-pipeline/llama/output/poster_spec.json",
+          "sha256": "310c118de84c623a67897bd0217cf0964466c29981c7bb3e17ca1f4a368cb17b",
+          "size_bytes": 5297,
+          "artifact_type": "paper2poster.poster_spec",
+          "schema_version": "2.0.0"
+        },
+        {
+          "name": "poster_content.json",
+          "path": "llama/poster_content.json",
+          "source_path": "evaluation/full-pipeline/llama/output/poster_content.json",
+          "sha256": "1a1c5a45d18ead427c6a7e98d088f0ee7dc85750e53895e343ad3081bd89c445",
+          "size_bytes": 6711,
+          "artifact_type": "paper2poster.poster_content",
+          "schema_version": "3.0.0"
+        },
+        {
+          "name": "poster_assets.json",
+          "path": "llama/poster_assets.json",
+          "source_path": "evaluation/full-pipeline/llama/output/poster_assets.json",
+          "sha256": "9bf2d43250fc690e299692bf1ee9ecec89980f9480d4cb31808304ec9c551f30",
+          "size_bytes": 1819,
+          "artifact_type": "paper2poster.poster_assets",
+          "schema_version": "1.0.0"
+        },
+        {
+          "name": "layout.json",
+          "path": "llama/layout.json",
+          "source_path": "evaluation/full-pipeline/llama/output/layout.json",
+          "sha256": "6826ecb64f7019ed45bb1ac955b99cdea72bf515f4e56bf04c2c1be7205b532d",
+          "size_bytes": 11246,
+          "artifact_type": "paper2poster.layout",
+          "schema_version": "2.1.0"
+        },
+        {
+          "name": "text_layout.json",
+          "path": "llama/text_layout.json",
+          "source_path": "evaluation/full-pipeline/llama/output/text_layout.json",
+          "sha256": "160bbfef85f33c1373615e2cb609eb203a02fe9d6fa58aa847d9c954f2fbd3ab",
+          "size_bytes": 20142,
+          "artifact_type": "paper2poster.text_layout",
+          "schema_version": "2.0.0"
+        },
+        {
+          "name": "render_manifest.json",
+          "path": "llama/render_manifest.json",
+          "source_path": "evaluation/full-pipeline/llama/output/render_manifest.json",
+          "sha256": "fd8aa509c857d902c72330cb8148ec8f345797f7bbd11843e28649360ac3eb08",
+          "size_bytes": 13151,
+          "artifact_type": "paper2poster.render_manifest",
+          "schema_version": "3.0.0"
+        },
+        {
+          "name": "render_report.json",
+          "path": "llama/render_report.json",
+          "source_path": "evaluation/full-pipeline/llama/output/render_report.json",
+          "sha256": "3022509386b3b6e67a2002b54f0e499589ece60c6217227e966686f89cca03dd",
+          "size_bytes": 4172,
+          "artifact_type": "paper2poster.render_report",
+          "schema_version": "2.0.0"
+        }
+      ]
+    }
+  ],
+  "supporting_files": [
+    {
+      "name": "module5_baseline_report.md",
+      "path": "module5_baseline_report.md",
+      "sha256": "7dc8c502135892ed8d50bca851663ad9670d143b35955cb417da9ac4d7c43dc2",
+      "size_bytes": 5084,
+      "artifact_type": "text/markdown",
+      "schema_version": null
+    }
+  ],
+  "integrity": {
+    "source_comparison": "passed",
+    "artifact_hash_verification": "passed",
+    "artifacts_checked": 27,
+    "source_mismatches": 0,
+    "missing_artifacts": 0
+  }
+}
