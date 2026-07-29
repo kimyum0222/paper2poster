@@ -1,0 +1,59 @@
+{
+  "artifact_type": "paper2poster.visual_critique_validation_report",
+  "schema_version": "1.0.0",
+  "document_id": "sha256:1e0651b6810ecba34a3dbc5b5b0209226f889004607c1f203540a48d64e5a93a",
+  "source": {
+    "visual_critique_path": "visual_critique.json",
+    "visual_critique_sha256": "dbf580cda586ea15b179bfca3259178fbbf816399fa5b266a7817f8e94a7aa4a",
+    "visual_critique_schema_version": "1.0.0"
+  },
+  "valid": true,
+  "status": "passed",
+  "checks": {
+    "schema": {
+      "status": "passed",
+      "issue_count": 0
+    },
+    "input_bundle": {
+      "status": "passed",
+      "issue_count": 0
+    },
+    "document_identity": {
+      "status": "passed",
+      "issue_count": 0
+    },
+    "references": {
+      "status": "passed",
+      "issue_count": 0
+    },
+    "routing": {
+      "status": "passed",
+      "issue_count": 0
+    },
+    "boundaries": {
+      "status": "passed",
+      "issue_count": 0
+    },
+    "ordering": {
+      "status": "passed",
+      "issue_count": 0
+    },
+    "consistency": {
+      "status": "passed",
+      "issue_count": 0
+    }
+  },
+  "issues": [],
+  "summary": {
+    "error_count": 0,
+    "warning_count": 0,
+    "check_count": 8,
+    "passed_check_count": 8
+  },
+  "provenance": {
+    "method": "deterministic_visual_critique_validation",
+    "module": "visual_critic",
+    "validator_version": "1.0.0",
+    "validated_at": "2026-07-29T09:35:13.455981Z"
+  }
+}

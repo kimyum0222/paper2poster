@@ -25,6 +25,9 @@ selected assets, renders immutable section text and template topology, then
 writes `poster.svg`, `render_manifest.json`, `render_report.json`, and
 `preview.png`. Module 4.5 also exposes standalone
 immutable-SVG preview export with `preview_manifest.json`.
+Module 5 V1 prepares a hash-locked inspection context for the Codex Agent,
+validates its structured visual evaluation, and writes `visual_critique.json`
+plus `visual_critique_validation_report.json` without changing the poster.
 
 No Python component calls an LLM. Python handles deterministic PDF work,
 prompt/context preparation, Agent-response validation, and artifact assembly.
@@ -39,7 +42,9 @@ design-system roles within the template's existing Header band, draws only
 from validated contracts, and performs complete deterministic validation.
 Module 4.5
 rasterizes the unchanged SVG without making layout, typography, component, or
-visual-quality decisions. No Python stage calls an LLM or visual model.
+visual-quality decisions. Module 5 Python only prepares, saves, hashes, and
+validates; visual reasoning is performed by the Codex Agent running this
+Skill. No Python stage calls an LLM or visual model.
 
 ## Requirements
 
@@ -104,6 +109,10 @@ template.json + layout.json + text_layout.json
     ↓
 Module 4.5 — Deterministic SVG Preview Renderer
 poster.svg → preview.png + preview_manifest.json
+    ↓
+Module 5 V1 — Visual Critic
+validated preview/render bundle → visual_critique.json
+    + visual_critique_validation_report.json
 ```
 
 The modules communicate only through validated JSON contracts:
@@ -135,10 +144,15 @@ The modules communicate only through validated JSON contracts:
   overlap, and text overflow without a browser or visual model.
 - Module 4.5 converts the immutable SVG to PNG at an explicit DPI, validates
   the PNG, and records hashes, dimensions, backend, timestamp, and warnings.
+- Module 5 hash-locks a passing full-render bundle, lets the local Codex Agent
+  evaluate only visible presentation, and rejects unknown references,
+  uncontrolled routes/actions, content invention, and direct markup or
+  coordinate patches.
 - This repository implements Module 3.1 narrative planning, Module 3.2 content
   generation, Module 3.3 layout planning, Module 4.1 template loading, and
   Module 4.2 geometry layout, Module 4.3 typography layout, Module 4.4 formal
-  SVG rendering and validation, plus Module 4.5 preview export.
+  SVG rendering and validation, Module 4.5 preview export, and Module 5 V1
+  structured visual critique.
 
 ### Input routing
 
@@ -156,6 +170,7 @@ The modules communicate only through validated JSON contracts:
 | Matching template, layout, text layout, content, and asset registry | Module 4.4 | Produce verified `poster.svg`, `render_manifest.json`, `render_report.json`, and `preview.png` without rewriting content or reselecting assets |
 | `poster.svg` plus matching `layout.json` | Module 4.4 validator compatibility mode | Produce deterministic geometry-only `render_report.json` without changing either input |
 | `poster.svg` | Module 4.5 | Produce `preview.png` and `preview_manifest.json` without changing or visually evaluating the SVG |
+| Matching passing full-render bundle plus `preview.png` | Module 5 | Prepare a local Agent prompt, then save a structured visual critique without modifying any source artifact |
 
 ### Module inputs and outputs
 
@@ -172,10 +187,11 @@ The modules communicate only through validated JSON contracts:
 | Module 4.3 | Matching validated `layout.json` and `poster_content.json` | `text_layout.json` | `text_layout_validation_report.json` with design-system font floors, composition-aware measure, text integrity, joint geometry feasibility, and occupancy checks |
 | Module 4.4 | Matching `template.json`, `layout.json`, `text_layout.json`, `poster_content.json`, and `poster_assets.json` | `poster.svg`, `render_manifest.json`, `render_report.json`, `preview.png` | Template-aware rendering, verified asset embedding, immutable text rendering, and complete deterministic render validation |
 | Module 4.5 | Existing `poster.svg` | `preview.png`, `preview_manifest.json` | CairoSVG rasterization, PNG integrity checks, and an export manifest |
+| Module 5 V1 | `preview.png`, `poster_spec.json`, `poster_content.json`, `layout.json`, `text_layout.json`, `render_manifest.json`, and passing full `render_report.json` | `visual_critique.json` | `visual_critique_validation_report.json`, hash-locked context/prompt, and checked Agent response |
 
 `document_id` remains unchanged across Modules 1, 2, 3.1, 3.2, 3.3, the
 asset handoff, 4.2,
-4.3, and 4.4. No module overwrites an upstream artifact.
+4.3, 4.4, and Module 5. No module overwrites an upstream artifact.
 
 ### Integration invariants
 
@@ -360,6 +376,14 @@ python module4/svg_preview_renderer.py \
 The command writes `preview.png` and `preview_manifest.json` next to the SVG.
 It defaults to 150 DPI; use `--dpi` and `--max-pixels` for an explicitly
 approved larger export.
+
+### Example 11: Prepare and save a Visual Critic response
+
+Use `python -m module5.visual_critic prepare` with the seven required render
+artifacts, let the Codex Agent inspect the locked local preview and author the
+requested JSON, then use `python -m module5.visual_critic save` with the same
+inputs. See `module5/README.md` for the complete commands, output tree,
+reference rules, and independent validator.
 
 Example user requests:
 
@@ -1380,6 +1404,12 @@ python -m unittest \
   tests.test_module4_svg_preview_renderer -v
 ```
 
+Run Module 5 boundary, integration, and three-paper regression tests:
+
+```bash
+python -m unittest tests.test_module5_visual_critic -v
+```
+
 The offline matrix uses reduced, source-grounded fixtures representing three
 paper styles:
 
@@ -1486,6 +1516,11 @@ PyMuPDF alone and must not require an LLM API.
   be omitted or have fragmented cells.
 - Caption text can include adjacent prose when the PDF encodes both as one text
   block.
+- Module 5 V1's seven-artifact input contract hash-locks `preview.png` but
+  does not consume `preview_manifest.json`, so it cannot independently prove
+  PNG-to-SVG derivation.
+- Module 5 V1 only evaluates and routes controlled recommendations. It does
+  not implement a Revision Router or Refinement Loop.
 - Equation, citation, bibliography-entry, and provenance-span schemas are
   future extensions.
 

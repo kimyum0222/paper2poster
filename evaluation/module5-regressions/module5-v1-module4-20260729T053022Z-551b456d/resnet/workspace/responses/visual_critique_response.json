@@ -1,0 +1,325 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "sha256:1e0651b6810ecba34a3dbc5b5b0209226f889004607c1f203540a48d64e5a93a",
+  "overall_summary": "The central-method poster establishes a strong method focus, but the primary result section is visually subordinate, the long connector weakens the method-to-evidence transition, and the hero image has a clipped-looking lower edge.",
+  "dimension_scores": [
+    {
+      "category": "visual_hierarchy",
+      "score": 5,
+      "confidence": "high",
+      "rationale": "The central residual diagram is an unmistakable primary focus.",
+      "references": {
+        "section_ids": [],
+        "component_refs": [],
+        "visual_ids": [],
+        "text_block_ids": [],
+        "manifest_element_ids": []
+      }
+    },
+    {
+      "category": "reading_flow",
+      "score": 3,
+      "confidence": "high",
+      "rationale": "Supporting cards point toward the center, but the transition from the center to bottom evidence takes a long diagonal route.",
+      "references": {
+        "section_ids": [],
+        "component_refs": [],
+        "visual_ids": [],
+        "text_block_ids": [],
+        "manifest_element_ids": []
+      }
+    },
+    {
+      "category": "information_density",
+      "score": 4,
+      "confidence": "high",
+      "rationale": "Text remains concise and individual components are not visibly crowded.",
+      "references": {
+        "section_ids": [],
+        "component_refs": [],
+        "visual_ids": [],
+        "text_block_ids": [],
+        "manifest_element_ids": []
+      }
+    },
+    {
+      "category": "spatial_balance",
+      "score": 4,
+      "confidence": "medium",
+      "rationale": "The strong center is intentionally dominant, though the lower evidence band carries limited visible weight.",
+      "references": {
+        "section_ids": [],
+        "component_refs": [],
+        "visual_ids": [],
+        "text_block_ids": [],
+        "manifest_element_ids": []
+      }
+    },
+    {
+      "category": "typography_readability",
+      "score": 4,
+      "confidence": "high",
+      "rationale": "Headings and explanatory copy are visibly legible and consistently styled.",
+      "references": {
+        "section_ids": [],
+        "component_refs": [],
+        "visual_ids": [],
+        "text_block_ids": [],
+        "manifest_element_ids": []
+      }
+    },
+    {
+      "category": "figure_usage",
+      "score": 4,
+      "confidence": "high",
+      "rationale": "The selected figures support the visual story, with a localized visibility defect in the central image frame.",
+      "references": {
+        "section_ids": [],
+        "component_refs": [],
+        "visual_ids": [],
+        "text_block_ids": [],
+        "manifest_element_ids": []
+      }
+    },
+    {
+      "category": "result_salience",
+      "score": 2,
+      "confidence": "high",
+      "rationale": "The primary evidence section is much less prominent than the central method section and occupies only part of its broad band.",
+      "references": {
+        "section_ids": [],
+        "component_refs": [],
+        "visual_ids": [],
+        "text_block_ids": [],
+        "manifest_element_ids": []
+      }
+    },
+    {
+      "category": "professional_appearance",
+      "score": 4,
+      "confidence": "high",
+      "rationale": "The palette, borders, and card surfaces are visually coherent.",
+      "references": {
+        "section_ids": [],
+        "component_refs": [],
+        "visual_ids": [],
+        "text_block_ids": [],
+        "manifest_element_ids": []
+      }
+    }
+  ],
+  "strengths": [
+    {
+      "strength_id": "vc-strength-0001",
+      "category": "visual_hierarchy",
+      "statement": "The residual diagram and its enclosing section create a clear central method focus.",
+      "references": {
+        "section_ids": [
+          "poster-sec-001"
+        ],
+        "component_refs": [
+          {
+            "component_kind": "section",
+            "component_id": "poster-sec-001"
+          },
+          {
+            "component_kind": "visual",
+            "component_id": "fig-0002"
+          }
+        ],
+        "visual_ids": [
+          "fig-0002"
+        ],
+        "text_block_ids": [],
+        "manifest_element_ids": [
+          "render-visual-001"
+        ]
+      }
+    },
+    {
+      "strength_id": "vc-strength-0002",
+      "category": "information_density",
+      "statement": "The side cards communicate their roles with short copy and clearly separated figures.",
+      "references": {
+        "section_ids": [
+          "poster-sec-002",
+          "poster-sec-003"
+        ],
+        "component_refs": [
+          {
+            "component_kind": "section",
+            "component_id": "poster-sec-002"
+          },
+          {
+            "component_kind": "section",
+            "component_id": "poster-sec-003"
+          }
+        ],
+        "visual_ids": [],
+        "text_block_ids": [],
+        "manifest_element_ids": []
+      }
+    },
+    {
+      "strength_id": "vc-strength-0003",
+      "category": "professional_appearance",
+      "statement": "Blue and coral treatments consistently distinguish the method focus from supporting sections.",
+      "references": {
+        "section_ids": [
+          "poster-sec-001",
+          "poster-sec-002",
+          "poster-sec-003"
+        ],
+        "component_refs": [
+          {
+            "component_kind": "section",
+            "component_id": "poster-sec-001"
+          },
+          {
+            "component_kind": "section",
+            "component_id": "poster-sec-002"
+          },
+          {
+            "component_kind": "section",
+            "component_id": "poster-sec-003"
+          }
+        ],
+        "visual_ids": [],
+        "text_block_ids": [],
+        "manifest_element_ids": []
+      }
+    }
+  ],
+  "issues": [
+    {
+      "issue_id": "vc-issue-0001",
+      "category": "result_salience",
+      "issue_type": "RESULT_NOT_VISUALLY_PROMINENT",
+      "severity": "high",
+      "confidence": "high",
+      "impact_scope": "primary_section",
+      "observation": {
+        "evidence_type": "visible_size_relationship",
+        "statement": "The primary result card occupies only the left portion of a broad lower band while the central method card remains substantially larger."
+      },
+      "diagnosis": {
+        "viewer_impact": "emphasis",
+        "statement": "The evidence reads as a secondary appendix rather than the primary payoff of the method story."
+      },
+      "recommendation": {
+        "recommended_action": "review_section_allocation_policy",
+        "route_to": "module4.layout",
+        "expected_visual_effect": "stronger_result_emphasis"
+      },
+      "references": {
+        "section_ids": [
+          "poster-sec-004"
+        ],
+        "component_refs": [
+          {
+            "component_kind": "section",
+            "component_id": "poster-sec-004"
+          },
+          {
+            "component_kind": "text_block",
+            "component_id": "text-block-0011"
+          },
+          {
+            "component_kind": "template_region",
+            "component_id": "bottom_evidence"
+          }
+        ],
+        "visual_ids": [],
+        "text_block_ids": [
+          "text-block-0011"
+        ],
+        "manifest_element_ids": [
+          "render-text-block-0011"
+        ]
+      }
+    },
+    {
+      "issue_id": "vc-issue-0002",
+      "category": "reading_flow",
+      "issue_type": "FLOW_CONNECTOR_MISLEADING",
+      "severity": "medium",
+      "confidence": "high",
+      "impact_scope": "component_relationship",
+      "observation": {
+        "evidence_type": "visible_reading_sequence",
+        "statement": "The dashed path from the central method area to the lower evidence card travels through a long diagonal span of empty space."
+      },
+      "diagnosis": {
+        "viewer_impact": "navigation",
+        "statement": "The detour weakens the direct method-to-evidence transition; V1 exposes no connector component ID, so the finding is grounded to the cited endpoint sections."
+      },
+      "recommendation": {
+        "recommended_action": "review_connector_rendering",
+        "route_to": "module4.renderer",
+        "expected_visual_effect": "clearer_reading_sequence"
+      },
+      "references": {
+        "section_ids": [
+          "poster-sec-001",
+          "poster-sec-004"
+        ],
+        "component_refs": [
+          {
+            "component_kind": "section",
+            "component_id": "poster-sec-001"
+          },
+          {
+            "component_kind": "section",
+            "component_id": "poster-sec-004"
+          }
+        ],
+        "visual_ids": [],
+        "text_block_ids": [],
+        "manifest_element_ids": []
+      }
+    },
+    {
+      "issue_id": "vc-issue-0003",
+      "category": "figure_usage",
+      "issue_type": "FIGURE_LOW_EFFECTIVE_VISIBILITY",
+      "severity": "low",
+      "confidence": "high",
+      "impact_scope": "component",
+      "observation": {
+        "evidence_type": "visible_presence_or_absence",
+        "statement": "The lower edge of the central residual diagram ends through a partial line of source text, producing a clipped-looking frame."
+      },
+      "diagnosis": {
+        "viewer_impact": "polish",
+        "statement": "The partial line competes with the otherwise clear diagram and makes the hero visual appear unfinished."
+      },
+      "recommendation": {
+        "recommended_action": "add_visual_quality_check_candidate",
+        "route_to": "module4.validator",
+        "expected_visual_effect": "deterministic_defect_coverage"
+      },
+      "references": {
+        "section_ids": [
+          "poster-sec-001"
+        ],
+        "component_refs": [
+          {
+            "component_kind": "section",
+            "component_id": "poster-sec-001"
+          },
+          {
+            "component_kind": "visual",
+            "component_id": "fig-0002"
+          }
+        ],
+        "visual_ids": [
+          "fig-0002"
+        ],
+        "text_block_ids": [],
+        "manifest_element_ids": [
+          "render-visual-001"
+        ]
+      }
+    }
+  ]
+}

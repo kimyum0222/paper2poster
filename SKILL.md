@@ -1,6 +1,6 @@
 ---
 name: paper2poster
-description: Parse research-paper PDFs into structured poster artifacts, calculate layout.json and text_layout.json geometry, render verified template-aware poster.svg plus render_manifest.json, validate the complete render, and rasterize PNG previews. Use for paper extraction, poster planning, templates, typography, deterministic SVG rendering, asset embedding, SVG bounds/overlap, render validation, or preview export. Do not rewrite content, reselect visuals, visually evaluate output, or call a visual model.
+description: Parse research-paper PDFs into structured poster artifacts, calculate layout.json and text_layout.json geometry, render and validate template-aware poster.svg, rasterize PNG previews, and run a structured Visual Critic over a validated render. Use for paper extraction, poster planning, templates, typography, deterministic SVG rendering, asset embedding, bounds/overlap, render validation, preview export, or local Agent visual critique. Never call an external LLM/Vision API or let Module 5 edit poster artifacts.
 ---
 
 # Paper2Poster
@@ -37,6 +37,10 @@ content, and asset contracts, renders the fixed template Header from
 Module 4.5 remains the standalone immutable-SVG preview export
 utility and records `preview_manifest.json`. These stages do not rewrite text,
 reselect visuals, call an LLM, or visually evaluate output.
+Module 5 V1 lets the Codex Agent inspect the validated local `preview.png` and
+author a structured visual critique. Its Python workflow only prepares,
+hash-locks, saves, and validates artifacts; it never performs visual reasoning
+or modifies the poster.
 
 ## Pipeline and routing
 
@@ -808,6 +812,15 @@ Input: paper2poster-output/poster.svg
 Action: execute Module 4.5 without changing or evaluating the SVG
 Output: paper2poster-output/preview.png and preview_manifest.json
 ```
+
+For a structured visual critique, first read `module5/README.md`. Run
+`python -m module5.visual_critic prepare` with the seven required Module 3/4
+artifacts, inspect only the locked local preview named in the generated
+context, write a response conforming to the embedded Schema, then run
+`python -m module5.visual_critic save`. Keep observation, diagnosis, and the
+single catalog recommendation separate. Cite only IDs in the component
+catalog. Do not assess scientific truth, invent content/assets, emit markup or
+coordinate patches, execute a route, or change any source artifact.
 
 Read `README.md` for installation, all CLI commands, output contracts,
 limitations, and the backend extension interface.

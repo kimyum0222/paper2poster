@@ -1,0 +1,161 @@
+{
+  "schema_version": "1.0.0",
+  "actions": [
+    {
+      "action": "reorder_story_sections",
+      "route_to": "module3.narrative",
+      "execution_class": "upstream_regeneration_required"
+    },
+    {
+      "action": "change_story_emphasis",
+      "route_to": "module3.narrative",
+      "execution_class": "upstream_regeneration_required"
+    },
+    {
+      "action": "simplify_story_path",
+      "route_to": "module3.narrative",
+      "execution_class": "upstream_regeneration_required"
+    },
+    {
+      "action": "condense_existing_copy",
+      "route_to": "module3.content",
+      "execution_class": "upstream_regeneration_required"
+    },
+    {
+      "action": "split_existing_content_block",
+      "route_to": "module3.content",
+      "execution_class": "upstream_regeneration_required"
+    },
+    {
+      "action": "merge_redundant_content_blocks",
+      "route_to": "module3.content",
+      "execution_class": "upstream_regeneration_required"
+    },
+    {
+      "action": "retitle_section_for_scanability",
+      "route_to": "module3.content",
+      "execution_class": "upstream_regeneration_required"
+    },
+    {
+      "action": "surface_existing_result",
+      "route_to": "module3.content",
+      "execution_class": "upstream_regeneration_required"
+    },
+    {
+      "action": "shorten_existing_caption",
+      "route_to": "module3.content",
+      "execution_class": "upstream_regeneration_required"
+    },
+    {
+      "action": "change_layout_type",
+      "route_to": "module3.spec",
+      "execution_class": "upstream_regeneration_required"
+    },
+    {
+      "action": "change_section_priority",
+      "route_to": "module3.spec",
+      "execution_class": "upstream_regeneration_required"
+    },
+    {
+      "action": "change_section_space_weight",
+      "route_to": "module3.spec",
+      "execution_class": "upstream_regeneration_required"
+    },
+    {
+      "action": "change_section_position",
+      "route_to": "module3.spec",
+      "execution_class": "upstream_regeneration_required"
+    },
+    {
+      "action": "change_section_composition",
+      "route_to": "module3.spec",
+      "execution_class": "upstream_regeneration_required"
+    },
+    {
+      "action": "change_visual_size_level",
+      "route_to": "module3.spec",
+      "execution_class": "upstream_regeneration_required"
+    },
+    {
+      "action": "change_caption_position",
+      "route_to": "module3.spec",
+      "execution_class": "upstream_regeneration_required"
+    },
+    {
+      "action": "change_content_order",
+      "route_to": "module3.spec",
+      "execution_class": "upstream_regeneration_required"
+    },
+    {
+      "action": "change_density_target",
+      "route_to": "module3.spec",
+      "execution_class": "upstream_regeneration_required"
+    },
+    {
+      "action": "change_section_gap_level",
+      "route_to": "module3.spec",
+      "execution_class": "upstream_regeneration_required"
+    },
+    {
+      "action": "review_section_allocation_policy",
+      "route_to": "module4.layout",
+      "execution_class": "developer_change_required"
+    },
+    {
+      "action": "review_visual_viewport_allocation",
+      "route_to": "module4.layout",
+      "execution_class": "developer_change_required"
+    },
+    {
+      "action": "review_span_resolution_policy",
+      "route_to": "module4.layout",
+      "execution_class": "developer_change_required"
+    },
+    {
+      "action": "review_text_measurement_policy",
+      "route_to": "module4.typography",
+      "execution_class": "developer_change_required"
+    },
+    {
+      "action": "review_line_wrapping_policy",
+      "route_to": "module4.typography",
+      "execution_class": "developer_change_required"
+    },
+    {
+      "action": "review_typography_design_tokens",
+      "route_to": "module4.typography",
+      "execution_class": "developer_change_required"
+    },
+    {
+      "action": "review_rendered_emphasis_policy",
+      "route_to": "module4.renderer",
+      "execution_class": "developer_change_required"
+    },
+    {
+      "action": "review_header_composition_policy",
+      "route_to": "module4.renderer",
+      "execution_class": "developer_change_required"
+    },
+    {
+      "action": "review_visual_surface_styling",
+      "route_to": "module4.renderer",
+      "execution_class": "developer_change_required"
+    },
+    {
+      "action": "review_connector_rendering",
+      "route_to": "module4.renderer",
+      "execution_class": "developer_change_required"
+    },
+    {
+      "action": "add_visual_quality_check_candidate",
+      "route_to": "module4.validator",
+      "execution_class": "developer_change_required"
+    },
+    {
+      "action": "investigate_validator_false_negative",
+      "route_to": "module4.validator",
+      "execution_class": "developer_change_required"
+    }
+  ]
+}
+

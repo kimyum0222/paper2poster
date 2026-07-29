@@ -1,0 +1,1024 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://paper2poster.dev/schemas/visual-critique-1.0.0.json",
+  "title": "Paper2Poster visual critique",
+  "type": "object",
+  "required": [
+    "artifact_type",
+    "schema_version",
+    "document_id",
+    "source",
+    "provenance",
+    "overall_assessment",
+    "dimension_scores",
+    "strengths",
+    "issues",
+    "quality"
+  ],
+  "properties": {
+    "artifact_type": {
+      "const": "paper2poster.visual_critique"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "document_id": {
+      "$ref": "#/$defs/documentId"
+    },
+    "source": {
+      "$ref": "#/$defs/source"
+    },
+    "provenance": {
+      "$ref": "#/$defs/provenance"
+    },
+    "overall_assessment": {
+      "$ref": "#/$defs/overallAssessment"
+    },
+    "dimension_scores": {
+      "$ref": "#/$defs/dimensionScores"
+    },
+    "strengths": {
+      "type": "array",
+      "maxItems": 32,
+      "items": {
+        "$ref": "#/$defs/strength"
+      }
+    },
+    "issues": {
+      "type": "array",
+      "maxItems": 64,
+      "items": {
+        "$ref": "#/$defs/finalIssue"
+      }
+    },
+    "quality": {
+      "$ref": "#/$defs/quality"
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "documentId": {
+      "type": "string",
+      "pattern": "^sha256:[a-f0-9]{64}$"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "relativePath": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^(?!/)(?![A-Za-z]:[\\\\/])(?!.*(?:^|[\\\\/])\\.\\.(?:[\\\\/]|$)).+"
+    },
+    "artifactSource": {
+      "type": "object",
+      "required": [
+        "path",
+        "sha256",
+        "schema_version"
+      ],
+      "properties": {
+        "path": {
+          "$ref": "#/$defs/relativePath"
+        },
+        "sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "schema_version": {
+          "$ref": "#/$defs/version"
+        }
+      },
+      "additionalProperties": false
+    },
+    "previewSource": {
+      "type": "object",
+      "required": [
+        "path",
+        "sha256",
+        "format",
+        "width_px",
+        "height_px",
+        "color_mode"
+      ],
+      "properties": {
+        "path": {
+          "$ref": "#/$defs/relativePath"
+        },
+        "sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "format": {
+          "const": "PNG"
+        },
+        "width_px": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "height_px": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "color_mode": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "templateIdentity": {
+      "type": "object",
+      "required": [
+        "template_id",
+        "template_version",
+        "template_sha256"
+      ],
+      "properties": {
+        "template_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "template_version": {
+          "$ref": "#/$defs/version"
+        },
+        "template_sha256": {
+          "$ref": "#/$defs/sha256"
+        }
+      },
+      "additionalProperties": false
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "preview",
+        "poster_spec",
+        "poster_content",
+        "layout",
+        "text_layout",
+        "render_manifest",
+        "render_report",
+        "template",
+        "input_bundle_sha256"
+      ],
+      "properties": {
+        "preview": {
+          "$ref": "#/$defs/previewSource"
+        },
+        "poster_spec": {
+          "$ref": "#/$defs/artifactSource"
+        },
+        "poster_content": {
+          "$ref": "#/$defs/artifactSource"
+        },
+        "layout": {
+          "$ref": "#/$defs/artifactSource"
+        },
+        "text_layout": {
+          "$ref": "#/$defs/artifactSource"
+        },
+        "render_manifest": {
+          "$ref": "#/$defs/artifactSource"
+        },
+        "render_report": {
+          "$ref": "#/$defs/artifactSource"
+        },
+        "template": {
+          "$ref": "#/$defs/templateIdentity"
+        },
+        "input_bundle_sha256": {
+          "$ref": "#/$defs/sha256"
+        }
+      },
+      "additionalProperties": false
+    },
+    "provenance": {
+      "type": "object",
+      "required": [
+        "method",
+        "module",
+        "skill",
+        "skill_version",
+        "action_catalog_version",
+        "prompt_template_sha256",
+        "context_sha256",
+        "agent_response_sha256",
+        "generated_at"
+      ],
+      "properties": {
+        "method": {
+          "const": "agent_visual_reasoning"
+        },
+        "module": {
+          "const": "visual_critic"
+        },
+        "skill": {
+          "const": "paper2poster"
+        },
+        "skill_version": {
+          "$ref": "#/$defs/version"
+        },
+        "action_catalog_version": {
+          "$ref": "#/$defs/version"
+        },
+        "prompt_template_sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "context_sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "agent_response_sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "generated_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "additionalProperties": false
+    },
+    "category": {
+      "enum": [
+        "visual_hierarchy",
+        "reading_flow",
+        "information_density",
+        "spatial_balance",
+        "typography_readability",
+        "figure_usage",
+        "result_salience",
+        "professional_appearance"
+      ]
+    },
+    "issueType": {
+      "enum": [
+        "HIERARCHY_PRIMARY_FOCUS_UNCLEAR",
+        "HIERARCHY_COMPETING_FOCI",
+        "HIERARCHY_SECTION_EMPHASIS_MISMATCH",
+        "HIERARCHY_HEADER_DOMINANCE",
+        "FLOW_ENTRY_POINT_UNCLEAR",
+        "FLOW_SEQUENCE_AMBIGUOUS",
+        "FLOW_TRANSITION_WEAK",
+        "FLOW_CONNECTOR_MISLEADING",
+        "DENSITY_SECTION_OVERLOADED",
+        "DENSITY_SECTION_UNDERFILLED",
+        "DENSITY_UNEVEN_ACROSS_POSTER",
+        "BALANCE_LEFT_RIGHT",
+        "BALANCE_TOP_BOTTOM",
+        "BALANCE_WHITESPACE_DISTRIBUTION",
+        "BALANCE_VISUAL_WEIGHT",
+        "TYPE_BODY_HARD_TO_READ",
+        "TYPE_CAPTION_HARD_TO_READ",
+        "TYPE_LINE_LENGTH_EXCESSIVE",
+        "TYPE_TITLE_WRAP_AWKWARD",
+        "TYPE_CONTRAST_WEAK",
+        "TYPE_ALIGNMENT_INCONSISTENT",
+        "FIGURE_TOO_SMALL",
+        "FIGURE_LOW_EFFECTIVE_VISIBILITY",
+        "FIGURE_CAPTION_ASSOCIATION_WEAK",
+        "FIGURE_COMPETING_VISUALS",
+        "FIGURE_UNUSED_ALLOCATED_SPACE",
+        "RESULT_NOT_VISUALLY_PROMINENT",
+        "RESULT_COMPETES_WITH_OTHER_CONTENT",
+        "RESULT_KEY_NUMBER_BURIED",
+        "RESULT_EVIDENCE_SCATTERED",
+        "PROFESSIONAL_SPACING_INCONSISTENT",
+        "PROFESSIONAL_ALIGNMENT_INCONSISTENT",
+        "PROFESSIONAL_STYLING_INCONSISTENT",
+        "PROFESSIONAL_VISUAL_CLUTTER",
+        "PROFESSIONAL_HEADER_IMBALANCE"
+      ]
+    },
+    "severity": {
+      "enum": [
+        "critical",
+        "high",
+        "medium",
+        "low"
+      ]
+    },
+    "componentRef": {
+      "type": "object",
+      "required": [
+        "component_kind",
+        "component_id"
+      ],
+      "properties": {
+        "component_kind": {
+          "enum": [
+            "section",
+            "visual",
+            "layout_text_region",
+            "text_block",
+            "content_block",
+            "header_block",
+            "template_region"
+          ]
+        },
+        "component_id": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "component_kind": {
+                "const": "section"
+              }
+            },
+            "required": [
+              "component_kind"
+            ]
+          },
+          "then": {
+            "properties": {
+              "component_id": {
+                "pattern": "^poster-sec-[0-9]{3}$"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "component_kind": {
+                "const": "visual"
+              }
+            },
+            "required": [
+              "component_kind"
+            ]
+          },
+          "then": {
+            "properties": {
+              "component_id": {
+                "pattern": "^(fig|tbl)-[0-9]{4}$"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "component_kind": {
+                "const": "layout_text_region"
+              }
+            },
+            "required": [
+              "component_kind"
+            ]
+          },
+          "then": {
+            "properties": {
+              "component_id": {
+                "pattern": "^layout-text-[0-9]{4}$"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "component_kind": {
+                "const": "text_block"
+              }
+            },
+            "required": [
+              "component_kind"
+            ]
+          },
+          "then": {
+            "properties": {
+              "component_id": {
+                "pattern": "^text-block-[0-9]{4}$"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "component_kind": {
+                "const": "content_block"
+              }
+            },
+            "required": [
+              "component_kind"
+            ]
+          },
+          "then": {
+            "properties": {
+              "component_id": {
+                "pattern": "^content-[0-9]{4}$"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "component_kind": {
+                "const": "header_block"
+              }
+            },
+            "required": [
+              "component_kind"
+            ]
+          },
+          "then": {
+            "properties": {
+              "component_id": {
+                "enum": [
+                  "TitleBlock",
+                  "AuthorBlock",
+                  "AffiliationBlock",
+                  "LogoBlock"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "additionalProperties": false
+    },
+    "references": {
+      "type": "object",
+      "required": [
+        "section_ids",
+        "component_refs",
+        "visual_ids",
+        "text_block_ids",
+        "manifest_element_ids"
+      ],
+      "properties": {
+        "section_ids": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^poster-sec-[0-9]{3}$"
+          }
+        },
+        "component_refs": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/componentRef"
+          }
+        },
+        "visual_ids": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^(fig|tbl)-[0-9]{4}$"
+          }
+        },
+        "text_block_ids": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^text-block-[0-9]{4}$"
+          }
+        },
+        "manifest_element_ids": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "dimensionScore": {
+      "type": "object",
+      "required": [
+        "category",
+        "score",
+        "confidence",
+        "rationale",
+        "references"
+      ],
+      "properties": {
+        "category": {
+          "$ref": "#/$defs/category"
+        },
+        "score": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "confidence": {
+          "enum": [
+            "high",
+            "medium",
+            "low"
+          ]
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 400
+        },
+        "references": {
+          "$ref": "#/$defs/references"
+        }
+      },
+      "additionalProperties": false
+    },
+    "dimensionScores": {
+      "type": "array",
+      "minItems": 8,
+      "maxItems": 8,
+      "items": {
+        "$ref": "#/$defs/dimensionScore"
+      }
+    },
+    "strength": {
+      "type": "object",
+      "required": [
+        "strength_id",
+        "category",
+        "statement",
+        "references"
+      ],
+      "properties": {
+        "strength_id": {
+          "type": "string",
+          "pattern": "^vc-strength-[0-9]{4}$"
+        },
+        "category": {
+          "$ref": "#/$defs/category"
+        },
+        "statement": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 400
+        },
+        "references": {
+          "$ref": "#/$defs/references"
+        }
+      },
+      "additionalProperties": false
+    },
+    "observation": {
+      "type": "object",
+      "required": [
+        "evidence_type",
+        "statement"
+      ],
+      "properties": {
+        "evidence_type": {
+          "enum": [
+            "visible_size_relationship",
+            "visible_alignment",
+            "visible_spacing",
+            "visible_contrast",
+            "visible_legibility",
+            "visible_reading_sequence",
+            "visible_presence_or_absence",
+            "visible_component_relationship"
+          ]
+        },
+        "statement": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        }
+      },
+      "additionalProperties": false
+    },
+    "diagnosis": {
+      "type": "object",
+      "required": [
+        "viewer_impact",
+        "statement"
+      ],
+      "properties": {
+        "viewer_impact": {
+          "enum": [
+            "access",
+            "navigation",
+            "emphasis",
+            "legibility",
+            "association",
+            "balance",
+            "polish"
+          ]
+        },
+        "statement": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        }
+      },
+      "additionalProperties": false
+    },
+    "recommendedAction": {
+      "enum": [
+        "reorder_story_sections",
+        "change_story_emphasis",
+        "simplify_story_path",
+        "condense_existing_copy",
+        "split_existing_content_block",
+        "merge_redundant_content_blocks",
+        "retitle_section_for_scanability",
+        "surface_existing_result",
+        "shorten_existing_caption",
+        "change_layout_type",
+        "change_section_priority",
+        "change_section_space_weight",
+        "change_section_position",
+        "change_section_composition",
+        "change_visual_size_level",
+        "change_caption_position",
+        "change_content_order",
+        "change_density_target",
+        "change_section_gap_level",
+        "review_section_allocation_policy",
+        "review_visual_viewport_allocation",
+        "review_span_resolution_policy",
+        "review_text_measurement_policy",
+        "review_line_wrapping_policy",
+        "review_typography_design_tokens",
+        "review_rendered_emphasis_policy",
+        "review_header_composition_policy",
+        "review_visual_surface_styling",
+        "review_connector_rendering",
+        "add_visual_quality_check_candidate",
+        "investigate_validator_false_negative"
+      ]
+    },
+    "route": {
+      "enum": [
+        "module3.narrative",
+        "module3.content",
+        "module3.spec",
+        "module4.layout",
+        "module4.typography",
+        "module4.renderer",
+        "module4.validator"
+      ]
+    },
+    "recommendation": {
+      "type": "object",
+      "required": [
+        "recommended_action",
+        "route_to",
+        "expected_visual_effect"
+      ],
+      "properties": {
+        "recommended_action": {
+          "$ref": "#/$defs/recommendedAction"
+        },
+        "route_to": {
+          "$ref": "#/$defs/route"
+        },
+        "expected_visual_effect": {
+          "enum": [
+            "clearer_primary_focus",
+            "clearer_reading_sequence",
+            "lower_local_density",
+            "more_even_visual_weight",
+            "better_text_legibility",
+            "stronger_visual_caption_association",
+            "stronger_result_emphasis",
+            "more_consistent_finish",
+            "deterministic_defect_coverage"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "criticIssueResponse": {
+      "type": "object",
+      "required": [
+        "issue_id",
+        "category",
+        "issue_type",
+        "severity",
+        "confidence",
+        "impact_scope",
+        "observation",
+        "diagnosis",
+        "recommendation",
+        "references"
+      ],
+      "properties": {
+        "issue_id": {
+          "type": "string",
+          "pattern": "^vc-issue-[0-9]{4}$"
+        },
+        "category": {
+          "$ref": "#/$defs/category"
+        },
+        "issue_type": {
+          "$ref": "#/$defs/issueType"
+        },
+        "severity": {
+          "$ref": "#/$defs/severity"
+        },
+        "confidence": {
+          "enum": [
+            "high",
+            "medium",
+            "low"
+          ]
+        },
+        "impact_scope": {
+          "enum": [
+            "whole_poster",
+            "primary_section",
+            "section",
+            "component",
+            "component_relationship"
+          ]
+        },
+        "observation": {
+          "$ref": "#/$defs/observation"
+        },
+        "diagnosis": {
+          "$ref": "#/$defs/diagnosis"
+        },
+        "recommendation": {
+          "$ref": "#/$defs/recommendation"
+        },
+        "references": {
+          "$ref": "#/$defs/references"
+        }
+      },
+      "additionalProperties": false
+    },
+    "finalIssue": {
+      "type": "object",
+      "required": [
+        "issue_id",
+        "issue_fingerprint",
+        "category",
+        "issue_type",
+        "severity",
+        "confidence",
+        "impact_scope",
+        "observation",
+        "diagnosis",
+        "recommendation",
+        "references",
+        "action_capability"
+      ],
+      "properties": {
+        "issue_id": {
+          "type": "string",
+          "pattern": "^vc-issue-[0-9]{4}$"
+        },
+        "issue_fingerprint": {
+          "$ref": "#/$defs/sha256"
+        },
+        "category": {
+          "$ref": "#/$defs/category"
+        },
+        "issue_type": {
+          "$ref": "#/$defs/issueType"
+        },
+        "severity": {
+          "$ref": "#/$defs/severity"
+        },
+        "confidence": {
+          "enum": [
+            "high",
+            "medium",
+            "low"
+          ]
+        },
+        "impact_scope": {
+          "enum": [
+            "whole_poster",
+            "primary_section",
+            "section",
+            "component",
+            "component_relationship"
+          ]
+        },
+        "observation": {
+          "$ref": "#/$defs/observation"
+        },
+        "diagnosis": {
+          "$ref": "#/$defs/diagnosis"
+        },
+        "recommendation": {
+          "$ref": "#/$defs/recommendation"
+        },
+        "references": {
+          "$ref": "#/$defs/references"
+        },
+        "action_capability": {
+          "enum": [
+            "upstream_regeneration_required",
+            "developer_change_required"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "criticResponse": {
+      "type": "object",
+      "required": [
+        "schema_version",
+        "document_id",
+        "overall_summary",
+        "dimension_scores",
+        "strengths",
+        "issues"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": "1.0.0"
+        },
+        "document_id": {
+          "$ref": "#/$defs/documentId"
+        },
+        "overall_summary": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 800
+        },
+        "dimension_scores": {
+          "$ref": "#/$defs/dimensionScores"
+        },
+        "strengths": {
+          "type": "array",
+          "maxItems": 32,
+          "items": {
+            "$ref": "#/$defs/strength"
+          }
+        },
+        "issues": {
+          "type": "array",
+          "maxItems": 64,
+          "items": {
+            "$ref": "#/$defs/criticIssueResponse"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "overallAssessment": {
+      "type": "object",
+      "required": [
+        "status",
+        "summary",
+        "highest_severity",
+        "issue_counts"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "pass",
+            "pass_with_observations",
+            "revision_recommended",
+            "revision_required",
+            "blocked"
+          ]
+        },
+        "summary": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 800
+        },
+        "highest_severity": {
+          "enum": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "critical"
+          ]
+        },
+        "issue_counts": {
+          "type": "object",
+          "required": [
+            "critical",
+            "high",
+            "medium",
+            "low",
+            "total"
+          ],
+          "properties": {
+            "critical": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "high": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "medium": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "low": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "total": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "quality": {
+      "type": "object",
+      "required": [
+        "status",
+        "input_validation",
+        "coverage",
+        "warnings"
+      ],
+      "properties": {
+        "status": {
+          "const": "complete"
+        },
+        "input_validation": {
+          "type": "object",
+          "required": [
+            "schemas_valid",
+            "document_ids_match",
+            "hash_chain_valid",
+            "full_render_validation_passed",
+            "preview_valid",
+            "input_hashes_locked"
+          ],
+          "properties": {
+            "schemas_valid": {
+              "const": true
+            },
+            "document_ids_match": {
+              "const": true
+            },
+            "hash_chain_valid": {
+              "const": true
+            },
+            "full_render_validation_passed": {
+              "const": true
+            },
+            "preview_valid": {
+              "const": true
+            },
+            "input_hashes_locked": {
+              "const": true
+            }
+          },
+          "additionalProperties": false
+        },
+        "coverage": {
+          "type": "object",
+          "required": [
+            "dimension_count",
+            "strength_count",
+            "issue_count",
+            "referenced_issue_count",
+            "unresolved_reference_count"
+          ],
+          "properties": {
+            "dimension_count": {
+              "const": 8
+            },
+            "strength_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "issue_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "referenced_issue_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "unresolved_reference_count": {
+              "const": 0
+            }
+          },
+          "additionalProperties": false
+        },
+        "warnings": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

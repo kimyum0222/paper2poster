@@ -7,7 +7,9 @@
   "consumer_module": "Module 5",
   "hash_algorithm": "sha256",
   "git": {
-    "commit": "551b456dd3fc24752b421bf7f960bae400db50ea",
+    "commit": "6dedbc31ae91b38e3b410d7272c54e56c6e0ca4c",
+    "commit_at_freeze_start": "551b456dd3fc24752b421bf7f960bae400db50ea",
+    "head_changed_during_freeze": true,
     "worktree_dirty": true
   },
   "test_result": {
@@ -383,8 +385,8 @@
     {
       "name": "module5_baseline_report.md",
       "path": "module5_baseline_report.md",
-      "sha256": "7dc8c502135892ed8d50bca851663ad9670d143b35955cb417da9ac4d7c43dc2",
-      "size_bytes": 5084,
+      "sha256": "efc0a762356afcd34f2a195b2d12695c87098d1d0bde74c82b9e429e729c46cc",
+      "size_bytes": 5498,
       "artifact_type": "text/markdown",
       "schema_version": null
     }

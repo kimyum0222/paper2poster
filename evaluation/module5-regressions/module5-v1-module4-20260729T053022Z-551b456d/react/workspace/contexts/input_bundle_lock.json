@@ -1,0 +1,51 @@
+{
+  "artifact_type": "paper2poster.visual_critic_input_lock",
+  "schema_version": "1.0.0",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "source": {
+    "preview": {
+      "path": "preview.png",
+      "sha256": "1ca1705bddcce1b9b6176bdfcd2febbc8857f040b3af2cf716c30d6171cadb94",
+      "format": "PNG",
+      "width_px": 4494,
+      "height_px": 3179,
+      "color_mode": "RGBA"
+    },
+    "poster_spec": {
+      "path": "poster_spec.json",
+      "sha256": "4cd9ce03d68958cfc7baa9865bbf6b4ecc015e78ee16a2e4cf02f0845e35732c",
+      "schema_version": "2.0.0"
+    },
+    "poster_content": {
+      "path": "poster_content.json",
+      "sha256": "120eef4366c04376d969959b61857b085cd4e11c80004dc68ad9ad9d68ea1697",
+      "schema_version": "3.0.0"
+    },
+    "layout": {
+      "path": "layout.json",
+      "sha256": "3adb85a1e60651b0318feb0c2d33f5c10bdde2fa50bb186cb410e2e515cffff3",
+      "schema_version": "2.1.0"
+    },
+    "text_layout": {
+      "path": "text_layout.json",
+      "sha256": "24efdeb65d7617f32c8ff446e358b07173044af4f5b9e6f5cf3f796d3c400e7a",
+      "schema_version": "2.0.0"
+    },
+    "render_manifest": {
+      "path": "render_manifest.json",
+      "sha256": "619de3b639429cb02790526cb4a9b3f402278eca0a32d7558ec642430767d0f4",
+      "schema_version": "3.0.0"
+    },
+    "render_report": {
+      "path": "render_report.json",
+      "sha256": "2553208ec905a099f9b2094a6978d8cb0a871157856a70bf86eacaf8a6f74e6b",
+      "schema_version": "2.0.0"
+    },
+    "template": {
+      "template_id": "story_flow",
+      "template_version": "2.0.0",
+      "template_sha256": "ec6c1363d4906a3fab07f883f8bdd78cfb6097adc6dda6b835acd09982144024"
+    },
+    "input_bundle_sha256": "5b54c2c0f6c03f26fb2239cb3a57dbc24be3f9758c4046d13927ec87044ceedc"
+  }
+}

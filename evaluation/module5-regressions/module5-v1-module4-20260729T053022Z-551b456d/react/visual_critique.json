@@ -1,0 +1,413 @@
+{
+  "artifact_type": "paper2poster.visual_critique",
+  "schema_version": "1.0.0",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "source": {
+    "preview": {
+      "path": "preview.png",
+      "sha256": "1ca1705bddcce1b9b6176bdfcd2febbc8857f040b3af2cf716c30d6171cadb94",
+      "format": "PNG",
+      "width_px": 4494,
+      "height_px": 3179,
+      "color_mode": "RGBA"
+    },
+    "poster_spec": {
+      "path": "poster_spec.json",
+      "sha256": "4cd9ce03d68958cfc7baa9865bbf6b4ecc015e78ee16a2e4cf02f0845e35732c",
+      "schema_version": "2.0.0"
+    },
+    "poster_content": {
+      "path": "poster_content.json",
+      "sha256": "120eef4366c04376d969959b61857b085cd4e11c80004dc68ad9ad9d68ea1697",
+      "schema_version": "3.0.0"
+    },
+    "layout": {
+      "path": "layout.json",
+      "sha256": "3adb85a1e60651b0318feb0c2d33f5c10bdde2fa50bb186cb410e2e515cffff3",
+      "schema_version": "2.1.0"
+    },
+    "text_layout": {
+      "path": "text_layout.json",
+      "sha256": "24efdeb65d7617f32c8ff446e358b07173044af4f5b9e6f5cf3f796d3c400e7a",
+      "schema_version": "2.0.0"
+    },
+    "render_manifest": {
+      "path": "render_manifest.json",
+      "sha256": "619de3b639429cb02790526cb4a9b3f402278eca0a32d7558ec642430767d0f4",
+      "schema_version": "3.0.0"
+    },
+    "render_report": {
+      "path": "render_report.json",
+      "sha256": "2553208ec905a099f9b2094a6978d8cb0a871157856a70bf86eacaf8a6f74e6b",
+      "schema_version": "2.0.0"
+    },
+    "template": {
+      "template_id": "story_flow",
+      "template_version": "2.0.0",
+      "template_sha256": "ec6c1363d4906a3fab07f883f8bdd78cfb6097adc6dda6b835acd09982144024"
+    },
+    "input_bundle_sha256": "5b54c2c0f6c03f26fb2239cb3a57dbc24be3f9758c4046d13927ec87044ceedc"
+  },
+  "provenance": {
+    "method": "agent_visual_reasoning",
+    "module": "visual_critic",
+    "skill": "paper2poster",
+    "skill_version": "1.0.0",
+    "action_catalog_version": "1.0.0",
+    "prompt_template_sha256": "c8986933a4587db98d967154f70a57030dfc9f1de42f860d06a91cc95dd0c047",
+    "context_sha256": "869e12edda66ea92f40430591493f47be2d25f81ff4a665ad79fd5e9b4e19214",
+    "agent_response_sha256": "58b085b25f1303a8b45e2ac4fd02a82271cba2fad4803f01d496f549072acab9",
+    "generated_at": "2026-07-29T09:34:59.653945Z"
+  },
+  "overall_assessment": {
+    "status": "revision_recommended",
+    "summary": "The story-flow poster has identifiable method and evidence anchors, but its staggered sequence, broad unused body areas, and very small final table reduce scan efficiency.",
+    "highest_severity": "medium",
+    "issue_counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 3,
+      "low": 0,
+      "total": 3
+    }
+  },
+  "dimension_scores": [
+    {
+      "category": "visual_hierarchy",
+      "score": 4,
+      "confidence": "high",
+      "rationale": "The method and central evidence cards remain visibly distinct from supporting material.",
+      "references": {
+        "section_ids": [],
+        "component_refs": [],
+        "visual_ids": [],
+        "text_block_ids": [],
+        "manifest_element_ids": []
+      }
+    },
+    {
+      "category": "reading_flow",
+      "score": 3,
+      "confidence": "high",
+      "rationale": "The connected story is visible, but the start-to-middle transition requires an upward visual jump.",
+      "references": {
+        "section_ids": [],
+        "component_refs": [],
+        "visual_ids": [],
+        "text_block_ids": [],
+        "manifest_element_ids": []
+      }
+    },
+    {
+      "category": "information_density",
+      "score": 4,
+      "confidence": "high",
+      "rationale": "Individual cards use concise copy and avoid visibly crowded text blocks.",
+      "references": {
+        "section_ids": [],
+        "component_refs": [],
+        "visual_ids": [],
+        "text_block_ids": [],
+        "manifest_element_ids": []
+      }
+    },
+    {
+      "category": "spatial_balance",
+      "score": 3,
+      "confidence": "high",
+      "rationale": "Content clusters occupy limited portions of the body while broad lower areas remain unused.",
+      "references": {
+        "section_ids": [],
+        "component_refs": [],
+        "visual_ids": [],
+        "text_block_ids": [],
+        "manifest_element_ids": []
+      }
+    },
+    {
+      "category": "typography_readability",
+      "score": 4,
+      "confidence": "high",
+      "rationale": "Section copy and captions are visibly legible at the rendered preview scale.",
+      "references": {
+        "section_ids": [],
+        "component_refs": [],
+        "visual_ids": [],
+        "text_block_ids": [],
+        "manifest_element_ids": []
+      }
+    },
+    {
+      "category": "figure_usage",
+      "score": 3,
+      "confidence": "high",
+      "rationale": "The method and central evidence visuals are usable, while the final table is much smaller than the other evidence visuals.",
+      "references": {
+        "section_ids": [],
+        "component_refs": [],
+        "visual_ids": [],
+        "text_block_ids": [],
+        "manifest_element_ids": []
+      }
+    },
+    {
+      "category": "result_salience",
+      "score": 4,
+      "confidence": "high",
+      "rationale": "The central evidence section is prominent and uses a clear accent treatment.",
+      "references": {
+        "section_ids": [],
+        "component_refs": [],
+        "visual_ids": [],
+        "text_block_ids": [],
+        "manifest_element_ids": []
+      }
+    },
+    {
+      "category": "professional_appearance",
+      "score": 4,
+      "confidence": "high",
+      "rationale": "Color, borders, and card styling remain consistent across the visible story.",
+      "references": {
+        "section_ids": [],
+        "component_refs": [],
+        "visual_ids": [],
+        "text_block_ids": [],
+        "manifest_element_ids": []
+      }
+    }
+  ],
+  "strengths": [
+    {
+      "strength_id": "vc-strength-0001",
+      "category": "visual_hierarchy",
+      "statement": "The central evidence card is visibly larger and more strongly outlined than supporting cards.",
+      "references": {
+        "section_ids": [
+          "poster-sec-003"
+        ],
+        "component_refs": [
+          {
+            "component_kind": "section",
+            "component_id": "poster-sec-003"
+          }
+        ],
+        "visual_ids": [],
+        "text_block_ids": [],
+        "manifest_element_ids": []
+      }
+    },
+    {
+      "strength_id": "vc-strength-0002",
+      "category": "figure_usage",
+      "statement": "The trajectory visual is large enough to act as a recognizable entry anchor.",
+      "references": {
+        "section_ids": [
+          "poster-sec-001"
+        ],
+        "component_refs": [
+          {
+            "component_kind": "section",
+            "component_id": "poster-sec-001"
+          },
+          {
+            "component_kind": "visual",
+            "component_id": "fig-0001"
+          }
+        ],
+        "visual_ids": [
+          "fig-0001"
+        ],
+        "text_block_ids": [],
+        "manifest_element_ids": [
+          "render-visual-001"
+        ]
+      }
+    },
+    {
+      "strength_id": "vc-strength-0003",
+      "category": "professional_appearance",
+      "statement": "Teal and orange accents consistently distinguish headings, borders, and connectors.",
+      "references": {
+        "section_ids": [],
+        "component_refs": [
+          {
+            "component_kind": "template_region",
+            "component_id": "story_start"
+          },
+          {
+            "component_kind": "template_region",
+            "component_id": "story_middle"
+          },
+          {
+            "component_kind": "template_region",
+            "component_id": "story_end"
+          }
+        ],
+        "visual_ids": [],
+        "text_block_ids": [],
+        "manifest_element_ids": []
+      }
+    }
+  ],
+  "issues": [
+    {
+      "issue_id": "vc-issue-0001",
+      "category": "reading_flow",
+      "issue_type": "FLOW_SEQUENCE_AMBIGUOUS",
+      "severity": "medium",
+      "confidence": "high",
+      "impact_scope": "component_relationship",
+      "observation": {
+        "evidence_type": "visible_reading_sequence",
+        "statement": "The visible path begins in the lower-left card and then rises to the upper central card before descending again."
+      },
+      "diagnosis": {
+        "viewer_impact": "navigation",
+        "statement": "The large vertical reversal makes the first transition less immediate even though a connector is present."
+      },
+      "recommendation": {
+        "recommended_action": "review_connector_rendering",
+        "route_to": "module4.renderer",
+        "expected_visual_effect": "clearer_reading_sequence"
+      },
+      "references": {
+        "section_ids": [
+          "poster-sec-001",
+          "poster-sec-002"
+        ],
+        "component_refs": [
+          {
+            "component_kind": "section",
+            "component_id": "poster-sec-001"
+          },
+          {
+            "component_kind": "section",
+            "component_id": "poster-sec-002"
+          }
+        ],
+        "visual_ids": [],
+        "text_block_ids": [],
+        "manifest_element_ids": []
+      },
+      "issue_fingerprint": "98640d17fac99022cbffd10ba557655f31865230cfe71e31312b80aef307a734",
+      "action_capability": "developer_change_required"
+    },
+    {
+      "issue_id": "vc-issue-0002",
+      "category": "spatial_balance",
+      "issue_type": "BALANCE_WHITESPACE_DISTRIBUTION",
+      "severity": "medium",
+      "confidence": "high",
+      "impact_scope": "whole_poster",
+      "observation": {
+        "evidence_type": "visible_spacing",
+        "statement": "All three story regions contain broad unused lower areas beneath relatively compact content clusters."
+      },
+      "diagnosis": {
+        "viewer_impact": "balance",
+        "statement": "The concentrated clusters make the body feel topologically sparse and reduce the visual continuity of the story."
+      },
+      "recommendation": {
+        "recommended_action": "review_section_allocation_policy",
+        "route_to": "module4.layout",
+        "expected_visual_effect": "more_even_visual_weight"
+      },
+      "references": {
+        "section_ids": [],
+        "component_refs": [
+          {
+            "component_kind": "template_region",
+            "component_id": "story_start"
+          },
+          {
+            "component_kind": "template_region",
+            "component_id": "story_middle"
+          },
+          {
+            "component_kind": "template_region",
+            "component_id": "story_end"
+          }
+        ],
+        "visual_ids": [],
+        "text_block_ids": [],
+        "manifest_element_ids": []
+      },
+      "issue_fingerprint": "24438aaa532f007bd3908eedcbb2901d56409a88a55468d81df05935f81471ef",
+      "action_capability": "developer_change_required"
+    },
+    {
+      "issue_id": "vc-issue-0003",
+      "category": "figure_usage",
+      "issue_type": "FIGURE_TOO_SMALL",
+      "severity": "medium",
+      "confidence": "high",
+      "impact_scope": "component",
+      "observation": {
+        "evidence_type": "visible_size_relationship",
+        "statement": "The final failure-analysis table appears as a narrow strip and is much smaller than the other evidence visuals."
+      },
+      "diagnosis": {
+        "viewer_impact": "access",
+        "statement": "The table cannot be scanned with the same ease as its neighboring section text and the larger central evidence table."
+      },
+      "recommendation": {
+        "recommended_action": "change_visual_size_level",
+        "route_to": "module3.spec",
+        "expected_visual_effect": "more_even_visual_weight"
+      },
+      "references": {
+        "section_ids": [
+          "poster-sec-004"
+        ],
+        "component_refs": [
+          {
+            "component_kind": "section",
+            "component_id": "poster-sec-004"
+          },
+          {
+            "component_kind": "visual",
+            "component_id": "tbl-0002"
+          },
+          {
+            "component_kind": "text_block",
+            "component_id": "text-block-0012"
+          }
+        ],
+        "visual_ids": [
+          "tbl-0002"
+        ],
+        "text_block_ids": [
+          "text-block-0012"
+        ],
+        "manifest_element_ids": [
+          "render-visual-003",
+          "render-text-block-0012"
+        ]
+      },
+      "issue_fingerprint": "29b241b52c731a97dd2970c6522ee348aa813bd4448899f048a0ea8da59c739d",
+      "action_capability": "upstream_regeneration_required"
+    }
+  ],
+  "quality": {
+    "status": "complete",
+    "input_validation": {
+      "schemas_valid": true,
+      "document_ids_match": true,
+      "hash_chain_valid": true,
+      "full_render_validation_passed": true,
+      "preview_valid": true,
+      "input_hashes_locked": true
+    },
+    "coverage": {
+      "dimension_count": 8,
+      "strength_count": 3,
+      "issue_count": 3,
+      "referenced_issue_count": 3,
+      "unresolved_reference_count": 0
+    },
+    "warnings": [
+      "The V1 seven-artifact input contract hash-locks preview.png but does not include preview_manifest.json, so it cannot independently prove PNG derivation from the manifest SVG."
+    ]
+  }
+}

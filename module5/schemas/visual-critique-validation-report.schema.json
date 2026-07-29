@@ -1,0 +1,240 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://paper2poster.dev/schemas/visual-critique-validation-report-1.0.0.json",
+  "title": "Paper2Poster visual critique validation report",
+  "type": "object",
+  "required": [
+    "artifact_type",
+    "schema_version",
+    "document_id",
+    "source",
+    "valid",
+    "status",
+    "checks",
+    "issues",
+    "summary",
+    "provenance"
+  ],
+  "properties": {
+    "artifact_type": {
+      "const": "paper2poster.visual_critique_validation_report"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "document_id": {
+      "oneOf": [
+        {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "visual_critique_path",
+        "visual_critique_sha256",
+        "visual_critique_schema_version"
+      ],
+      "properties": {
+        "visual_critique_path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "visual_critique_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "visual_critique_schema_version": {
+          "oneOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "valid": {
+      "type": "boolean"
+    },
+    "status": {
+      "enum": [
+        "passed",
+        "failed"
+      ]
+    },
+    "checks": {
+      "type": "object",
+      "required": [
+        "schema",
+        "input_bundle",
+        "document_identity",
+        "references",
+        "routing",
+        "boundaries",
+        "ordering",
+        "consistency"
+      ],
+      "properties": {
+        "schema": {
+          "$ref": "#/$defs/check"
+        },
+        "input_bundle": {
+          "$ref": "#/$defs/check"
+        },
+        "document_identity": {
+          "$ref": "#/$defs/check"
+        },
+        "references": {
+          "$ref": "#/$defs/check"
+        },
+        "routing": {
+          "$ref": "#/$defs/check"
+        },
+        "boundaries": {
+          "$ref": "#/$defs/check"
+        },
+        "ordering": {
+          "$ref": "#/$defs/check"
+        },
+        "consistency": {
+          "$ref": "#/$defs/check"
+        }
+      },
+      "additionalProperties": false
+    },
+    "issues": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/issue"
+      }
+    },
+    "summary": {
+      "type": "object",
+      "required": [
+        "error_count",
+        "warning_count",
+        "check_count",
+        "passed_check_count"
+      ],
+      "properties": {
+        "error_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "warning_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "check_count": {
+          "const": 8
+        },
+        "passed_check_count": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 8
+        }
+      },
+      "additionalProperties": false
+    },
+    "provenance": {
+      "type": "object",
+      "required": [
+        "method",
+        "module",
+        "validator_version",
+        "validated_at"
+      ],
+      "properties": {
+        "method": {
+          "const": "deterministic_visual_critique_validation"
+        },
+        "module": {
+          "const": "visual_critic"
+        },
+        "validator_version": {
+          "const": "1.0.0"
+        },
+        "validated_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "check": {
+      "type": "object",
+      "required": [
+        "status",
+        "issue_count"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "passed",
+            "failed"
+          ]
+        },
+        "issue_count": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "additionalProperties": false
+    },
+    "issue": {
+      "type": "object",
+      "required": [
+        "code",
+        "severity",
+        "check",
+        "path",
+        "message"
+      ],
+      "properties": {
+        "code": {
+          "type": "string",
+          "pattern": "^[A-Z][A-Z0-9_]+$"
+        },
+        "severity": {
+          "enum": [
+            "error",
+            "warning"
+          ]
+        },
+        "check": {
+          "enum": [
+            "schema",
+            "input_bundle",
+            "document_identity",
+            "references",
+            "routing",
+            "boundaries",
+            "ordering",
+            "consistency"
+          ]
+        },
+        "path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "message": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

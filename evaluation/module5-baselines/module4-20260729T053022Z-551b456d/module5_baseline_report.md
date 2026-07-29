@@ -8,11 +8,19 @@
 - Frozen at: `2026-07-29T06:23:11Z`
 - Hash algorithm: SHA-256
 - Current Git commit:
+  `6dedbc31ae91b38e3b410d7272c54e56c6e0ca4c`
+- Git HEAD at freeze start:
   `551b456dd3fc24752b421bf7f960bae400db50ea`
-- Git worktree at freeze time: dirty. Module 3/4 changes and the three real
-  regression trees were already modified or untracked before this baseline
-  was created. The commit alone therefore does not fully identify the rendered
-  implementation; the frozen artifact and template hashes are authoritative.
+- Git HEAD changed externally during the freeze. Commit `6dedbc31…`
+  (`module 4`) was created with parent `551b456d…`; no commit command was run
+  as part of this baseline task. The baseline directory name retains the
+  freeze-start commit component.
+- The worktree was dirty at freeze start because Module 3/4 changes and the
+  three real regression trees were already modified or untracked. The
+  `layout.json` basename was also globally ignored; the baseline task adds a
+  narrow `.gitignore` exception for frozen Module 5 layouts so all 29 baseline
+  files can be tracked. Artifact and template hashes remain the authoritative
+  identity.
 
 The repository scan found exactly one `render_report.json` for each target
 paper. These three output directories are therefore the current and latest

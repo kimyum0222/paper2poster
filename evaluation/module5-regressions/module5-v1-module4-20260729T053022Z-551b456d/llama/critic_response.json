@@ -1,0 +1,334 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "sha256:2e663675ae36ad12adb2f5a05281bac2747ecf8d23d92bedd9f937a89fee7136",
+  "overall_summary": "The three-column poster presents its primary evidence clearly, but the right column is visually underweighted, several author markers render as square glyphs, and the comparison table is separated from its caption.",
+  "dimension_scores": [
+    {
+      "category": "visual_hierarchy",
+      "score": 4,
+      "confidence": "high",
+      "rationale": "The large evidence section clearly leads the body while supporting sections remain subordinate.",
+      "references": {
+        "section_ids": [],
+        "component_refs": [],
+        "visual_ids": [],
+        "text_block_ids": [],
+        "manifest_element_ids": []
+      }
+    },
+    {
+      "category": "reading_flow",
+      "score": 4,
+      "confidence": "medium",
+      "rationale": "The large evidence block provides a clear entry, though the sparse right column slightly weakens column-to-column continuity.",
+      "references": {
+        "section_ids": [],
+        "component_refs": [],
+        "visual_ids": [],
+        "text_block_ids": [],
+        "manifest_element_ids": []
+      }
+    },
+    {
+      "category": "information_density",
+      "score": 4,
+      "confidence": "high",
+      "rationale": "Copy is concise and the evidence visuals remain readable without local crowding.",
+      "references": {
+        "section_ids": [],
+        "component_refs": [],
+        "visual_ids": [],
+        "text_block_ids": [],
+        "manifest_element_ids": []
+      }
+    },
+    {
+      "category": "spatial_balance",
+      "score": 3,
+      "confidence": "high",
+      "rationale": "Most body weight sits in the left and center while the right column contains a small top card above a broad empty area.",
+      "references": {
+        "section_ids": [],
+        "component_refs": [],
+        "visual_ids": [],
+        "text_block_ids": [],
+        "manifest_element_ids": []
+      }
+    },
+    {
+      "category": "typography_readability",
+      "score": 3,
+      "confidence": "high",
+      "rationale": "Body typography is clear, but several header author markers appear as square glyphs.",
+      "references": {
+        "section_ids": [],
+        "component_refs": [],
+        "visual_ids": [],
+        "text_block_ids": [],
+        "manifest_element_ids": []
+      }
+    },
+    {
+      "category": "figure_usage",
+      "score": 3,
+      "confidence": "high",
+      "rationale": "The paired evidence visuals are prominent, while the table caption is visibly distant from its table.",
+      "references": {
+        "section_ids": [],
+        "component_refs": [],
+        "visual_ids": [],
+        "text_block_ids": [],
+        "manifest_element_ids": []
+      }
+    },
+    {
+      "category": "result_salience",
+      "score": 4,
+      "confidence": "high",
+      "rationale": "The primary evidence section and its pair of visuals dominate the poster body.",
+      "references": {
+        "section_ids": [],
+        "component_refs": [],
+        "visual_ids": [],
+        "text_block_ids": [],
+        "manifest_element_ids": []
+      }
+    },
+    {
+      "category": "professional_appearance",
+      "score": 4,
+      "confidence": "medium",
+      "rationale": "Borders, surfaces, and accent colors are consistent despite the localized header glyph issue.",
+      "references": {
+        "section_ids": [],
+        "component_refs": [],
+        "visual_ids": [],
+        "text_block_ids": [],
+        "manifest_element_ids": []
+      }
+    }
+  ],
+  "strengths": [
+    {
+      "strength_id": "vc-strength-0001",
+      "category": "visual_hierarchy",
+      "statement": "The primary evidence section spans the left and center areas and clearly anchors the body.",
+      "references": {
+        "section_ids": [
+          "poster-sec-001"
+        ],
+        "component_refs": [
+          {
+            "component_kind": "section",
+            "component_id": "poster-sec-001"
+          }
+        ],
+        "visual_ids": [],
+        "text_block_ids": [],
+        "manifest_element_ids": []
+      }
+    },
+    {
+      "strength_id": "vc-strength-0002",
+      "category": "result_salience",
+      "statement": "The large training chart and comparison table make the evidence visibly dominant.",
+      "references": {
+        "section_ids": [
+          "poster-sec-001"
+        ],
+        "component_refs": [
+          {
+            "component_kind": "section",
+            "component_id": "poster-sec-001"
+          },
+          {
+            "component_kind": "visual",
+            "component_id": "fig-0002"
+          },
+          {
+            "component_kind": "visual",
+            "component_id": "tbl-0003"
+          }
+        ],
+        "visual_ids": [
+          "fig-0002",
+          "tbl-0003"
+        ],
+        "text_block_ids": [],
+        "manifest_element_ids": [
+          "render-visual-001",
+          "render-visual-002"
+        ]
+      }
+    },
+    {
+      "strength_id": "vc-strength-0003",
+      "category": "information_density",
+      "statement": "Supporting text cards use short statements and preserve generous internal spacing.",
+      "references": {
+        "section_ids": [
+          "poster-sec-002",
+          "poster-sec-003",
+          "poster-sec-004",
+          "poster-sec-005"
+        ],
+        "component_refs": [
+          {
+            "component_kind": "section",
+            "component_id": "poster-sec-002"
+          },
+          {
+            "component_kind": "section",
+            "component_id": "poster-sec-003"
+          },
+          {
+            "component_kind": "section",
+            "component_id": "poster-sec-004"
+          },
+          {
+            "component_kind": "section",
+            "component_id": "poster-sec-005"
+          }
+        ],
+        "visual_ids": [],
+        "text_block_ids": [],
+        "manifest_element_ids": []
+      }
+    }
+  ],
+  "issues": [
+    {
+      "issue_id": "vc-issue-0001",
+      "category": "spatial_balance",
+      "issue_type": "BALANCE_LEFT_RIGHT",
+      "severity": "medium",
+      "confidence": "high",
+      "impact_scope": "whole_poster",
+      "observation": {
+        "evidence_type": "visible_size_relationship",
+        "statement": "The left and center contain the large evidence section and multiple lower cards, while the right contains one small top card above a broad empty area."
+      },
+      "diagnosis": {
+        "viewer_impact": "balance",
+        "statement": "The right side carries too little visual weight to sustain an even column composition."
+      },
+      "recommendation": {
+        "recommended_action": "change_section_space_weight",
+        "route_to": "module3.spec",
+        "expected_visual_effect": "more_even_visual_weight"
+      },
+      "references": {
+        "section_ids": [
+          "poster-sec-001",
+          "poster-sec-005"
+        ],
+        "component_refs": [
+          {
+            "component_kind": "section",
+            "component_id": "poster-sec-001"
+          },
+          {
+            "component_kind": "section",
+            "component_id": "poster-sec-005"
+          },
+          {
+            "component_kind": "template_region",
+            "component_id": "right_column"
+          }
+        ],
+        "visual_ids": [],
+        "text_block_ids": [],
+        "manifest_element_ids": []
+      }
+    },
+    {
+      "issue_id": "vc-issue-0002",
+      "category": "typography_readability",
+      "issue_type": "TYPE_BODY_HARD_TO_READ",
+      "severity": "medium",
+      "confidence": "high",
+      "impact_scope": "component",
+      "observation": {
+        "evidence_type": "visible_legibility",
+        "statement": "Several markers in the author line appear as hollow square glyphs rather than readable characters."
+      },
+      "diagnosis": {
+        "viewer_impact": "legibility",
+        "statement": "The square glyphs interrupt name scanning and make the header look typographically incomplete."
+      },
+      "recommendation": {
+        "recommended_action": "review_typography_design_tokens",
+        "route_to": "module4.typography",
+        "expected_visual_effect": "better_text_legibility"
+      },
+      "references": {
+        "section_ids": [],
+        "component_refs": [
+          {
+            "component_kind": "header_block",
+            "component_id": "AuthorBlock"
+          }
+        ],
+        "visual_ids": [],
+        "text_block_ids": [],
+        "manifest_element_ids": [
+          "header-authors-block"
+        ]
+      }
+    },
+    {
+      "issue_id": "vc-issue-0003",
+      "category": "figure_usage",
+      "issue_type": "FIGURE_CAPTION_ASSOCIATION_WEAK",
+      "severity": "medium",
+      "confidence": "high",
+      "impact_scope": "component_relationship",
+      "observation": {
+        "evidence_type": "visible_spacing",
+        "statement": "The comparison table sits high in the evidence card while its caption is aligned near the card bottom with a large blank gap between them."
+      },
+      "diagnosis": {
+        "viewer_impact": "association",
+        "statement": "The separation makes the caption less immediately attributable to the table."
+      },
+      "recommendation": {
+        "recommended_action": "change_caption_position",
+        "route_to": "module3.spec",
+        "expected_visual_effect": "stronger_visual_caption_association"
+      },
+      "references": {
+        "section_ids": [
+          "poster-sec-001"
+        ],
+        "component_refs": [
+          {
+            "component_kind": "section",
+            "component_id": "poster-sec-001"
+          },
+          {
+            "component_kind": "visual",
+            "component_id": "tbl-0003"
+          },
+          {
+            "component_kind": "layout_text_region",
+            "component_id": "layout-text-0003"
+          },
+          {
+            "component_kind": "text_block",
+            "component_id": "text-block-0004"
+          }
+        ],
+        "visual_ids": [
+          "tbl-0003"
+        ],
+        "text_block_ids": [
+          "text-block-0004"
+        ],
+        "manifest_element_ids": [
+          "render-visual-002",
+          "render-text-block-0004"
+        ]
+      }
+    }
+  ]
+}

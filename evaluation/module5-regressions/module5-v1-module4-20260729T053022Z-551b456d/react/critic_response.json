@@ -1,0 +1,317 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "overall_summary": "The story-flow poster has identifiable method and evidence anchors, but its staggered sequence, broad unused body areas, and very small final table reduce scan efficiency.",
+  "dimension_scores": [
+    {
+      "category": "visual_hierarchy",
+      "score": 4,
+      "confidence": "high",
+      "rationale": "The method and central evidence cards remain visibly distinct from supporting material.",
+      "references": {
+        "section_ids": [],
+        "component_refs": [],
+        "visual_ids": [],
+        "text_block_ids": [],
+        "manifest_element_ids": []
+      }
+    },
+    {
+      "category": "reading_flow",
+      "score": 3,
+      "confidence": "high",
+      "rationale": "The connected story is visible, but the start-to-middle transition requires an upward visual jump.",
+      "references": {
+        "section_ids": [],
+        "component_refs": [],
+        "visual_ids": [],
+        "text_block_ids": [],
+        "manifest_element_ids": []
+      }
+    },
+    {
+      "category": "information_density",
+      "score": 4,
+      "confidence": "high",
+      "rationale": "Individual cards use concise copy and avoid visibly crowded text blocks.",
+      "references": {
+        "section_ids": [],
+        "component_refs": [],
+        "visual_ids": [],
+        "text_block_ids": [],
+        "manifest_element_ids": []
+      }
+    },
+    {
+      "category": "spatial_balance",
+      "score": 3,
+      "confidence": "high",
+      "rationale": "Content clusters occupy limited portions of the body while broad lower areas remain unused.",
+      "references": {
+        "section_ids": [],
+        "component_refs": [],
+        "visual_ids": [],
+        "text_block_ids": [],
+        "manifest_element_ids": []
+      }
+    },
+    {
+      "category": "typography_readability",
+      "score": 4,
+      "confidence": "high",
+      "rationale": "Section copy and captions are visibly legible at the rendered preview scale.",
+      "references": {
+        "section_ids": [],
+        "component_refs": [],
+        "visual_ids": [],
+        "text_block_ids": [],
+        "manifest_element_ids": []
+      }
+    },
+    {
+      "category": "figure_usage",
+      "score": 3,
+      "confidence": "high",
+      "rationale": "The method and central evidence visuals are usable, while the final table is much smaller than the other evidence visuals.",
+      "references": {
+        "section_ids": [],
+        "component_refs": [],
+        "visual_ids": [],
+        "text_block_ids": [],
+        "manifest_element_ids": []
+      }
+    },
+    {
+      "category": "result_salience",
+      "score": 4,
+      "confidence": "high",
+      "rationale": "The central evidence section is prominent and uses a clear accent treatment.",
+      "references": {
+        "section_ids": [],
+        "component_refs": [],
+        "visual_ids": [],
+        "text_block_ids": [],
+        "manifest_element_ids": []
+      }
+    },
+    {
+      "category": "professional_appearance",
+      "score": 4,
+      "confidence": "high",
+      "rationale": "Color, borders, and card styling remain consistent across the visible story.",
+      "references": {
+        "section_ids": [],
+        "component_refs": [],
+        "visual_ids": [],
+        "text_block_ids": [],
+        "manifest_element_ids": []
+      }
+    }
+  ],
+  "strengths": [
+    {
+      "strength_id": "vc-strength-0001",
+      "category": "visual_hierarchy",
+      "statement": "The central evidence card is visibly larger and more strongly outlined than supporting cards.",
+      "references": {
+        "section_ids": [
+          "poster-sec-003"
+        ],
+        "component_refs": [
+          {
+            "component_kind": "section",
+            "component_id": "poster-sec-003"
+          }
+        ],
+        "visual_ids": [],
+        "text_block_ids": [],
+        "manifest_element_ids": []
+      }
+    },
+    {
+      "strength_id": "vc-strength-0002",
+      "category": "figure_usage",
+      "statement": "The trajectory visual is large enough to act as a recognizable entry anchor.",
+      "references": {
+        "section_ids": [
+          "poster-sec-001"
+        ],
+        "component_refs": [
+          {
+            "component_kind": "section",
+            "component_id": "poster-sec-001"
+          },
+          {
+            "component_kind": "visual",
+            "component_id": "fig-0001"
+          }
+        ],
+        "visual_ids": [
+          "fig-0001"
+        ],
+        "text_block_ids": [],
+        "manifest_element_ids": [
+          "render-visual-001"
+        ]
+      }
+    },
+    {
+      "strength_id": "vc-strength-0003",
+      "category": "professional_appearance",
+      "statement": "Teal and orange accents consistently distinguish headings, borders, and connectors.",
+      "references": {
+        "section_ids": [],
+        "component_refs": [
+          {
+            "component_kind": "template_region",
+            "component_id": "story_start"
+          },
+          {
+            "component_kind": "template_region",
+            "component_id": "story_middle"
+          },
+          {
+            "component_kind": "template_region",
+            "component_id": "story_end"
+          }
+        ],
+        "visual_ids": [],
+        "text_block_ids": [],
+        "manifest_element_ids": []
+      }
+    }
+  ],
+  "issues": [
+    {
+      "issue_id": "vc-issue-0001",
+      "category": "reading_flow",
+      "issue_type": "FLOW_SEQUENCE_AMBIGUOUS",
+      "severity": "medium",
+      "confidence": "high",
+      "impact_scope": "component_relationship",
+      "observation": {
+        "evidence_type": "visible_reading_sequence",
+        "statement": "The visible path begins in the lower-left card and then rises to the upper central card before descending again."
+      },
+      "diagnosis": {
+        "viewer_impact": "navigation",
+        "statement": "The large vertical reversal makes the first transition less immediate even though a connector is present."
+      },
+      "recommendation": {
+        "recommended_action": "review_connector_rendering",
+        "route_to": "module4.renderer",
+        "expected_visual_effect": "clearer_reading_sequence"
+      },
+      "references": {
+        "section_ids": [
+          "poster-sec-001",
+          "poster-sec-002"
+        ],
+        "component_refs": [
+          {
+            "component_kind": "section",
+            "component_id": "poster-sec-001"
+          },
+          {
+            "component_kind": "section",
+            "component_id": "poster-sec-002"
+          }
+        ],
+        "visual_ids": [],
+        "text_block_ids": [],
+        "manifest_element_ids": []
+      }
+    },
+    {
+      "issue_id": "vc-issue-0002",
+      "category": "spatial_balance",
+      "issue_type": "BALANCE_WHITESPACE_DISTRIBUTION",
+      "severity": "medium",
+      "confidence": "high",
+      "impact_scope": "whole_poster",
+      "observation": {
+        "evidence_type": "visible_spacing",
+        "statement": "All three story regions contain broad unused lower areas beneath relatively compact content clusters."
+      },
+      "diagnosis": {
+        "viewer_impact": "balance",
+        "statement": "The concentrated clusters make the body feel topologically sparse and reduce the visual continuity of the story."
+      },
+      "recommendation": {
+        "recommended_action": "review_section_allocation_policy",
+        "route_to": "module4.layout",
+        "expected_visual_effect": "more_even_visual_weight"
+      },
+      "references": {
+        "section_ids": [],
+        "component_refs": [
+          {
+            "component_kind": "template_region",
+            "component_id": "story_start"
+          },
+          {
+            "component_kind": "template_region",
+            "component_id": "story_middle"
+          },
+          {
+            "component_kind": "template_region",
+            "component_id": "story_end"
+          }
+        ],
+        "visual_ids": [],
+        "text_block_ids": [],
+        "manifest_element_ids": []
+      }
+    },
+    {
+      "issue_id": "vc-issue-0003",
+      "category": "figure_usage",
+      "issue_type": "FIGURE_TOO_SMALL",
+      "severity": "medium",
+      "confidence": "high",
+      "impact_scope": "component",
+      "observation": {
+        "evidence_type": "visible_size_relationship",
+        "statement": "The final failure-analysis table appears as a narrow strip and is much smaller than the other evidence visuals."
+      },
+      "diagnosis": {
+        "viewer_impact": "access",
+        "statement": "The table cannot be scanned with the same ease as its neighboring section text and the larger central evidence table."
+      },
+      "recommendation": {
+        "recommended_action": "change_visual_size_level",
+        "route_to": "module3.spec",
+        "expected_visual_effect": "more_even_visual_weight"
+      },
+      "references": {
+        "section_ids": [
+          "poster-sec-004"
+        ],
+        "component_refs": [
+          {
+            "component_kind": "section",
+            "component_id": "poster-sec-004"
+          },
+          {
+            "component_kind": "visual",
+            "component_id": "tbl-0002"
+          },
+          {
+            "component_kind": "text_block",
+            "component_id": "text-block-0012"
+          }
+        ],
+        "visual_ids": [
+          "tbl-0002"
+        ],
+        "text_block_ids": [
+          "text-block-0012"
+        ],
+        "manifest_element_ids": [
+          "render-visual-003",
+          "render-text-block-0012"
+        ]
+      }
+    }
+  ]
+}
