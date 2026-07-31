@@ -1,0 +1,190 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://paper2poster.local/schemas/experimental/svg-flow/template-manifest-rich.schema.json",
+  "title": "Paper2Poster Flow-rich SVG template manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "artifact_type", "schema_version", "protocol_version", "template_id",
+    "template_version", "canvas", "surface_policy", "content_policy",
+    "typography", "flow_groups", "slots"
+  ],
+  "properties": {
+    "artifact_type": {"const": "paper2poster.experimental.svg_flow.template_manifest"},
+    "schema_version": {"const": "1.5.0"},
+    "protocol_version": {"const": "1.0.0"},
+    "template_id": {"type": "string", "pattern": "^[a-z][a-z0-9_-]+$"},
+    "template_version": {"const": "2.0.0"},
+    "canvas": {
+      "type": "object", "additionalProperties": false, "required": ["unit"],
+      "properties": {"unit": {"enum": ["mm", "cm", "in", "pt", "px"]}}
+    },
+    "surface_policy": {
+      "type": "object", "additionalProperties": false,
+      "required": ["content_slot_fill", "require_opaque_content_surface"],
+      "properties": {
+        "content_slot_fill": {"const": "#ffffff"},
+        "require_opaque_content_surface": {"const": true}
+      }
+    },
+    "content_policy": {
+      "type": "object", "additionalProperties": false,
+      "required": [
+        "require_exact_module3_text", "allow_compression",
+        "fit_assigned_slots_to_content", "max_internal_blank_height",
+        "max_internal_blank_ratio"
+      ],
+      "properties": {
+        "require_exact_module3_text": {"const": false},
+        "allow_compression": {"const": true},
+        "fit_assigned_slots_to_content": {"const": true},
+        "max_internal_blank_height": {"type": "number", "minimum": 0},
+        "max_internal_blank_ratio": {"type": "number", "minimum": 0, "maximum": 1}
+      }
+    },
+    "typography": {"$ref": "#/$defs/typography"},
+    "flow_groups": {
+      "type": "array", "minItems": 1,
+      "items": {"$ref": "#/$defs/flow_group"}
+    },
+    "slots": {
+      "type": "array", "minItems": 1,
+      "items": {"$ref": "#/$defs/slot"}
+    }
+  },
+  "$defs": {
+    "id": {"type": "string", "pattern": "^[A-Za-z][A-Za-z0-9_-]*$"},
+    "content_role": {
+      "enum": [
+        "paper_overview", "core_contribution", "why_it_works",
+        "design_rationale", "evidence_interpretation",
+        "practical_implication", "limitation", "takeaway"
+      ]
+    },
+    "typography": {
+      "type": "object", "additionalProperties": false,
+      "required": [
+        "font_family", "section_title_size_pt", "section_title_font_weight",
+        "section_title_alignment", "body_size_pt", "caption_size_pt",
+        "header_title_size_pt", "header_title_font_weight",
+        "header_author_min_size_pt", "header_author_max_size_pt",
+        "header_affiliation_size_pt", "header_max_title_lines",
+        "header_vertical_fill_min_ratio"
+      ],
+      "properties": {
+        "font_family": {"type": "string", "minLength": 1},
+        "section_title_size_pt": {"type": "number", "minimum": 32},
+        "section_title_font_weight": {"type": "integer", "minimum": 400, "maximum": 900, "multipleOf": 100},
+        "section_title_alignment": {"const": "center"},
+        "body_size_pt": {"type": "number", "minimum": 24},
+        "caption_size_pt": {"type": "number", "minimum": 18},
+        "header_title_size_pt": {"type": "number", "minimum": 64},
+        "header_title_font_weight": {"type": "integer", "minimum": 400, "maximum": 900, "multipleOf": 100},
+        "header_author_min_size_pt": {"type": "number", "minimum": 24},
+        "header_author_max_size_pt": {"type": "number", "minimum": 24},
+        "header_affiliation_size_pt": {"type": "number", "minimum": 18},
+        "header_max_title_lines": {"type": "integer", "minimum": 1, "maximum": 3},
+        "header_vertical_fill_min_ratio": {"type": "number", "minimum": 0.5, "maximum": 0.95}
+      }
+    },
+    "flow_group": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "column_id", "slot_ids", "gap", "min_gap", "max_gap"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "column_id": {"$ref": "#/$defs/id"},
+        "slot_ids": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/$defs/id"}},
+        "gap": {"type": "number", "minimum": 0},
+        "min_gap": {"type": "number", "minimum": 0},
+        "max_gap": {"type": "number", "minimum": 0}
+      }
+    },
+    "text_budget": {
+      "type": "object", "additionalProperties": false,
+      "required": ["min_words", "target_words", "max_words", "max_lines", "max_bullets", "required"],
+      "properties": {
+        "min_words": {"type": "integer", "minimum": 0},
+        "target_words": {"type": "integer", "minimum": 0},
+        "max_words": {"type": "integer", "minimum": 0},
+        "max_lines": {"type": "integer", "minimum": 1},
+        "max_bullets": {"type": "integer", "minimum": 0},
+        "required": {"type": "boolean"}
+      }
+    },
+    "height": {
+      "type": "object", "additionalProperties": false,
+      "required": ["min_height", "max_height", "grow_weight", "shrink_weight"],
+      "properties": {
+        "min_height": {"type": "number", "exclusiveMinimum": 0},
+        "max_height": {"type": "number", "exclusiveMinimum": 0},
+        "grow_weight": {"type": "number", "minimum": 0},
+        "shrink_weight": {"type": "number", "minimum": 0}
+      }
+    },
+    "figure": {
+      "type": "object", "additionalProperties": false,
+      "required": ["min_readable_height", "max_height", "allow_supporting_shrink"],
+      "properties": {
+        "min_readable_height": {"type": "number", "exclusiveMinimum": 0},
+        "max_height": {"type": "number", "exclusiveMinimum": 0},
+        "allow_supporting_shrink": {"type": "boolean"}
+      }
+    },
+    "slot": {
+      "type": "object", "additionalProperties": false,
+      "required": [
+        "id", "placement", "span", "priority", "allowed_content",
+        "allowed_content_roles", "preferred_content_roles",
+        "requirement_policy", "collapse_when_empty", "empty_height",
+        "max_visuals", "text_budget", "height", "figure", "padding",
+        "internal_gap"
+      ],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "placement": {"enum": ["anchored", "flow"]},
+        "column_id": {"type": ["string", "null"]},
+        "flow_group_id": {"type": ["string", "null"]},
+        "order": {"type": ["integer", "null"], "minimum": 1},
+        "span": {"type": "integer", "minimum": 1, "maximum": 3},
+        "priority": {"enum": ["supporting", "secondary", "primary", "hero"]},
+        "allowed_content": {
+          "type": "array", "minItems": 1, "uniqueItems": true,
+          "items": {"enum": ["text", "figure", "figure_text", "result_highlight"]}
+        },
+        "allowed_content_roles": {
+          "type": "array", "minItems": 1, "uniqueItems": true,
+          "items": {"$ref": "#/$defs/content_role"}
+        },
+        "preferred_content_roles": {
+          "type": "array", "uniqueItems": true,
+          "items": {"$ref": "#/$defs/content_role"}
+        },
+        "requirement_policy": {"enum": ["required", "optional", "if_grounded"]},
+        "collapse_when_empty": {"type": "boolean"},
+        "empty_height": {"type": "number", "minimum": 0},
+        "max_visuals": {"type": "integer", "minimum": 0, "maximum": 4},
+        "text_budget": {"$ref": "#/$defs/text_budget"},
+        "height": {"$ref": "#/$defs/height"},
+        "figure": {"$ref": "#/$defs/figure"},
+        "padding": {"type": "number", "minimum": 0},
+        "internal_gap": {"type": "number", "minimum": 0}
+      },
+      "allOf": [
+        {
+          "if": {"properties": {"placement": {"const": "flow"}}, "required": ["placement"]},
+          "then": {"required": ["column_id", "flow_group_id", "order"]}
+        },
+        {
+          "if": {"properties": {"placement": {"const": "anchored"}}, "required": ["placement"]},
+          "then": {
+            "properties": {
+              "column_id": {"type": "null"}, "flow_group_id": {"type": "null"},
+              "order": {"type": "null"}, "collapse_when_empty": {"const": false},
+              "empty_height": {"const": 0}
+            }
+          }
+        }
+      ]
+    }
+  }
+}

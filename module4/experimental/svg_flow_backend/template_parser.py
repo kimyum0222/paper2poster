@@ -35,6 +35,12 @@ from .models import (
 PACKAGE_ROOT = Path(__file__).resolve().parent
 MANIFEST_SCHEMA_PATH = PACKAGE_ROOT / "schemas" / "template-manifest.schema.json"
 PARSED_SCHEMA_PATH = PACKAGE_ROOT / "schemas" / "svg-slot-template.schema.json"
+RICH_MANIFEST_SCHEMA_PATH = (
+    PACKAGE_ROOT / "schemas" / "template-manifest-rich.schema.json"
+)
+RICH_PARSED_SCHEMA_PATH = (
+    PACKAGE_ROOT / "schemas" / "svg-slot-template-rich.schema.json"
+)
 SVG_NS = "http://www.w3.org/2000/svg"
 NUMBER_PATTERN = re.compile(r"^[+-]?(?:\d+(?:\.\d*)?|\.\d+)$")
 SVG_LENGTH_PATTERN = re.compile(
@@ -312,7 +318,18 @@ def parse_template(
             [ValidationIssue("MANIFEST_LOAD", "$.manifest", str(exc))]
         ) from exc
 
-    issues = _json_schema_issues(manifest, MANIFEST_SCHEMA_PATH)
+    manifest_schema_version = manifest.get("schema_version")
+    manifest_schema_path = (
+        RICH_MANIFEST_SCHEMA_PATH
+        if manifest_schema_version == "1.5.0"
+        else MANIFEST_SCHEMA_PATH
+    )
+    parsed_schema_path = (
+        RICH_PARSED_SCHEMA_PATH
+        if manifest_schema_version == "1.5.0"
+        else PARSED_SCHEMA_PATH
+    )
+    issues = _json_schema_issues(manifest, manifest_schema_path)
     if issues:
         raise TemplateProtocolError(issues)
     if manifest["protocol_version"] != PROTOCOL_VERSION:
@@ -641,6 +658,39 @@ def parse_template(
                     "word budget must satisfy min <= target <= max",
                 )
             )
+        allowed_roles = set(slot_value.get("allowed_content_roles", ()))
+        preferred_roles = set(slot_value.get("preferred_content_roles", ()))
+        if not preferred_roles <= allowed_roles:
+            issues.append(
+                ValidationIssue(
+                    "PREFERRED_ROLE_NOT_ALLOWED",
+                    f"$.manifest.slots[{index}].preferred_content_roles",
+                    "preferred content roles must be allowed by the Slot",
+                )
+            )
+        requirement_policy = slot_value.get(
+            "requirement_policy",
+            "required" if budget["required"] else "optional",
+        )
+        if (requirement_policy == "required") != bool(budget["required"]):
+            issues.append(
+                ValidationIssue(
+                    "REQUIREMENT_BUDGET_MISMATCH",
+                    f"$.manifest.slots[{index}]",
+                    "required policy and text_budget.required must agree",
+                )
+            )
+        if (
+            slot_value.get("collapse_when_empty", False)
+            and requirement_policy == "required"
+        ):
+            issues.append(
+                ValidationIssue(
+                    "REQUIRED_SLOT_COLLAPSIBLE",
+                    f"$.manifest.slots[{index}].collapse_when_empty",
+                    "a required Slot cannot collapse when empty",
+                )
+            )
         figure = slot_value["figure"]
         if figure["min_readable_height"] > figure["max_height"]:
             issues.append(
@@ -669,6 +719,22 @@ def parse_template(
                 span=int(slot_value["span"]),
                 priority=slot_value["priority"],
                 allowed_content=allowed_content,
+                allowed_content_roles=frozenset(
+                    slot_value.get("allowed_content_roles", ())
+                ),
+                preferred_content_roles=tuple(
+                    slot_value.get("preferred_content_roles", ())
+                ),
+                requirement_policy=slot_value.get(
+                    "requirement_policy",
+                    "required" if budget["required"] else "optional",
+                ),
+                collapse_when_empty=bool(
+                    slot_value.get("collapse_when_empty", False)
+                ),
+                empty_height=float(
+                    slot_value.get("empty_height", min_height)
+                ),
                 max_visuals=int(slot_value.get("max_visuals", 1)),
                 budget=TextBudget(**slot_value["text_budget"]),
                 height_policy=HeightPolicy(**slot_value["height"]),
@@ -796,6 +862,7 @@ def parse_template(
     if issues:
         raise TemplateProtocolError(issues)
     parsed = ParsedTemplate(
+        manifest_schema_version=str(manifest_schema_version),
         template_id=manifest["template_id"],
         template_version=manifest["template_version"],
         canvas=canvas,
@@ -811,7 +878,7 @@ def parse_template(
         svg_sha256=_sha256(resolved_svg),
         manifest_sha256=_sha256(resolved_manifest),
     )
-    output_issues = _json_schema_issues(parsed.as_dict(), PARSED_SCHEMA_PATH)
+    output_issues = _json_schema_issues(parsed.as_dict(), parsed_schema_path)
     if output_issues:
         raise TemplateProtocolError(output_issues)
     return parsed

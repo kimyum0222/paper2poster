@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://paper2poster.local/schemas/module3/rich-content-coverage-report.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["artifact_type", "schema_version", "document_id", "source", "available_content_roles", "covered_content_roles", "omitted_content_roles", "primary_owners", "duplicate_warnings", "grounded_block_ratio", "valid"],
+  "properties": {
+    "artifact_type": {"const": "paper2poster.flow_rich_content_coverage_report"},
+    "schema_version": {"const": "1.0.0"},
+    "document_id": {"type": "string", "pattern": "^sha256:[0-9a-f]{64}$"},
+    "source": {
+      "type": "object", "additionalProperties": false,
+      "required": ["poster_content_path", "poster_content_sha256", "poster_content_schema_version"],
+      "properties": {
+        "poster_content_path": {"type": "string", "minLength": 1},
+        "poster_content_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "poster_content_schema_version": {"const": "4.0.0"}
+      }
+    },
+    "available_content_roles": {"type": "array", "uniqueItems": true, "items": {"type": "string"}},
+    "covered_content_roles": {"type": "array", "uniqueItems": true, "items": {"type": "string"}},
+    "omitted_content_roles": {"type": "array", "items": {"type": "object"}},
+    "primary_owners": {"type": "object", "additionalProperties": {"type": "string"}},
+    "duplicate_warnings": {"type": "array", "items": {"type": "object"}},
+    "grounded_block_ratio": {"type": "number", "minimum": 0, "maximum": 1},
+    "valid": {"type": "boolean"}
+  }
+}

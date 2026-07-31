@@ -1,0 +1,37 @@
+{
+  "artifact_type": "paper2poster.evaluation.runtime_template_record",
+  "schema_version": "1.0.0",
+  "template_id": "method_heavy_v2",
+  "template_version": "2.0.0",
+  "core_template_modified": false,
+  "source_template_svg_sha256": "186ac28b731fd13b70c6a1cac928a91a93c37476a6b83710d5a0d63f91e59b8a",
+  "source_template_manifest_sha256": "60cd6a7b137332e21eee0a44c2b4809c2b631fd65c92d4df998fb0a5e82a4735",
+  "runtime_template_svg_sha256": "816340f271cc9ea1f3b301df529b57d76e4ef7ed17e261f13fc52e5f53c92ba0",
+  "runtime_template_manifest_sha256": "54270d94950c4a45471f91ca769bef63d40f20209b3f50a7d7bb5dc4a594c42e",
+  "adjustments": [
+    {
+      "field": "template.svg.assigned_flow_slot_title_bars",
+      "before": "absent in v2 source SVG",
+      "after": "24 mm bars; 27 mm for the Hero Slot",
+      "reason": "The renderer's fixed white section-title text requires the blue title surface represented by the template style. Only assigned runtime Slots receive a bar, so collapsed optional Slots stay invisible."
+    },
+    {
+      "field": "typography.header_author_max_size_pt",
+      "before": 72,
+      "after": 88,
+      "reason": "The one-line title and one-line author list filled only 55.55% of the anchored Header at the selected template's 72 pt cap; the existing deterministic author-size search needs an 88 pt upper bound to satisfy the unchanged 60% vertical-fill constraint."
+    },
+    {
+      "field": "template.svg.wrapped_section_title_bar_heights",
+      "before": "single-line bar height",
+      "after": [
+        {
+          "slot_id": "evidence-interpretation-slot",
+          "before": 24.0,
+          "after": 43.9627
+        }
+      ],
+      "reason": "A wrapped Section title must remain fully inside its blue surface; text content, font size, and layout bbox are unchanged."
+    }
+  ]
+}

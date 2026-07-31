@@ -1,0 +1,634 @@
+{
+  "poster_story": {
+    "story_archetype": "method_first",
+    "main_message": "Residual parameterization learns changes around an identity path, making substantially deeper networks easier to optimize than matched plain networks.",
+    "main_message_source_ids": [
+      "sec-0001-p0001",
+      "sec-0002-p0020",
+      "sec-0002-p0030",
+      "sec-0002-p0032"
+    ],
+    "main_message_claim_ids": [
+      "clm-0001",
+      "clm-0002"
+    ],
+    "main_message_evidence_ids": [
+      "evd-0001",
+      "evd-0002"
+    ],
+    "main_message_contribution_ids": [
+      "con-0001",
+      "con-0002"
+    ],
+    "story_flow": [
+      {
+        "beat_id": "beat-001",
+        "narrative_role": "overview",
+        "purpose": "Summarize degradation, residual learning, and the supported result.",
+        "key_question": "Why does residual learning matter?",
+        "narrative_intent": "Summarize degradation, residual learning, and the supported result.",
+        "section_ids": [
+          "poster-sec-001"
+        ],
+        "source_ids": [
+          "sec-0001-p0001",
+          "sec-0002-p0020",
+          "sec-0002-p0030",
+          "sec-0002-p0032"
+        ],
+        "claim_ids": [
+          "clm-0001",
+          "clm-0002"
+        ],
+        "evidence_ids": [
+          "evd-0001",
+          "evd-0002"
+        ],
+        "contribution_ids": [
+          "con-0001",
+          "con-0002"
+        ]
+      },
+      {
+        "beat_id": "beat-002",
+        "narrative_role": "mechanism",
+        "purpose": "Explain residual parameterization and its qualified optimization hypothesis.",
+        "key_question": "Why can an identity shortcut make deeper models easier to optimize?",
+        "narrative_intent": "Explain residual parameterization and its qualified optimization hypothesis.",
+        "section_ids": [
+          "poster-sec-002"
+        ],
+        "source_ids": [
+          "sec-0002-p0030",
+          "fig-0002"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [
+          "evd-0001"
+        ],
+        "contribution_ids": [
+          "con-0001"
+        ]
+      },
+      {
+        "beat_id": "beat-003",
+        "narrative_role": "evidence_interpretation",
+        "purpose": "Interpret controlled optimization and recognition evidence.",
+        "key_question": "What do the matched curves and benchmark table establish?",
+        "narrative_intent": "Interpret controlled optimization and recognition evidence.",
+        "section_ids": [
+          "poster-sec-003"
+        ],
+        "source_ids": [
+          "sec-0002-p0032",
+          "fig-0004",
+          "tbl-0003"
+        ],
+        "claim_ids": [
+          "clm-0001",
+          "clm-0002"
+        ],
+        "evidence_ids": [
+          "evd-0001",
+          "evd-0002"
+        ],
+        "contribution_ids": [
+          "con-0002"
+        ]
+      },
+      {
+        "beat_id": "beat-004",
+        "narrative_role": "takeaway",
+        "purpose": "State transfer implications and preserve the narrow very-deep observation.",
+        "key_question": "Where does the result transfer, and what should not be generalized?",
+        "narrative_intent": "State transfer implications and preserve the narrow very-deep observation.",
+        "section_ids": [
+          "poster-sec-004"
+        ],
+        "source_ids": [
+          "sec-0001-p0002",
+          "sec-0011-p0052",
+          "fig-0001"
+        ],
+        "claim_ids": [
+          "clm-0001",
+          "clm-0003"
+        ],
+        "evidence_ids": [
+          "evd-0001",
+          "evd-0003"
+        ],
+        "contribution_ids": [
+          "con-0002"
+        ]
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "poster-sec-001",
+      "purpose": "Summarize degradation, residual learning, and the supported result.",
+      "narrative_role": "overview",
+      "key_question": "Why does residual learning matter?",
+      "visual_requirement": "none",
+      "preferred_composition": "text_only",
+      "importance": "essential",
+      "no_visual_reason": "No selected Figure/Table has a distinct grounded role in this Section.",
+      "source_ids": [
+        "sec-0001-p0001",
+        "sec-0002-p0020",
+        "sec-0002-p0030",
+        "sec-0002-p0032"
+      ],
+      "claim_ids": [
+        "clm-0001",
+        "clm-0002"
+      ],
+      "evidence_ids": [
+        "evd-0001",
+        "evd-0002"
+      ],
+      "contribution_ids": [
+        "con-0001",
+        "con-0002"
+      ],
+      "content_intents": [
+        {
+          "intent_id": "intent-001",
+          "content_role": "paper_overview",
+          "required": true,
+          "coverage_mode": "primary",
+          "source_ids": [
+            "sec-0001-p0001",
+            "sec-0002-p0020",
+            "sec-0002-p0030",
+            "sec-0002-p0032"
+          ],
+          "claim_ids": [
+            "clm-0001",
+            "clm-0002"
+          ],
+          "evidence_ids": [
+            "evd-0001",
+            "evd-0002"
+          ],
+          "contribution_ids": [
+            "con-0001",
+            "con-0002"
+          ],
+          "grounding_mode": "claim_evidence_synthesis"
+        }
+      ]
+    },
+    {
+      "id": "poster-sec-002",
+      "purpose": "Explain residual parameterization and its qualified optimization hypothesis.",
+      "narrative_role": "mechanism",
+      "key_question": "Why can an identity shortcut make deeper models easier to optimize?",
+      "visual_requirement": "required",
+      "preferred_composition": "visual_lead",
+      "importance": "essential",
+      "no_visual_reason": null,
+      "source_ids": [
+        "sec-0002-p0030",
+        "fig-0002"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0001"
+      ],
+      "contribution_ids": [
+        "con-0001"
+      ],
+      "content_intents": [
+        {
+          "intent_id": "intent-002",
+          "content_role": "core_contribution",
+          "required": true,
+          "coverage_mode": "primary",
+          "source_ids": [
+            "sec-0002-p0030",
+            "fig-0002"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "evidence_ids": [],
+          "contribution_ids": [
+            "con-0001"
+          ],
+          "grounding_mode": "claim_synthesis"
+        },
+        {
+          "intent_id": "intent-003",
+          "content_role": "why_it_works",
+          "required": true,
+          "coverage_mode": "primary",
+          "source_ids": [
+            "sec-0002-p0030",
+            "fig-0002"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "evidence_ids": [
+            "evd-0001"
+          ],
+          "contribution_ids": [
+            "con-0001"
+          ],
+          "grounding_mode": "qualified_hypothesis"
+        },
+        {
+          "intent_id": "intent-004",
+          "content_role": "design_rationale",
+          "required": true,
+          "coverage_mode": "primary",
+          "source_ids": [
+            "sec-0002-p0030",
+            "fig-0002"
+          ],
+          "claim_ids": [],
+          "evidence_ids": [],
+          "contribution_ids": [
+            "con-0001"
+          ],
+          "grounding_mode": "direct_source"
+        }
+      ]
+    },
+    {
+      "id": "poster-sec-003",
+      "purpose": "Interpret controlled optimization and recognition evidence.",
+      "narrative_role": "evidence_interpretation",
+      "key_question": "What do the matched curves and benchmark table establish?",
+      "visual_requirement": "required",
+      "preferred_composition": "result_grid",
+      "importance": "essential",
+      "no_visual_reason": null,
+      "source_ids": [
+        "sec-0002-p0032",
+        "fig-0004",
+        "tbl-0003"
+      ],
+      "claim_ids": [
+        "clm-0001",
+        "clm-0002"
+      ],
+      "evidence_ids": [
+        "evd-0001",
+        "evd-0002"
+      ],
+      "contribution_ids": [
+        "con-0002"
+      ],
+      "content_intents": [
+        {
+          "intent_id": "intent-005",
+          "content_role": "evidence_interpretation",
+          "required": true,
+          "coverage_mode": "primary",
+          "source_ids": [
+            "sec-0002-p0032",
+            "fig-0004",
+            "tbl-0003"
+          ],
+          "claim_ids": [
+            "clm-0001",
+            "clm-0002"
+          ],
+          "evidence_ids": [
+            "evd-0001",
+            "evd-0002"
+          ],
+          "contribution_ids": [
+            "con-0002"
+          ],
+          "grounding_mode": "claim_evidence_synthesis"
+        }
+      ]
+    },
+    {
+      "id": "poster-sec-004",
+      "purpose": "State transfer implications and preserve the narrow very-deep observation.",
+      "narrative_role": "takeaway",
+      "key_question": "Where does the result transfer, and what should not be generalized?",
+      "visual_requirement": "required",
+      "preferred_composition": "text_visual_split",
+      "importance": "high",
+      "no_visual_reason": null,
+      "source_ids": [
+        "sec-0001-p0002",
+        "sec-0011-p0052",
+        "fig-0001"
+      ],
+      "claim_ids": [
+        "clm-0001",
+        "clm-0003"
+      ],
+      "evidence_ids": [
+        "evd-0001",
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0002"
+      ],
+      "content_intents": [
+        {
+          "intent_id": "intent-006",
+          "content_role": "practical_implication",
+          "required": true,
+          "coverage_mode": "primary",
+          "source_ids": [
+            "sec-0001-p0002",
+            "sec-0011-p0052",
+            "fig-0001"
+          ],
+          "claim_ids": [
+            "clm-0003"
+          ],
+          "evidence_ids": [
+            "evd-0003"
+          ],
+          "contribution_ids": [
+            "con-0002"
+          ],
+          "grounding_mode": "claim_evidence_synthesis"
+        },
+        {
+          "intent_id": "intent-007",
+          "content_role": "limitation",
+          "required": true,
+          "coverage_mode": "primary",
+          "source_ids": [
+            "sec-0001-p0002",
+            "sec-0011-p0052",
+            "fig-0001"
+          ],
+          "claim_ids": [],
+          "evidence_ids": [],
+          "contribution_ids": [
+            "con-0002"
+          ],
+          "grounding_mode": "direct_source"
+        },
+        {
+          "intent_id": "intent-008",
+          "content_role": "takeaway",
+          "required": true,
+          "coverage_mode": "primary",
+          "source_ids": [
+            "sec-0001-p0002",
+            "sec-0011-p0052",
+            "fig-0001"
+          ],
+          "claim_ids": [
+            "clm-0003"
+          ],
+          "evidence_ids": [],
+          "contribution_ids": [
+            "con-0002"
+          ],
+          "grounding_mode": "claim_synthesis"
+        }
+      ]
+    }
+  ],
+  "visual_story": [
+    {
+      "source_id": "fig-0002",
+      "role": "explain_method",
+      "reason": "The residual block exposes the learned residual and identity shortcut.",
+      "section_ids": [
+        "poster-sec-002"
+      ],
+      "importance": "essential",
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0001"
+      ]
+    },
+    {
+      "source_id": "fig-0004",
+      "role": "compare_results",
+      "reason": "Matched-depth curves compare plain and residual optimization.",
+      "section_ids": [
+        "poster-sec-003"
+      ],
+      "importance": "essential",
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0001"
+      ]
+    },
+    {
+      "source_id": "tbl-0003",
+      "role": "highlight_result",
+      "reason": "The table grounds the reported recognition results.",
+      "section_ids": [
+        "poster-sec-003"
+      ],
+      "importance": "essential",
+      "claim_ids": [
+        "clm-0002"
+      ],
+      "evidence_ids": [
+        "evd-0002"
+      ]
+    },
+    {
+      "source_id": "fig-0001",
+      "role": "establish_problem",
+      "reason": "The degradation curves delimit the optimization problem addressed by residual learning.",
+      "section_ids": [
+        "poster-sec-004"
+      ],
+      "importance": "high",
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0001"
+      ]
+    }
+  ],
+  "content_capabilities": [
+    {
+      "content_role": "paper_overview",
+      "availability": "ready",
+      "grounding_mode": "claim_evidence_synthesis",
+      "source_ids": [
+        "sec-0001-p0001",
+        "sec-0002-p0020",
+        "sec-0002-p0030",
+        "sec-0002-p0032"
+      ],
+      "claim_ids": [
+        "clm-0001",
+        "clm-0002"
+      ],
+      "evidence_ids": [
+        "evd-0001",
+        "evd-0002"
+      ],
+      "contribution_ids": [
+        "con-0001",
+        "con-0002"
+      ],
+      "reason": "Problem, method, and findings are explicit."
+    },
+    {
+      "content_role": "core_contribution",
+      "availability": "ready",
+      "grounding_mode": "claim_synthesis",
+      "source_ids": [
+        "sec-0002-p0030",
+        "fig-0002"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0001"
+      ],
+      "contribution_ids": [
+        "con-0001"
+      ],
+      "reason": "Residual parameterization and identity shortcuts are explicit."
+    },
+    {
+      "content_role": "why_it_works",
+      "availability": "partial",
+      "grounding_mode": "qualified_hypothesis",
+      "source_ids": [
+        "sec-0002-p0030",
+        "fig-0002"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0001"
+      ],
+      "contribution_ids": [
+        "con-0001"
+      ],
+      "reason": "The near-zero residual explanation is a qualified optimization hypothesis."
+    },
+    {
+      "content_role": "design_rationale",
+      "availability": "ready",
+      "grounding_mode": "claim_synthesis",
+      "source_ids": [
+        "sec-0002-p0030",
+        "fig-0002"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0001"
+      ],
+      "contribution_ids": [
+        "con-0001"
+      ],
+      "reason": "Identity shortcuts and bottleneck efficiency are grounded design choices."
+    },
+    {
+      "content_role": "evidence_interpretation",
+      "availability": "ready",
+      "grounding_mode": "claim_evidence_synthesis",
+      "source_ids": [
+        "sec-0002-p0032",
+        "fig-0004",
+        "tbl-0003"
+      ],
+      "claim_ids": [
+        "clm-0001",
+        "clm-0002"
+      ],
+      "evidence_ids": [
+        "evd-0001",
+        "evd-0002"
+      ],
+      "contribution_ids": [
+        "con-0002"
+      ],
+      "reason": "Matched curves and benchmark evidence have explicit links."
+    },
+    {
+      "content_role": "practical_implication",
+      "availability": "ready",
+      "grounding_mode": "claim_evidence_synthesis",
+      "source_ids": [
+        "sec-0001-p0002",
+        "sec-0011-p0052",
+        "fig-0001"
+      ],
+      "claim_ids": [
+        "clm-0001",
+        "clm-0003"
+      ],
+      "evidence_ids": [
+        "evd-0001",
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0002"
+      ],
+      "reason": "Transfer evidence supports use as a recognition backbone."
+    },
+    {
+      "content_role": "limitation",
+      "availability": "partial",
+      "grounding_mode": "direct_source",
+      "source_ids": [
+        "sec-0001-p0002",
+        "sec-0011-p0052",
+        "fig-0001"
+      ],
+      "claim_ids": [
+        "clm-0001",
+        "clm-0003"
+      ],
+      "evidence_ids": [
+        "evd-0001",
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0002"
+      ],
+      "reason": "Only a narrow very-deep experiment supports the scoped observation."
+    },
+    {
+      "content_role": "takeaway",
+      "availability": "ready",
+      "grounding_mode": "claim_evidence_synthesis",
+      "source_ids": [
+        "sec-0001-p0002",
+        "sec-0011-p0052",
+        "fig-0001"
+      ],
+      "claim_ids": [
+        "clm-0001",
+        "clm-0003"
+      ],
+      "evidence_ids": [
+        "evd-0001",
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0002"
+      ],
+      "reason": "The optimization contribution can be summarized without a universal depth claim."
+    }
+  ]
+}

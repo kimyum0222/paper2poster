@@ -1,0 +1,426 @@
+{
+  "language": "en",
+  "omissions": [],
+  "sections": [
+    {
+      "id": "poster-sec-001",
+      "title": "Residual Learning at a Glance",
+      "title_source_ids": [
+        "sec-0002-p0020",
+        "sec-0002-p0030"
+      ],
+      "content_blocks": [
+        {
+          "block_id": "content-0001",
+          "type": "section_lede",
+          "text": "Simply stacking more layers can increase training error even when overfitting is not the explanation. Residual learning reframes each stack as a learned change around an identity path. Controlled plain-versus-residual comparisons show that this parameterization eases optimization, while deeper residual models improve recognition under the paper's evaluated architectures and datasets.",
+          "content_role": "paper_overview",
+          "intent_ids": [
+            "intent-001"
+          ],
+          "coverage_mode": "primary",
+          "grounding_mode": "claim_evidence_synthesis",
+          "source_ids": [
+            "sec-0001-p0001",
+            "sec-0002-p0020",
+            "sec-0002-p0030",
+            "sec-0002-p0032"
+          ],
+          "claim_ids": [
+            "clm-0001",
+            "clm-0002"
+          ],
+          "evidence_ids": [
+            "evd-0001"
+          ],
+          "contribution_ids": [
+            "con-0001",
+            "con-0002"
+          ],
+          "budget_status": {
+            "status": "within_range",
+            "reason": null
+          },
+          "semantic_field_lineage": [
+            "semantic_representation#/paper_story/problem/items/0",
+            "semantic_representation#/paper_story/solution/items/0",
+            "semantic_representation#/paper_story/evidence/items/0"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poster-sec-002",
+      "title": "Learn the Residual",
+      "title_source_ids": [
+        "sec-0002-p0030"
+      ],
+      "content_blocks": [
+        {
+          "block_id": "content-0002",
+          "type": "bullet_list",
+          "text": "A residual block learns a change to the input and adds the unchanged input through an identity shortcut. This parameterization supplies a simple building block for substantially deeper networks without adding parameters or substantial computation to identity shortcuts.",
+          "content_role": "core_contribution",
+          "intent_ids": [
+            "intent-002"
+          ],
+          "coverage_mode": "primary",
+          "grounding_mode": "claim_synthesis",
+          "source_ids": [
+            "sec-0002-p0030",
+            "fig-0002"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "evidence_ids": [],
+          "contribution_ids": [
+            "con-0001"
+          ],
+          "budget_status": {
+            "status": "within_range",
+            "reason": null
+          },
+          "semantic_field_lineage": [
+            "semantic_representation#/contributions/0",
+            "semantic_representation#/paper_story/solution/items/0"
+          ]
+        },
+        {
+          "block_id": "content-0003",
+          "type": "section_lede",
+          "text": "If the desired mapping is close to identity, the authors hypothesize that driving a residual toward zero may be easier than fitting the full mapping directly. The matched optimization evidence is consistent with this explanation, but it does not establish a universal causal mechanism for every deep architecture.",
+          "content_role": "why_it_works",
+          "intent_ids": [
+            "intent-003"
+          ],
+          "coverage_mode": "primary",
+          "grounding_mode": "qualified_hypothesis",
+          "source_ids": [
+            "sec-0002-p0030",
+            "fig-0002"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "evidence_ids": [
+            "evd-0001"
+          ],
+          "contribution_ids": [
+            "con-0001"
+          ],
+          "budget_status": {
+            "status": "within_range",
+            "reason": null
+          },
+          "semantic_field_lineage": [
+            "semantic_representation#/paper_story/key_insight/items/0",
+            "semantic_representation#/evidence_map/evidence/0"
+          ]
+        },
+        {
+          "block_id": "content-0004",
+          "type": "method_steps",
+          "text": "The identity shortcut preserves a direct signal path while the stacked layers focus on the residual. For deeper bottleneck designs, projection shortcuts are used only when dimensions change, keeping the central residual formulation practical at scale.",
+          "content_role": "design_rationale",
+          "intent_ids": [
+            "intent-004"
+          ],
+          "coverage_mode": "primary",
+          "grounding_mode": "direct_source",
+          "source_ids": [
+            "sec-0002-p0030",
+            "fig-0002"
+          ],
+          "claim_ids": [],
+          "evidence_ids": [],
+          "contribution_ids": [
+            "con-0001"
+          ],
+          "budget_status": {
+            "status": "within_range",
+            "reason": null
+          },
+          "semantic_field_lineage": [
+            "semantic_representation#/paper_story/solution/items/0",
+            "semantic_representation#/contributions/0"
+          ]
+        },
+        {
+          "block_id": "content-0005",
+          "type": "figure_caption",
+          "text": "The residual block learns a change while the identity path carries the input forward.",
+          "content_role": "core_contribution",
+          "intent_ids": [
+            "intent-002"
+          ],
+          "coverage_mode": "caption_support",
+          "grounding_mode": "claim_synthesis",
+          "source_ids": [
+            "fig-0002",
+            "sec-0002-p0030"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "evidence_ids": [],
+          "contribution_ids": [
+            "con-0001"
+          ],
+          "budget_status": {
+            "status": "insufficient_grounded_content",
+            "reason": "The grounded visual caption is intentionally shorter than the role-level prose target."
+          },
+          "semantic_field_lineage": [
+            "semantic_representation#/content_elements/7",
+            "semantic_representation#/evidence_map/claims/0"
+          ],
+          "visual_source_id": "fig-0002"
+        }
+      ]
+    },
+    {
+      "id": "poster-sec-003",
+      "title": "Evidence: Optimization and Accuracy",
+      "title_source_ids": [
+        "sec-0002-p0032"
+      ],
+      "content_blocks": [
+        {
+          "block_id": "content-0006",
+          "type": "result_highlight",
+          "text": "Matched training curves show the deeper plain model degrading while its residual counterpart optimizes effectively. Recognition tables then show gains from increased residual depth. Together, these results connect the parameterization to easier optimization and improved accuracy in the evaluated ImageNet and CIFAR settings, rather than proving that depth alone always helps.",
+          "content_role": "evidence_interpretation",
+          "intent_ids": [
+            "intent-005"
+          ],
+          "coverage_mode": "primary",
+          "grounding_mode": "claim_evidence_synthesis",
+          "source_ids": [
+            "sec-0002-p0032",
+            "fig-0004",
+            "tbl-0003"
+          ],
+          "claim_ids": [
+            "clm-0001",
+            "clm-0002"
+          ],
+          "evidence_ids": [
+            "evd-0001",
+            "evd-0002"
+          ],
+          "contribution_ids": [
+            "con-0002"
+          ],
+          "budget_status": {
+            "status": "within_range",
+            "reason": null
+          },
+          "semantic_field_lineage": [
+            "semantic_representation#/evidence_map/claims/0",
+            "semantic_representation#/evidence_map/claims/1",
+            "semantic_representation#/evidence_map/evidence/0",
+            "semantic_representation#/evidence_map/evidence/1"
+          ]
+        },
+        {
+          "block_id": "content-0007",
+          "type": "figure_caption",
+          "text": "Matched curves show residual networks reversing the degradation pattern seen in deeper plain networks.",
+          "content_role": "evidence_interpretation",
+          "intent_ids": [
+            "intent-005"
+          ],
+          "coverage_mode": "caption_support",
+          "grounding_mode": "claim_evidence_synthesis",
+          "source_ids": [
+            "fig-0004",
+            "sec-0002-p0032"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "evidence_ids": [
+            "evd-0001"
+          ],
+          "contribution_ids": [
+            "con-0002"
+          ],
+          "budget_status": {
+            "status": "insufficient_grounded_content",
+            "reason": "The grounded visual caption is intentionally shorter than the role-level prose target."
+          },
+          "semantic_field_lineage": [
+            "semantic_representation#/content_elements/9",
+            "semantic_representation#/evidence_map/evidence/0"
+          ],
+          "visual_source_id": "fig-0004"
+        },
+        {
+          "block_id": "content-0008",
+          "type": "figure_caption",
+          "text": "Reported recognition errors compare deeper residual variants with prior systems and shallower counterparts.",
+          "content_role": "evidence_interpretation",
+          "intent_ids": [
+            "intent-005"
+          ],
+          "coverage_mode": "caption_support",
+          "grounding_mode": "claim_evidence_synthesis",
+          "source_ids": [
+            "tbl-0003",
+            "sec-0002-p0032"
+          ],
+          "claim_ids": [
+            "clm-0002"
+          ],
+          "evidence_ids": [
+            "evd-0002"
+          ],
+          "contribution_ids": [
+            "con-0002"
+          ],
+          "budget_status": {
+            "status": "insufficient_grounded_content",
+            "reason": "The grounded visual caption is intentionally shorter than the role-level prose target."
+          },
+          "semantic_field_lineage": [
+            "semantic_representation#/content_elements/14",
+            "semantic_representation#/evidence_map/evidence/1"
+          ],
+          "visual_source_id": "tbl-0003"
+        }
+      ]
+    },
+    {
+      "id": "poster-sec-004",
+      "title": "Transfer, Scope, Takeaway",
+      "title_source_ids": [
+        "sec-0001-p0002",
+        "sec-0011-p0052"
+      ],
+      "content_blocks": [
+        {
+          "block_id": "content-0009",
+          "type": "bullet_list",
+          "text": "Residual representations transfer beyond classification: the reported detection and localization comparisons support their use as reusable visual backbones. The practical implication is a trainable deep representation family, not merely a single classifier architecture.",
+          "content_role": "practical_implication",
+          "intent_ids": [
+            "intent-006"
+          ],
+          "coverage_mode": "primary",
+          "grounding_mode": "claim_evidence_synthesis",
+          "source_ids": [
+            "sec-0001-p0002",
+            "sec-0011-p0052",
+            "fig-0001"
+          ],
+          "claim_ids": [
+            "clm-0003"
+          ],
+          "evidence_ids": [
+            "evd-0003"
+          ],
+          "contribution_ids": [
+            "con-0002"
+          ],
+          "budget_status": {
+            "status": "within_range",
+            "reason": null
+          },
+          "semantic_field_lineage": [
+            "semantic_representation#/paper_story/impact/items/0",
+            "semantic_representation#/evidence_map/evidence/2"
+          ]
+        },
+        {
+          "block_id": "content-0010",
+          "type": "bullet_list",
+          "text": "The very-deep experiment is a narrow observation within the reported setting. It shows that the residual formulation can converge at extreme depth there; it should not be generalized into a universal depth limit or a guarantee for unrelated architectures.",
+          "content_role": "limitation",
+          "intent_ids": [
+            "intent-007"
+          ],
+          "coverage_mode": "primary",
+          "grounding_mode": "direct_source",
+          "source_ids": [
+            "sec-0001-p0002",
+            "sec-0011-p0052",
+            "fig-0001"
+          ],
+          "claim_ids": [],
+          "evidence_ids": [],
+          "contribution_ids": [
+            "con-0002"
+          ],
+          "budget_status": {
+            "status": "within_range",
+            "reason": null
+          },
+          "semantic_field_lineage": [
+            "semantic_representation#/contributions/1"
+          ]
+        },
+        {
+          "block_id": "content-0011",
+          "type": "takeaway",
+          "text": "Residual representations can serve as reusable visual backbones, but their value should be judged through matched optimization and downstream task evidence rather than depth alone.",
+          "content_role": "takeaway",
+          "intent_ids": [
+            "intent-008"
+          ],
+          "coverage_mode": "primary",
+          "grounding_mode": "claim_synthesis",
+          "source_ids": [
+            "sec-0001-p0002",
+            "sec-0011-p0052",
+            "fig-0001"
+          ],
+          "claim_ids": [
+            "clm-0003"
+          ],
+          "evidence_ids": [],
+          "contribution_ids": [
+            "con-0002"
+          ],
+          "budget_status": {
+            "status": "insufficient_grounded_content",
+            "reason": "The grounded visual caption is intentionally shorter than the role-level prose target."
+          },
+          "semantic_field_lineage": [
+            "semantic_representation#/paper_story/impact/items/0",
+            "semantic_representation#/evidence_map/claims/2"
+          ]
+        },
+        {
+          "block_id": "content-0012",
+          "type": "figure_caption",
+          "text": "The plain-network curves expose the degradation problem that residual parameterization is designed to address.",
+          "content_role": "limitation",
+          "intent_ids": [
+            "intent-007"
+          ],
+          "coverage_mode": "caption_support",
+          "grounding_mode": "direct_source",
+          "source_ids": [
+            "fig-0001",
+            "sec-0011-p0052"
+          ],
+          "claim_ids": [],
+          "evidence_ids": [],
+          "contribution_ids": [
+            "con-0002"
+          ],
+          "budget_status": {
+            "status": "insufficient_grounded_content",
+            "reason": "The grounded visual caption is intentionally shorter than the role-level prose target."
+          },
+          "semantic_field_lineage": [
+            "semantic_representation#/content_elements/6",
+            "semantic_representation#/contributions/1"
+          ],
+          "visual_source_id": "fig-0001"
+        }
+      ]
+    }
+  ]
+}

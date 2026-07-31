@@ -1,0 +1,165 @@
+{
+  "hero_slot_id": "result-hero-slot",
+  "assignments": [
+    {
+      "slot_id": "overview-slot",
+      "section_id": "poster-sec-001",
+      "content_type": "text",
+      "content_block_ids": [
+        "content-0001"
+      ],
+      "content_roles": [
+        "paper_overview"
+      ],
+      "visual_source_ids": [],
+      "display_role": "text_only",
+      "priority": "primary",
+      "required": true,
+      "rationale": "The Slot accepts the Section's content roles and preserves its complete grounded block and visual set.",
+      "source_refs": {
+        "source_ids": [
+          "sec-0001-p0001",
+          "sec-0002-p0002",
+          "sec-0002-p0006",
+          "sec-0002-p0007",
+          "sec-0025-p0001"
+        ],
+        "claim_ids": [
+          "clm-0001",
+          "clm-0002",
+          "clm-0003"
+        ],
+        "evidence_ids": [
+          "evd-0001",
+          "evd-0002",
+          "evd-0003"
+        ],
+        "contribution_ids": [
+          "con-0001",
+          "con-0002"
+        ]
+      }
+    },
+    {
+      "slot_id": "method-slot",
+      "section_id": "poster-sec-002",
+      "content_type": "text",
+      "content_block_ids": [
+        "content-0002",
+        "content-0003",
+        "content-0004"
+      ],
+      "content_roles": [
+        "core_contribution",
+        "design_rationale",
+        "why_it_works"
+      ],
+      "visual_source_ids": [],
+      "display_role": "text_only",
+      "priority": "secondary",
+      "required": false,
+      "rationale": "The Slot accepts the Section's content roles and preserves its complete grounded block and visual set.",
+      "source_refs": {
+        "source_ids": [
+          "sec-0002-p0002",
+          "sec-0002-p0006",
+          "sec-0002-p0007"
+        ],
+        "claim_ids": [
+          "clm-0001",
+          "clm-0003"
+        ],
+        "evidence_ids": [
+          "evd-0002",
+          "evd-0003"
+        ],
+        "contribution_ids": [
+          "con-0001",
+          "con-0002"
+        ]
+      }
+    },
+    {
+      "slot_id": "result-hero-slot",
+      "section_id": "poster-sec-003",
+      "content_type": "figure_text",
+      "content_block_ids": [
+        "content-0005",
+        "content-0006",
+        "content-0007"
+      ],
+      "content_roles": [
+        "evidence_interpretation"
+      ],
+      "visual_source_ids": [
+        "fig-0002",
+        "tbl-0003"
+      ],
+      "display_role": "hero",
+      "priority": "hero",
+      "required": true,
+      "rationale": "The Slot accepts the Section's content roles and preserves its complete grounded block and visual set.",
+      "source_refs": {
+        "source_ids": [
+          "fig-0002",
+          "sec-0002-p0006",
+          "sec-0025-p0001",
+          "tbl-0003"
+        ],
+        "claim_ids": [
+          "clm-0001",
+          "clm-0002"
+        ],
+        "evidence_ids": [
+          "evd-0001",
+          "evd-0003"
+        ],
+        "contribution_ids": [
+          "con-0002"
+        ]
+      }
+    },
+    {
+      "slot_id": "takeaway-slot",
+      "section_id": "poster-sec-004",
+      "content_type": "text",
+      "content_block_ids": [
+        "content-0008",
+        "content-0009",
+        "content-0010"
+      ],
+      "content_roles": [
+        "limitation",
+        "practical_implication",
+        "takeaway"
+      ],
+      "visual_source_ids": [],
+      "display_role": "text_only",
+      "priority": "secondary",
+      "required": false,
+      "rationale": "The Slot accepts the Section's content roles and preserves its complete grounded block and visual set.",
+      "source_refs": {
+        "source_ids": [
+          "sec-0002-p0007",
+          "sec-0025-p0001"
+        ],
+        "claim_ids": [
+          "clm-0002",
+          "clm-0003"
+        ],
+        "evidence_ids": [
+          "evd-0001"
+        ],
+        "contribution_ids": [
+          "con-0001"
+        ]
+      }
+    }
+  ],
+  "empty_slot_ids": [
+    "comparison-slot",
+    "evidence-interpretation-slot",
+    "implication-slot",
+    "limitation-slot"
+  ]
+}

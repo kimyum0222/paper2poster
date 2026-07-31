@@ -1,0 +1,436 @@
+{
+  "artifact_type": "paper2poster.evaluation.svg_flow_content_comparison",
+  "schema_version": "1.0.0",
+  "paper": "resnet",
+  "document_id": "sha256:1e0651b6810ecba34a3dbc5b5b0209226f889004607c1f203540a48d64e5a93a",
+  "input_identity": {
+    "document_id_same": true,
+    "selected_visual_ids_same": true,
+    "selected_visual_ids": [
+      "fig-0001",
+      "fig-0002",
+      "fig-0004",
+      "tbl-0003"
+    ],
+    "header_identity_same": true,
+    "module3_content_hash_same": false
+  },
+  "content": {
+    "sparse": {
+      "section_count": 4,
+      "body_block_count": 4,
+      "caption_count": 4,
+      "annotation_count": 1,
+      "body_word_count": 52,
+      "caption_word_count": 49,
+      "annotation_word_count": 11,
+      "per_section": {
+        "poster-sec-001": {
+          "title": "Identity Shortcuts",
+          "body_block_count": 1,
+          "caption_count": 1,
+          "body_word_count": 13,
+          "caption_word_count": 14
+        },
+        "poster-sec-002": {
+          "title": "Depth Creates Degradation",
+          "body_block_count": 1,
+          "caption_count": 1,
+          "body_word_count": 14,
+          "caption_word_count": 13
+        },
+        "poster-sec-003": {
+          "title": "Learn the Residual",
+          "body_block_count": 1,
+          "caption_count": 0,
+          "body_word_count": 14,
+          "caption_word_count": 0
+        },
+        "poster-sec-004": {
+          "title": "Depth Becomes an Advantage",
+          "body_block_count": 1,
+          "caption_count": 2,
+          "body_word_count": 11,
+          "caption_word_count": 22
+        }
+      },
+      "content_roles": [],
+      "content_role_count": 0,
+      "content_role_metadata_available": false,
+      "overview_present": false,
+      "overview_facets": {},
+      "core_contribution_present": false,
+      "why_it_works_or_rationale_present": false,
+      "evidence_interpretation_present": false,
+      "implication_or_limitation_present": false,
+      "primary_claim_coverage": null,
+      "evidence_coverage": null,
+      "grounded_block_ratio": 1.0,
+      "omitted_roles": []
+    },
+    "content_rich": {
+      "section_count": 4,
+      "body_block_count": 8,
+      "caption_count": 4,
+      "annotation_count": 0,
+      "body_word_count": 320,
+      "caption_word_count": 55,
+      "annotation_word_count": 0,
+      "per_section": {
+        "poster-sec-001": {
+          "title": "Residual Learning at a Glance",
+          "body_block_count": 1,
+          "caption_count": 0,
+          "body_word_count": 50,
+          "caption_word_count": 0
+        },
+        "poster-sec-002": {
+          "title": "Learn the Residual",
+          "body_block_count": 3,
+          "caption_count": 1,
+          "body_word_count": 122,
+          "caption_word_count": 14
+        },
+        "poster-sec-003": {
+          "title": "Evidence: Optimization and Accuracy",
+          "body_block_count": 1,
+          "caption_count": 2,
+          "body_word_count": 51,
+          "caption_word_count": 27
+        },
+        "poster-sec-004": {
+          "title": "Transfer, Scope, Takeaway",
+          "body_block_count": 3,
+          "caption_count": 1,
+          "body_word_count": 97,
+          "caption_word_count": 14
+        }
+      },
+      "content_roles": [
+        "core_contribution",
+        "design_rationale",
+        "evidence_interpretation",
+        "limitation",
+        "paper_overview",
+        "practical_implication",
+        "takeaway",
+        "why_it_works"
+      ],
+      "content_role_count": 8,
+      "content_role_metadata_available": true,
+      "overview_present": true,
+      "overview_facets": {
+        "problem": "Simply stacking more layers can increase training error even when overfitting is not the explanation.",
+        "approach": "Residual learning reframes each stack as a learned change around an identity path.",
+        "finding_or_impact": "Controlled plain-versus-residual comparisons show that this parameterization eases optimization, while deeper residual models improve recognition under the paper's evaluated architectures and datasets."
+      },
+      "core_contribution_present": true,
+      "why_it_works_or_rationale_present": true,
+      "evidence_interpretation_present": true,
+      "implication_or_limitation_present": true,
+      "primary_claim_coverage": 1.0,
+      "evidence_coverage": 1.0,
+      "grounded_block_ratio": 1.0,
+      "omitted_roles": []
+    }
+  },
+  "fitting": {
+    "rounds_used": 1,
+    "original_word_count": 375,
+    "fitted_word_count": 375,
+    "compression_ratio": 0.0,
+    "compressed_block_ids": [],
+    "compressed_block_count": 0
+  },
+  "deduplication": {
+    "sparse": {
+      "primary_intent_metadata_available": false,
+      "duplicate_primary_intent_count": 0,
+      "exact_duplicate_text_count": 0,
+      "high_similarity_warning_count": 0
+    },
+    "content_rich": {
+      "primary_intent_metadata_available": true,
+      "duplicate_primary_intent_count": 0,
+      "exact_duplicate_text_count": 0,
+      "high_similarity_warning_count": 0
+    }
+  },
+  "render": {
+    "sparse": {
+      "canvas_area": 999949.0,
+      "slot_count": 8,
+      "assigned_section_count": 4,
+      "rendered_text_block_count": 15,
+      "rendered_content_block_count": 9,
+      "rendered_visual_count": 4,
+      "selected_visual_count": 4,
+      "visual_area": 220121.8822,
+      "hero_visual_area": 121859.892,
+      "hero_focal_ratio": 0.65178,
+      "effective_image_coverage_mean": 0.88795,
+      "assigned_slot_area": 424517.9123,
+      "content_area": 322616.2892,
+      "geometric_whitespace_ratio": 0.240041,
+      "minimum_font_size_pt": 28.0,
+      "overflow_count": 0,
+      "section_occupancy": {
+        "poster-sec-002": 0.7921,
+        "poster-sec-003": 0.5252,
+        "poster-sec-001": 0.8395,
+        "poster-sec-004": 0.6766
+      },
+      "assigned_slot_internal_blank_height": {
+        "method-hero-slot": 0.0,
+        "problem-slot": 0.0,
+        "context-slot": 0.0,
+        "result-grid-slot": 0.0
+      },
+      "max_assigned_slot_internal_blank_height": 0.0,
+      "visual_areas": {
+        "fig-0001": 37182.4042,
+        "fig-0002": 121859.892,
+        "fig-0004": 35006.391,
+        "tbl-0003": 26073.195
+      },
+      "slot_heights": {
+        "method-hero-slot": 410.0105,
+        "problem-slot": 226.0104,
+        "context-slot": 73.4933,
+        "result-grid-slot": 419.0843
+      },
+      "column_overflow": {
+        "left-flow": 0.0,
+        "center-flow": 0.0,
+        "right-flow": 0.0
+      },
+      "canvas_whitespace_ratio": 0.57546,
+      "panel_internal_ineffective_whitespace_ratio": 0.240041,
+      "visual_canvas_area_ratio": 0.220133,
+      "visual_geometry": {
+        "fig-0001": {
+          "width": 314.0,
+          "height": 118.4153,
+          "area": 37182.4042,
+          "effective_coverage_ratio": 1.0,
+          "readable": true
+        },
+        "fig-0002": {
+          "width": 440.0,
+          "height": 276.9543,
+          "area": 121859.892,
+          "effective_coverage_ratio": 1.0,
+          "readable": true
+        },
+        "fig-0004": {
+          "width": 315.0,
+          "height": 111.1314,
+          "area": 35006.391,
+          "effective_coverage_ratio": 1.0,
+          "readable": true
+        },
+        "tbl-0003": {
+          "width": 173.8213,
+          "height": 150.0,
+          "area": 26073.195,
+          "effective_coverage_ratio": 0.5518,
+          "readable": true
+        }
+      }
+    },
+    "content_rich": {
+      "canvas_area": 999949.0,
+      "slot_count": 9,
+      "assigned_section_count": 4,
+      "rendered_text_block_count": 18,
+      "rendered_content_block_count": 12,
+      "rendered_visual_count": 4,
+      "selected_visual_count": 4,
+      "visual_area": 282973.9872,
+      "hero_visual_area": 141420.4122,
+      "hero_focal_ratio": 0.49529,
+      "effective_image_coverage_mean": 1.0,
+      "assigned_slot_area": 711263.9031,
+      "content_area": 610489.1513,
+      "geometric_whitespace_ratio": 0.141684,
+      "minimum_font_size_pt": 28.0,
+      "overflow_count": 0,
+      "section_occupancy": {
+        "poster-sec-001": 0.8192,
+        "poster-sec-004": 0.8506,
+        "poster-sec-002": 0.869,
+        "poster-sec-003": 0.8614
+      },
+      "assigned_slot_internal_blank_height": {
+        "overview-slot": 0.0,
+        "method-hero-slot": 0.0,
+        "evidence-interpretation-slot": 0.0,
+        "limitation-slot": 0.0
+      },
+      "max_assigned_slot_internal_blank_height": 0.0,
+      "visual_areas": {
+        "fig-0001": 37182.4042,
+        "fig-0002": 141420.4122,
+        "fig-0004": 30287.3514,
+        "tbl-0003": 74083.8194
+      },
+      "slot_heights": {
+        "method-hero-slot": 582.7155,
+        "overview-slot": 187.2853,
+        "limitation-slot": 496.1064,
+        "evidence-interpretation-slot": 647.9419
+      },
+      "column_overflow": {
+        "left-flow": 0.0,
+        "center-flow": 0.0,
+        "right-flow": 0.0
+      },
+      "canvas_whitespace_ratio": 0.2887,
+      "panel_internal_ineffective_whitespace_ratio": 0.141684,
+      "visual_canvas_area_ratio": 0.282988,
+      "visual_geometry": {
+        "fig-0001": {
+          "width": 314.0,
+          "height": 118.4153,
+          "area": 37182.4042,
+          "effective_coverage_ratio": 1.0,
+          "readable": true
+        },
+        "fig-0002": {
+          "width": 474.0,
+          "height": 298.3553,
+          "area": 141420.4122,
+          "effective_coverage_ratio": 1.0,
+          "readable": true
+        },
+        "fig-0004": {
+          "width": 293.0,
+          "height": 103.3698,
+          "area": 30287.3514,
+          "effective_coverage_ratio": 1.0,
+          "readable": true
+        },
+        "tbl-0003": {
+          "width": 293.0,
+          "height": 252.8458,
+          "area": 74083.8194,
+          "effective_coverage_ratio": 1.0,
+          "readable": true
+        }
+      }
+    }
+  },
+  "validation": {
+    "sparse_full_render": true,
+    "content_rich_full_render": true,
+    "content_rich_all_required_valid": true,
+    "content_rich_advisory_warnings": [
+      {
+        "code": "SPARSE_HIGH_IMPORTANCE_SECTION",
+        "path": "$.sections[0].content_blocks",
+        "message": "poster-sec-001 should use multiple complementary grounded block types when sources support them",
+        "source_ids": [
+          "sec-0001-p0001",
+          "sec-0002-p0020",
+          "sec-0002-p0030",
+          "sec-0002-p0032"
+        ]
+      },
+      {
+        "code": "UNNECESSARY_INSUFFICIENT_STATUS",
+        "path": "$.sections[3].content_blocks[2].budget_status",
+        "message": "block meets the advisory minimum",
+        "source_ids": [
+          "sec-0001-p0002",
+          "sec-0011-p0052",
+          "fig-0001"
+        ]
+      }
+    ]
+  },
+  "paper_specific_checks": {
+    "paper": "resnet",
+    "valid": true,
+    "checks": {
+      "near_zero_residual_is_qualified": {
+        "passed": true,
+        "evidence_text": "If the desired mapping is close to identity, the authors hypothesize that driving a residual toward zero may be easier than fitting the full mapping directly. The matched optimization evidence is consistent with this explanation, but it does not establish a universal causal mechanism for every deep architecture."
+      },
+      "bottleneck_rationale_not_overclaimed": {
+        "passed": true,
+        "evidence_text": "The identity shortcut preserves a direct signal path while the stacked layers focus on the residual. For deeper bottleneck designs, projection shortcuts are used only when dimensions change, keeping the central residual formulation practical at scale."
+      },
+      "1202_layer_claim_is_narrow_or_omitted": {
+        "passed": true,
+        "mention_count": 0,
+        "limitation_text": "The very-deep experiment is a narrow observation within the reported setting. It shows that the residual formulation can converge at extreme depth there; it should not be generalized into a universal depth limit or a guarantee for unrelated architectures."
+      },
+      "four_visuals_preserved": {
+        "passed": true,
+        "source_ids": [
+          "fig-0001",
+          "fig-0002",
+          "fig-0004",
+          "tbl-0003"
+        ]
+      },
+      "multi_visual_result_slot": {
+        "passed": true,
+        "slot_id": "evidence-interpretation-slot",
+        "source_ids": [
+          "fig-0004",
+          "tbl-0003"
+        ]
+      }
+    }
+  },
+  "runtime_template_adjustments": [
+    {
+      "field": "template.svg.assigned_flow_slot_title_bars",
+      "before": "absent in v2 source SVG",
+      "after": "24 mm bars; 27 mm for the Hero Slot",
+      "reason": "The renderer's fixed white section-title text requires the blue title surface represented by the template style. Only assigned runtime Slots receive a bar, so collapsed optional Slots stay invisible."
+    },
+    {
+      "field": "typography.header_author_max_size_pt",
+      "before": 72,
+      "after": 88,
+      "reason": "The one-line title and one-line author list filled only 55.55% of the anchored Header at the selected template's 72 pt cap; the existing deterministic author-size search needs an 88 pt upper bound to satisfy the unchanged 60% vertical-fill constraint."
+    },
+    {
+      "field": "template.svg.wrapped_section_title_bar_heights",
+      "before": "single-line bar height",
+      "after": [
+        {
+          "slot_id": "evidence-interpretation-slot",
+          "before": 24.0,
+          "after": 43.9627
+        }
+      ],
+      "reason": "A wrapped Section title must remain fully inside its blue surface; text content, font size, and layout bbox are unchanged."
+    }
+  ],
+  "artifact_hashes": {
+    "sparse_fitted_content": "27f615124cfdf8b2c427188b5cd43f20b3ede44814bc7f27498ab0d62a22c113",
+    "sparse_flow_layout": "6dd5ad21acece2d62b12800896a316cc2cb38e774db59ae0df6dcd00d712df07",
+    "sparse_poster_svg": "503b4f88c8282e0a7883db8d43fbaea11275413ca9297399ab4001f1459e9efb",
+    "sparse_preview": "62ae5d1b18eeb69609dde06cb346bad39abcc29a40ae35c7ebf9e6751841b50f",
+    "content_rich_narrative": "e294cd1134d933a800ef21867f60d9187978f0593f5a435ece26a5c009d513b9",
+    "content_rich_content": "f874a4559a2ad91c4fc64be8829464075026697742491207d60893d90ef0eee1",
+    "content_rich_assignment": "13b710fadfb130863995caf4fd0c14f659d2e50733373c794d86ce44e76bde64",
+    "content_rich_fitted_content": "a91a5570898e44dd98da5140d334460a087140576a9cddee05e2a0ad07786967",
+    "content_rich_flow_layout_upstream": "d1bb9e0a9c3a44554dd96faadf333f5b29cd55576104b48ae304da746c6edab7",
+    "content_rich_flow_layout_rendered": "2cae5f3d08b0b45d05193d833a668d797c26bae6e28bf2eeb9e0225db33c4ade",
+    "content_rich_text_layout": "980e05f64273e8ac4bf1d5bf564dd2c83e13721786bf5e51fe018dab5bb4b2f2",
+    "content_rich_poster_svg": "fc1e297ca35ae3d7bb6354e1280388f68c390a7d13aa65addf1154fcd328df1e",
+    "content_rich_preview": "b3294979b02445a5aa5eecd3e4c43a594847e36b3fcd83444206a564e8343d71",
+    "content_rich_manifest": "c27949f5144557a4cf6cc597f36eb22f1d24f23c0cf4f8dba2876ad69869ec99",
+    "content_rich_render_report": "6d280c5aeee20c33865cbf7700f198b23cdee4d63daa0772fee7c96f2a572931"
+  },
+  "baseline_snapshot_sha256": "ba969ff6a10bd963350e77dc01bf2aa4d2a31ae02c7764b6b5de46831459418d",
+  "notes": [
+    "Word count is not a quality score.",
+    "No aesthetic preference is inferred from deterministic metrics.",
+    "Collapsed optional Slot order was canonicalized without changing geometry."
+  ]
+}

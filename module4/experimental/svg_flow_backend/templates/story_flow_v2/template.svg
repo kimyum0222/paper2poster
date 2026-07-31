@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1189mm" height="841mm" viewBox="0 0 1189 841" role="img" aria-label="story-flow Flow-rich A0 template" data-p2p-template-id="story_flow_v2" data-p2p-template-version="2.0.0" data-p2p-protocol-version="1.0.0">
+  <rect x="0" y="0" width="1189" height="841" fill="#eef3f9"/>
+  <rect x="0" y="0" width="1189" height="132" fill="#244f88"/>
+  <g id="header-slot-marker" data-p2p-slot="true" data-p2p-slot-id="header-slot" data-p2p-placement="anchored"><rect data-p2p-slot-box="true" x="0" y="0" width="1189" height="132" fill="#244f88"/></g>
+  <rect data-p2p-column-id="column-left" data-p2p-column-box="true" x="20.0" y="145" width="363.0" height="696" fill="#ffffff" stroke="#244f88" stroke-width="1.5"/>
+  <rect data-p2p-flow-group-id="left-flow" data-p2p-flow-group-box="true" x="20.0" y="150" width="363.0" height="690" fill="none" stroke="none"/>
+  <rect data-p2p-column-id="column-center" data-p2p-column-box="true" x="393.0" y="145" width="363.0" height="696" fill="#ffffff" stroke="#244f88" stroke-width="1.5"/>
+  <rect data-p2p-flow-group-id="center-flow" data-p2p-flow-group-box="true" x="393.0" y="150" width="363.0" height="690" fill="none" stroke="none"/>
+  <rect data-p2p-column-id="column-right" data-p2p-column-box="true" x="766.0" y="145" width="363.0" height="696" fill="#ffffff" stroke="#244f88" stroke-width="1.5"/>
+  <rect data-p2p-flow-group-id="right-flow" data-p2p-flow-group-box="true" x="766.0" y="150" width="363.0" height="690" fill="none" stroke="none"/>
+  <g id="overview-slot-marker" data-p2p-slot="true" data-p2p-slot-id="overview-slot" data-p2p-placement="flow"><rect data-p2p-slot-box="true" x="20.0" y="150.0" width="363.0" height="230" fill="#ffffff" stroke="#244f88" stroke-width="1.2" rx="3"/></g>
+  <g id="opening-slot-marker" data-p2p-slot="true" data-p2p-slot-id="opening-slot" data-p2p-placement="flow"><rect data-p2p-slot-box="true" x="20.0" y="388.0" width="363.0" height="205" fill="#ffffff" stroke="#244f88" stroke-width="1.2" rx="3"/></g>
+  <g id="method-slot-marker" data-p2p-slot="true" data-p2p-slot-id="method-slot" data-p2p-placement="flow"><rect data-p2p-slot-box="true" x="393.0" y="150.0" width="363.0" height="310" fill="#ffffff" stroke="#244f88" stroke-width="1.2" rx="3"/></g>
+  <g id="analysis-slot-marker" data-p2p-slot="true" data-p2p-slot-id="analysis-slot" data-p2p-placement="flow"><rect data-p2p-slot-box="true" x="393.0" y="468.0" width="363.0" height="185" fill="#ffffff" stroke="#244f88" stroke-width="1.2" rx="3"/></g>
+  <g id="results-slot-marker" data-p2p-slot="true" data-p2p-slot-id="results-slot" data-p2p-placement="flow"><rect data-p2p-slot-box="true" x="766.0" y="150.0" width="363.0" height="270" fill="#ffffff" stroke="#244f88" stroke-width="1.2" rx="3"/></g>
+  <g id="evidence-interpretation-slot-marker" data-p2p-slot="true" data-p2p-slot-id="evidence-interpretation-slot" data-p2p-placement="flow"><rect data-p2p-slot-box="true" x="766.0" y="428.0" width="363.0" height="125" fill="#ffffff" stroke="#244f88" stroke-width="1.2" rx="3"/></g>
+  <g id="implication-slot-marker" data-p2p-slot="true" data-p2p-slot-id="implication-slot" data-p2p-placement="flow"><rect data-p2p-slot-box="true" x="766.0" y="561.0" width="363.0" height="90" fill="#ffffff" stroke="#244f88" stroke-width="1.2" rx="3"/></g>
+  <g id="takeaway-slot-marker" data-p2p-slot="true" data-p2p-slot-id="takeaway-slot" data-p2p-placement="flow"><rect data-p2p-slot-box="true" x="766.0" y="659.0" width="363.0" height="105" fill="#ffffff" stroke="#244f88" stroke-width="1.2" rx="3"/></g>
+</svg>

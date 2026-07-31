@@ -1,0 +1,18 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.layout_validation_report",
+  "schema_version": "1.1.0",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "target_artifact_type": "paper2poster.experimental.svg_flow.flow_layout",
+  "valid": true,
+  "feasible": true,
+  "checks": {
+    "json_schema": true,
+    "slot_coverage": true,
+    "canvas_bounds": true,
+    "flow_continuity": true,
+    "anchored_geometry_preserved": true,
+    "no_font_floor_violation": true
+  },
+  "errors": [],
+  "warnings": []
+}

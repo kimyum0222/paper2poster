@@ -1,0 +1,404 @@
+{
+  "artifact_type": "paper2poster.evaluation.svg_flow_content_comparison",
+  "schema_version": "1.0.0",
+  "paper": "react",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "input_identity": {
+    "document_id_same": true,
+    "selected_visual_ids_same": true,
+    "selected_visual_ids": [
+      "fig-0001",
+      "tbl-0001",
+      "tbl-0002"
+    ],
+    "header_identity_same": true,
+    "module3_content_hash_same": false
+  },
+  "content": {
+    "sparse": {
+      "section_count": 4,
+      "body_block_count": 4,
+      "caption_count": 3,
+      "annotation_count": 1,
+      "body_word_count": 36,
+      "caption_word_count": 31,
+      "annotation_word_count": 8,
+      "per_section": {
+        "poster-sec-001": {
+          "title": "ReAct in One Trajectory",
+          "body_block_count": 1,
+          "caption_count": 1,
+          "body_word_count": 11,
+          "caption_word_count": 9
+        },
+        "poster-sec-002": {
+          "title": "Interleave, Do Not Isolate",
+          "body_block_count": 1,
+          "caption_count": 0,
+          "body_word_count": 8,
+          "caption_word_count": 0
+        },
+        "poster-sec-003": {
+          "title": "Evidence Across Tasks",
+          "body_block_count": 1,
+          "caption_count": 1,
+          "body_word_count": 9,
+          "caption_word_count": 12
+        },
+        "poster-sec-004": {
+          "title": "Complementary Failure Modes",
+          "body_block_count": 1,
+          "caption_count": 1,
+          "body_word_count": 8,
+          "caption_word_count": 10
+        }
+      },
+      "content_roles": [],
+      "content_role_count": 0,
+      "content_role_metadata_available": false,
+      "overview_present": false,
+      "overview_facets": {},
+      "core_contribution_present": false,
+      "why_it_works_or_rationale_present": false,
+      "evidence_interpretation_present": false,
+      "implication_or_limitation_present": false,
+      "primary_claim_coverage": null,
+      "evidence_coverage": null,
+      "grounded_block_ratio": 1.0,
+      "omitted_roles": []
+    },
+    "content_rich": {
+      "section_count": 4,
+      "body_block_count": 8,
+      "caption_count": 3,
+      "annotation_count": 0,
+      "body_word_count": 302,
+      "caption_word_count": 42,
+      "annotation_word_count": 0,
+      "per_section": {
+        "poster-sec-001": {
+          "title": "ReAct at a Glance",
+          "body_block_count": 1,
+          "caption_count": 0,
+          "body_word_count": 51,
+          "caption_word_count": 0
+        },
+        "poster-sec-002": {
+          "title": "Reason, Act, Observe",
+          "body_block_count": 3,
+          "caption_count": 1,
+          "body_word_count": 115,
+          "caption_word_count": 15
+        },
+        "poster-sec-003": {
+          "title": "What the Evidence Supports",
+          "body_block_count": 1,
+          "caption_count": 1,
+          "body_word_count": 44,
+          "caption_word_count": 11
+        },
+        "poster-sec-004": {
+          "title": "Use the Loop, Keep the Limits",
+          "body_block_count": 3,
+          "caption_count": 1,
+          "body_word_count": 92,
+          "caption_word_count": 16
+        }
+      },
+      "content_roles": [
+        "core_contribution",
+        "design_rationale",
+        "evidence_interpretation",
+        "limitation",
+        "paper_overview",
+        "practical_implication",
+        "takeaway",
+        "why_it_works"
+      ],
+      "content_role_count": 8,
+      "content_role_metadata_available": true,
+      "overview_present": true,
+      "overview_facets": {
+        "problem": "Reason-only traces can drift without environmental grounding, while action-only trajectories can lack high-level planning and recovery.",
+        "approach": "ReAct addresses both weaknesses by interleaving reasoning, actions, and observations in one trajectory.",
+        "finding_or_impact": "Across the evaluated question-answering, fact-verification, and interactive tasks, the reported comparisons support complementary gains while retaining visible reasoning and search failure modes."
+      },
+      "core_contribution_present": true,
+      "why_it_works_or_rationale_present": true,
+      "evidence_interpretation_present": true,
+      "implication_or_limitation_present": true,
+      "primary_claim_coverage": 1.0,
+      "evidence_coverage": 1.0,
+      "grounded_block_ratio": 1.0,
+      "omitted_roles": []
+    }
+  },
+  "fitting": {
+    "rounds_used": 1,
+    "original_word_count": 344,
+    "fitted_word_count": 344,
+    "compression_ratio": 0.0,
+    "compressed_block_ids": [],
+    "compressed_block_count": 0
+  },
+  "deduplication": {
+    "sparse": {
+      "primary_intent_metadata_available": false,
+      "duplicate_primary_intent_count": 0,
+      "exact_duplicate_text_count": 0,
+      "high_similarity_warning_count": 0
+    },
+    "content_rich": {
+      "primary_intent_metadata_available": true,
+      "duplicate_primary_intent_count": 0,
+      "exact_duplicate_text_count": 0,
+      "high_similarity_warning_count": 0
+    }
+  },
+  "render": {
+    "sparse": {
+      "canvas_area": 999949.0,
+      "slot_count": 9,
+      "assigned_section_count": 4,
+      "rendered_text_block_count": 14,
+      "rendered_content_block_count": 8,
+      "rendered_visual_count": 3,
+      "selected_visual_count": 3,
+      "visual_area": 193607.7119,
+      "hero_visual_area": 101631.979,
+      "hero_focal_ratio": 0.62734,
+      "effective_image_coverage_mean": 0.968933,
+      "assigned_slot_area": 371883.5196,
+      "content_area": 286200.1217,
+      "geometric_whitespace_ratio": 0.230404,
+      "minimum_font_size_pt": 28.0,
+      "overflow_count": 0,
+      "section_occupancy": {
+        "poster-sec-002": 0.5841,
+        "poster-sec-004": 0.6799,
+        "poster-sec-001": 0.8448,
+        "poster-sec-003": 0.7559
+      },
+      "assigned_slot_internal_blank_height": {
+        "method-slot": 0.0,
+        "context-slot": 0.0,
+        "result-slot": 0.0,
+        "failure-slot": 0.0
+      },
+      "max_assigned_slot_internal_blank_height": 0.0,
+      "visual_areas": {
+        "tbl-0002": 19599.0989,
+        "fig-0001": 101631.979,
+        "tbl-0001": 72376.634
+      },
+      "slot_heights": {
+        "method-slot": 435.1071,
+        "context-slot": 73.4933,
+        "failure-slot": 162.5973,
+        "result-slot": 327.5951
+      },
+      "column_overflow": {
+        "left-flow": 0.0,
+        "center-flow": 0.0,
+        "right-flow": 0.0
+      },
+      "canvas_whitespace_ratio": 0.628098,
+      "panel_internal_ineffective_whitespace_ratio": 0.230404,
+      "visual_canvas_area_ratio": 0.193618,
+      "visual_geometry": {
+        "tbl-0002": {
+          "width": 356.333,
+          "height": 55.0022,
+          "area": 19599.0989,
+          "effective_coverage_ratio": 1.0,
+          "readable": true
+        },
+        "fig-0001": {
+          "width": 350.4551,
+          "height": 290.0,
+          "area": 101631.979,
+          "effective_coverage_ratio": 0.9835,
+          "readable": true
+        },
+        "tbl-0001": {
+          "width": 328.9847,
+          "height": 220.0,
+          "area": 72376.634,
+          "effective_coverage_ratio": 0.9233,
+          "readable": true
+        }
+      }
+    },
+    "content_rich": {
+      "canvas_area": 999949.0,
+      "slot_count": 8,
+      "assigned_section_count": 4,
+      "rendered_text_block_count": 17,
+      "rendered_content_block_count": 11,
+      "rendered_visual_count": 3,
+      "selected_visual_count": 3,
+      "visual_area": 178620.983,
+      "hero_visual_area": 108761.94,
+      "hero_focal_ratio": 0.36052,
+      "effective_image_coverage_mean": 0.906433,
+      "assigned_slot_area": 631376.9677,
+      "content_area": 496985.4825,
+      "geometric_whitespace_ratio": 0.212855,
+      "minimum_font_size_pt": 28.0,
+      "overflow_count": 0,
+      "section_occupancy": {
+        "poster-sec-001": 0.8227,
+        "poster-sec-004": 0.8404,
+        "poster-sec-002": 0.7301,
+        "poster-sec-003": 0.8478
+      },
+      "assigned_slot_internal_blank_height": {
+        "overview-slot": 0.0,
+        "method-hero-slot": 0.0,
+        "evidence-interpretation-slot": 0.0,
+        "limitation-slot": 0.0
+      },
+      "max_assigned_slot_internal_blank_height": 0.0,
+      "visual_areas": {
+        "tbl-0002": 12449.7364,
+        "fig-0001": 108761.94,
+        "tbl-0001": 57409.3066
+      },
+      "slot_heights": {
+        "method-hero-slot": 580.1551,
+        "overview-slot": 236.0533,
+        "limitation-slot": 449.8351,
+        "evidence-interpretation-slot": 401.0673
+      },
+      "column_overflow": {
+        "left-flow": 0.0,
+        "center-flow": 0.0,
+        "right-flow": 0.0
+      },
+      "canvas_whitespace_ratio": 0.368591,
+      "panel_internal_ineffective_whitespace_ratio": 0.212855,
+      "visual_canvas_area_ratio": 0.17863,
+      "visual_geometry": {
+        "tbl-0002": {
+          "width": 284.0,
+          "height": 43.8371,
+          "area": 12449.7364,
+          "effective_coverage_ratio": 1.0,
+          "readable": true
+        },
+        "fig-0001": {
+          "width": 362.5398,
+          "height": 300.0,
+          "area": 108761.94,
+          "effective_coverage_ratio": 0.7193,
+          "readable": true
+        },
+        "tbl-0001": {
+          "width": 293.0,
+          "height": 195.9362,
+          "area": 57409.3066,
+          "effective_coverage_ratio": 1.0,
+          "readable": true
+        }
+      }
+    }
+  },
+  "validation": {
+    "sparse_full_render": true,
+    "content_rich_full_render": true,
+    "content_rich_all_required_valid": true,
+    "content_rich_advisory_warnings": [
+      {
+        "code": "SPARSE_HIGH_IMPORTANCE_SECTION",
+        "path": "$.sections[0].content_blocks",
+        "message": "poster-sec-001 should use multiple complementary grounded block types when sources support them",
+        "source_ids": [
+          "sec-0002-p0006",
+          "sec-0002-p0007",
+          "sec-0002-p0008",
+          "sec-0010-p0001"
+        ]
+      },
+      {
+        "code": "UNNECESSARY_INSUFFICIENT_STATUS",
+        "path": "$.sections[3].content_blocks[2].budget_status",
+        "message": "block meets the advisory minimum",
+        "source_ids": [
+          "sec-0010-p0001",
+          "sec-0002-p0006",
+          "sec-0002-p0008",
+          "tbl-0002"
+        ]
+      },
+      {
+        "code": "UNNECESSARY_INSUFFICIENT_STATUS",
+        "path": "$.sections[3].content_blocks[3].budget_status",
+        "message": "block meets the advisory minimum",
+        "source_ids": [
+          "tbl-0002",
+          "sec-0002-p0006"
+        ]
+      }
+    ]
+  },
+  "paper_specific_checks": {
+    "paper": "react",
+    "valid": true,
+    "checks": {
+      "overview_problem_approach_finding_or_impact": {
+        "passed": true,
+        "evidence_text": "Reason-only traces can drift without environmental grounding, while action-only trajectories can lack high-level planning and recovery. ReAct addresses both weaknesses by interleaving reasoning, actions, and observations in one trajectory. Across the evaluated question-answering, fact-verification, and interactive tasks, the reported comparisons support complementary gains while retaining visible reasoning and search failure modes."
+      },
+      "grounded_loop_claim_is_bounded": {
+        "passed": true,
+        "evidence_text": "The loop works by allowing each reasoning step to guide an external action and each observation to constrain later reasoning. The linked trajectory evidence supports this grounding relationship, but it does not show that hallucination, reasoning errors, or search failures disappear."
+      },
+      "limitation_is_explicit": {
+        "passed": true,
+        "evidence_text": "ReAct still depends on useful demonstrations and sufficient context, and its traces retain identifiable reasoning and retrieval failures. The evidence supports improved grounding and inspectability, not the elimination of hallucination or failure."
+      },
+      "does_not_claim_hallucination_eliminated": {
+        "passed": true
+      },
+      "three_visuals_preserved": {
+        "passed": true,
+        "source_ids": [
+          "tbl-0002",
+          "fig-0001",
+          "tbl-0001"
+        ]
+      }
+    }
+  },
+  "runtime_template_adjustments": [
+    {
+      "field": "template.svg.assigned_flow_slot_title_bars",
+      "before": "absent in v2 source SVG",
+      "after": "24 mm bars; 27 mm for the Hero Slot",
+      "reason": "The renderer's fixed white section-title text requires the blue title surface represented by the template style. Only assigned runtime Slots receive a bar, so collapsed optional Slots stay invisible."
+    }
+  ],
+  "artifact_hashes": {
+    "sparse_fitted_content": "595ce6ff89c9a167685babe6d4693e38619f52ff9f74efe00668335ff6ebbf47",
+    "sparse_flow_layout": "8405a9e4d7913b1e4a6f642831fe5dbf8c83164a6ad32a08de42e593776f693d",
+    "sparse_poster_svg": "c536064e9eb9d68d13ba3ce92a5a31d2c1e750fc8f30bc81a8a05b26fe9e54bb",
+    "sparse_preview": "360ae91593bc14456cdf3a165967d73084d9d72a8cb139ca930d5aff62be5d0e",
+    "content_rich_narrative": "a573bd72191216088c23372d2646031a235435517d314ea26b4da9feac6ba798",
+    "content_rich_content": "59dcdc1af35666afd4dffa65b3797a85a6dbdd2d64c419efc91ca10ec2302d6d",
+    "content_rich_assignment": "02baa7feb7773fb90fb3b5681831bb0ea1da4bb1501ee7cdfe84855c6669f0c3",
+    "content_rich_fitted_content": "0db52b5d3d3c5b0ad1b6ac39aebb458e6f5162ac1e3a35eb5122f56c7c97f937",
+    "content_rich_flow_layout_upstream": "4fb9337a855e4ae0be07aa92a94d259578facc062bccf1dbd778b4a43501ca3e",
+    "content_rich_flow_layout_rendered": "029a162c2ada9e927b122db00fc0e989ba1985ddf118666831239a16b48934d3",
+    "content_rich_text_layout": "117a2647a67cb9d2345c7645a46ca8b877d1b3194f6471cc0eaeff6b371b1cff",
+    "content_rich_poster_svg": "69f5efb086be47baefa838e1ce1a792796babf9dbbbd8d0169b1071441fc0af0",
+    "content_rich_preview": "d79b9a3648c8ffa16769030d70cbdc9058bd699df423e063edeedb01ba632711",
+    "content_rich_manifest": "3681fb2fcc7bfa912f7aa5ba944ccbcceff97cf22f5d50851962c9d6c14d5900",
+    "content_rich_render_report": "51f9a8d5831b798b88ddd96ba5c89d589a75aee1a10f5275999dacc422bb811c"
+  },
+  "baseline_snapshot_sha256": "bab33f6d1b59ee63477c45c566033a00f24cd0b2b0c1f02b535bc9a9078044cf",
+  "notes": [
+    "Word count is not a quality score.",
+    "No aesthetic preference is inferred from deterministic metrics.",
+    "Collapsed optional Slot order was canonicalized without changing geometry."
+  ]
+}

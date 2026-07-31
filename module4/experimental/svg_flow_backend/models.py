@@ -8,6 +8,7 @@ from typing import Any
 
 
 SCHEMA_VERSION = "1.0.0"
+RICH_SCHEMA_VERSION = "1.1.0"
 PROTOCOL_VERSION = "1.0.0"
 ALLOWED_CONTENT_TYPES = frozenset(
     {"text", "figure", "figure_text", "result_highlight"}
@@ -249,6 +250,11 @@ class Slot:
     span: int
     priority: str
     allowed_content: frozenset[str]
+    allowed_content_roles: frozenset[str]
+    preferred_content_roles: tuple[str, ...]
+    requirement_policy: str
+    collapse_when_empty: bool
+    empty_height: float
     max_visuals: int
     budget: TextBudget
     height_policy: HeightPolicy
@@ -257,8 +263,8 @@ class Slot:
     internal_gap: float
     svg_element_id: str
 
-    def as_dict(self) -> dict[str, Any]:
-        return {
+    def as_dict(self, *, rich: bool = False) -> dict[str, Any]:
+        value = {
             "id": self.id,
             "placement": self.placement,
             "initial_bbox": self.initial_box.as_dict(),
@@ -278,6 +284,21 @@ class Slot:
             "internal_gap": self.internal_gap,
             "svg_element_id": self.svg_element_id,
         }
+        if rich:
+            value.update(
+                {
+                    "allowed_content_roles": sorted(
+                        self.allowed_content_roles
+                    ),
+                    "preferred_content_roles": list(
+                        self.preferred_content_roles
+                    ),
+                    "requirement_policy": self.requirement_policy,
+                    "collapse_when_empty": self.collapse_when_empty,
+                    "empty_height": round(self.empty_height, 4),
+                }
+            )
+        return value
 
 
 @dataclass(frozen=True, slots=True)
@@ -313,6 +334,7 @@ class FlowGroup:
 
 @dataclass(frozen=True, slots=True)
 class ParsedTemplate:
+    manifest_schema_version: str
     template_id: str
     template_version: str
     canvas: Box
@@ -341,9 +363,10 @@ class ParsedTemplate:
         return {column.id: column for column in self.columns}
 
     def as_dict(self) -> dict[str, Any]:
+        rich = self.manifest_schema_version == "1.5.0"
         return {
             "artifact_type": "paper2poster.experimental.svg_flow.parsed_template",
-            "schema_version": SCHEMA_VERSION,
+            "schema_version": RICH_SCHEMA_VERSION if rich else SCHEMA_VERSION,
             "protocol_version": PROTOCOL_VERSION,
             "template_id": self.template_id,
             "template_version": self.template_version,
@@ -368,5 +391,5 @@ class ParsedTemplate:
             "typography": self.typography_policy.as_dict(),
             "columns": [column.as_dict() for column in self.columns],
             "flow_groups": [group.as_dict() for group in self.flow_groups],
-            "slots": [slot.as_dict() for slot in self.slots],
+            "slots": [slot.as_dict(rich=rich) for slot in self.slots],
         }

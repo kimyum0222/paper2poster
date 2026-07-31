@@ -1,0 +1,553 @@
+{
+  "fitting_round": 1,
+  "sections": [
+    {
+      "id": "poster-sec-001",
+      "slot_id": "overview-slot",
+      "title": "LLaMA at a Glance",
+      "title_source_ids": [
+        "sec-0002-p0002",
+        "sec-0002-p0007"
+      ],
+      "content_blocks": [
+        {
+          "block_id": "content-0001",
+          "type": "section_lede",
+          "text": "Training-compute-optimal scale is not always the best choice when inference cost matters, and inaccessible corpora limit reproducibility. LLaMA develops a family of smaller models trained longer on documented public data. Reported training curves and broad benchmarks support competitive performance across model sizes, including comparisons with substantially larger systems, while keeping the inference-budget trade-off central.",
+          "content_role": "paper_overview",
+          "intent_ids": [
+            "intent-001"
+          ],
+          "coverage_mode": "primary",
+          "grounding_mode": "claim_evidence_synthesis",
+          "source_ids": [
+            "sec-0001-p0001",
+            "sec-0002-p0002",
+            "sec-0002-p0006",
+            "sec-0002-p0007",
+            "sec-0025-p0001"
+          ],
+          "claim_ids": [
+            "clm-0001",
+            "clm-0002",
+            "clm-0003"
+          ],
+          "evidence_ids": [
+            "evd-0001",
+            "evd-0002",
+            "evd-0003"
+          ],
+          "contribution_ids": [
+            "con-0001",
+            "con-0002"
+          ],
+          "budget_status": {
+            "status": "within_range",
+            "reason": null
+          },
+          "semantic_field_lineage": [
+            "semantic_representation#/paper_story/problem/items/0",
+            "semantic_representation#/paper_story/solution/items/0",
+            "semantic_representation#/paper_story/evidence/items/0",
+            "semantic_representation#/paper_story/impact/items/0"
+          ],
+          "budget": {
+            "min_words": 45,
+            "target_words": 65,
+            "max_words": 90,
+            "max_bullets": 3,
+            "max_lines_hint": 8
+          },
+          "lineage": {
+            "original_content_block_ids": [
+              "content-0001"
+            ],
+            "compressed": false,
+            "compression_summary": "",
+            "removed_low_priority_content": []
+          }
+        }
+      ],
+      "omitted_content_block_ids": [],
+      "budget_status": {
+        "status": "within_range",
+        "reason": null
+      }
+    },
+    {
+      "id": "poster-sec-002",
+      "slot_id": "method-slot",
+      "title": "Train Longer for Inference Budgets",
+      "title_source_ids": [
+        "sec-0002-p0002",
+        "sec-0002-p0006"
+      ],
+      "content_blocks": [
+        {
+          "block_id": "content-0002",
+          "type": "bullet_list",
+          "text": "The contribution is a released family of foundation language models sized for different inference budgets and trained on documented public sources. The work pairs the model family with an empirical scaling analysis of how additional training changes the performance-efficiency trade-off.",
+          "content_role": "core_contribution",
+          "intent_ids": [
+            "intent-002"
+          ],
+          "coverage_mode": "primary",
+          "grounding_mode": "claim_synthesis",
+          "source_ids": [
+            "sec-0002-p0002",
+            "sec-0002-p0006",
+            "sec-0002-p0007"
+          ],
+          "claim_ids": [
+            "clm-0001",
+            "clm-0003"
+          ],
+          "evidence_ids": [],
+          "contribution_ids": [
+            "con-0001"
+          ],
+          "budget_status": {
+            "status": "within_range",
+            "reason": null
+          },
+          "semantic_field_lineage": [
+            "semantic_representation#/contributions/0",
+            "semantic_representation#/evidence_map/claims/0",
+            "semantic_representation#/evidence_map/claims/2"
+          ],
+          "budget": {
+            "min_words": 25,
+            "target_words": 40,
+            "max_words": 60,
+            "max_bullets": 3,
+            "max_lines_hint": 6
+          },
+          "lineage": {
+            "original_content_block_ids": [
+              "content-0002"
+            ],
+            "compressed": false,
+            "compression_summary": "",
+            "removed_low_priority_content": []
+          }
+        },
+        {
+          "block_id": "content-0003",
+          "type": "section_lede",
+          "text": "Training curves show that downstream quality continues improving late in pre-training, including for smaller models. This evidence supports longer training as an empirical explanation for the reported inference trade-off; it does not establish that RMSNorm, RoPE, SwiGLU, or another architectural choice caused the benchmark outcomes.",
+          "content_role": "why_it_works",
+          "intent_ids": [
+            "intent-003"
+          ],
+          "coverage_mode": "primary",
+          "grounding_mode": "claim_evidence_synthesis",
+          "source_ids": [
+            "sec-0002-p0002",
+            "sec-0002-p0006",
+            "sec-0002-p0007"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "evidence_ids": [
+            "evd-0003"
+          ],
+          "contribution_ids": [
+            "con-0002"
+          ],
+          "budget_status": {
+            "status": "within_range",
+            "reason": null
+          },
+          "semantic_field_lineage": [
+            "semantic_representation#/paper_story/key_insight/items/0",
+            "semantic_representation#/evidence_map/evidence/2"
+          ],
+          "budget": {
+            "min_words": 30,
+            "target_words": 50,
+            "max_words": 70,
+            "max_bullets": 3,
+            "max_lines_hint": 7
+          },
+          "lineage": {
+            "original_content_block_ids": [
+              "content-0003"
+            ],
+            "compressed": false,
+            "compression_summary": "",
+            "removed_low_priority_content": []
+          }
+        },
+        {
+          "block_id": "content-0004",
+          "type": "method_steps",
+          "text": "The high-level design objective is to spend more of the training budget on tokens while keeping several model sizes available for inference constraints. Building the corpus from documented public sources also makes the training basis more inspectable and reproducible than an inaccessible proprietary mixture.",
+          "content_role": "design_rationale",
+          "intent_ids": [
+            "intent-004"
+          ],
+          "coverage_mode": "primary",
+          "grounding_mode": "claim_evidence_synthesis",
+          "source_ids": [
+            "sec-0002-p0002",
+            "sec-0002-p0006",
+            "sec-0002-p0007"
+          ],
+          "claim_ids": [
+            "clm-0003"
+          ],
+          "evidence_ids": [
+            "evd-0002"
+          ],
+          "contribution_ids": [
+            "con-0001"
+          ],
+          "budget_status": {
+            "status": "within_range",
+            "reason": null
+          },
+          "semantic_field_lineage": [
+            "semantic_representation#/paper_story/research_gap/items/0",
+            "semantic_representation#/evidence_map/evidence/1"
+          ],
+          "budget": {
+            "min_words": 20,
+            "target_words": 35,
+            "max_words": 55,
+            "max_bullets": 3,
+            "max_lines_hint": 6
+          },
+          "lineage": {
+            "original_content_block_ids": [
+              "content-0004"
+            ],
+            "compressed": false,
+            "compression_summary": "",
+            "removed_low_priority_content": []
+          }
+        }
+      ],
+      "omitted_content_block_ids": [],
+      "budget_status": {
+        "status": "within_range",
+        "reason": null
+      }
+    },
+    {
+      "id": "poster-sec-003",
+      "slot_id": "result-hero-slot",
+      "title": "Read the Curves and Comparisons",
+      "title_source_ids": [
+        "fig-0002",
+        "tbl-0003"
+      ],
+      "content_blocks": [
+        {
+          "block_id": "content-0005",
+          "type": "comparison",
+          "text": "The training curve supports continued gains from additional tokens at fixed model size, while the benchmark table supports the paper's reported size-efficiency comparisons. Together they justify evaluating models at an inference budget, but they do not turn every architecture or dataset choice into a causal explanation of performance.",
+          "content_role": "evidence_interpretation",
+          "intent_ids": [
+            "intent-005"
+          ],
+          "coverage_mode": "primary",
+          "grounding_mode": "claim_evidence_synthesis",
+          "source_ids": [
+            "fig-0002",
+            "tbl-0003",
+            "sec-0002-p0006",
+            "sec-0025-p0001"
+          ],
+          "claim_ids": [
+            "clm-0001",
+            "clm-0002"
+          ],
+          "evidence_ids": [
+            "evd-0001",
+            "evd-0003"
+          ],
+          "contribution_ids": [
+            "con-0002"
+          ],
+          "budget_status": {
+            "status": "within_range",
+            "reason": null
+          },
+          "semantic_field_lineage": [
+            "semantic_representation#/evidence_map/claims/0",
+            "semantic_representation#/evidence_map/claims/1",
+            "semantic_representation#/evidence_map/evidence/0",
+            "semantic_representation#/evidence_map/evidence/2"
+          ],
+          "budget": {
+            "min_words": 25,
+            "target_words": 40,
+            "max_words": 60,
+            "max_bullets": 3,
+            "max_lines_hint": 6
+          },
+          "lineage": {
+            "original_content_block_ids": [
+              "content-0005"
+            ],
+            "compressed": false,
+            "compression_summary": "",
+            "removed_low_priority_content": []
+          }
+        },
+        {
+          "block_id": "content-0006",
+          "type": "figure_caption",
+          "text": "Downstream performance continues improving as training proceeds, supporting the longer-training observation.",
+          "content_role": "evidence_interpretation",
+          "intent_ids": [
+            "intent-005"
+          ],
+          "coverage_mode": "caption_support",
+          "grounding_mode": "claim_evidence_synthesis",
+          "source_ids": [
+            "fig-0002",
+            "sec-0002-p0006"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "evidence_ids": [
+            "evd-0003"
+          ],
+          "contribution_ids": [
+            "con-0002"
+          ],
+          "budget_status": {
+            "status": "insufficient_grounded_content",
+            "reason": "The grounded visual caption is intentionally shorter than the role-level prose target."
+          },
+          "semantic_field_lineage": [
+            "semantic_representation#/content_elements/6",
+            "semantic_representation#/evidence_map/evidence/2"
+          ],
+          "visual_source_id": "fig-0002",
+          "budget": {
+            "min_words": 25,
+            "target_words": 40,
+            "max_words": 60,
+            "max_bullets": 3,
+            "max_lines_hint": 6
+          },
+          "lineage": {
+            "original_content_block_ids": [
+              "content-0006"
+            ],
+            "compressed": false,
+            "compression_summary": "",
+            "removed_low_priority_content": []
+          }
+        },
+        {
+          "block_id": "content-0007",
+          "type": "figure_caption",
+          "text": "Reported zero-shot common-sense results compare the model family with named baselines.",
+          "content_role": "evidence_interpretation",
+          "intent_ids": [
+            "intent-005"
+          ],
+          "coverage_mode": "caption_support",
+          "grounding_mode": "claim_evidence_synthesis",
+          "source_ids": [
+            "tbl-0003",
+            "sec-0025-p0001"
+          ],
+          "claim_ids": [
+            "clm-0002"
+          ],
+          "evidence_ids": [
+            "evd-0001"
+          ],
+          "contribution_ids": [
+            "con-0002"
+          ],
+          "budget_status": {
+            "status": "insufficient_grounded_content",
+            "reason": "The grounded visual caption is intentionally shorter than the role-level prose target."
+          },
+          "semantic_field_lineage": [
+            "semantic_representation#/content_elements/9",
+            "semantic_representation#/evidence_map/evidence/0"
+          ],
+          "visual_source_id": "tbl-0003",
+          "budget": {
+            "min_words": 25,
+            "target_words": 40,
+            "max_words": 60,
+            "max_bullets": 3,
+            "max_lines_hint": 6
+          },
+          "lineage": {
+            "original_content_block_ids": [
+              "content-0007"
+            ],
+            "compressed": false,
+            "compression_summary": "",
+            "removed_low_priority_content": []
+          }
+        }
+      ],
+      "omitted_content_block_ids": [],
+      "budget_status": {
+        "status": "within_range",
+        "reason": null
+      }
+    },
+    {
+      "id": "poster-sec-004",
+      "slot_id": "takeaway-slot",
+      "title": "Access with Explicit Limits",
+      "title_source_ids": [
+        "sec-0002-p0007",
+        "sec-0025-p0001"
+      ],
+      "content_blocks": [
+        {
+          "block_id": "content-0008",
+          "type": "bullet_list",
+          "text": "A released family trained on documented public data lowers the barrier to studying competitive foundation models across several inference budgets. Researchers can inspect the training mixture and choose a model size appropriate to available resources.",
+          "content_role": "practical_implication",
+          "intent_ids": [
+            "intent-006"
+          ],
+          "coverage_mode": "primary",
+          "grounding_mode": "claim_synthesis",
+          "source_ids": [
+            "sec-0002-p0007",
+            "sec-0025-p0001"
+          ],
+          "claim_ids": [
+            "clm-0003"
+          ],
+          "evidence_ids": [],
+          "contribution_ids": [
+            "con-0001"
+          ],
+          "budget_status": {
+            "status": "within_range",
+            "reason": null
+          },
+          "semantic_field_lineage": [
+            "semantic_representation#/paper_story/impact/items/0",
+            "semantic_representation#/evidence_map/claims/2"
+          ],
+          "budget": {
+            "min_words": 20,
+            "target_words": 32,
+            "max_words": 45,
+            "max_bullets": 2,
+            "max_lines_hint": 5
+          },
+          "lineage": {
+            "original_content_block_ids": [
+              "content-0008"
+            ],
+            "compressed": false,
+            "compression_summary": "",
+            "removed_low_priority_content": []
+          }
+        },
+        {
+          "block_id": "content-0009",
+          "type": "bullet_list",
+          "text": "The paper reports toxicity and bias risks and does not provide a complete deployment or social-impact evaluation. Public training data and research release do not by themselves establish safe behavior, fairness, or suitability for downstream deployment.",
+          "content_role": "limitation",
+          "intent_ids": [
+            "intent-007"
+          ],
+          "coverage_mode": "primary",
+          "grounding_mode": "direct_source",
+          "source_ids": [
+            "sec-0002-p0007",
+            "sec-0025-p0001"
+          ],
+          "claim_ids": [],
+          "evidence_ids": [],
+          "contribution_ids": [
+            "con-0001"
+          ],
+          "budget_status": {
+            "status": "within_range",
+            "reason": null
+          },
+          "semantic_field_lineage": [
+            "semantic_representation#/paper_story/impact/items/0"
+          ],
+          "budget": {
+            "min_words": 15,
+            "target_words": 28,
+            "max_words": 45,
+            "max_bullets": 2,
+            "max_lines_hint": 5
+          },
+          "lineage": {
+            "original_content_block_ids": [
+              "content-0009"
+            ],
+            "compressed": false,
+            "compression_summary": "",
+            "removed_low_priority_content": []
+          }
+        },
+        {
+          "block_id": "content-0010",
+          "type": "takeaway",
+          "text": "Evaluate language-model scale against inference cost and grounded benchmark evidence; longer training can make a smaller, openly documented model family competitive without implying architecture-level causality.",
+          "content_role": "takeaway",
+          "intent_ids": [
+            "intent-008"
+          ],
+          "coverage_mode": "primary",
+          "grounding_mode": "claim_evidence_synthesis",
+          "source_ids": [
+            "sec-0002-p0007",
+            "sec-0025-p0001"
+          ],
+          "claim_ids": [
+            "clm-0002"
+          ],
+          "evidence_ids": [
+            "evd-0001"
+          ],
+          "contribution_ids": [
+            "con-0001"
+          ],
+          "budget_status": {
+            "status": "insufficient_grounded_content",
+            "reason": "The grounded visual caption is intentionally shorter than the role-level prose target."
+          },
+          "semantic_field_lineage": [
+            "semantic_representation#/paper_story/key_insight/items/0",
+            "semantic_representation#/evidence_map/evidence/0"
+          ],
+          "budget": {
+            "min_words": 15,
+            "target_words": 25,
+            "max_words": 35,
+            "max_bullets": 2,
+            "max_lines_hint": 4
+          },
+          "lineage": {
+            "original_content_block_ids": [
+              "content-0010"
+            ],
+            "compressed": false,
+            "compression_summary": "",
+            "removed_low_priority_content": []
+          }
+        }
+      ],
+      "omitted_content_block_ids": [],
+      "budget_status": {
+        "status": "within_range",
+        "reason": null
+      }
+    }
+  ]
+}

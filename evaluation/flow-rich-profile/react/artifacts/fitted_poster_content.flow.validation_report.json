@@ -1,0 +1,37 @@
+{
+  "valid": true,
+  "grounding_valid": true,
+  "budget_valid": true,
+  "slot_budget_results": [
+    {
+      "section_id": "poster-sec-001",
+      "slot_id": "overview-slot",
+      "word_count": 51,
+      "max_words": 100,
+      "within_budget": true
+    },
+    {
+      "section_id": "poster-sec-002",
+      "slot_id": "method-hero-slot",
+      "word_count": 130,
+      "max_words": 210,
+      "within_budget": true
+    },
+    {
+      "section_id": "poster-sec-003",
+      "slot_id": "evidence-interpretation-slot",
+      "word_count": 55,
+      "max_words": 170,
+      "within_budget": true
+    },
+    {
+      "section_id": "poster-sec-004",
+      "slot_id": "limitation-slot",
+      "word_count": 108,
+      "max_words": 135,
+      "within_budget": true
+    }
+  ],
+  "errors": [],
+  "warnings": []
+}

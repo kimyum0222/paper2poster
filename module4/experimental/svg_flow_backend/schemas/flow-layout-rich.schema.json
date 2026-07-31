@@ -1,0 +1,125 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://paper2poster.local/schemas/experimental/svg-flow/flow-layout-rich.schema.json",
+  "title": "Experimental SVG Flow-rich layout",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "artifact_type", "schema_version", "document_id", "template", "inputs",
+    "coordinate_system", "canvas", "status", "font_policy", "columns",
+    "flow_groups", "slots", "issues", "warnings"
+  ],
+  "properties": {
+    "artifact_type": {"const": "paper2poster.experimental.svg_flow.flow_layout"},
+    "schema_version": {"const": "1.1.0"},
+    "document_id": {"$ref": "#/$defs/documentId"},
+    "template": {
+      "type": "object", "additionalProperties": false,
+      "required": ["template_id", "template_version", "template_svg_sha256", "template_manifest_sha256"],
+      "properties": {
+        "template_id": {"type": "string", "pattern": "^[a-z][a-z0-9_-]+$"},
+        "template_version": {"const": "2.0.0"},
+        "template_svg_sha256": {"$ref": "#/$defs/sha256"},
+        "template_manifest_sha256": {"$ref": "#/$defs/sha256"}
+      }
+    },
+    "inputs": {
+      "type": "object", "additionalProperties": false,
+      "required": ["poster_narrative", "poster_content", "poster_spec", "poster_assets", "template_selection", "slot_assignment", "fitted_content_round_1"],
+      "properties": {
+        "poster_narrative": {"$ref": "#/$defs/hashRef"},
+        "poster_content": {"$ref": "#/$defs/hashRef"},
+        "poster_spec": {"$ref": "#/$defs/hashRef"},
+        "poster_assets": {"$ref": "#/$defs/hashRef"},
+        "template_selection": {"$ref": "#/$defs/hashRef"},
+        "slot_assignment": {"$ref": "#/$defs/hashRef"},
+        "fitted_content_round_1": {"$ref": "#/$defs/hashRef"},
+        "fitted_content_round_2": {"$ref": "#/$defs/hashRef"}
+      }
+    },
+    "coordinate_system": {
+      "type": "object", "additionalProperties": false,
+      "required": ["origin", "x_direction", "y_direction", "unit"],
+      "properties": {
+        "origin": {"const": "top_left"},
+        "x_direction": {"const": "right"},
+        "y_direction": {"const": "down"},
+        "unit": {"const": "mm"}
+      }
+    },
+    "canvas": {
+      "type": "object", "required": ["width", "height"],
+      "properties": {
+        "width": {"type": "number", "exclusiveMinimum": 0},
+        "height": {"type": "number", "exclusiveMinimum": 0}
+      }
+    },
+    "status": {"enum": ["feasible", "infeasible"]},
+    "font_policy": {
+      "type": "object",
+      "required": ["source", "font_size_reduction_used", "below_minimum_font_size_used"],
+      "properties": {
+        "source": {"type": "string"},
+        "font_size_reduction_used": {"const": false},
+        "below_minimum_font_size_used": {"const": false}
+      }
+    },
+    "columns": {"type": "array", "minItems": 3, "items": {"type": "object"}},
+    "flow_groups": {"type": "array", "minItems": 3, "items": {"type": "object"}},
+    "slots": {
+      "type": "array", "minItems": 7,
+      "items": {
+        "type": "object",
+        "required": [
+          "slot_id", "section_id", "content_type", "source_id", "placement",
+          "column_id", "flow_group_id", "order", "span", "priority",
+          "initial_bbox", "bbox", "moved", "height_changed", "measurement",
+          "allocation"
+        ],
+        "properties": {
+          "slot_id": {"type": "string"},
+          "section_id": {"type": ["string", "null"]},
+          "content_type": {"type": ["string", "null"]},
+          "source_id": {"type": ["string", "null"]},
+          "placement": {"enum": ["anchored", "flow"]},
+          "column_id": {"type": ["string", "null"]},
+          "flow_group_id": {"type": ["string", "null"]},
+          "order": {"type": ["integer", "null"]},
+          "span": {"type": "integer"},
+          "priority": {"type": "string"},
+          "initial_bbox": {"$ref": "#/$defs/bbox"},
+          "bbox": {"$ref": "#/$defs/bbox"},
+          "moved": {"type": "boolean"},
+          "height_changed": {"type": "boolean"},
+          "measurement": {"type": "object"},
+          "allocation": {"type": "object"}
+        }
+      }
+    },
+    "issues": {"type": "array", "items": {"type": "object"}},
+    "warnings": {"type": "array", "items": {"type": "object"}}
+  },
+  "$defs": {
+    "documentId": {"type": "string", "pattern": "^sha256:[0-9a-f]{64}$"},
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "hashRef": {
+      "type": "object", "additionalProperties": false,
+      "required": ["path", "sha256", "schema_version", "document_id"],
+      "properties": {
+        "path": {"type": "string", "minLength": 1},
+        "sha256": {"$ref": "#/$defs/sha256"},
+        "schema_version": {"type": "string", "minLength": 1},
+        "document_id": {"$ref": "#/$defs/documentId"}
+      }
+    },
+    "bbox": {
+      "type": "object", "additionalProperties": false,
+      "required": ["x", "y", "width", "height"],
+      "properties": {
+        "x": {"type": "number"}, "y": {"type": "number"},
+        "width": {"type": "number", "exclusiveMinimum": 0},
+        "height": {"type": "number", "minimum": 0}
+      }
+    }
+  }
+}

@@ -244,6 +244,15 @@ def template_context(template: ParsedTemplate) -> dict[str, Any]:
                 "span": slot.span,
                 "priority": slot.priority,
                 "allowed_content": sorted(slot.allowed_content),
+                "allowed_content_roles": sorted(
+                    slot.allowed_content_roles
+                ),
+                "preferred_content_roles": list(
+                    slot.preferred_content_roles
+                ),
+                "requirement_policy": slot.requirement_policy,
+                "collapse_when_empty": slot.collapse_when_empty,
+                "empty_height": slot.empty_height,
                 "max_visuals": slot.max_visuals,
                 "required": slot.budget.required,
                 "text_budget": slot.budget.as_dict(),

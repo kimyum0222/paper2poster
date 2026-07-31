@@ -1,0 +1,208 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.slot_assignment",
+  "schema_version": "3.0.0",
+  "document_id": "sha256:2e663675ae36ad12adb2f5a05281bac2747ecf8d23d92bedd9f937a89fee7136",
+  "source": {
+    "template_selection": {
+      "path": "template_selection.flow.json",
+      "sha256": "c12e1b3cc49c32fd97f4303f82936f067a4c9aa276b67c753638da7a826de92b",
+      "schema_version": "1.1.0",
+      "document_id": "sha256:2e663675ae36ad12adb2f5a05281bac2747ecf8d23d92bedd9f937a89fee7136"
+    },
+    "poster_narrative": {
+      "path": "poster_narrative.flow.json",
+      "sha256": "e1e7347435ee1ee26ba11ef825c879df19592f6799e7eceeeca99cebb7ed4fcd",
+      "schema_version": "3.0.0",
+      "document_id": "sha256:2e663675ae36ad12adb2f5a05281bac2747ecf8d23d92bedd9f937a89fee7136"
+    },
+    "poster_content": {
+      "path": "poster_content.flow.json",
+      "sha256": "ec039107318240abcc52d33236d7999c0dc338a620bda8daa79c02721f646cc8",
+      "schema_version": "4.0.0",
+      "document_id": "sha256:2e663675ae36ad12adb2f5a05281bac2747ecf8d23d92bedd9f937a89fee7136"
+    },
+    "poster_assets": {
+      "path": "poster_assets.flow.json",
+      "sha256": "192af81600d3d525752817c9506d788f0831acfefab7d4753aa2ccddb7f3f03f",
+      "schema_version": "1.0.0",
+      "document_id": "sha256:2e663675ae36ad12adb2f5a05281bac2747ecf8d23d92bedd9f937a89fee7136"
+    },
+    "template_svg": {
+      "path": "template.svg",
+      "sha256": "0d8ba2d39cbd0985295242b60fe9ba7e841929e546b7bd862159a8cafed1d108",
+      "schema_version": "2.0.0",
+      "document_id": "sha256:2e663675ae36ad12adb2f5a05281bac2747ecf8d23d92bedd9f937a89fee7136"
+    },
+    "template_manifest": {
+      "path": "template_manifest.json",
+      "sha256": "0a3493314b437661ae1f0c0fc223ae375d818a86c74bab074cba83a0ca57413c",
+      "schema_version": "1.5.0",
+      "document_id": "sha256:2e663675ae36ad12adb2f5a05281bac2747ecf8d23d92bedd9f937a89fee7136"
+    }
+  },
+  "template_id": "result_heavy_v2",
+  "template_version": "2.0.0",
+  "hero_slot_id": "result-hero-slot",
+  "assignments": [
+    {
+      "slot_id": "overview-slot",
+      "section_id": "poster-sec-001",
+      "content_type": "text",
+      "content_block_ids": [
+        "content-0001"
+      ],
+      "content_roles": [
+        "paper_overview"
+      ],
+      "visual_source_ids": [],
+      "display_role": "text_only",
+      "priority": "primary",
+      "required": true,
+      "rationale": "The Slot accepts the Section's content roles and preserves its complete grounded block and visual set.",
+      "source_refs": {
+        "source_ids": [
+          "sec-0001-p0001",
+          "sec-0002-p0002",
+          "sec-0002-p0006",
+          "sec-0002-p0007",
+          "sec-0025-p0001"
+        ],
+        "claim_ids": [
+          "clm-0001",
+          "clm-0002",
+          "clm-0003"
+        ],
+        "evidence_ids": [
+          "evd-0001",
+          "evd-0002",
+          "evd-0003"
+        ],
+        "contribution_ids": [
+          "con-0001",
+          "con-0002"
+        ]
+      }
+    },
+    {
+      "slot_id": "method-slot",
+      "section_id": "poster-sec-002",
+      "content_type": "text",
+      "content_block_ids": [
+        "content-0002",
+        "content-0003",
+        "content-0004"
+      ],
+      "content_roles": [
+        "core_contribution",
+        "design_rationale",
+        "why_it_works"
+      ],
+      "visual_source_ids": [],
+      "display_role": "text_only",
+      "priority": "secondary",
+      "required": false,
+      "rationale": "The Slot accepts the Section's content roles and preserves its complete grounded block and visual set.",
+      "source_refs": {
+        "source_ids": [
+          "sec-0002-p0002",
+          "sec-0002-p0006",
+          "sec-0002-p0007"
+        ],
+        "claim_ids": [
+          "clm-0001",
+          "clm-0003"
+        ],
+        "evidence_ids": [
+          "evd-0002",
+          "evd-0003"
+        ],
+        "contribution_ids": [
+          "con-0001",
+          "con-0002"
+        ]
+      }
+    },
+    {
+      "slot_id": "result-hero-slot",
+      "section_id": "poster-sec-003",
+      "content_type": "figure_text",
+      "content_block_ids": [
+        "content-0005",
+        "content-0006",
+        "content-0007"
+      ],
+      "content_roles": [
+        "evidence_interpretation"
+      ],
+      "visual_source_ids": [
+        "fig-0002",
+        "tbl-0003"
+      ],
+      "display_role": "hero",
+      "priority": "hero",
+      "required": true,
+      "rationale": "The Slot accepts the Section's content roles and preserves its complete grounded block and visual set.",
+      "source_refs": {
+        "source_ids": [
+          "fig-0002",
+          "sec-0002-p0006",
+          "sec-0025-p0001",
+          "tbl-0003"
+        ],
+        "claim_ids": [
+          "clm-0001",
+          "clm-0002"
+        ],
+        "evidence_ids": [
+          "evd-0001",
+          "evd-0003"
+        ],
+        "contribution_ids": [
+          "con-0002"
+        ]
+      }
+    },
+    {
+      "slot_id": "takeaway-slot",
+      "section_id": "poster-sec-004",
+      "content_type": "text",
+      "content_block_ids": [
+        "content-0008",
+        "content-0009",
+        "content-0010"
+      ],
+      "content_roles": [
+        "limitation",
+        "practical_implication",
+        "takeaway"
+      ],
+      "visual_source_ids": [],
+      "display_role": "text_only",
+      "priority": "secondary",
+      "required": false,
+      "rationale": "The Slot accepts the Section's content roles and preserves its complete grounded block and visual set.",
+      "source_refs": {
+        "source_ids": [
+          "sec-0002-p0007",
+          "sec-0025-p0001"
+        ],
+        "claim_ids": [
+          "clm-0002",
+          "clm-0003"
+        ],
+        "evidence_ids": [
+          "evd-0001"
+        ],
+        "contribution_ids": [
+          "con-0001"
+        ]
+      }
+    }
+  ],
+  "empty_slot_ids": [
+    "comparison-slot",
+    "evidence-interpretation-slot",
+    "implication-slot",
+    "limitation-slot"
+  ]
+}

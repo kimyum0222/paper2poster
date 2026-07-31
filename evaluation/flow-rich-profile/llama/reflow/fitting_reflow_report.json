@@ -1,0 +1,24 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.fitting_reflow_report",
+  "schema_version": "1.1.0",
+  "document_id": "sha256:2e663675ae36ad12adb2f5a05281bac2747ecf8d23d92bedd9f937a89fee7136",
+  "template_id": "result_heavy_v2",
+  "template_version": "2.0.0",
+  "maximum_fitting_rounds": 2,
+  "rounds_used": 1,
+  "outcome": "feasible",
+  "next_action": "none",
+  "rounds": [
+    {
+      "round": 1,
+      "layout_status": "feasible",
+      "validation_valid": true,
+      "feasible": true,
+      "overflow_by_flow_group": {
+        "left-flow": 0.0,
+        "center-flow": 0.0,
+        "right-flow": 0.0
+      }
+    }
+  ]
+}

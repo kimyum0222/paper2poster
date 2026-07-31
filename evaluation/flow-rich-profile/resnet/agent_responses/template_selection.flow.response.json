@@ -1,0 +1,15 @@
+{
+  "selected_template_id": "method_heavy_v2",
+  "matched_content_roles": [
+    "paper_overview",
+    "core_contribution",
+    "why_it_works",
+    "design_rationale",
+    "evidence_interpretation",
+    "practical_implication",
+    "limitation",
+    "takeaway"
+  ],
+  "rationale": "The method-heavy topology prioritizes the residual block and preserves separate capacity for controlled results and scoped closing analysis.",
+  "warnings": []
+}

@@ -881,6 +881,41 @@ coverage, overflow, hashes, and the questions still requiring human review.
 Do not make this backend the default without explicit human approval and
 three-paper regression evidence.
 
+### Experimental Flow-rich Module 3 profile
+
+When the user explicitly requests richer SVG Flow content, use the isolated
+`module3/flow_rich/` workflow. It reads only the validated
+`semantic_representation.json` and creates `poster_narrative.flow.json` v3,
+`poster_content.flow.json` v4, `poster_spec.flow.json` v2, and
+`poster_assets.flow.json` v1. Never overwrite or reinterpret the formal Module
+3 artifacts, and never read individual Module 2 Agent responses.
+
+The Agent may synthesize only the eight grounded roles `paper_overview`,
+`core_contribution`, `why_it_works`, `design_rationale`,
+`evidence_interpretation`, `practical_implication`, `limitation`, and
+`takeaway`. Preserve every source/claim/evidence/contribution reference,
+semantic-field lineage, hypothesis qualifier, comparison condition, and
+intent owner. Do not fill an unavailable role, invent numbers, infer a
+mechanism from Figure appearance, or add filler to meet a target. Declare
+unsupported optional roles in `omissions`.
+
+Use the v2 template pairs (`central_hero_v2`, `method_heavy_v2`,
+`result_heavy_v2`, or `story_flow_v2`) only with the Flow-rich artifacts.
+Their schema v1.5 manifests own semantic role compatibility and empty-Slot
+collapse; the SVG owns initial geometry/style, and Flow Layout v1.1 owns final
+geometry. Run the local Codex prepare/save boundaries for template selection,
+Slot Assignment, and bounded Content Fitting through
+`python -m module4.experimental.svg_flow_backend.rich_pipeline`. Python may
+validate, hash-link, measure, and reflow, but may not call a model or alter
+Agent-authored semantics.
+
+Allow no more than two fitting/reflow rounds. Round 2 may only reduce content
+in Slots that actually overflowed, may not add words, and must retain every
+authored Block through lineage. If round 2 is still infeasible, stop with
+`template_switch_required`; do not invoke a Router. The current Flow-rich
+implementation ends at `flow_layout.json` feasibility and must not be routed
+into final SVG/PNG rendering or Module 5 refinement.
+
 For a structured visual critique, first read `module5/README.md`. Run
 `python -m module5.visual_critic prepare` with the seven required Module 3/4
 artifacts, inspect only the locked local preview named in the generated

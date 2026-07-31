@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://paper2poster.local/schemas/experimental/svg-flow/template-selection-rich.schema.json",
+  "title": "Flow-rich template selection",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "artifact_type", "schema_version", "document_id", "source",
+    "selected_template_id", "selected_template_version", "template_family",
+    "matched_content_roles", "rationale", "warnings"
+  ],
+  "properties": {
+    "artifact_type": {"const": "paper2poster.experimental.svg_flow.template_selection"},
+    "schema_version": {"const": "1.1.0"},
+    "document_id": {"type": "string"},
+    "source": {"$ref": "#/$defs/source"},
+    "selected_template_id": {"type": "string"},
+    "selected_template_version": {"const": "2.0.0"},
+    "template_family": {"enum": ["central-hero", "method-heavy", "result-heavy", "story-flow"]},
+    "matched_content_roles": {"$ref": "#/$defs/roles"},
+    "rationale": {"type": "string", "minLength": 1, "maxLength": 800},
+    "warnings": {"type": "array", "items": {"type": "string", "minLength": 1}}
+  },
+  "$defs": {
+    "role": {"enum": ["paper_overview", "core_contribution", "why_it_works", "design_rationale", "evidence_interpretation", "practical_implication", "limitation", "takeaway"]},
+    "roles": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/$defs/role"}},
+    "artifact_ref": {
+      "type": "object", "additionalProperties": false,
+      "required": ["path", "sha256", "schema_version", "document_id"],
+      "properties": {
+        "path": {"type": "string", "minLength": 1},
+        "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "schema_version": {"type": "string"},
+        "document_id": {"type": "string"}
+      }
+    },
+    "source": {
+      "type": "object", "additionalProperties": false,
+      "required": ["poster_narrative", "poster_content", "poster_spec", "poster_assets", "template_catalog"],
+      "properties": {
+        "poster_narrative": {"$ref": "#/$defs/artifact_ref"},
+        "poster_content": {"$ref": "#/$defs/artifact_ref"},
+        "poster_spec": {"$ref": "#/$defs/artifact_ref"},
+        "poster_assets": {"$ref": "#/$defs/artifact_ref"},
+        "template_catalog": {"$ref": "#/$defs/artifact_ref"}
+      }
+    },
+    "selectionOutput": {
+      "type": "object", "additionalProperties": false,
+      "required": ["selected_template_id", "matched_content_roles", "rationale", "warnings"],
+      "properties": {
+        "selected_template_id": {"type": "string"},
+        "matched_content_roles": {"$ref": "#/$defs/roles"},
+        "rationale": {"type": "string", "minLength": 1, "maxLength": 800},
+        "warnings": {"type": "array", "items": {"type": "string", "minLength": 1}}
+      }
+    }
+  }
+}

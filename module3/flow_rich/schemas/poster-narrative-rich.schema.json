@@ -1,0 +1,191 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://paper2poster.local/schemas/module3/poster-narrative-rich.schema.json",
+  "title": "Paper2Poster Flow-rich poster narrative",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "artifact_type", "schema_version", "profile", "document_id", "source",
+    "provenance", "poster_story", "sections", "visual_story",
+    "content_capabilities", "quality"
+  ],
+  "properties": {
+    "artifact_type": {"const": "paper2poster.poster_narrative"},
+    "schema_version": {"const": "3.0.0"},
+    "profile": {"const": "svg_flow_rich"},
+    "document_id": {"$ref": "#/$defs/documentId"},
+    "source": {"$ref": "#/$defs/source"},
+    "provenance": {"$ref": "#/$defs/provenance"},
+    "poster_story": {"$ref": "#/$defs/posterStory"},
+    "sections": {"$ref": "#/$defs/sections"},
+    "visual_story": {"$ref": "#/$defs/visualStory"},
+    "content_capabilities": {"$ref": "#/$defs/contentCapabilities"},
+    "quality": {"$ref": "#/$defs/quality"}
+  },
+  "$defs": {
+    "documentId": {"type": "string", "pattern": "^sha256:[0-9a-f]{64}$"},
+    "id": {"type": "string", "pattern": "^[A-Za-z][A-Za-z0-9_-]*$"},
+    "sectionId": {"type": "string", "pattern": "^poster-sec-[0-9]{3}$"},
+    "stringList": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+    "nonemptyStringList": {"allOf": [{"$ref": "#/$defs/stringList"}, {"minItems": 1}]},
+    "contentRole": {"enum": ["paper_overview", "core_contribution", "why_it_works", "design_rationale", "evidence_interpretation", "practical_implication", "limitation", "takeaway"]},
+    "availability": {"enum": ["ready", "partial", "unavailable"]},
+    "groundingMode": {"enum": ["direct_source", "claim_synthesis", "claim_evidence_synthesis", "qualified_hypothesis"]},
+    "coverageMode": {"enum": ["primary", "summary", "caption_support"]},
+    "narrativeRole": {"enum": ["context", "motivation", "problem", "gap", "concept", "theory", "hypothesis", "insight", "method", "system", "pipeline", "experiment", "comparison", "evidence", "result", "implication", "limitation", "takeaway", "overview", "contribution", "mechanism", "design_rationale", "evidence_interpretation"]},
+    "refs": {
+      "type": "object", "additionalProperties": false,
+      "required": ["source_ids", "claim_ids", "evidence_ids", "contribution_ids"],
+      "properties": {
+        "source_ids": {"$ref": "#/$defs/nonemptyStringList"},
+        "claim_ids": {"$ref": "#/$defs/stringList"},
+        "evidence_ids": {"$ref": "#/$defs/stringList"},
+        "contribution_ids": {"$ref": "#/$defs/stringList"}
+      }
+    },
+    "contentCapability": {
+      "type": "object", "additionalProperties": false,
+      "required": ["content_role", "availability", "grounding_mode", "source_ids", "claim_ids", "evidence_ids", "contribution_ids", "reason"],
+      "properties": {
+        "content_role": {"$ref": "#/$defs/contentRole"},
+        "availability": {"$ref": "#/$defs/availability"},
+        "grounding_mode": {"$ref": "#/$defs/groundingMode"},
+        "source_ids": {"$ref": "#/$defs/nonemptyStringList"},
+        "claim_ids": {"$ref": "#/$defs/stringList"},
+        "evidence_ids": {"$ref": "#/$defs/stringList"},
+        "contribution_ids": {"$ref": "#/$defs/stringList"},
+        "reason": {"type": "string", "minLength": 1, "maxLength": 700}
+      }
+    },
+    "contentCapabilities": {"type": "array", "minItems": 8, "maxItems": 8, "items": {"$ref": "#/$defs/contentCapability"}},
+    "contentIntent": {
+      "type": "object", "additionalProperties": false,
+      "required": ["intent_id", "content_role", "required", "coverage_mode", "source_ids", "claim_ids", "evidence_ids", "contribution_ids", "grounding_mode"],
+      "properties": {
+        "intent_id": {"type": "string", "pattern": "^intent-[0-9]{3}$"},
+        "content_role": {"$ref": "#/$defs/contentRole"},
+        "required": {"type": "boolean"},
+        "coverage_mode": {"$ref": "#/$defs/coverageMode"},
+        "source_ids": {"$ref": "#/$defs/nonemptyStringList"},
+        "claim_ids": {"$ref": "#/$defs/stringList"},
+        "evidence_ids": {"$ref": "#/$defs/stringList"},
+        "contribution_ids": {"$ref": "#/$defs/stringList"},
+        "grounding_mode": {"$ref": "#/$defs/groundingMode"}
+      }
+    },
+    "storyBeat": {
+      "type": "object", "additionalProperties": false,
+      "required": ["beat_id", "narrative_role", "purpose", "key_question", "narrative_intent", "section_ids", "source_ids", "claim_ids", "evidence_ids", "contribution_ids"],
+      "properties": {
+        "beat_id": {"type": "string", "pattern": "^beat-[0-9]{3}$"},
+        "narrative_role": {"$ref": "#/$defs/narrativeRole"},
+        "purpose": {"type": "string", "minLength": 1},
+        "key_question": {"type": "string", "minLength": 1},
+        "narrative_intent": {"type": "string", "minLength": 1},
+        "section_ids": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/$defs/sectionId"}},
+        "source_ids": {"$ref": "#/$defs/nonemptyStringList"},
+        "claim_ids": {"$ref": "#/$defs/stringList"},
+        "evidence_ids": {"$ref": "#/$defs/stringList"},
+        "contribution_ids": {"$ref": "#/$defs/stringList"}
+      }
+    },
+    "posterStory": {
+      "type": "object", "additionalProperties": false,
+      "required": ["story_archetype", "main_message", "main_message_source_ids", "main_message_claim_ids", "main_message_evidence_ids", "main_message_contribution_ids", "story_flow"],
+      "properties": {
+        "story_archetype": {"enum": ["problem_solution", "method_first", "system_pipeline", "benchmark_evidence", "concept_explainer", "theory_argument"]},
+        "main_message": {"type": "string", "minLength": 1},
+        "main_message_source_ids": {"$ref": "#/$defs/nonemptyStringList"},
+        "main_message_claim_ids": {"$ref": "#/$defs/nonemptyStringList"},
+        "main_message_evidence_ids": {"$ref": "#/$defs/stringList"},
+        "main_message_contribution_ids": {"$ref": "#/$defs/stringList"},
+        "story_flow": {"type": "array", "minItems": 2, "maxItems": 8, "items": {"$ref": "#/$defs/storyBeat"}}
+      }
+    },
+    "section": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "purpose", "narrative_role", "key_question", "visual_requirement", "preferred_composition", "importance", "no_visual_reason", "source_ids", "claim_ids", "evidence_ids", "contribution_ids", "content_intents"],
+      "properties": {
+        "id": {"$ref": "#/$defs/sectionId"},
+        "purpose": {"type": "string", "minLength": 1},
+        "narrative_role": {"$ref": "#/$defs/narrativeRole"},
+        "key_question": {"type": "string", "minLength": 1},
+        "visual_requirement": {"enum": ["required", "preferred", "optional", "none"]},
+        "preferred_composition": {"enum": ["text_only", "visual_lead", "text_visual_split", "comparison_pair", "result_grid", "highlight_with_evidence"]},
+        "importance": {"enum": ["essential", "high", "medium", "low"]},
+        "no_visual_reason": {"oneOf": [{"type": "string", "minLength": 1}, {"type": "null"}]},
+        "source_ids": {"$ref": "#/$defs/nonemptyStringList"},
+        "claim_ids": {"$ref": "#/$defs/stringList"},
+        "evidence_ids": {"$ref": "#/$defs/stringList"},
+        "contribution_ids": {"$ref": "#/$defs/stringList"},
+        "content_intents": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/contentIntent"}}
+      }
+    },
+    "sections": {"type": "array", "minItems": 2, "maxItems": 10, "items": {"$ref": "#/$defs/section"}},
+    "visualStoryItem": {
+      "type": "object", "additionalProperties": false,
+      "required": ["source_id", "role", "reason", "section_ids", "importance", "claim_ids", "evidence_ids"],
+      "properties": {
+        "source_id": {"type": "string", "pattern": "^(fig|tbl)-[0-9]{4}$"},
+        "role": {"enum": ["establish_context", "establish_problem", "explain_concept", "explain_method", "illustrate_pipeline", "show_system", "support_argument", "show_evidence", "highlight_result", "compare_results", "illustrate_example"]},
+        "reason": {"type": "string", "minLength": 1},
+        "section_ids": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/$defs/sectionId"}},
+        "importance": {"enum": ["essential", "high", "medium", "low"]},
+        "claim_ids": {"$ref": "#/$defs/stringList"},
+        "evidence_ids": {"$ref": "#/$defs/stringList"}
+      }
+    },
+    "visualStory": {"type": "array", "items": {"$ref": "#/$defs/visualStoryItem"}},
+    "narrativePlanningOutput": {
+      "type": "object", "additionalProperties": false,
+      "required": ["poster_story", "sections", "visual_story", "content_capabilities"],
+      "properties": {
+        "poster_story": {"$ref": "#/$defs/posterStory"},
+        "sections": {"$ref": "#/$defs/sections"},
+        "visual_story": {"$ref": "#/$defs/visualStory"},
+        "content_capabilities": {"$ref": "#/$defs/contentCapabilities"}
+      }
+    },
+    "source": {
+      "type": "object", "additionalProperties": false,
+      "required": ["semantic_representation_path", "semantic_representation_sha256", "semantic_schema_version", "document_id"],
+      "properties": {
+        "semantic_representation_path": {"type": "string", "minLength": 1},
+        "semantic_representation_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "semantic_schema_version": {"type": "string", "minLength": 1},
+        "document_id": {"$ref": "#/$defs/documentId"}
+      }
+    },
+    "provenance": {
+      "type": "object", "additionalProperties": false,
+      "required": ["method", "module", "skill", "skill_version", "generated_at"],
+      "properties": {
+        "method": {"const": "agent_reasoning"},
+        "module": {"const": "poster_narrative_flow_rich"},
+        "skill": {"const": "paper2poster"},
+        "skill_version": {"type": "string", "minLength": 1},
+        "generated_at": {"type": "string", "format": "date-time"}
+      }
+    },
+    "warning": {
+      "type": "object", "additionalProperties": false,
+      "required": ["code", "severity", "message", "source_ids"],
+      "properties": {
+        "code": {"type": "string", "pattern": "^[A-Z][A-Z0-9_]*$"},
+        "severity": {"enum": ["info", "warning", "error"]},
+        "message": {"type": "string", "minLength": 1},
+        "source_ids": {"$ref": "#/$defs/stringList"}
+      }
+    },
+    "quality": {
+      "type": "object", "additionalProperties": false,
+      "required": ["status", "input_validation", "coverage", "warnings"],
+      "properties": {
+        "status": {"enum": ["complete", "degraded"]},
+        "input_validation": {"type": "object"},
+        "coverage": {"type": "object"},
+        "warnings": {"type": "array", "items": {"$ref": "#/$defs/warning"}}
+      }
+    }
+  }
+}

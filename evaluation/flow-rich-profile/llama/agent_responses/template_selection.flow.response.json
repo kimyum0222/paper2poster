@@ -1,0 +1,15 @@
+{
+  "selected_template_id": "result_heavy_v2",
+  "matched_content_roles": [
+    "paper_overview",
+    "core_contribution",
+    "why_it_works",
+    "design_rationale",
+    "evidence_interpretation",
+    "practical_implication",
+    "limitation",
+    "takeaway"
+  ],
+  "rationale": "The result-heavy topology moves both selected evidence visuals into the center result region and keeps the overview out of the former left-column Hero position.",
+  "warnings": []
+}

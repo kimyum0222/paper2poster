@@ -1,0 +1,326 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.resolved_slot_assignment",
+  "schema_version": "1.1.0",
+  "document_id": "sha256:2e663675ae36ad12adb2f5a05281bac2747ecf8d23d92bedd9f937a89fee7136",
+  "template": {
+    "template_id": "result_heavy_v2",
+    "template_version": "2.0.0",
+    "template_svg_sha256": "0d8ba2d39cbd0985295242b60fe9ba7e841929e546b7bd862159a8cafed1d108",
+    "template_manifest_sha256": "0a3493314b437661ae1f0c0fc223ae375d818a86c74bab074cba83a0ca57413c"
+  },
+  "inputs": {
+    "poster_narrative": {
+      "path": "poster_narrative.flow.json",
+      "sha256": "e1e7347435ee1ee26ba11ef825c879df19592f6799e7eceeeca99cebb7ed4fcd",
+      "schema_version": "3.0.0",
+      "document_id": "sha256:2e663675ae36ad12adb2f5a05281bac2747ecf8d23d92bedd9f937a89fee7136"
+    },
+    "poster_content": {
+      "path": "poster_content.flow.json",
+      "sha256": "ec039107318240abcc52d33236d7999c0dc338a620bda8daa79c02721f646cc8",
+      "schema_version": "4.0.0",
+      "document_id": "sha256:2e663675ae36ad12adb2f5a05281bac2747ecf8d23d92bedd9f937a89fee7136"
+    },
+    "poster_spec": {
+      "path": "poster_spec.flow.json",
+      "sha256": "7dd987c1627d7c5fe1fa7852256c146194475d85aac70507328f3c9727efaf34",
+      "schema_version": "2.0.0",
+      "document_id": "sha256:2e663675ae36ad12adb2f5a05281bac2747ecf8d23d92bedd9f937a89fee7136"
+    },
+    "poster_assets": {
+      "path": "poster_assets.flow.json",
+      "sha256": "192af81600d3d525752817c9506d788f0831acfefab7d4753aa2ccddb7f3f03f",
+      "schema_version": "1.0.0",
+      "document_id": "sha256:2e663675ae36ad12adb2f5a05281bac2747ecf8d23d92bedd9f937a89fee7136"
+    },
+    "template_selection": {
+      "path": "template_selection.flow.json",
+      "sha256": "c12e1b3cc49c32fd97f4303f82936f067a4c9aa276b67c753638da7a826de92b",
+      "schema_version": "1.1.0",
+      "document_id": "sha256:2e663675ae36ad12adb2f5a05281bac2747ecf8d23d92bedd9f937a89fee7136"
+    },
+    "slot_assignment": {
+      "path": "slot_assignment.flow.json",
+      "sha256": "3062bee762ddf4b64eb9fc9a4c4fbe051de4456634753c16d3f04b49697aa6f7",
+      "schema_version": "3.0.0",
+      "document_id": "sha256:2e663675ae36ad12adb2f5a05281bac2747ecf8d23d92bedd9f937a89fee7136"
+    },
+    "fitted_content_round_1": {
+      "path": "fitted_poster_content.flow.json",
+      "sha256": "0d6a82f40a6685e3410fdb189d2b1454f2d69e722dde7d5d05fb83bf812e62dc",
+      "schema_version": "2.0.0",
+      "document_id": "sha256:2e663675ae36ad12adb2f5a05281bac2747ecf8d23d92bedd9f937a89fee7136"
+    }
+  },
+  "assignment_source": {
+    "mode": "agent_authored_validated",
+    "agent_generated": true,
+    "schema_version": "3.0.0"
+  },
+  "slot_assignments": [
+    {
+      "slot_id": "overview-slot",
+      "section_id": "poster-sec-001",
+      "content_type": "text",
+      "source_id": null,
+      "visual_source_ids": [],
+      "section_title": "LLaMA at a Glance",
+      "content_block_ids": [
+        "content-0001"
+      ],
+      "grounding": {
+        "title_source_ids": [
+          "sec-0002-p0002",
+          "sec-0002-p0007"
+        ],
+        "content_blocks": [
+          {
+            "block_id": "content-0001",
+            "source_ids": [
+              "sec-0001-p0001",
+              "sec-0002-p0002",
+              "sec-0002-p0006",
+              "sec-0002-p0007",
+              "sec-0025-p0001"
+            ],
+            "claim_ids": [
+              "clm-0001",
+              "clm-0002",
+              "clm-0003"
+            ],
+            "evidence_ids": [
+              "evd-0001",
+              "evd-0002",
+              "evd-0003"
+            ]
+          }
+        ]
+      },
+      "visual": null,
+      "visuals": []
+    },
+    {
+      "slot_id": "method-slot",
+      "section_id": "poster-sec-002",
+      "content_type": "text",
+      "source_id": null,
+      "visual_source_ids": [],
+      "section_title": "Train Longer for Inference Budgets",
+      "content_block_ids": [
+        "content-0002",
+        "content-0003",
+        "content-0004"
+      ],
+      "grounding": {
+        "title_source_ids": [
+          "sec-0002-p0002",
+          "sec-0002-p0006"
+        ],
+        "content_blocks": [
+          {
+            "block_id": "content-0002",
+            "source_ids": [
+              "sec-0002-p0002",
+              "sec-0002-p0006",
+              "sec-0002-p0007"
+            ],
+            "claim_ids": [
+              "clm-0001",
+              "clm-0003"
+            ],
+            "evidence_ids": []
+          },
+          {
+            "block_id": "content-0003",
+            "source_ids": [
+              "sec-0002-p0002",
+              "sec-0002-p0006",
+              "sec-0002-p0007"
+            ],
+            "claim_ids": [
+              "clm-0001"
+            ],
+            "evidence_ids": [
+              "evd-0003"
+            ]
+          },
+          {
+            "block_id": "content-0004",
+            "source_ids": [
+              "sec-0002-p0002",
+              "sec-0002-p0006",
+              "sec-0002-p0007"
+            ],
+            "claim_ids": [
+              "clm-0003"
+            ],
+            "evidence_ids": [
+              "evd-0002"
+            ]
+          }
+        ]
+      },
+      "visual": null,
+      "visuals": []
+    },
+    {
+      "slot_id": "result-hero-slot",
+      "section_id": "poster-sec-003",
+      "content_type": "figure_text",
+      "source_id": "fig-0002",
+      "visual_source_ids": [
+        "fig-0002",
+        "tbl-0003"
+      ],
+      "section_title": "Read the Curves and Comparisons",
+      "content_block_ids": [
+        "content-0005",
+        "content-0006",
+        "content-0007"
+      ],
+      "grounding": {
+        "title_source_ids": [
+          "fig-0002",
+          "tbl-0003"
+        ],
+        "content_blocks": [
+          {
+            "block_id": "content-0005",
+            "source_ids": [
+              "fig-0002",
+              "tbl-0003",
+              "sec-0002-p0006",
+              "sec-0025-p0001"
+            ],
+            "claim_ids": [
+              "clm-0001",
+              "clm-0002"
+            ],
+            "evidence_ids": [
+              "evd-0001",
+              "evd-0003"
+            ]
+          },
+          {
+            "block_id": "content-0006",
+            "source_ids": [
+              "fig-0002",
+              "sec-0002-p0006"
+            ],
+            "claim_ids": [
+              "clm-0001"
+            ],
+            "evidence_ids": [
+              "evd-0003"
+            ]
+          },
+          {
+            "block_id": "content-0007",
+            "source_ids": [
+              "tbl-0003",
+              "sec-0025-p0001"
+            ],
+            "claim_ids": [
+              "clm-0002"
+            ],
+            "evidence_ids": [
+              "evd-0001"
+            ]
+          }
+        ]
+      },
+      "visual": {
+        "source_id": "fig-0002",
+        "caption_block_id": "content-0006",
+        "display_role": "hero",
+        "size_level": "hero",
+        "aspect_ratio": 1.60101,
+        "width_px": 1268,
+        "height_px": 792
+      },
+      "visuals": [
+        {
+          "source_id": "fig-0002",
+          "caption_block_id": "content-0006",
+          "display_role": "hero",
+          "size_level": "hero",
+          "aspect_ratio": 1.60101,
+          "width_px": 1268,
+          "height_px": 792
+        },
+        {
+          "source_id": "tbl-0003",
+          "caption_block_id": "content-0007",
+          "display_role": "hero",
+          "size_level": "hero",
+          "aspect_ratio": 2.597826,
+          "width_px": 1195,
+          "height_px": 460
+        }
+      ]
+    },
+    {
+      "slot_id": "takeaway-slot",
+      "section_id": "poster-sec-004",
+      "content_type": "text",
+      "source_id": null,
+      "visual_source_ids": [],
+      "section_title": "Access with Explicit Limits",
+      "content_block_ids": [
+        "content-0008",
+        "content-0009",
+        "content-0010"
+      ],
+      "grounding": {
+        "title_source_ids": [
+          "sec-0002-p0007",
+          "sec-0025-p0001"
+        ],
+        "content_blocks": [
+          {
+            "block_id": "content-0008",
+            "source_ids": [
+              "sec-0002-p0007",
+              "sec-0025-p0001"
+            ],
+            "claim_ids": [
+              "clm-0003"
+            ],
+            "evidence_ids": []
+          },
+          {
+            "block_id": "content-0009",
+            "source_ids": [
+              "sec-0002-p0007",
+              "sec-0025-p0001"
+            ],
+            "claim_ids": [],
+            "evidence_ids": []
+          },
+          {
+            "block_id": "content-0010",
+            "source_ids": [
+              "sec-0002-p0007",
+              "sec-0025-p0001"
+            ],
+            "claim_ids": [
+              "clm-0002"
+            ],
+            "evidence_ids": [
+              "evd-0001"
+            ]
+          }
+        ]
+      },
+      "visual": null,
+      "visuals": []
+    }
+  ],
+  "unassigned_slot_ids": [
+    "comparison-slot",
+    "evidence-interpretation-slot",
+    "implication-slot",
+    "limitation-slot",
+    "header-slot"
+  ]
+}

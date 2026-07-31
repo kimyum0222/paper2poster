@@ -1,0 +1,623 @@
+{
+  "poster_story": {
+    "story_archetype": "system_pipeline",
+    "main_message": "ReAct interleaves reasoning with actions and observations so external feedback can ground the evolving trajectory.",
+    "main_message_source_ids": [
+      "sec-0002-p0006",
+      "sec-0002-p0007",
+      "sec-0002-p0008",
+      "sec-0010-p0001"
+    ],
+    "main_message_claim_ids": [
+      "clm-0001",
+      "clm-0002"
+    ],
+    "main_message_evidence_ids": [
+      "evd-0001",
+      "evd-0003"
+    ],
+    "main_message_contribution_ids": [
+      "con-0001",
+      "con-0002"
+    ],
+    "story_flow": [
+      {
+        "beat_id": "beat-001",
+        "narrative_role": "overview",
+        "purpose": "Orient the reader to the problem, approach, and grounded outcome.",
+        "key_question": "What did ReAct change and what did the evaluations establish?",
+        "narrative_intent": "Orient the reader to the problem, approach, and grounded outcome.",
+        "section_ids": [
+          "poster-sec-001"
+        ],
+        "source_ids": [
+          "sec-0002-p0006",
+          "sec-0002-p0007",
+          "sec-0002-p0008",
+          "sec-0010-p0001"
+        ],
+        "claim_ids": [
+          "clm-0001",
+          "clm-0002",
+          "clm-0003"
+        ],
+        "evidence_ids": [
+          "evd-0001",
+          "evd-0003"
+        ],
+        "contribution_ids": [
+          "con-0001",
+          "con-0002"
+        ]
+      },
+      {
+        "beat_id": "beat-002",
+        "narrative_role": "mechanism",
+        "purpose": "Explain the contribution, grounded loop, and interleaving choice.",
+        "key_question": "How does the reasoning-action-observation loop work?",
+        "narrative_intent": "Explain the contribution, grounded loop, and interleaving choice.",
+        "section_ids": [
+          "poster-sec-002"
+        ],
+        "source_ids": [
+          "sec-0002-p0007",
+          "fig-0001"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ],
+        "contribution_ids": [
+          "con-0001"
+        ]
+      },
+      {
+        "beat_id": "beat-003",
+        "narrative_role": "evidence_interpretation",
+        "purpose": "Interpret the cross-task evidence without overstating it.",
+        "key_question": "What do the reported comparisons support?",
+        "narrative_intent": "Interpret the cross-task evidence without overstating it.",
+        "section_ids": [
+          "poster-sec-003"
+        ],
+        "source_ids": [
+          "sec-0002-p0008",
+          "tbl-0001"
+        ],
+        "claim_ids": [
+          "clm-0002"
+        ],
+        "evidence_ids": [
+          "evd-0001"
+        ],
+        "contribution_ids": [
+          "con-0002"
+        ]
+      },
+      {
+        "beat_id": "beat-004",
+        "narrative_role": "takeaway",
+        "purpose": "Close with the practical implication, bounded limitation, and takeaway.",
+        "key_question": "What should a reader retain, and what remains limited?",
+        "narrative_intent": "Close with the practical implication, bounded limitation, and takeaway.",
+        "section_ids": [
+          "poster-sec-004"
+        ],
+        "source_ids": [
+          "sec-0010-p0001",
+          "sec-0002-p0006",
+          "sec-0002-p0008",
+          "tbl-0002"
+        ],
+        "claim_ids": [
+          "clm-0002",
+          "clm-0003"
+        ],
+        "evidence_ids": [
+          "evd-0001",
+          "evd-0003"
+        ],
+        "contribution_ids": [
+          "con-0002"
+        ]
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "poster-sec-001",
+      "purpose": "Orient the reader to the problem, approach, and grounded outcome.",
+      "narrative_role": "overview",
+      "key_question": "What did ReAct change and what did the evaluations establish?",
+      "visual_requirement": "none",
+      "preferred_composition": "text_only",
+      "importance": "essential",
+      "no_visual_reason": "No selected Figure/Table has a distinct grounded role in this Section.",
+      "source_ids": [
+        "sec-0002-p0006",
+        "sec-0002-p0007",
+        "sec-0002-p0008",
+        "sec-0010-p0001"
+      ],
+      "claim_ids": [
+        "clm-0001",
+        "clm-0002",
+        "clm-0003"
+      ],
+      "evidence_ids": [
+        "evd-0001",
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0001",
+        "con-0002"
+      ],
+      "content_intents": [
+        {
+          "intent_id": "intent-001",
+          "content_role": "paper_overview",
+          "required": true,
+          "coverage_mode": "primary",
+          "source_ids": [
+            "sec-0002-p0006",
+            "sec-0002-p0007",
+            "sec-0002-p0008",
+            "sec-0010-p0001"
+          ],
+          "claim_ids": [
+            "clm-0001",
+            "clm-0002",
+            "clm-0003"
+          ],
+          "evidence_ids": [
+            "evd-0001",
+            "evd-0003"
+          ],
+          "contribution_ids": [
+            "con-0001",
+            "con-0002"
+          ],
+          "grounding_mode": "claim_evidence_synthesis"
+        }
+      ]
+    },
+    {
+      "id": "poster-sec-002",
+      "purpose": "Explain the contribution, grounded loop, and interleaving choice.",
+      "narrative_role": "mechanism",
+      "key_question": "How does the reasoning-action-observation loop work?",
+      "visual_requirement": "required",
+      "preferred_composition": "visual_lead",
+      "importance": "essential",
+      "no_visual_reason": null,
+      "source_ids": [
+        "sec-0002-p0007",
+        "fig-0001"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0001"
+      ],
+      "content_intents": [
+        {
+          "intent_id": "intent-002",
+          "content_role": "core_contribution",
+          "required": true,
+          "coverage_mode": "primary",
+          "source_ids": [
+            "sec-0002-p0007",
+            "fig-0001"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "evidence_ids": [],
+          "contribution_ids": [
+            "con-0001"
+          ],
+          "grounding_mode": "claim_synthesis"
+        },
+        {
+          "intent_id": "intent-003",
+          "content_role": "why_it_works",
+          "required": true,
+          "coverage_mode": "primary",
+          "source_ids": [
+            "sec-0002-p0007",
+            "fig-0001"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "evidence_ids": [
+            "evd-0003"
+          ],
+          "contribution_ids": [
+            "con-0001"
+          ],
+          "grounding_mode": "claim_evidence_synthesis"
+        },
+        {
+          "intent_id": "intent-004",
+          "content_role": "design_rationale",
+          "required": true,
+          "coverage_mode": "primary",
+          "source_ids": [
+            "sec-0002-p0007",
+            "fig-0001"
+          ],
+          "claim_ids": [],
+          "evidence_ids": [
+            "evd-0003"
+          ],
+          "contribution_ids": [
+            "con-0001"
+          ],
+          "grounding_mode": "claim_evidence_synthesis"
+        }
+      ]
+    },
+    {
+      "id": "poster-sec-003",
+      "purpose": "Interpret the cross-task evidence without overstating it.",
+      "narrative_role": "evidence_interpretation",
+      "key_question": "What do the reported comparisons support?",
+      "visual_requirement": "required",
+      "preferred_composition": "highlight_with_evidence",
+      "importance": "essential",
+      "no_visual_reason": null,
+      "source_ids": [
+        "sec-0002-p0008",
+        "tbl-0001"
+      ],
+      "claim_ids": [
+        "clm-0002"
+      ],
+      "evidence_ids": [
+        "evd-0001"
+      ],
+      "contribution_ids": [
+        "con-0002"
+      ],
+      "content_intents": [
+        {
+          "intent_id": "intent-005",
+          "content_role": "evidence_interpretation",
+          "required": true,
+          "coverage_mode": "primary",
+          "source_ids": [
+            "sec-0002-p0008",
+            "tbl-0001"
+          ],
+          "claim_ids": [
+            "clm-0002"
+          ],
+          "evidence_ids": [
+            "evd-0001"
+          ],
+          "contribution_ids": [
+            "con-0002"
+          ],
+          "grounding_mode": "claim_evidence_synthesis"
+        }
+      ]
+    },
+    {
+      "id": "poster-sec-004",
+      "purpose": "Close with the practical implication, bounded limitation, and takeaway.",
+      "narrative_role": "takeaway",
+      "key_question": "What should a reader retain, and what remains limited?",
+      "visual_requirement": "required",
+      "preferred_composition": "text_visual_split",
+      "importance": "high",
+      "no_visual_reason": null,
+      "source_ids": [
+        "sec-0010-p0001",
+        "sec-0002-p0006",
+        "sec-0002-p0008",
+        "tbl-0002"
+      ],
+      "claim_ids": [
+        "clm-0002",
+        "clm-0003"
+      ],
+      "evidence_ids": [
+        "evd-0001",
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0002"
+      ],
+      "content_intents": [
+        {
+          "intent_id": "intent-006",
+          "content_role": "practical_implication",
+          "required": true,
+          "coverage_mode": "primary",
+          "source_ids": [
+            "sec-0010-p0001",
+            "sec-0002-p0006",
+            "sec-0002-p0008",
+            "tbl-0002"
+          ],
+          "claim_ids": [
+            "clm-0003"
+          ],
+          "evidence_ids": [],
+          "contribution_ids": [
+            "con-0002"
+          ],
+          "grounding_mode": "claim_synthesis"
+        },
+        {
+          "intent_id": "intent-007",
+          "content_role": "limitation",
+          "required": true,
+          "coverage_mode": "primary",
+          "source_ids": [
+            "sec-0010-p0001",
+            "sec-0002-p0006",
+            "sec-0002-p0008",
+            "tbl-0002"
+          ],
+          "claim_ids": [
+            "clm-0003"
+          ],
+          "evidence_ids": [
+            "evd-0003"
+          ],
+          "contribution_ids": [
+            "con-0002"
+          ],
+          "grounding_mode": "claim_evidence_synthesis"
+        },
+        {
+          "intent_id": "intent-008",
+          "content_role": "takeaway",
+          "required": true,
+          "coverage_mode": "primary",
+          "source_ids": [
+            "sec-0010-p0001",
+            "sec-0002-p0006",
+            "sec-0002-p0008",
+            "tbl-0002"
+          ],
+          "claim_ids": [
+            "clm-0002"
+          ],
+          "evidence_ids": [],
+          "contribution_ids": [
+            "con-0002"
+          ],
+          "grounding_mode": "claim_synthesis"
+        }
+      ]
+    }
+  ],
+  "visual_story": [
+    {
+      "source_id": "fig-0001",
+      "role": "illustrate_pipeline",
+      "reason": "The trajectory makes the closed loop directly inspectable.",
+      "section_ids": [
+        "poster-sec-002"
+      ],
+      "importance": "essential",
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0003"
+      ]
+    },
+    {
+      "source_id": "tbl-0001",
+      "role": "show_evidence",
+      "reason": "The table grounds cross-task baseline comparisons.",
+      "section_ids": [
+        "poster-sec-003"
+      ],
+      "importance": "essential",
+      "claim_ids": [
+        "clm-0002"
+      ],
+      "evidence_ids": [
+        "evd-0001"
+      ]
+    },
+    {
+      "source_id": "tbl-0002",
+      "role": "compare_results",
+      "reason": "The failure-mode table preserves the method's known limitations.",
+      "section_ids": [
+        "poster-sec-004"
+      ],
+      "importance": "high",
+      "claim_ids": [
+        "clm-0003"
+      ],
+      "evidence_ids": [
+        "evd-0003"
+      ]
+    }
+  ],
+  "content_capabilities": [
+    {
+      "content_role": "paper_overview",
+      "availability": "ready",
+      "grounding_mode": "claim_evidence_synthesis",
+      "source_ids": [
+        "sec-0002-p0006",
+        "sec-0002-p0007",
+        "sec-0002-p0008",
+        "sec-0010-p0001"
+      ],
+      "claim_ids": [
+        "clm-0001",
+        "clm-0002",
+        "clm-0003"
+      ],
+      "evidence_ids": [
+        "evd-0001",
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0001",
+        "con-0002"
+      ],
+      "reason": "Problem, approach, and evaluated impact are all present."
+    },
+    {
+      "content_role": "core_contribution",
+      "availability": "ready",
+      "grounding_mode": "claim_synthesis",
+      "source_ids": [
+        "sec-0002-p0007",
+        "fig-0001"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0001"
+      ],
+      "reason": "The interleaved prompting contribution is explicit."
+    },
+    {
+      "content_role": "why_it_works",
+      "availability": "ready",
+      "grounding_mode": "claim_evidence_synthesis",
+      "source_ids": [
+        "sec-0002-p0007",
+        "fig-0001"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0001"
+      ],
+      "reason": "The closed-loop grounding explanation is linked to trajectory evidence."
+    },
+    {
+      "content_role": "design_rationale",
+      "availability": "ready",
+      "grounding_mode": "claim_evidence_synthesis",
+      "source_ids": [
+        "sec-0002-p0007",
+        "fig-0001"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0001"
+      ],
+      "reason": "Interleaving is supported as a unified trajectory design choice."
+    },
+    {
+      "content_role": "evidence_interpretation",
+      "availability": "ready",
+      "grounding_mode": "claim_evidence_synthesis",
+      "source_ids": [
+        "sec-0002-p0008",
+        "tbl-0001"
+      ],
+      "claim_ids": [
+        "clm-0002"
+      ],
+      "evidence_ids": [
+        "evd-0001"
+      ],
+      "contribution_ids": [
+        "con-0002"
+      ],
+      "reason": "Cross-task comparisons have linked claim and evidence records."
+    },
+    {
+      "content_role": "practical_implication",
+      "availability": "ready",
+      "grounding_mode": "claim_synthesis",
+      "source_ids": [
+        "sec-0010-p0001",
+        "sec-0002-p0006",
+        "sec-0002-p0008",
+        "tbl-0002"
+      ],
+      "claim_ids": [
+        "clm-0002",
+        "clm-0003"
+      ],
+      "evidence_ids": [
+        "evd-0001",
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0002"
+      ],
+      "reason": "Inspectable trajectories support correction and tool-use implications."
+    },
+    {
+      "content_role": "limitation",
+      "availability": "ready",
+      "grounding_mode": "claim_evidence_synthesis",
+      "source_ids": [
+        "sec-0010-p0001",
+        "sec-0002-p0006",
+        "sec-0002-p0008",
+        "tbl-0002"
+      ],
+      "claim_ids": [
+        "clm-0002",
+        "clm-0003"
+      ],
+      "evidence_ids": [
+        "evd-0001",
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0002"
+      ],
+      "reason": "The source records reasoning, retrieval, and demonstration limitations."
+    },
+    {
+      "content_role": "takeaway",
+      "availability": "ready",
+      "grounding_mode": "claim_evidence_synthesis",
+      "source_ids": [
+        "sec-0010-p0001",
+        "sec-0002-p0006",
+        "sec-0002-p0008",
+        "tbl-0002"
+      ],
+      "claim_ids": [
+        "clm-0002",
+        "clm-0003"
+      ],
+      "evidence_ids": [
+        "evd-0001",
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0002"
+      ],
+      "reason": "The central result can be summarized without claiming failures are eliminated."
+    }
+  ]
+}

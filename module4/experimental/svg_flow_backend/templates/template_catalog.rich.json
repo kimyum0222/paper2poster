@@ -1,0 +1,30 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.template_catalog",
+  "schema_version": "1.1.0",
+  "templates": [
+    {
+      "template_id": "central_hero_v2",
+      "template_version": "2.0.0",
+      "family": "central-hero",
+      "directory": "central_hero_v2"
+    },
+    {
+      "template_id": "method_heavy_v2",
+      "template_version": "2.0.0",
+      "family": "method-heavy",
+      "directory": "method_heavy_v2"
+    },
+    {
+      "template_id": "result_heavy_v2",
+      "template_version": "2.0.0",
+      "family": "result-heavy",
+      "directory": "result_heavy_v2"
+    },
+    {
+      "template_id": "story_flow_v2",
+      "template_version": "2.0.0",
+      "family": "story-flow",
+      "directory": "story_flow_v2"
+    }
+  ]
+}

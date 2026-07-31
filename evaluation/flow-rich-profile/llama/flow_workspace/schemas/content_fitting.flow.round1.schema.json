@@ -1,0 +1,229 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "block": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "block_id",
+        "type",
+        "text",
+        "content_role",
+        "intent_ids",
+        "coverage_mode",
+        "grounding_mode",
+        "source_ids",
+        "claim_ids",
+        "evidence_ids",
+        "contribution_ids",
+        "budget_status",
+        "semantic_field_lineage",
+        "budget",
+        "lineage"
+      ],
+      "properties": {
+        "block_id": {
+          "type": "string"
+        },
+        "type": {
+          "type": "string"
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "content_role": {
+          "$ref": "#/$defs/role"
+        },
+        "intent_ids": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string"
+          }
+        },
+        "coverage_mode": {
+          "enum": [
+            "primary",
+            "summary",
+            "caption_support"
+          ]
+        },
+        "grounding_mode": {
+          "enum": [
+            "direct_source",
+            "claim_synthesis",
+            "claim_evidence_synthesis",
+            "qualified_hypothesis"
+          ]
+        },
+        "source_ids": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string"
+          }
+        },
+        "claim_ids": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string"
+          }
+        },
+        "evidence_ids": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string"
+          }
+        },
+        "contribution_ids": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string"
+          }
+        },
+        "visual_source_id": {
+          "type": "string"
+        },
+        "budget_status": {
+          "type": "object"
+        },
+        "semantic_field_lineage": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string"
+          }
+        },
+        "budget": {
+          "type": "object"
+        },
+        "lineage": {
+          "$ref": "#/$defs/lineage"
+        }
+      }
+    },
+    "fittingOutput": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "fitting_round",
+        "sections"
+      ],
+      "properties": {
+        "fitting_round": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 2
+        },
+        "sections": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/section"
+          }
+        }
+      }
+    },
+    "lineage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "original_content_block_ids",
+        "compressed",
+        "compression_summary",
+        "removed_low_priority_content"
+      ],
+      "properties": {
+        "original_content_block_ids": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string"
+          }
+        },
+        "compressed": {
+          "type": "boolean"
+        },
+        "compression_summary": {
+          "type": "string"
+        },
+        "removed_low_priority_content": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "role": {
+      "enum": [
+        "paper_overview",
+        "core_contribution",
+        "why_it_works",
+        "design_rationale",
+        "evidence_interpretation",
+        "practical_implication",
+        "limitation",
+        "takeaway"
+      ]
+    },
+    "section": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "slot_id",
+        "title",
+        "title_source_ids",
+        "content_blocks",
+        "omitted_content_block_ids",
+        "budget_status"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "slot_id": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "title_source_ids": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string"
+          }
+        },
+        "content_blocks": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/block"
+          }
+        },
+        "omitted_content_block_ids": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string"
+          }
+        },
+        "budget_status": {
+          "type": "object"
+        }
+      }
+    }
+  },
+  "$ref": "#/$defs/fittingOutput"
+}

@@ -1,0 +1,404 @@
+{
+  "language": "en",
+  "sections": [
+    {
+      "id": "poster-sec-001",
+      "title": "ReAct at a Glance",
+      "title_source_ids": [
+        "sec-0002-p0006",
+        "sec-0002-p0007"
+      ],
+      "content_blocks": [
+        {
+          "block_id": "content-0001",
+          "type": "section_lede",
+          "text": "Reason-only traces can drift without environmental grounding, while action-only trajectories can lack high-level planning and recovery. ReAct addresses both weaknesses by interleaving reasoning, actions, and observations in one trajectory. Across the evaluated question-answering, fact-verification, and interactive tasks, the reported comparisons support complementary gains while retaining visible reasoning and search failure modes.",
+          "content_role": "paper_overview",
+          "intent_ids": [
+            "intent-001"
+          ],
+          "coverage_mode": "primary",
+          "grounding_mode": "claim_evidence_synthesis",
+          "source_ids": [
+            "sec-0002-p0006",
+            "sec-0002-p0007",
+            "sec-0002-p0008",
+            "sec-0010-p0001"
+          ],
+          "claim_ids": [
+            "clm-0001",
+            "clm-0002",
+            "clm-0003"
+          ],
+          "evidence_ids": [
+            "evd-0001",
+            "evd-0003"
+          ],
+          "contribution_ids": [
+            "con-0001",
+            "con-0002"
+          ],
+          "budget_status": {
+            "status": "within_range",
+            "reason": null
+          },
+          "semantic_field_lineage": [
+            "semantic_representation#/paper_story/problem/items/0",
+            "semantic_representation#/paper_story/solution/items/0",
+            "semantic_representation#/paper_story/evidence/items/0",
+            "semantic_representation#/paper_story/impact/items/0"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poster-sec-002",
+      "title": "Reason, Act, Observe",
+      "title_source_ids": [
+        "sec-0002-p0007"
+      ],
+      "content_blocks": [
+        {
+          "block_id": "content-0002",
+          "type": "bullet_list",
+          "text": "ReAct contributes a prompting pattern that places language thoughts, task actions, and environment observations inside a single evolving trajectory. Thoughts update the working context; actions change or query the environment; observations return evidence for what the model should consider next.",
+          "content_role": "core_contribution",
+          "intent_ids": [
+            "intent-002"
+          ],
+          "coverage_mode": "primary",
+          "grounding_mode": "claim_synthesis",
+          "source_ids": [
+            "sec-0002-p0007",
+            "fig-0001"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "evidence_ids": [],
+          "contribution_ids": [
+            "con-0001"
+          ],
+          "budget_status": {
+            "status": "within_range",
+            "reason": null
+          },
+          "semantic_field_lineage": [
+            "semantic_representation#/contributions/0",
+            "semantic_representation#/evidence_map/claims/0"
+          ]
+        },
+        {
+          "block_id": "content-0003",
+          "type": "section_lede",
+          "text": "The loop works by allowing each reasoning step to guide an external action and each observation to constrain later reasoning. The linked trajectory evidence supports this grounding relationship, but it does not show that hallucination, reasoning errors, or search failures disappear.",
+          "content_role": "why_it_works",
+          "intent_ids": [
+            "intent-003"
+          ],
+          "coverage_mode": "primary",
+          "grounding_mode": "claim_evidence_synthesis",
+          "source_ids": [
+            "sec-0002-p0007",
+            "fig-0001"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "evidence_ids": [
+            "evd-0003"
+          ],
+          "contribution_ids": [
+            "con-0001"
+          ],
+          "budget_status": {
+            "status": "within_range",
+            "reason": null
+          },
+          "semantic_field_lineage": [
+            "semantic_representation#/paper_story/key_insight/items/0",
+            "semantic_representation#/evidence_map/evidence/2"
+          ]
+        },
+        {
+          "block_id": "content-0004",
+          "type": "method_steps",
+          "text": "Interleaving keeps planning and interaction in the same context rather than running reasoning once before acting. This design lets observations revise the trajectory and keeps the sequence inspectable for later diagnosis or human correction.",
+          "content_role": "design_rationale",
+          "intent_ids": [
+            "intent-004"
+          ],
+          "coverage_mode": "primary",
+          "grounding_mode": "claim_evidence_synthesis",
+          "source_ids": [
+            "sec-0002-p0007",
+            "fig-0001"
+          ],
+          "claim_ids": [],
+          "evidence_ids": [
+            "evd-0003"
+          ],
+          "contribution_ids": [
+            "con-0001"
+          ],
+          "budget_status": {
+            "status": "within_range",
+            "reason": null
+          },
+          "semantic_field_lineage": [
+            "semantic_representation#/paper_story/solution/items/0",
+            "semantic_representation#/evidence_map/evidence/2"
+          ]
+        },
+        {
+          "block_id": "content-0005",
+          "type": "figure_caption",
+          "text": "The example trajectory alternates thoughts, environment-facing actions, and observations, exposing how feedback enters subsequent reasoning.",
+          "content_role": "core_contribution",
+          "intent_ids": [
+            "intent-002"
+          ],
+          "coverage_mode": "caption_support",
+          "grounding_mode": "claim_synthesis",
+          "source_ids": [
+            "fig-0001",
+            "sec-0002-p0007"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "evidence_ids": [],
+          "contribution_ids": [
+            "con-0001"
+          ],
+          "budget_status": {
+            "status": "insufficient_grounded_content",
+            "reason": "The grounded visual caption is intentionally shorter than the role-level prose target."
+          },
+          "semantic_field_lineage": [
+            "semantic_representation#/content_elements/7",
+            "semantic_representation#/evidence_map/claims/0"
+          ],
+          "visual_source_id": "fig-0001"
+        }
+      ]
+    },
+    {
+      "id": "poster-sec-003",
+      "title": "What the Evidence Supports",
+      "title_source_ids": [
+        "sec-0002-p0008"
+      ],
+      "content_blocks": [
+        {
+          "block_id": "content-0006",
+          "type": "result_highlight",
+          "text": "Across the evaluated tasks, ReAct and its hybrid variants improve on action-only or reasoning-only baselines under the reported settings. The breadth of these comparisons supports the claimed synergy between deliberation and interaction, rather than proving that one prompting strategy dominates every task or budget.",
+          "content_role": "evidence_interpretation",
+          "intent_ids": [
+            "intent-005"
+          ],
+          "coverage_mode": "primary",
+          "grounding_mode": "claim_evidence_synthesis",
+          "source_ids": [
+            "sec-0002-p0008",
+            "tbl-0001"
+          ],
+          "claim_ids": [
+            "clm-0002"
+          ],
+          "evidence_ids": [
+            "evd-0001"
+          ],
+          "contribution_ids": [
+            "con-0002"
+          ],
+          "budget_status": {
+            "status": "within_range",
+            "reason": null
+          },
+          "semantic_field_lineage": [
+            "semantic_representation#/evidence_map/claims/1",
+            "semantic_representation#/evidence_map/evidence/0",
+            "semantic_representation#/evidence_map/links/1"
+          ]
+        },
+        {
+          "block_id": "content-0007",
+          "type": "figure_caption",
+          "text": "Reported task results compare ReAct with reasoning-only and action-only prompting baselines.",
+          "content_role": "evidence_interpretation",
+          "intent_ids": [
+            "intent-005"
+          ],
+          "coverage_mode": "caption_support",
+          "grounding_mode": "claim_evidence_synthesis",
+          "source_ids": [
+            "tbl-0001",
+            "sec-0002-p0008"
+          ],
+          "claim_ids": [
+            "clm-0002"
+          ],
+          "evidence_ids": [
+            "evd-0001"
+          ],
+          "contribution_ids": [
+            "con-0002"
+          ],
+          "budget_status": {
+            "status": "insufficient_grounded_content",
+            "reason": "The grounded visual caption is intentionally shorter than the role-level prose target."
+          },
+          "semantic_field_lineage": [
+            "semantic_representation#/content_elements/12",
+            "semantic_representation#/evidence_map/evidence/0"
+          ],
+          "visual_source_id": "tbl-0001"
+        }
+      ]
+    },
+    {
+      "id": "poster-sec-004",
+      "title": "Use the Loop, Keep the Limits",
+      "title_source_ids": [
+        "sec-0010-p0001",
+        "sec-0002-p0006"
+      ],
+      "content_blocks": [
+        {
+          "block_id": "content-0008",
+          "type": "bullet_list",
+          "text": "Because thoughts, actions, and observations remain visible in one trajectory, a user can inspect where an agent changed course and can intervene with corrective context. This makes ReAct a practical pattern for grounded tool use and human-in-the-loop correction.",
+          "content_role": "practical_implication",
+          "intent_ids": [
+            "intent-006"
+          ],
+          "coverage_mode": "primary",
+          "grounding_mode": "claim_synthesis",
+          "source_ids": [
+            "sec-0010-p0001",
+            "sec-0002-p0006",
+            "sec-0002-p0008",
+            "tbl-0002"
+          ],
+          "claim_ids": [
+            "clm-0003"
+          ],
+          "evidence_ids": [],
+          "contribution_ids": [
+            "con-0002"
+          ],
+          "budget_status": {
+            "status": "within_range",
+            "reason": null
+          },
+          "semantic_field_lineage": [
+            "semantic_representation#/paper_story/impact/items/0",
+            "semantic_representation#/evidence_map/claims/2"
+          ]
+        },
+        {
+          "block_id": "content-0009",
+          "type": "bullet_list",
+          "text": "ReAct still depends on useful demonstrations and sufficient context, and its traces retain identifiable reasoning and retrieval failures. The evidence supports improved grounding and inspectability, not the elimination of hallucination or failure.",
+          "content_role": "limitation",
+          "intent_ids": [
+            "intent-007"
+          ],
+          "coverage_mode": "primary",
+          "grounding_mode": "claim_evidence_synthesis",
+          "source_ids": [
+            "sec-0010-p0001",
+            "sec-0002-p0006",
+            "sec-0002-p0008",
+            "tbl-0002"
+          ],
+          "claim_ids": [
+            "clm-0003"
+          ],
+          "evidence_ids": [
+            "evd-0003"
+          ],
+          "contribution_ids": [
+            "con-0002"
+          ],
+          "budget_status": {
+            "status": "within_range",
+            "reason": null
+          },
+          "semantic_field_lineage": [
+            "semantic_representation#/evidence_map/claims/2",
+            "semantic_representation#/evidence_map/evidence/2"
+          ]
+        },
+        {
+          "block_id": "content-0010",
+          "type": "takeaway",
+          "text": "Interleave reasoning with environment feedback when a task requires both planning and action, while preserving the trajectory's remaining failure modes for inspection.",
+          "content_role": "takeaway",
+          "intent_ids": [
+            "intent-008"
+          ],
+          "coverage_mode": "primary",
+          "grounding_mode": "claim_synthesis",
+          "source_ids": [
+            "sec-0010-p0001",
+            "sec-0002-p0006",
+            "sec-0002-p0008",
+            "tbl-0002"
+          ],
+          "claim_ids": [
+            "clm-0002"
+          ],
+          "evidence_ids": [],
+          "contribution_ids": [
+            "con-0002"
+          ],
+          "budget_status": {
+            "status": "insufficient_grounded_content",
+            "reason": "The grounded visual caption is intentionally shorter than the role-level prose target."
+          },
+          "semantic_field_lineage": [
+            "semantic_representation#/paper_story/key_insight/items/0",
+            "semantic_representation#/evidence_map/claims/1"
+          ]
+        },
+        {
+          "block_id": "content-0011",
+          "type": "figure_caption",
+          "text": "The coded failure modes show that grounded interaction improves diagnosis without removing reasoning or search errors.",
+          "content_role": "limitation",
+          "intent_ids": [
+            "intent-007"
+          ],
+          "coverage_mode": "caption_support",
+          "grounding_mode": "claim_evidence_synthesis",
+          "source_ids": [
+            "tbl-0002",
+            "sec-0002-p0006"
+          ],
+          "claim_ids": [
+            "clm-0003"
+          ],
+          "evidence_ids": [
+            "evd-0003"
+          ],
+          "contribution_ids": [
+            "con-0002"
+          ],
+          "budget_status": {
+            "status": "insufficient_grounded_content",
+            "reason": "The grounded visual caption is intentionally shorter than the role-level prose target."
+          },
+          "semantic_field_lineage": [
+            "semantic_representation#/content_elements/13",
+            "semantic_representation#/evidence_map/evidence/2"
+          ],
+          "visual_source_id": "tbl-0002"
+        }
+      ]
+    }
+  ],
+  "omissions": []
+}

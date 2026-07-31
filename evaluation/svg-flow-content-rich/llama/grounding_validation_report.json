@@ -1,0 +1,35 @@
+{
+  "artifact_type": "paper2poster.evaluation.grounding_validation_report",
+  "schema_version": "1.0.0",
+  "document_id": "sha256:2e663675ae36ad12adb2f5a05281bac2747ecf8d23d92bedd9f937a89fee7136",
+  "valid": true,
+  "checks": {
+    "narrative_valid": true,
+    "content_valid": true,
+    "fitted_grounding_valid": true,
+    "required_intent_coverage_complete": true,
+    "primary_owner_unique": true,
+    "unknown_reference_errors": [],
+    "new_number_errors": []
+  },
+  "required_intent_ids": [
+    "intent-001",
+    "intent-002",
+    "intent-003",
+    "intent-004",
+    "intent-005",
+    "intent-006",
+    "intent-007",
+    "intent-008"
+  ],
+  "primary_owners": {
+    "intent-001": "content-0001",
+    "intent-002": "content-0002",
+    "intent-003": "content-0003",
+    "intent-004": "content-0004",
+    "intent-005": "content-0005",
+    "intent-006": "content-0008",
+    "intent-007": "content-0009",
+    "intent-008": "content-0010"
+  }
+}

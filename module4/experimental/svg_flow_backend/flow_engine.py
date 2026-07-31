@@ -6,7 +6,14 @@ from copy import deepcopy
 from typing import Any
 
 from .content_estimator import estimate_slot_content
-from .models import PRIORITY_ORDER, SCHEMA_VERSION, Box, ParsedTemplate, Slot
+from .models import (
+    PRIORITY_ORDER,
+    RICH_SCHEMA_VERSION,
+    SCHEMA_VERSION,
+    Box,
+    ParsedTemplate,
+    Slot,
+)
 
 
 EPSILON = 0.01
@@ -287,17 +294,25 @@ def build_flow_layout(
             slot = slot_by_id[slot_id]
             measurement = deepcopy(measurements[slot_id])
             required = float(measurement["required_height"])
-            floor = max(slot.height_policy.min_height, required)
+            collapsed = bool(
+                not measurement.get("assigned")
+                and slot.collapse_when_empty
+            )
+            floor = (
+                slot.empty_height
+                if collapsed
+                else max(slot.height_policy.min_height, required)
+            )
             fit_to_content = (
                 template.content_policy.fit_assigned_slots_to_content
                 and measurement.get("assigned")
             )
             preferred = (
                 floor
-                if fit_to_content
+                if fit_to_content or collapsed
                 else max(slot.initial_box.height, floor)
             )
-            if required > slot.height_policy.max_height + EPSILON:
+            if not collapsed and required > slot.height_policy.max_height + EPSILON:
                 issues.append(
                     {
                         "code": "CONTENT_EXCEEDS_SLOT_MAX",
@@ -313,17 +328,24 @@ def build_flow_layout(
                         },
                     }
                 )
-            height = min(preferred, slot.height_policy.max_height)
+            height = (
+                slot.empty_height
+                if collapsed
+                else min(preferred, slot.height_policy.max_height)
+            )
             values.append(
                 {
                     "slot": slot,
                     "measurement": measurement,
                     "floor": floor,
                     "height": height,
+                    "collapsed": collapsed,
                     "allocation_events": [
                         {
                             "phase": (
-                                "fit_assigned_slot_to_content"
+                                "collapse_empty_optional_slot"
+                                if collapsed
+                                else "fit_assigned_slot_to_content"
                                 if fit_to_content
                                 else "content_measurement"
                             ),
@@ -333,7 +355,8 @@ def build_flow_layout(
                 }
             )
 
-        gap_count = max(0, len(values) - 1)
+        active_count = sum(not value["collapsed"] for value in values)
+        gap_count = max(0, active_count - 1)
         actual_gap = group.gap
         preferred_total = sum(value["height"] for value in values)
         preferred_total += gap_count * actual_gap
@@ -408,8 +431,11 @@ def build_flow_layout(
                 )
 
         cursor = group.box.y
-        for index, value in enumerate(values):
+        active_seen = 0
+        for value in values:
             slot = value["slot"]
+            if not value["collapsed"] and active_seen:
+                cursor += actual_gap
             box = Box(
                 x=slot.initial_box.x,
                 y=cursor,
@@ -425,9 +451,9 @@ def build_flow_layout(
                     allocation_events=value["allocation_events"],
                 )
             )
-            cursor = box.bottom
-            if index < len(values) - 1:
-                cursor += actual_gap
+            if not value["collapsed"]:
+                cursor = box.bottom
+                active_seen += 1
         final_used = cursor - group.box.y
         final_overflow = max(0.0, final_used - group.box.height)
         if overflow > EPSILON or final_overflow > EPSILON:
@@ -497,7 +523,11 @@ def build_flow_layout(
         )
     return {
         "artifact_type": "paper2poster.experimental.svg_flow.flow_layout",
-        "schema_version": SCHEMA_VERSION,
+        "schema_version": (
+            RICH_SCHEMA_VERSION
+            if template.manifest_schema_version == "1.5.0"
+            else SCHEMA_VERSION
+        ),
         "document_id": resolved_assignment["document_id"],
         "template": {
             "template_id": template.template_id,

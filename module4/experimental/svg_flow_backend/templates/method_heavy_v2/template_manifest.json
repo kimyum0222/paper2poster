@@ -1,0 +1,497 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.template_manifest",
+  "schema_version": "1.5.0",
+  "protocol_version": "1.0.0",
+  "template_id": "method_heavy_v2",
+  "template_version": "2.0.0",
+  "canvas": {
+    "unit": "mm"
+  },
+  "surface_policy": {
+    "content_slot_fill": "#ffffff",
+    "require_opaque_content_surface": true
+  },
+  "content_policy": {
+    "require_exact_module3_text": false,
+    "allow_compression": true,
+    "fit_assigned_slots_to_content": true,
+    "max_internal_blank_height": 16,
+    "max_internal_blank_ratio": 0.18
+  },
+  "typography": {
+    "font_family": "Arial Unicode MS",
+    "section_title_size_pt": 48,
+    "section_title_font_weight": 800,
+    "section_title_alignment": "center",
+    "body_size_pt": 36,
+    "caption_size_pt": 28,
+    "header_title_size_pt": 96,
+    "header_title_font_weight": 800,
+    "header_author_min_size_pt": 52,
+    "header_author_max_size_pt": 72,
+    "header_affiliation_size_pt": 30,
+    "header_max_title_lines": 2,
+    "header_vertical_fill_min_ratio": 0.6
+  },
+  "flow_groups": [
+    {
+      "id": "left-flow",
+      "column_id": "column-left",
+      "slot_ids": [
+        "overview-slot",
+        "problem-slot",
+        "limitation-slot"
+      ],
+      "gap": 8,
+      "min_gap": 4,
+      "max_gap": 8
+    },
+    {
+      "id": "center-flow",
+      "column_id": "column-center",
+      "slot_ids": [
+        "method-hero-slot",
+        "analysis-slot"
+      ],
+      "gap": 8,
+      "min_gap": 4,
+      "max_gap": 8
+    },
+    {
+      "id": "right-flow",
+      "column_id": "column-right",
+      "slot_ids": [
+        "evidence-interpretation-slot",
+        "implication-slot",
+        "takeaway-slot"
+      ],
+      "gap": 8,
+      "min_gap": 4,
+      "max_gap": 8
+    }
+  ],
+  "slots": [
+    {
+      "id": "header-slot",
+      "placement": "anchored",
+      "column_id": null,
+      "flow_group_id": null,
+      "order": null,
+      "span": 3,
+      "priority": "hero",
+      "allowed_content": [
+        "text"
+      ],
+      "allowed_content_roles": [
+        "paper_overview",
+        "core_contribution",
+        "why_it_works",
+        "design_rationale",
+        "evidence_interpretation",
+        "practical_implication",
+        "limitation",
+        "takeaway"
+      ],
+      "preferred_content_roles": [
+        "paper_overview"
+      ],
+      "requirement_policy": "optional",
+      "collapse_when_empty": false,
+      "empty_height": 0,
+      "max_visuals": 0,
+      "text_budget": {
+        "min_words": 0,
+        "target_words": 24,
+        "max_words": 36,
+        "max_lines": 3,
+        "max_bullets": 0,
+        "required": false
+      },
+      "height": {
+        "min_height": 132,
+        "max_height": 132,
+        "grow_weight": 0,
+        "shrink_weight": 0
+      },
+      "figure": {
+        "min_readable_height": 24,
+        "max_height": 60,
+        "allow_supporting_shrink": false
+      },
+      "padding": 12,
+      "internal_gap": 6
+    },
+    {
+      "id": "overview-slot",
+      "column_id": "column-left",
+      "allowed_content_roles": [
+        "paper_overview"
+      ],
+      "preferred_content_roles": [
+        "paper_overview"
+      ],
+      "requirement_policy": "required",
+      "priority": "primary",
+      "max_visuals": 0,
+      "allowed_content": [
+        "text"
+      ],
+      "height": {
+        "min_height": 95,
+        "max_height": 275,
+        "grow_weight": 0,
+        "shrink_weight": 1
+      },
+      "text_budget": {
+        "min_words": 45,
+        "target_words": 65,
+        "max_words": 100,
+        "max_lines": 14,
+        "max_bullets": 12,
+        "required": true
+      },
+      "figure": {
+        "min_readable_height": 40,
+        "max_height": 245,
+        "allow_supporting_shrink": false
+      },
+      "padding": 8,
+      "internal_gap": 5,
+      "collapse_when_empty": false,
+      "empty_height": 0,
+      "placement": "flow",
+      "flow_group_id": "left-flow",
+      "order": 1,
+      "span": 1
+    },
+    {
+      "id": "problem-slot",
+      "column_id": "column-left",
+      "allowed_content_roles": [
+        "why_it_works",
+        "design_rationale"
+      ],
+      "preferred_content_roles": [
+        "why_it_works"
+      ],
+      "requirement_policy": "optional",
+      "priority": "secondary",
+      "max_visuals": 1,
+      "allowed_content": [
+        "text",
+        "figure",
+        "figure_text",
+        "result_highlight"
+      ],
+      "height": {
+        "min_height": 80,
+        "max_height": 280,
+        "grow_weight": 0,
+        "shrink_weight": 1
+      },
+      "text_budget": {
+        "min_words": 0,
+        "target_words": 45,
+        "max_words": 105,
+        "max_lines": 16,
+        "max_bullets": 12,
+        "required": false
+      },
+      "figure": {
+        "min_readable_height": 40,
+        "max_height": 250,
+        "allow_supporting_shrink": true
+      },
+      "padding": 8,
+      "internal_gap": 5,
+      "collapse_when_empty": true,
+      "empty_height": 0,
+      "placement": "flow",
+      "flow_group_id": "left-flow",
+      "order": 2,
+      "span": 1
+    },
+    {
+      "id": "limitation-slot",
+      "column_id": "column-left",
+      "allowed_content_roles": [
+        "practical_implication",
+        "limitation",
+        "takeaway"
+      ],
+      "preferred_content_roles": [
+        "limitation",
+        "takeaway"
+      ],
+      "requirement_policy": "optional",
+      "priority": "secondary",
+      "max_visuals": 1,
+      "allowed_content": [
+        "text",
+        "figure",
+        "figure_text",
+        "result_highlight"
+      ],
+      "height": {
+        "min_height": 55,
+        "max_height": 500,
+        "grow_weight": 0,
+        "shrink_weight": 1
+      },
+      "text_budget": {
+        "min_words": 15,
+        "target_words": 60,
+        "max_words": 130,
+        "max_lines": 24,
+        "max_bullets": 12,
+        "required": false
+      },
+      "figure": {
+        "min_readable_height": 40,
+        "max_height": 300,
+        "allow_supporting_shrink": true
+      },
+      "padding": 8,
+      "internal_gap": 5,
+      "collapse_when_empty": true,
+      "empty_height": 0,
+      "placement": "flow",
+      "flow_group_id": "left-flow",
+      "order": 3,
+      "span": 1
+    },
+    {
+      "id": "method-hero-slot",
+      "column_id": "column-center",
+      "allowed_content_roles": [
+        "core_contribution",
+        "why_it_works",
+        "design_rationale"
+      ],
+      "preferred_content_roles": [
+        "core_contribution",
+        "design_rationale"
+      ],
+      "requirement_policy": "required",
+      "priority": "hero",
+      "max_visuals": 1,
+      "allowed_content": [
+        "text",
+        "figure",
+        "figure_text",
+        "result_highlight"
+      ],
+      "height": {
+        "min_height": 180,
+        "max_height": 690,
+        "grow_weight": 0,
+        "shrink_weight": 1
+      },
+      "text_budget": {
+        "min_words": 35,
+        "target_words": 105,
+        "max_words": 220,
+        "max_lines": 32,
+        "max_bullets": 12,
+        "required": true
+      },
+      "figure": {
+        "min_readable_height": 40,
+        "max_height": 300,
+        "allow_supporting_shrink": false
+      },
+      "padding": 8,
+      "internal_gap": 5,
+      "collapse_when_empty": false,
+      "empty_height": 0,
+      "placement": "flow",
+      "flow_group_id": "center-flow",
+      "order": 1,
+      "span": 1
+    },
+    {
+      "id": "analysis-slot",
+      "column_id": "column-center",
+      "allowed_content_roles": [
+        "why_it_works",
+        "design_rationale"
+      ],
+      "preferred_content_roles": [
+        "why_it_works"
+      ],
+      "requirement_policy": "if_grounded",
+      "priority": "secondary",
+      "max_visuals": 1,
+      "allowed_content": [
+        "text",
+        "figure",
+        "figure_text",
+        "result_highlight"
+      ],
+      "height": {
+        "min_height": 70,
+        "max_height": 230,
+        "grow_weight": 0,
+        "shrink_weight": 1
+      },
+      "text_budget": {
+        "min_words": 0,
+        "target_words": 45,
+        "max_words": 105,
+        "max_lines": 16,
+        "max_bullets": 12,
+        "required": false
+      },
+      "figure": {
+        "min_readable_height": 40,
+        "max_height": 200,
+        "allow_supporting_shrink": true
+      },
+      "padding": 8,
+      "internal_gap": 5,
+      "collapse_when_empty": true,
+      "empty_height": 0,
+      "placement": "flow",
+      "flow_group_id": "center-flow",
+      "order": 2,
+      "span": 1
+    },
+    {
+      "id": "evidence-interpretation-slot",
+      "column_id": "column-right",
+      "allowed_content_roles": [
+        "evidence_interpretation"
+      ],
+      "preferred_content_roles": [
+        "evidence_interpretation"
+      ],
+      "requirement_policy": "if_grounded",
+      "priority": "primary",
+      "max_visuals": 2,
+      "allowed_content": [
+        "text",
+        "figure",
+        "figure_text",
+        "result_highlight"
+      ],
+      "height": {
+        "min_height": 130,
+        "max_height": 690,
+        "grow_weight": 0,
+        "shrink_weight": 1
+      },
+      "text_budget": {
+        "min_words": 25,
+        "target_words": 80,
+        "max_words": 180,
+        "max_lines": 27,
+        "max_bullets": 12,
+        "required": false
+      },
+      "figure": {
+        "min_readable_height": 40,
+        "max_height": 300,
+        "allow_supporting_shrink": false
+      },
+      "padding": 8,
+      "internal_gap": 5,
+      "collapse_when_empty": true,
+      "empty_height": 0,
+      "placement": "flow",
+      "flow_group_id": "right-flow",
+      "order": 1,
+      "span": 1
+    },
+    {
+      "id": "implication-slot",
+      "column_id": "column-right",
+      "allowed_content_roles": [
+        "practical_implication"
+      ],
+      "preferred_content_roles": [
+        "practical_implication"
+      ],
+      "requirement_policy": "if_grounded",
+      "priority": "secondary",
+      "max_visuals": 0,
+      "allowed_content": [
+        "text"
+      ],
+      "height": {
+        "min_height": 55,
+        "max_height": 160,
+        "grow_weight": 0,
+        "shrink_weight": 1
+      },
+      "text_budget": {
+        "min_words": 0,
+        "target_words": 32,
+        "max_words": 55,
+        "max_lines": 8,
+        "max_bullets": 12,
+        "required": false
+      },
+      "figure": {
+        "min_readable_height": 40,
+        "max_height": 130,
+        "allow_supporting_shrink": true
+      },
+      "padding": 8,
+      "internal_gap": 5,
+      "collapse_when_empty": true,
+      "empty_height": 0,
+      "placement": "flow",
+      "flow_group_id": "right-flow",
+      "order": 2,
+      "span": 1
+    },
+    {
+      "id": "takeaway-slot",
+      "column_id": "column-right",
+      "allowed_content_roles": [
+        "practical_implication",
+        "limitation",
+        "takeaway"
+      ],
+      "preferred_content_roles": [
+        "practical_implication"
+      ],
+      "requirement_policy": "if_grounded",
+      "priority": "secondary",
+      "max_visuals": 1,
+      "allowed_content": [
+        "text",
+        "figure",
+        "figure_text",
+        "result_highlight"
+      ],
+      "height": {
+        "min_height": 55,
+        "max_height": 205,
+        "grow_weight": 0,
+        "shrink_weight": 1
+      },
+      "text_budget": {
+        "min_words": 15,
+        "target_words": 60,
+        "max_words": 130,
+        "max_lines": 18,
+        "max_bullets": 12,
+        "required": false
+      },
+      "figure": {
+        "min_readable_height": 40,
+        "max_height": 175,
+        "allow_supporting_shrink": true
+      },
+      "padding": 8,
+      "internal_gap": 5,
+      "collapse_when_empty": true,
+      "empty_height": 0,
+      "placement": "flow",
+      "flow_group_id": "right-flow",
+      "order": 3,
+      "span": 1
+    }
+  ]
+}

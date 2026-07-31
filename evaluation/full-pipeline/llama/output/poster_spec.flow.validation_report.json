@@ -1,0 +1,14 @@
+{
+  "valid": true,
+  "schema_version": "2.0.0",
+  "document_id": "sha256:2e663675ae36ad12adb2f5a05281bac2747ecf8d23d92bedd9f937a89fee7136",
+  "counts": {
+    "sections": 4,
+    "allocated_sections": 4,
+    "visuals": 2,
+    "allocated_visuals": 2
+  },
+  "input_hashes_checked": true,
+  "errors": [],
+  "warnings": []
+}

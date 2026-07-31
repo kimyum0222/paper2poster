@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "role": {
+      "enum": [
+        "paper_overview",
+        "core_contribution",
+        "why_it_works",
+        "design_rationale",
+        "evidence_interpretation",
+        "practical_implication",
+        "limitation",
+        "takeaway"
+      ]
+    },
+    "roles": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/role"
+      }
+    },
+    "selectionOutput": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "selected_template_id",
+        "matched_content_roles",
+        "rationale",
+        "warnings"
+      ],
+      "properties": {
+        "selected_template_id": {
+          "type": "string"
+        },
+        "matched_content_roles": {
+          "$ref": "#/$defs/roles"
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 800
+        },
+        "warnings": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  },
+  "$ref": "#/$defs/selectionOutput"
+}

@@ -1,0 +1,100 @@
+{
+  "artifact_type": "paper2poster.evaluation.svg_flow_content_rich_run",
+  "schema_version": "1.0.0",
+  "generated_at": "2026-07-31T12:42:40.760965Z",
+  "offline": true,
+  "module5_used": false,
+  "sparse_baselines_unchanged": true,
+  "papers": [
+    {
+      "paper": "react",
+      "template_id": "central_hero_v2",
+      "rich_body_blocks": 8,
+      "rich_body_words": 302,
+      "rich_caption_count": 3,
+      "content_roles": [
+        "core_contribution",
+        "design_rationale",
+        "evidence_interpretation",
+        "limitation",
+        "paper_overview",
+        "practical_implication",
+        "takeaway",
+        "why_it_works"
+      ],
+      "visual_count": 3,
+      "fitting": {
+        "rounds_used": 1,
+        "original_word_count": 344,
+        "fitted_word_count": 344,
+        "compression_ratio": 0.0,
+        "compressed_block_ids": [],
+        "compressed_block_count": 0
+      },
+      "flow_feasible": true,
+      "full_validation": true,
+      "preview": "evaluation/svg-flow-content-rich/react/poster_flow_preview.png",
+      "side_by_side": "evaluation/svg-flow-content-rich/react/comparison/side_by_side.png"
+    },
+    {
+      "paper": "resnet",
+      "template_id": "method_heavy_v2",
+      "rich_body_blocks": 8,
+      "rich_body_words": 320,
+      "rich_caption_count": 4,
+      "content_roles": [
+        "core_contribution",
+        "design_rationale",
+        "evidence_interpretation",
+        "limitation",
+        "paper_overview",
+        "practical_implication",
+        "takeaway",
+        "why_it_works"
+      ],
+      "visual_count": 4,
+      "fitting": {
+        "rounds_used": 1,
+        "original_word_count": 375,
+        "fitted_word_count": 375,
+        "compression_ratio": 0.0,
+        "compressed_block_ids": [],
+        "compressed_block_count": 0
+      },
+      "flow_feasible": true,
+      "full_validation": true,
+      "preview": "evaluation/svg-flow-content-rich/resnet/poster_flow_preview.png",
+      "side_by_side": "evaluation/svg-flow-content-rich/resnet/comparison/side_by_side.png"
+    },
+    {
+      "paper": "llama",
+      "template_id": "result_heavy_v2",
+      "rich_body_blocks": 8,
+      "rich_body_words": 327,
+      "rich_caption_count": 2,
+      "content_roles": [
+        "core_contribution",
+        "design_rationale",
+        "evidence_interpretation",
+        "limitation",
+        "paper_overview",
+        "practical_implication",
+        "takeaway",
+        "why_it_works"
+      ],
+      "visual_count": 2,
+      "fitting": {
+        "rounds_used": 1,
+        "original_word_count": 349,
+        "fitted_word_count": 349,
+        "compression_ratio": 0.0,
+        "compressed_block_ids": [],
+        "compressed_block_count": 0
+      },
+      "flow_feasible": true,
+      "full_validation": true,
+      "preview": "evaluation/svg-flow-content-rich/llama/poster_flow_preview.png",
+      "side_by_side": "evaluation/svg-flow-content-rich/llama/comparison/side_by_side.png"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "paper": "llama",
+  "valid": true,
+  "checks": {
+    "architecture_mechanisms_not_asserted": {
+      "passed": true,
+      "evidence_text": "Training curves show that downstream quality continues improving late in pre-training, including for smaller models. This evidence supports longer training as an empirical explanation for the reported inference trade-off; it does not establish that RMSNorm, RoPE, SwiGLU, or another architectural choice caused the benchmark outcomes."
+    },
+    "longer_training_is_empirical_not_causal": {
+      "passed": true,
+      "evidence_text": "Training curves show that downstream quality continues improving late in pre-training, including for smaller models. This evidence supports longer training as an empirical explanation for the reported inference trade-off; it does not establish that RMSNorm, RoPE, SwiGLU, or another architectural choice caused the benchmark outcomes."
+    },
+    "toxicity_and_bias_are_grounded": {
+      "passed": true,
+      "source_ids": [
+        "sec-0002-p0007",
+        "sec-0025-p0001"
+      ]
+    },
+    "overview_does_not_occupy_hero_slot": {
+      "passed": true,
+      "overview_slot_id": "overview-slot",
+      "hero_slot_id": "result-hero-slot"
+    },
+    "two_visuals_preserved": {
+      "passed": true,
+      "source_ids": [
+        "fig-0002",
+        "tbl-0003"
+      ]
+    },
+    "no_font_size_reduction": {
+      "passed": true
+    }
+  }
+}

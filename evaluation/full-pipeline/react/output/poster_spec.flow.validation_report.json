@@ -1,0 +1,31 @@
+{
+  "valid": true,
+  "schema_version": "2.0.0",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "counts": {
+    "sections": 4,
+    "allocated_sections": 4,
+    "visuals": 3,
+    "allocated_visuals": 3
+  },
+  "input_hashes_checked": true,
+  "errors": [],
+  "warnings": [
+    {
+      "code": "PREFERRED_COMPOSITION_OVERRIDDEN",
+      "path": "$.layout.sections[1].composition",
+      "message": "narrative preferred visual_lead",
+      "source_ids": [
+        "fig-0001"
+      ]
+    },
+    {
+      "code": "PREFERRED_COMPOSITION_OVERRIDDEN",
+      "path": "$.layout.sections[2].composition",
+      "message": "narrative preferred highlight_with_evidence",
+      "source_ids": [
+        "tbl-0001"
+      ]
+    }
+  ]
+}

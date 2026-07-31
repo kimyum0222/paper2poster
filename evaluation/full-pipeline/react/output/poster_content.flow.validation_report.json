@@ -1,0 +1,50 @@
+{
+  "valid": true,
+  "schema_version": "4.0.0",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "input_hashes_checked": true,
+  "errors": [],
+  "warnings": [
+    {
+      "code": "SPARSE_HIGH_IMPORTANCE_SECTION",
+      "path": "$.sections[0].content_blocks",
+      "message": "poster-sec-001 should use multiple complementary grounded block types when sources support them",
+      "source_ids": [
+        "sec-0002-p0006",
+        "sec-0002-p0007",
+        "sec-0002-p0008",
+        "sec-0010-p0001"
+      ]
+    },
+    {
+      "code": "UNNECESSARY_INSUFFICIENT_STATUS",
+      "path": "$.sections[3].content_blocks[2].budget_status",
+      "message": "block meets the advisory minimum",
+      "source_ids": [
+        "sec-0010-p0001",
+        "sec-0002-p0006",
+        "sec-0002-p0008",
+        "tbl-0002"
+      ]
+    },
+    {
+      "code": "UNNECESSARY_INSUFFICIENT_STATUS",
+      "path": "$.sections[3].content_blocks[3].budget_status",
+      "message": "block meets the advisory minimum",
+      "source_ids": [
+        "tbl-0002",
+        "sec-0002-p0006"
+      ]
+    }
+  ],
+  "primary_owners": {
+    "intent-001": "content-0001",
+    "intent-002": "content-0002",
+    "intent-003": "content-0003",
+    "intent-004": "content-0004",
+    "intent-005": "content-0006",
+    "intent-006": "content-0008",
+    "intent-007": "content-0009",
+    "intent-008": "content-0010"
+  }
+}

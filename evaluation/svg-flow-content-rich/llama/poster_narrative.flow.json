@@ -1,0 +1,687 @@
+{
+  "artifact_type": "paper2poster.poster_narrative",
+  "schema_version": "3.0.0",
+  "profile": "svg_flow_rich",
+  "document_id": "sha256:2e663675ae36ad12adb2f5a05281bac2747ecf8d23d92bedd9f937a89fee7136",
+  "source": {
+    "semantic_representation_path": "semantic_representation.eval.json",
+    "semantic_representation_sha256": "4bd410c20107c70a3d8541739ab39cf8cad43ca3974bca114a245edb383036a7",
+    "semantic_schema_version": "4.0.0",
+    "document_id": "sha256:2e663675ae36ad12adb2f5a05281bac2747ecf8d23d92bedd9f937a89fee7136"
+  },
+  "provenance": {
+    "method": "agent_reasoning",
+    "module": "poster_narrative_flow_rich",
+    "skill": "paper2poster",
+    "skill_version": "1.0.0",
+    "generated_at": "2026-07-31T11:49:31.296788Z"
+  },
+  "poster_story": {
+    "story_archetype": "benchmark_evidence",
+    "main_message": "For a target inference budget, smaller language models trained longer can offer a stronger performance-efficiency trade-off using documented public data.",
+    "main_message_source_ids": [
+      "sec-0001-p0001",
+      "sec-0002-p0002",
+      "sec-0002-p0006",
+      "sec-0002-p0007",
+      "sec-0025-p0001"
+    ],
+    "main_message_claim_ids": [
+      "clm-0001",
+      "clm-0002",
+      "clm-0003"
+    ],
+    "main_message_evidence_ids": [
+      "evd-0001",
+      "evd-0002",
+      "evd-0003"
+    ],
+    "main_message_contribution_ids": [
+      "con-0001",
+      "con-0002"
+    ],
+    "story_flow": [
+      {
+        "beat_id": "beat-001",
+        "narrative_role": "overview",
+        "purpose": "Summarize the inference-budget problem, approach, and main comparison.",
+        "key_question": "What trade-off does LLaMA target?",
+        "narrative_intent": "Summarize the inference-budget problem, approach, and main comparison.",
+        "section_ids": [
+          "poster-sec-001"
+        ],
+        "source_ids": [
+          "sec-0001-p0001",
+          "sec-0002-p0002",
+          "sec-0002-p0006",
+          "sec-0002-p0007",
+          "sec-0025-p0001"
+        ],
+        "claim_ids": [
+          "clm-0001",
+          "clm-0002",
+          "clm-0003"
+        ],
+        "evidence_ids": [
+          "evd-0001",
+          "evd-0002",
+          "evd-0003"
+        ],
+        "contribution_ids": [
+          "con-0001",
+          "con-0002"
+        ]
+      },
+      {
+        "beat_id": "beat-002",
+        "narrative_role": "design_rationale",
+        "purpose": "Explain the model-family contribution and bounded empirical rationale.",
+        "key_question": "Why train smaller models longer on documented public data?",
+        "narrative_intent": "Explain the model-family contribution and bounded empirical rationale.",
+        "section_ids": [
+          "poster-sec-002"
+        ],
+        "source_ids": [
+          "sec-0002-p0002",
+          "sec-0002-p0006",
+          "sec-0002-p0007"
+        ],
+        "claim_ids": [
+          "clm-0001",
+          "clm-0003"
+        ],
+        "evidence_ids": [
+          "evd-0002",
+          "evd-0003"
+        ],
+        "contribution_ids": [
+          "con-0001",
+          "con-0002"
+        ]
+      },
+      {
+        "beat_id": "beat-003",
+        "narrative_role": "evidence_interpretation",
+        "purpose": "Interpret training curves and benchmark comparisons.",
+        "key_question": "What do the reported curves and tables support?",
+        "narrative_intent": "Interpret training curves and benchmark comparisons.",
+        "section_ids": [
+          "poster-sec-003"
+        ],
+        "source_ids": [
+          "fig-0002",
+          "tbl-0003",
+          "sec-0002-p0006",
+          "sec-0025-p0001"
+        ],
+        "claim_ids": [
+          "clm-0001",
+          "clm-0002"
+        ],
+        "evidence_ids": [
+          "evd-0001",
+          "evd-0003"
+        ],
+        "contribution_ids": [
+          "con-0002"
+        ]
+      },
+      {
+        "beat_id": "beat-004",
+        "narrative_role": "takeaway",
+        "purpose": "State research accessibility, bounded risks, and the central takeaway.",
+        "key_question": "What changes for researchers, and what remains limited?",
+        "narrative_intent": "State research accessibility, bounded risks, and the central takeaway.",
+        "section_ids": [
+          "poster-sec-004"
+        ],
+        "source_ids": [
+          "sec-0002-p0007",
+          "sec-0025-p0001"
+        ],
+        "claim_ids": [
+          "clm-0002",
+          "clm-0003"
+        ],
+        "evidence_ids": [
+          "evd-0001",
+          "evd-0002"
+        ],
+        "contribution_ids": [
+          "con-0001"
+        ]
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "poster-sec-001",
+      "purpose": "Summarize the inference-budget problem, approach, and main comparison.",
+      "narrative_role": "overview",
+      "key_question": "What trade-off does LLaMA target?",
+      "visual_requirement": "none",
+      "preferred_composition": "text_only",
+      "importance": "essential",
+      "no_visual_reason": "No selected Figure/Table has a distinct grounded role in this Section.",
+      "source_ids": [
+        "sec-0001-p0001",
+        "sec-0002-p0002",
+        "sec-0002-p0006",
+        "sec-0002-p0007",
+        "sec-0025-p0001"
+      ],
+      "claim_ids": [
+        "clm-0001",
+        "clm-0002",
+        "clm-0003"
+      ],
+      "evidence_ids": [
+        "evd-0001",
+        "evd-0002",
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0001",
+        "con-0002"
+      ],
+      "content_intents": [
+        {
+          "intent_id": "intent-001",
+          "content_role": "paper_overview",
+          "required": true,
+          "coverage_mode": "primary",
+          "source_ids": [
+            "sec-0001-p0001",
+            "sec-0002-p0002",
+            "sec-0002-p0006",
+            "sec-0002-p0007",
+            "sec-0025-p0001"
+          ],
+          "claim_ids": [
+            "clm-0001",
+            "clm-0002",
+            "clm-0003"
+          ],
+          "evidence_ids": [
+            "evd-0001",
+            "evd-0002",
+            "evd-0003"
+          ],
+          "contribution_ids": [
+            "con-0001",
+            "con-0002"
+          ],
+          "grounding_mode": "claim_evidence_synthesis"
+        }
+      ]
+    },
+    {
+      "id": "poster-sec-002",
+      "purpose": "Explain the model-family contribution and bounded empirical rationale.",
+      "narrative_role": "design_rationale",
+      "key_question": "Why train smaller models longer on documented public data?",
+      "visual_requirement": "none",
+      "preferred_composition": "text_only",
+      "importance": "essential",
+      "no_visual_reason": "No selected Figure/Table has a distinct grounded role in this Section.",
+      "source_ids": [
+        "sec-0002-p0002",
+        "sec-0002-p0006",
+        "sec-0002-p0007"
+      ],
+      "claim_ids": [
+        "clm-0001",
+        "clm-0003"
+      ],
+      "evidence_ids": [
+        "evd-0002",
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0001",
+        "con-0002"
+      ],
+      "content_intents": [
+        {
+          "intent_id": "intent-002",
+          "content_role": "core_contribution",
+          "required": true,
+          "coverage_mode": "primary",
+          "source_ids": [
+            "sec-0002-p0002",
+            "sec-0002-p0006",
+            "sec-0002-p0007"
+          ],
+          "claim_ids": [
+            "clm-0001",
+            "clm-0003"
+          ],
+          "evidence_ids": [],
+          "contribution_ids": [
+            "con-0001"
+          ],
+          "grounding_mode": "claim_synthesis"
+        },
+        {
+          "intent_id": "intent-003",
+          "content_role": "why_it_works",
+          "required": true,
+          "coverage_mode": "primary",
+          "source_ids": [
+            "sec-0002-p0002",
+            "sec-0002-p0006",
+            "sec-0002-p0007"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "evidence_ids": [
+            "evd-0003"
+          ],
+          "contribution_ids": [
+            "con-0002"
+          ],
+          "grounding_mode": "claim_evidence_synthesis"
+        },
+        {
+          "intent_id": "intent-004",
+          "content_role": "design_rationale",
+          "required": true,
+          "coverage_mode": "primary",
+          "source_ids": [
+            "sec-0002-p0002",
+            "sec-0002-p0006",
+            "sec-0002-p0007"
+          ],
+          "claim_ids": [
+            "clm-0003"
+          ],
+          "evidence_ids": [
+            "evd-0002"
+          ],
+          "contribution_ids": [
+            "con-0001"
+          ],
+          "grounding_mode": "claim_evidence_synthesis"
+        }
+      ]
+    },
+    {
+      "id": "poster-sec-003",
+      "purpose": "Interpret training curves and benchmark comparisons.",
+      "narrative_role": "evidence_interpretation",
+      "key_question": "What do the reported curves and tables support?",
+      "visual_requirement": "required",
+      "preferred_composition": "comparison_pair",
+      "importance": "essential",
+      "no_visual_reason": null,
+      "source_ids": [
+        "fig-0002",
+        "tbl-0003",
+        "sec-0002-p0006",
+        "sec-0025-p0001"
+      ],
+      "claim_ids": [
+        "clm-0001",
+        "clm-0002"
+      ],
+      "evidence_ids": [
+        "evd-0001",
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0002"
+      ],
+      "content_intents": [
+        {
+          "intent_id": "intent-005",
+          "content_role": "evidence_interpretation",
+          "required": true,
+          "coverage_mode": "primary",
+          "source_ids": [
+            "fig-0002",
+            "tbl-0003",
+            "sec-0002-p0006",
+            "sec-0025-p0001"
+          ],
+          "claim_ids": [
+            "clm-0001",
+            "clm-0002"
+          ],
+          "evidence_ids": [
+            "evd-0001",
+            "evd-0003"
+          ],
+          "contribution_ids": [
+            "con-0002"
+          ],
+          "grounding_mode": "claim_evidence_synthesis"
+        }
+      ]
+    },
+    {
+      "id": "poster-sec-004",
+      "purpose": "State research accessibility, bounded risks, and the central takeaway.",
+      "narrative_role": "takeaway",
+      "key_question": "What changes for researchers, and what remains limited?",
+      "visual_requirement": "none",
+      "preferred_composition": "text_only",
+      "importance": "high",
+      "no_visual_reason": "No selected Figure/Table has a distinct grounded role in this Section.",
+      "source_ids": [
+        "sec-0002-p0007",
+        "sec-0025-p0001"
+      ],
+      "claim_ids": [
+        "clm-0002",
+        "clm-0003"
+      ],
+      "evidence_ids": [
+        "evd-0001",
+        "evd-0002"
+      ],
+      "contribution_ids": [
+        "con-0001"
+      ],
+      "content_intents": [
+        {
+          "intent_id": "intent-006",
+          "content_role": "practical_implication",
+          "required": true,
+          "coverage_mode": "primary",
+          "source_ids": [
+            "sec-0002-p0007",
+            "sec-0025-p0001"
+          ],
+          "claim_ids": [
+            "clm-0003"
+          ],
+          "evidence_ids": [],
+          "contribution_ids": [
+            "con-0001"
+          ],
+          "grounding_mode": "claim_synthesis"
+        },
+        {
+          "intent_id": "intent-007",
+          "content_role": "limitation",
+          "required": true,
+          "coverage_mode": "primary",
+          "source_ids": [
+            "sec-0002-p0007",
+            "sec-0025-p0001"
+          ],
+          "claim_ids": [],
+          "evidence_ids": [],
+          "contribution_ids": [
+            "con-0001"
+          ],
+          "grounding_mode": "direct_source"
+        },
+        {
+          "intent_id": "intent-008",
+          "content_role": "takeaway",
+          "required": true,
+          "coverage_mode": "primary",
+          "source_ids": [
+            "sec-0002-p0007",
+            "sec-0025-p0001"
+          ],
+          "claim_ids": [
+            "clm-0002"
+          ],
+          "evidence_ids": [
+            "evd-0001"
+          ],
+          "contribution_ids": [
+            "con-0001"
+          ],
+          "grounding_mode": "claim_evidence_synthesis"
+        }
+      ]
+    }
+  ],
+  "visual_story": [
+    {
+      "source_id": "fig-0002",
+      "role": "highlight_result",
+      "reason": "The curve shows downstream performance continuing to improve late in training.",
+      "section_ids": [
+        "poster-sec-003"
+      ],
+      "importance": "essential",
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0003"
+      ]
+    },
+    {
+      "source_id": "tbl-0003",
+      "role": "compare_results",
+      "reason": "The table provides a direct reported benchmark comparison.",
+      "section_ids": [
+        "poster-sec-003"
+      ],
+      "importance": "essential",
+      "claim_ids": [
+        "clm-0002"
+      ],
+      "evidence_ids": [
+        "evd-0001"
+      ]
+    }
+  ],
+  "content_capabilities": [
+    {
+      "content_role": "paper_overview",
+      "availability": "ready",
+      "grounding_mode": "claim_evidence_synthesis",
+      "source_ids": [
+        "sec-0001-p0001",
+        "sec-0002-p0002",
+        "sec-0002-p0006",
+        "sec-0002-p0007",
+        "sec-0025-p0001"
+      ],
+      "claim_ids": [
+        "clm-0001",
+        "clm-0002",
+        "clm-0003"
+      ],
+      "evidence_ids": [
+        "evd-0001",
+        "evd-0002",
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0001",
+        "con-0002"
+      ],
+      "reason": "Problem, approach, comparison, and impact are explicit."
+    },
+    {
+      "content_role": "core_contribution",
+      "availability": "ready",
+      "grounding_mode": "claim_synthesis",
+      "source_ids": [
+        "sec-0002-p0002",
+        "sec-0002-p0006",
+        "sec-0002-p0007"
+      ],
+      "claim_ids": [
+        "clm-0001",
+        "clm-0003"
+      ],
+      "evidence_ids": [
+        "evd-0002",
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0001",
+        "con-0002"
+      ],
+      "reason": "The released model family and training objective are explicit."
+    },
+    {
+      "content_role": "why_it_works",
+      "availability": "partial",
+      "grounding_mode": "claim_evidence_synthesis",
+      "source_ids": [
+        "sec-0002-p0002",
+        "sec-0002-p0006",
+        "sec-0002-p0007"
+      ],
+      "claim_ids": [
+        "clm-0001",
+        "clm-0003"
+      ],
+      "evidence_ids": [
+        "evd-0002",
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0001",
+        "con-0002"
+      ],
+      "reason": "Longer-training curves support an empirical explanation only."
+    },
+    {
+      "content_role": "design_rationale",
+      "availability": "ready",
+      "grounding_mode": "claim_evidence_synthesis",
+      "source_ids": [
+        "sec-0002-p0002",
+        "sec-0002-p0006",
+        "sec-0002-p0007"
+      ],
+      "claim_ids": [
+        "clm-0001",
+        "clm-0003"
+      ],
+      "evidence_ids": [
+        "evd-0002",
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0001",
+        "con-0002"
+      ],
+      "reason": "Inference budget and documented public data ground the high-level rationale."
+    },
+    {
+      "content_role": "evidence_interpretation",
+      "availability": "ready",
+      "grounding_mode": "claim_evidence_synthesis",
+      "source_ids": [
+        "fig-0002",
+        "tbl-0003",
+        "sec-0002-p0006",
+        "sec-0025-p0001"
+      ],
+      "claim_ids": [
+        "clm-0001",
+        "clm-0002"
+      ],
+      "evidence_ids": [
+        "evd-0001",
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0002"
+      ],
+      "reason": "Curves and benchmark tables have explicit claim-evidence links."
+    },
+    {
+      "content_role": "practical_implication",
+      "availability": "ready",
+      "grounding_mode": "claim_synthesis",
+      "source_ids": [
+        "sec-0002-p0007",
+        "sec-0025-p0001"
+      ],
+      "claim_ids": [
+        "clm-0002",
+        "clm-0003"
+      ],
+      "evidence_ids": [
+        "evd-0001",
+        "evd-0002"
+      ],
+      "contribution_ids": [
+        "con-0001"
+      ],
+      "reason": "Release and public-data training support a research-access implication."
+    },
+    {
+      "content_role": "limitation",
+      "availability": "partial",
+      "grounding_mode": "direct_source",
+      "source_ids": [
+        "sec-0002-p0007",
+        "sec-0025-p0001"
+      ],
+      "claim_ids": [
+        "clm-0002",
+        "clm-0003"
+      ],
+      "evidence_ids": [
+        "evd-0001",
+        "evd-0002"
+      ],
+      "contribution_ids": [
+        "con-0001"
+      ],
+      "reason": "The source discusses toxicity and bias risks, but not a complete deployment analysis."
+    },
+    {
+      "content_role": "takeaway",
+      "availability": "ready",
+      "grounding_mode": "claim_evidence_synthesis",
+      "source_ids": [
+        "sec-0002-p0007",
+        "sec-0025-p0001"
+      ],
+      "claim_ids": [
+        "clm-0002",
+        "clm-0003"
+      ],
+      "evidence_ids": [
+        "evd-0001",
+        "evd-0002"
+      ],
+      "contribution_ids": [
+        "con-0001"
+      ],
+      "reason": "The reported efficiency comparison can be summarized without architecture causality."
+    }
+  ],
+  "quality": {
+    "status": "complete",
+    "input_validation": {
+      "semantic_schema_valid": true,
+      "semantic_graph_valid": true,
+      "source_checked": true,
+      "assets_checked": true,
+      "rich_profile_valid": true
+    },
+    "coverage": {
+      "story_archetype": "benchmark_evidence",
+      "story_beat_count": 4,
+      "distinct_narrative_role_count": 4,
+      "section_count": 4,
+      "essential_section_count": 3,
+      "visual_count": 2,
+      "selected_figure_count": 1,
+      "selected_table_count": 1,
+      "required_visual_section_count": 1,
+      "satisfied_required_visual_section_count": 1,
+      "required_visual_satisfaction_ratio": 1.0,
+      "grounded_beat_ratio": 1.0,
+      "grounded_section_ratio": 1.0,
+      "grounded_visual_ratio": 1.0
+    },
+    "warnings": []
+  }
+}

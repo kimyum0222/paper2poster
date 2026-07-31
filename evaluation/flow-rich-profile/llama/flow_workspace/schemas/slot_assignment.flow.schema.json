@@ -1,0 +1,173 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "assignment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "slot_id",
+        "section_id",
+        "content_type",
+        "content_block_ids",
+        "content_roles",
+        "visual_source_ids",
+        "display_role",
+        "priority",
+        "required",
+        "rationale",
+        "source_refs"
+      ],
+      "properties": {
+        "slot_id": {
+          "type": "string"
+        },
+        "section_id": {
+          "type": "string"
+        },
+        "content_type": {
+          "enum": [
+            "text",
+            "figure",
+            "figure_text",
+            "result_highlight"
+          ]
+        },
+        "content_block_ids": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string"
+          }
+        },
+        "content_roles": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/role"
+          }
+        },
+        "visual_source_ids": {
+          "type": "array",
+          "maxItems": 4,
+          "uniqueItems": true,
+          "items": {
+            "type": "string"
+          }
+        },
+        "display_role": {
+          "enum": [
+            "hero",
+            "primary",
+            "supporting",
+            "comparison",
+            "result_highlight",
+            "text_only"
+          ]
+        },
+        "priority": {
+          "enum": [
+            "supporting",
+            "secondary",
+            "primary",
+            "hero"
+          ]
+        },
+        "required": {
+          "type": "boolean"
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 800
+        },
+        "source_refs": {
+          "$ref": "#/$defs/refs"
+        }
+      }
+    },
+    "assignmentOutput": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "hero_slot_id",
+        "assignments",
+        "empty_slot_ids"
+      ],
+      "properties": {
+        "hero_slot_id": {
+          "type": "string"
+        },
+        "assignments": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/assignment"
+          }
+        },
+        "empty_slot_ids": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "refs": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source_ids",
+        "claim_ids",
+        "evidence_ids",
+        "contribution_ids"
+      ],
+      "properties": {
+        "source_ids": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string"
+          }
+        },
+        "claim_ids": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string"
+          }
+        },
+        "evidence_ids": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string"
+          }
+        },
+        "contribution_ids": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "role": {
+      "enum": [
+        "paper_overview",
+        "core_contribution",
+        "why_it_works",
+        "design_rationale",
+        "evidence_interpretation",
+        "practical_implication",
+        "limitation",
+        "takeaway"
+      ]
+    }
+  },
+  "$ref": "#/$defs/assignmentOutput"
+}

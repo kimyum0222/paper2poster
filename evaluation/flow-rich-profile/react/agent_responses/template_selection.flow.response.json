@@ -1,0 +1,15 @@
+{
+  "selected_template_id": "central_hero_v2",
+  "matched_content_roles": [
+    "paper_overview",
+    "core_contribution",
+    "why_it_works",
+    "design_rationale",
+    "evidence_interpretation",
+    "practical_implication",
+    "limitation",
+    "takeaway"
+  ],
+  "rationale": "The central-hero topology gives the grounded interaction trajectory the focal method position while keeping overview and evidence in independent reading columns.",
+  "warnings": []
+}

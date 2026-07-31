@@ -1192,6 +1192,81 @@ pass the experimental 21-check full renderer. These results are evaluation
 evidence only: human review of hierarchy, whitespace, balance, and Figure
 legibility is still required before considering a default-backend change.
 
+### Flow-rich Content Profile (experimental, layout-feasibility only)
+
+The additive Flow-rich profile enriches Module 3 without upgrading artifacts
+in place. Formal `poster_narrative.json` v2, `poster_content.json` v3,
+`poster_spec.json` v2, and `poster_assets.json` v1 remain untouched. The new
+chain uses `.flow.json` filenames: Narrative v3, Content v4, Spec v2, and
+Assets v1. It then creates Template Selection v1.1, Slot Assignment v3,
+Fitted Content v2, and Flow Layout v1.1 artifacts.
+
+Flow-rich Content separates the display primitive (`type`) from eight semantic
+roles: `paper_overview`, `core_contribution`, `why_it_works`,
+`design_rationale`, `evidence_interpretation`, `practical_implication`,
+`limitation`, and `takeaway`. Every Block retains source/claim/evidence/
+contribution references and semantic-field lineage. Unsupported roles are
+declared as omissions; target word counts are advisory and never justify
+filler.
+
+The v2 A0 SVG templates coexist with the renderable v1 pilot templates:
+
+| Family | Flow-rich template | Main topology |
+|---|---|---|
+| central-hero | `central_hero_v2` | overview + closing / method Hero + analysis / evidence + closing |
+| method-heavy | `method_heavy_v2` | overview + limitation / method Hero + analysis / evidence + takeaway |
+| result-heavy | `result_heavy_v2` | overview + compact method / result Hero + evidence / comparison + closing |
+| story-flow | `story_flow_v2` | overview + opening / method + analysis / results + closing |
+
+Each `template_manifest.json` is schema v1.5 and defines role compatibility,
+`required`/`optional`/`if_grounded` policy, and empty-Slot collapse. Empty
+optional Slots have zero height and do not leave blank cards. The SVG still
+owns initial A0 geometry and surfaces; `flow_layout.json` owns final geometry.
+
+Run the Narrative prepare/save/build handoff first (repeat the same pattern for
+Content and Layout):
+
+```bash
+python -m module3.flow_rich.narrative prepare \
+  semantic_representation.json --workspace flow-rich-workspace
+python -m module3.flow_rich.narrative save \
+  semantic_representation.json --workspace flow-rich-workspace \
+  --response agent-poster-narrative-flow.json
+python -m module3.flow_rich.narrative build \
+  semantic_representation.json --workspace flow-rich-workspace
+
+python -m module3.flow_rich.content prepare \
+  poster_narrative.flow.json semantic_representation.json \
+  --workspace flow-rich-workspace
+python -m module3.flow_rich.layout prepare \
+  poster_content.flow.json --workspace flow-rich-workspace
+```
+
+After building `poster_spec.flow.json` and `poster_assets.flow.json`, prepare
+the three Agent boundaries with
+`python -m module4.experimental.svg_flow_backend.rich_pipeline` using
+`selection-prepare`, `assignment-prepare`, and `fitting-prepare`. Match each
+with its `*-save` command, then run deterministic reflow:
+
+```bash
+python -m module4.experimental.svg_flow_backend.rich_pipeline reflow \
+  --poster-narrative poster_narrative.flow.json \
+  --poster-content poster_content.flow.json \
+  --poster-spec poster_spec.flow.json \
+  --poster-assets poster_assets.flow.json \
+  --template-selection template_selection.flow.json \
+  --slot-assignment slot_assignment.flow.json \
+  --fitted-round-1 fitted_poster_content.flow.json \
+  --output-dir flow-rich-reflow
+```
+
+At most two fitting/reflow rounds are accepted. An infeasible first round asks
+for one bounded refit; an infeasible second round returns
+`template_switch_required`. This implementation intentionally stops at Flow
+Layout feasibility: it does not create text layout, SVG, PNG, a Router, or a
+refinement loop. Checked-in grounded regressions live under
+`evaluation/flow-rich-profile/` for ReAct, ResNet, and LLaMA.
+
 ## Module 1 quick start
 
 Run the complete pipeline:

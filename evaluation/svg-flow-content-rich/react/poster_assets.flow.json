@@ -1,0 +1,67 @@
+{
+  "artifact_type": "paper2poster.poster_assets",
+  "schema_version": "1.0.0",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "source": {
+    "poster_spec_path": "poster_spec.flow.json",
+    "poster_spec_sha256": "412639c3c7de034360b7abbcf798d4c7e3b6d1092bbb5e9f9c637f2633625b24",
+    "poster_spec_schema_version": "2.0.0",
+    "semantic_representation_path": "semantic_representation.eval.json",
+    "semantic_representation_sha256": "de66a5b8f50645cfe7093cfe1a093ceba94da11bee21feef48cc906d80726ced",
+    "semantic_schema_version": "4.0.0"
+  },
+  "provenance": {
+    "method": "deterministic_metadata_copy",
+    "module": "poster_asset_handoff",
+    "skill": "paper2poster",
+    "skill_version": "1.0.0",
+    "generated_at": "2026-07-31T11:46:40.426925Z"
+  },
+  "assets": [
+    {
+      "source_id": "fig-0001",
+      "asset_type": "figure",
+      "path": "figures/figure-1-p0002-001.png",
+      "media_type": "image/png",
+      "sha256": "9abdb52b02469e45361d55688aca78b629c1b41ffeaad9a01a54b13b54c3ff37",
+      "width_px": 1142,
+      "height_px": 945,
+      "aspect_ratio": 1.208466
+    },
+    {
+      "source_id": "tbl-0001",
+      "asset_type": "table",
+      "path": "tables/table-1-p0005-001.png",
+      "media_type": "image/png",
+      "sha256": "b5abf8cb44fbc1c37eaf6916cce692b36749d3a7a535f7607b44d2d71e970a81",
+      "width_px": 486,
+      "height_px": 325,
+      "aspect_ratio": 1.495385
+    },
+    {
+      "source_id": "tbl-0002",
+      "asset_type": "table",
+      "path": "tables/table-2-p0006-002.png",
+      "media_type": "image/png",
+      "sha256": "52c27077adbe0abcc1df4930d30ad3137a21be557c9027b2d970542682ca9f27",
+      "width_px": 1056,
+      "height_px": 163,
+      "aspect_ratio": 6.478528
+    }
+  ],
+  "quality": {
+    "status": "complete",
+    "input_validation": {
+      "poster_spec_valid": true,
+      "semantic_valid": true,
+      "source_hashes_checked": true,
+      "asset_files_checked": true
+    },
+    "coverage": {
+      "selected_visual_count": 3,
+      "registered_asset_count": 3,
+      "registered_visual_ratio": 1.0
+    },
+    "warnings": []
+  }
+}

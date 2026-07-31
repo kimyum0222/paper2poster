@@ -1,0 +1,175 @@
+{
+  "artifact_type": "paper2poster.poster_spec",
+  "schema_version": "2.0.0",
+  "document_id": "sha256:2e663675ae36ad12adb2f5a05281bac2747ecf8d23d92bedd9f937a89fee7136",
+  "source": {
+    "poster_content_path": "poster_content.flow.json",
+    "poster_content_sha256": "ec039107318240abcc52d33236d7999c0dc338a620bda8daa79c02721f646cc8",
+    "poster_content_schema_version": "4.0.0",
+    "poster_narrative_path": "poster_narrative.flow.json",
+    "poster_narrative_sha256": "e1e7347435ee1ee26ba11ef825c879df19592f6799e7eceeeca99cebb7ed4fcd",
+    "poster_narrative_schema_version": "3.0.0"
+  },
+  "provenance": {
+    "method": "agent_reasoning",
+    "module": "poster_layout_planning",
+    "skill": "paper2poster",
+    "skill_version": "1.0.0",
+    "generated_at": "2026-07-31T11:49:52.973637Z"
+  },
+  "layout": {
+    "type": "three_column",
+    "rationale": "The abstract Module 3 layout preserves the rich narrative order before experimental SVG Flow template selection.",
+    "reading_order": [
+      "poster-sec-001",
+      "poster-sec-002",
+      "poster-sec-003",
+      "poster-sec-004"
+    ],
+    "sections": [
+      {
+        "id": "poster-sec-001",
+        "position": "column_1",
+        "priority": "secondary",
+        "space_weight": 2,
+        "order_in_position": 1,
+        "keep_together": true,
+        "composition": "text_only",
+        "visual_text_relation": "stacked",
+        "target_visual_share": "none",
+        "density_target": "medium",
+        "allow_span": 1,
+        "content_order": [
+          "content-0001"
+        ]
+      },
+      {
+        "id": "poster-sec-002",
+        "position": "column_1",
+        "priority": "primary",
+        "space_weight": 3,
+        "order_in_position": 2,
+        "keep_together": true,
+        "composition": "text_only",
+        "visual_text_relation": "stacked",
+        "target_visual_share": "none",
+        "density_target": "high",
+        "allow_span": 1,
+        "content_order": [
+          "content-0002",
+          "content-0003",
+          "content-0004"
+        ]
+      },
+      {
+        "id": "poster-sec-003",
+        "position": "column_2",
+        "priority": "primary",
+        "space_weight": 3,
+        "order_in_position": 1,
+        "keep_together": true,
+        "composition": "comparison_pair",
+        "visual_text_relation": "grid",
+        "target_visual_share": "dominant",
+        "density_target": "high",
+        "allow_span": 1,
+        "content_order": [
+          "content-0005",
+          "fig-0002",
+          "content-0006",
+          "tbl-0003",
+          "content-0007"
+        ]
+      },
+      {
+        "id": "poster-sec-004",
+        "position": "column_3",
+        "priority": "secondary",
+        "space_weight": 2,
+        "order_in_position": 1,
+        "keep_together": true,
+        "composition": "text_only",
+        "visual_text_relation": "stacked",
+        "target_visual_share": "none",
+        "density_target": "medium",
+        "allow_span": 1,
+        "content_order": [
+          "content-0008",
+          "content-0009",
+          "content-0010"
+        ]
+      }
+    ]
+  },
+  "visual_elements": [
+    {
+      "source_id": "fig-0002",
+      "section_id": "poster-sec-003",
+      "caption_block_id": "content-0006",
+      "display_role": "primary_evidence",
+      "size_level": "hero",
+      "caption_position": "below",
+      "order_in_section": 1
+    },
+    {
+      "source_id": "tbl-0003",
+      "section_id": "poster-sec-003",
+      "caption_block_id": "content-0007",
+      "display_role": "comparison",
+      "size_level": "large",
+      "caption_position": "below",
+      "order_in_section": 2
+    }
+  ],
+  "rendering_hints": {
+    "orientation": "landscape",
+    "reading_direction": "left_to_right",
+    "density": "balanced",
+    "section_gap_level": "small",
+    "content_overflow_policy": "fail"
+  },
+  "quality": {
+    "status": "degraded",
+    "input_validation": {
+      "content_valid": true,
+      "narrative_valid": true,
+      "input_hashes_checked": true
+    },
+    "coverage": {
+      "section_count": 4,
+      "allocated_section_count": 4,
+      "visual_count": 2,
+      "allocated_visual_count": 2,
+      "positions_used": [
+        "column_1",
+        "column_2",
+        "column_3"
+      ],
+      "hero_visual_count": 1,
+      "multi_visual_section_count": 1,
+      "content_order_complete_ratio": 1.0,
+      "allocated_section_ratio": 1.0,
+      "allocated_visual_ratio": 1.0
+    },
+    "warnings": [
+      {
+        "code": "SPARSE_HIGH_IMPORTANCE_SECTION",
+        "severity": "warning",
+        "message": "poster-sec-001 should use multiple complementary grounded block types when sources support them",
+        "source_ids": []
+      },
+      {
+        "code": "UNNECESSARY_INSUFFICIENT_STATUS",
+        "severity": "warning",
+        "message": "block meets the advisory minimum",
+        "source_ids": []
+      },
+      {
+        "code": "POSTER_IDENTITY_AFFILIATIONS_MISSING",
+        "severity": "warning",
+        "message": "Poster identity metadata is incomplete; no value was invented",
+        "source_ids": []
+      }
+    ]
+  }
+}

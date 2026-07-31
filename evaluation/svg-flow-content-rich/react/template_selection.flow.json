@@ -1,0 +1,52 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.template_selection",
+  "schema_version": "1.1.0",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "source": {
+    "poster_narrative": {
+      "path": "poster_narrative.flow.json",
+      "sha256": "a573bd72191216088c23372d2646031a235435517d314ea26b4da9feac6ba798",
+      "schema_version": "3.0.0",
+      "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69"
+    },
+    "poster_content": {
+      "path": "poster_content.flow.json",
+      "sha256": "59dcdc1af35666afd4dffa65b3797a85a6dbdd2d64c419efc91ca10ec2302d6d",
+      "schema_version": "4.0.0",
+      "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69"
+    },
+    "poster_spec": {
+      "path": "poster_spec.flow.json",
+      "sha256": "412639c3c7de034360b7abbcf798d4c7e3b6d1092bbb5e9f9c637f2633625b24",
+      "schema_version": "2.0.0",
+      "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69"
+    },
+    "poster_assets": {
+      "path": "poster_assets.flow.json",
+      "sha256": "63d6fa3e46a20dd22bd2efeb87f81b96e7fa453966e9b997696d3ba063ba8332",
+      "schema_version": "1.0.0",
+      "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69"
+    },
+    "template_catalog": {
+      "path": "template_catalog.rich.json",
+      "sha256": "5eda9d2fec3eb57373061d1ee4bce219c30c62b1ca1a28b189dcc232744cb6ac",
+      "schema_version": "1.1.0",
+      "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69"
+    }
+  },
+  "selected_template_id": "central_hero_v2",
+  "selected_template_version": "2.0.0",
+  "template_family": "central-hero",
+  "matched_content_roles": [
+    "paper_overview",
+    "core_contribution",
+    "why_it_works",
+    "design_rationale",
+    "evidence_interpretation",
+    "practical_implication",
+    "limitation",
+    "takeaway"
+  ],
+  "rationale": "The central-hero topology gives the grounded interaction trajectory the focal method position while keeping overview and evidence in independent reading columns.",
+  "warnings": []
+}

@@ -7,9 +7,15 @@ from pathlib import Path
 from typing import Any
 import xml.etree.ElementTree as ET
 
-from .models import SCHEMA_VERSION, ParsedTemplate, ValidationIssue
+from .models import (
+    RICH_SCHEMA_VERSION,
+    SCHEMA_VERSION,
+    ParsedTemplate,
+    ValidationIssue,
+)
 from .template_parser import (
     PARSED_SCHEMA_PATH,
+    RICH_PARSED_SCHEMA_PATH,
     SVG_NS,
     _json_schema_issues,
     _load_svg,
@@ -19,6 +25,11 @@ from .template_parser import (
 
 FLOW_LAYOUT_SCHEMA_PATH = (
     Path(__file__).resolve().parent / "schemas" / "flow-layout.schema.json"
+)
+RICH_FLOW_LAYOUT_SCHEMA_PATH = (
+    Path(__file__).resolve().parent
+    / "schemas"
+    / "flow-layout-rich.schema.json"
 )
 TOLERANCE = 0.02
 
@@ -48,12 +59,21 @@ def _inside(
 
 def validate_parsed_template(value: dict[str, Any]) -> dict[str, Any]:
     """Validate a serialized parsed-template artifact."""
-    errors = _json_schema_issues(value, PARSED_SCHEMA_PATH)
+    parsed_schema = (
+        RICH_PARSED_SCHEMA_PATH
+        if value.get("schema_version") == "1.1.0"
+        else PARSED_SCHEMA_PATH
+    )
+    errors = _json_schema_issues(value, parsed_schema)
     return {
         "artifact_type": (
             "paper2poster.experimental.svg_flow.template_validation_report"
         ),
-        "schema_version": SCHEMA_VERSION,
+        "schema_version": (
+            RICH_SCHEMA_VERSION
+            if value.get("schema_version") == RICH_SCHEMA_VERSION
+            else SCHEMA_VERSION
+        ),
         "valid": not errors,
         "errors": [issue.as_dict() for issue in errors],
         "warnings": [],
@@ -65,7 +85,12 @@ def validate_flow_layout(
     template: ParsedTemplate,
 ) -> dict[str, Any]:
     """Check schema, bounds, flow continuity, anchoring, and feasibility."""
-    errors = _json_schema_issues(layout, FLOW_LAYOUT_SCHEMA_PATH)
+    layout_schema = (
+        RICH_FLOW_LAYOUT_SCHEMA_PATH
+        if layout.get("schema_version") == "1.1.0"
+        else FLOW_LAYOUT_SCHEMA_PATH
+    )
+    errors = _json_schema_issues(layout, layout_schema)
     warnings: list[ValidationIssue] = []
     canvas = (0.0, 0.0, template.canvas.width, template.canvas.height)
     slots = layout.get("slots", [])
@@ -159,6 +184,11 @@ def validate_flow_layout(
                         "flow slot bbox exceeds its flow group",
                     )
                 )
+            collapsed = box[3] <= TOLERANCE and not slot.get(
+                "measurement", {}
+            ).get("assigned")
+            if collapsed:
+                continue
             if previous is not None:
                 previous_box = _box(previous["bbox"])
                 expected_y = previous_box[1] + previous_box[3] + actual_gap
@@ -212,7 +242,11 @@ def validate_flow_layout(
         "artifact_type": (
             "paper2poster.experimental.svg_flow.layout_validation_report"
         ),
-        "schema_version": SCHEMA_VERSION,
+        "schema_version": (
+            RICH_SCHEMA_VERSION
+            if layout.get("schema_version") == RICH_SCHEMA_VERSION
+            else SCHEMA_VERSION
+        ),
         "document_id": layout.get("document_id"),
         "target_artifact_type": layout.get("artifact_type"),
         "valid": not errors,
