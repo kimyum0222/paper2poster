@@ -1,0 +1,303 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://paper2poster.local/schemas/experimental/svg-flow/template-manifest.schema.json",
+  "title": "Paper2Poster experimental SVG flow template manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "artifact_type",
+    "schema_version",
+    "protocol_version",
+    "template_id",
+    "template_version",
+    "canvas",
+    "surface_policy",
+    "content_policy",
+    "typography",
+    "flow_groups",
+    "slots"
+  ],
+  "properties": {
+    "artifact_type": {
+      "const": "paper2poster.experimental.svg_flow.template_manifest"
+    },
+    "schema_version": {"const": "1.4.0"},
+    "protocol_version": {"const": "1.0.0"},
+    "template_id": {"type": "string", "pattern": "^[a-z][a-z0-9_-]+$"},
+    "template_version": {"type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$"},
+    "canvas": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["unit"],
+      "properties": {
+        "unit": {"enum": ["mm", "cm", "in", "pt", "px"]}
+      }
+    },
+    "surface_policy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "content_slot_fill",
+        "require_opaque_content_surface"
+      ],
+      "properties": {
+        "content_slot_fill": {"const": "#ffffff"},
+        "require_opaque_content_surface": {"const": true}
+      }
+    },
+    "content_policy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "require_exact_module3_text",
+        "allow_compression",
+        "fit_assigned_slots_to_content",
+        "max_internal_blank_height",
+        "max_internal_blank_ratio"
+      ],
+      "properties": {
+        "require_exact_module3_text": {"type": "boolean"},
+        "allow_compression": {"type": "boolean"},
+        "fit_assigned_slots_to_content": {"type": "boolean"},
+        "max_internal_blank_height": {
+          "type": "number",
+          "minimum": 0
+        },
+        "max_internal_blank_ratio": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      }
+    },
+    "typography": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "font_family",
+        "section_title_size_pt",
+        "section_title_font_weight",
+        "section_title_alignment",
+        "body_size_pt",
+        "caption_size_pt",
+        "header_title_size_pt",
+        "header_title_font_weight",
+        "header_author_min_size_pt",
+        "header_author_max_size_pt",
+        "header_affiliation_size_pt",
+        "header_max_title_lines",
+        "header_vertical_fill_min_ratio"
+      ],
+      "properties": {
+        "font_family": {"type": "string", "minLength": 1},
+        "section_title_size_pt": {"type": "number", "minimum": 32},
+        "section_title_font_weight": {
+          "type": "integer",
+          "minimum": 400,
+          "maximum": 900,
+          "multipleOf": 100
+        },
+        "section_title_alignment": {
+          "enum": ["left", "center", "right"]
+        },
+        "body_size_pt": {"type": "number", "minimum": 24},
+        "caption_size_pt": {"type": "number", "minimum": 18},
+        "header_title_size_pt": {"type": "number", "minimum": 64},
+        "header_title_font_weight": {
+          "type": "integer",
+          "minimum": 400,
+          "maximum": 900,
+          "multipleOf": 100
+        },
+        "header_author_min_size_pt": {"type": "number", "minimum": 24},
+        "header_author_max_size_pt": {"type": "number", "minimum": 24},
+        "header_affiliation_size_pt": {"type": "number", "minimum": 18},
+        "header_max_title_lines": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 3
+        },
+        "header_vertical_fill_min_ratio": {
+          "type": "number",
+          "minimum": 0.5,
+          "maximum": 0.95
+        }
+      }
+    },
+    "flow_groups": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "column_id",
+          "slot_ids",
+          "gap",
+          "min_gap",
+          "max_gap"
+        ],
+        "properties": {
+          "id": {"$ref": "#/$defs/id"},
+          "column_id": {"$ref": "#/$defs/id"},
+          "slot_ids": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {"$ref": "#/$defs/id"}
+          },
+          "gap": {"type": "number", "minimum": 0},
+          "min_gap": {"type": "number", "minimum": 0},
+          "max_gap": {"type": "number", "minimum": 0}
+        }
+      }
+    },
+    "slots": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"$ref": "#/$defs/slot"}
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Za-z][A-Za-z0-9_-]*$"
+    },
+    "nonnegative": {"type": "number", "minimum": 0},
+    "positive": {"type": "number", "exclusiveMinimum": 0},
+    "text_budget": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "min_words",
+        "target_words",
+        "max_words",
+        "max_lines",
+        "max_bullets",
+        "required"
+      ],
+      "properties": {
+        "min_words": {"type": "integer", "minimum": 0},
+        "target_words": {"type": "integer", "minimum": 0},
+        "max_words": {"type": "integer", "minimum": 0},
+        "max_lines": {"type": "integer", "minimum": 1},
+        "max_bullets": {"type": "integer", "minimum": 0},
+        "required": {"type": "boolean"}
+      }
+    },
+    "height": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "min_height",
+        "max_height",
+        "grow_weight",
+        "shrink_weight"
+      ],
+      "properties": {
+        "min_height": {"$ref": "#/$defs/positive"},
+        "max_height": {"$ref": "#/$defs/positive"},
+        "grow_weight": {"$ref": "#/$defs/nonnegative"},
+        "shrink_weight": {"$ref": "#/$defs/nonnegative"}
+      }
+    },
+    "figure": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "min_readable_height",
+        "max_height",
+        "allow_supporting_shrink"
+      ],
+      "properties": {
+        "min_readable_height": {"$ref": "#/$defs/positive"},
+        "max_height": {"$ref": "#/$defs/positive"},
+        "allow_supporting_shrink": {"type": "boolean"}
+      }
+    },
+    "slot": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "placement",
+        "span",
+        "priority",
+        "allowed_content",
+        "text_budget",
+        "height",
+        "figure",
+        "padding",
+        "internal_gap"
+      ],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "placement": {"enum": ["anchored", "flow"]},
+        "column_id": {
+          "oneOf": [{"$ref": "#/$defs/id"}, {"type": "null"}]
+        },
+        "flow_group_id": {
+          "oneOf": [{"$ref": "#/$defs/id"}, {"type": "null"}]
+        },
+        "order": {
+          "oneOf": [
+            {"type": "integer", "minimum": 1},
+            {"type": "null"}
+          ]
+        },
+        "span": {"type": "integer", "minimum": 1, "maximum": 3},
+        "priority": {
+          "enum": ["supporting", "secondary", "primary", "hero"]
+        },
+        "allowed_content": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "enum": ["text", "figure", "figure_text", "result_highlight"]
+          }
+        },
+        "max_visuals": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "text_budget": {"$ref": "#/$defs/text_budget"},
+        "height": {"$ref": "#/$defs/height"},
+        "figure": {"$ref": "#/$defs/figure"},
+        "padding": {"$ref": "#/$defs/nonnegative"},
+        "internal_gap": {"$ref": "#/$defs/nonnegative"}
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {"placement": {"const": "flow"}},
+            "required": ["placement"]
+          },
+          "then": {
+            "required": ["column_id", "flow_group_id", "order"],
+            "properties": {
+              "column_id": {"$ref": "#/$defs/id"},
+              "flow_group_id": {"$ref": "#/$defs/id"},
+              "order": {"type": "integer", "minimum": 1}
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {"placement": {"const": "anchored"}},
+            "required": ["placement"]
+          },
+          "then": {
+            "properties": {
+              "column_id": {"type": "null"},
+              "flow_group_id": {"type": "null"},
+              "order": {"type": "null"}
+            }
+          }
+        }
+      ]
+    }
+  }
+}

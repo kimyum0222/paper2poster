@@ -1,0 +1,35 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.slot_assignment",
+  "schema_version": "1.0.0",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "inputs": {
+    "poster_spec": "../../../../evaluation/full-pipeline/react/output/poster_spec.json",
+    "poster_content": "../../../../evaluation/full-pipeline/react/output/poster_content.json",
+    "poster_assets": "../../../../evaluation/full-pipeline/react/output/poster_assets.json"
+  },
+  "slot_assignments": [
+    {
+      "slot_id": "context-slot",
+      "section_id": "poster-sec-002",
+      "content_type": "text"
+    },
+    {
+      "slot_id": "failure-slot",
+      "section_id": "poster-sec-004",
+      "content_type": "figure_text",
+      "source_id": "tbl-0002"
+    },
+    {
+      "slot_id": "method-slot",
+      "section_id": "poster-sec-001",
+      "content_type": "figure_text",
+      "source_id": "fig-0001"
+    },
+    {
+      "slot_id": "result-slot",
+      "section_id": "poster-sec-003",
+      "content_type": "figure_text",
+      "source_id": "tbl-0001"
+    }
+  ]
+}

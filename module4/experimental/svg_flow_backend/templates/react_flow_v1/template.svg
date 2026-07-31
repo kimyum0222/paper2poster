@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1189mm"
+     height="841mm"
+     viewBox="0 0 1189 841"
+     role="img"
+     aria-label="Blank ReAct three-column blue-and-white flow template"
+     data-p2p-template-id="react_flow_v1"
+     data-p2p-template-version="1.7.0"
+     data-p2p-protocol-version="1.0.0">
+  <!--
+    Visual direction: a full-width navy identity band, three editorial
+    columns, and independent blue-titled white content surfaces. The surface
+    rectangles marked data-p2p-slot-box are deliberately opaque white so
+    white-background paper figures blend into the poster without color seams.
+  -->
+  <rect x="0" y="0" width="1189" height="841" fill="#ffffff"/>
+
+  <rect x="0" y="0" width="1189" height="132" fill="#2f568f"/>
+  <rect x="0" y="124" width="1189" height="8" fill="#244878"/>
+  <circle cx="1138" cy="34" r="48" fill="#ffffff" opacity="0.05"/>
+  <g id="header-slot"
+     data-p2p-slot="true"
+     data-p2p-slot-id="header-slot"
+     data-p2p-placement="anchored">
+    <rect x="0" y="0" width="1189" height="132"
+          fill="none" stroke="none"
+          data-p2p-slot-box="true"/>
+  </g>
+
+  <!-- Column boxes are structural markers, not tinted panels. -->
+  <rect x="20" y="140" width="372.333" height="681"
+        fill="#ffffff" stroke="none"
+        data-p2p-column-id="column-left"
+        data-p2p-column-box="true"/>
+  <rect x="408.333" y="140" width="372.333" height="681"
+        fill="#ffffff" stroke="none"
+        data-p2p-column-id="column-center"
+        data-p2p-column-box="true"/>
+  <rect x="796.666" y="140" width="372.333" height="681"
+        fill="#ffffff" stroke="none"
+        data-p2p-column-id="column-right"
+        data-p2p-column-box="true"/>
+
+  <rect x="20" y="140" width="372.333" height="681"
+        fill="none" stroke="none"
+        data-p2p-flow-group-id="left-flow"
+        data-p2p-flow-group-box="true"/>
+  <rect x="408.333" y="140" width="372.333" height="681"
+        fill="none" stroke="none"
+        data-p2p-flow-group-id="center-flow"
+        data-p2p-flow-group-box="true"/>
+  <rect x="796.666" y="140" width="372.333" height="681"
+        fill="none" stroke="none"
+        data-p2p-flow-group-id="right-flow"
+        data-p2p-flow-group-box="true"/>
+
+  <!-- Left column: concise context over supporting evidence. -->
+  <g id="context-slot"
+     data-p2p-slot="true"
+     data-p2p-slot-id="context-slot"
+     data-p2p-placement="flow">
+    <rect x="20" y="140" width="372.333" height="70" rx="3"
+          fill="#ffffff" stroke="#2f568f" stroke-width="2.2"
+          data-p2p-slot-box="true"/>
+    <rect x="20" y="140" width="372.333" height="24" rx="2"
+          fill="#2f568f" data-p2p-slot-decoration="top-bar"/>
+  </g>
+  <g id="failure-slot"
+     data-p2p-slot="true"
+     data-p2p-slot-id="failure-slot"
+     data-p2p-placement="flow">
+    <rect x="20" y="218" width="372.333" height="140" rx="3"
+          fill="#ffffff" stroke="#2f568f" stroke-width="2.2"
+          data-p2p-slot-box="true"/>
+    <rect x="20" y="218" width="372.333" height="24" rx="2"
+          fill="#2f568f" data-p2p-slot-decoration="top-bar"/>
+  </g>
+
+  <!-- Center column: visually dominant method/hero region. -->
+  <g id="method-slot"
+     data-p2p-slot="true"
+     data-p2p-slot-id="method-slot"
+     data-p2p-placement="flow">
+    <rect x="408.333" y="140" width="372.333" height="390" rx="3"
+          fill="#ffffff" stroke="#244878" stroke-width="2.8"
+          data-p2p-slot-box="true"/>
+    <rect x="408.333" y="140" width="372.333" height="27" rx="2"
+          fill="#244878" data-p2p-slot-decoration="top-bar"/>
+  </g>
+  <g id="mechanism-slot"
+     data-p2p-slot="true"
+     data-p2p-slot-id="mechanism-slot"
+     data-p2p-placement="flow">
+    <rect x="408.333" y="538" width="372.333" height="70" rx="3"
+          fill="#ffffff" stroke="#2f568f" stroke-width="2.2"
+          data-p2p-slot-box="true"/>
+    <rect x="408.333" y="538" width="372.333" height="24" rx="2"
+          fill="#2f568f" data-p2p-slot-decoration="top-bar"/>
+  </g>
+
+  <!-- Right column: result-led stack with two follow-up regions. -->
+  <g id="result-slot"
+     data-p2p-slot="true"
+     data-p2p-slot-id="result-slot"
+     data-p2p-placement="flow">
+    <rect x="796.666" y="140" width="372.333" height="310" rx="3"
+          fill="#ffffff" stroke="#244878" stroke-width="2.8"
+          data-p2p-slot-box="true"/>
+    <rect x="796.666" y="140" width="372.333" height="27" rx="2"
+          fill="#244878" data-p2p-slot-decoration="top-bar"/>
+  </g>
+  <g id="evidence-slot"
+     data-p2p-slot="true"
+     data-p2p-slot-id="evidence-slot"
+     data-p2p-placement="flow">
+    <rect x="796.666" y="458" width="372.333" height="70" rx="3"
+          fill="#ffffff" stroke="#2f568f" stroke-width="2.2"
+          data-p2p-slot-box="true"/>
+    <rect x="796.666" y="458" width="372.333" height="24" rx="2"
+          fill="#2f568f" data-p2p-slot-decoration="top-bar"/>
+  </g>
+  <g id="takeaway-slot"
+     data-p2p-slot="true"
+     data-p2p-slot-id="takeaway-slot"
+     data-p2p-placement="flow">
+    <rect x="796.666" y="536" width="372.333" height="60" rx="3"
+          fill="#ffffff" stroke="#2f568f" stroke-width="2.2"
+          data-p2p-slot-box="true"/>
+    <rect x="796.666" y="536" width="372.333" height="24" rx="2"
+          fill="#2f568f" data-p2p-slot-decoration="top-bar"/>
+  </g>
+
+  <!-- Optional publication/institution marks. Hidden when metadata has none. -->
+  <g id="brand-footer-slot"
+     data-p2p-slot="true"
+     data-p2p-slot-id="brand-footer-slot"
+     data-p2p-placement="anchored">
+    <rect x="20" y="747" width="180" height="74"
+          fill="none" stroke="none"
+          data-p2p-slot-box="true"/>
+  </g>
+</svg>

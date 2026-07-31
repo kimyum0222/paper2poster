@@ -1,0 +1,129 @@
+{
+  "artifact_type": "paper2poster.render_report",
+  "schema_version": "2.0.0",
+  "document_id": "sha256:2e663675ae36ad12adb2f5a05281bac2747ecf8d23d92bedd9f937a89fee7136",
+  "validation_mode": "full",
+  "source": {
+    "svg_path": "evaluation/full-pipeline/llama/output/poster.svg",
+    "svg_sha256": "38b5eb8caa6eae9ec831a1f477c2552befb08e83d12af6010ee01fb1488cc8f0",
+    "layout_path": "evaluation/full-pipeline/llama/output/layout.json",
+    "layout_sha256": "6826ecb64f7019ed45bb1ac955b99cdea72bf515f4e56bf04c2c1be7205b532d",
+    "layout_schema_version": "2.1.0",
+    "template_path": "module4/templates/three_column/template.json",
+    "template_sha256": "bb5b4e10d97b1d25d478e191adf78e2fb20512ae1f598792a5f3c57d6deef22b",
+    "template_schema_version": "3.0.0",
+    "template_id": "three_column",
+    "template_version": "2.0.0",
+    "text_layout_path": "evaluation/full-pipeline/llama/output/text_layout.json",
+    "text_layout_sha256": "160bbfef85f33c1373615e2cb609eb203a02fe9d6fa58aa847d9c954f2fbd3ab",
+    "text_layout_schema_version": "2.0.0",
+    "poster_content_path": "evaluation/full-pipeline/llama/output/poster_content.json",
+    "poster_content_sha256": "1a1c5a45d18ead427c6a7e98d088f0ee7dc85750e53895e343ad3081bd89c445",
+    "poster_content_schema_version": "3.0.0",
+    "poster_assets_path": "evaluation/full-pipeline/llama/output/poster_assets.json",
+    "poster_assets_sha256": "9bf2d43250fc690e299692bf1ee9ecec89980f9480d4cb31808304ec9c551f30",
+    "poster_assets_schema_version": "1.0.0",
+    "render_manifest_path": "evaluation/full-pipeline/llama/output/render_manifest.json",
+    "render_manifest_sha256": "fd8aa509c857d902c72330cb8148ec8f345797f7bbd11843e28649360ac3eb08",
+    "render_manifest_schema_version": "3.0.0"
+  },
+  "provenance": {
+    "method": "deterministic_render_validation",
+    "module": "poster_render_validator",
+    "skill": "paper2poster",
+    "skill_version": "1.0.0",
+    "generated_at": "2026-07-29T05:30:22.278199Z"
+  },
+  "valid": true,
+  "status": "passed",
+  "checks": {
+    "svg_validity": {
+      "status": "passed",
+      "parsed": true,
+      "tracked_element_count": 14,
+      "issue_count": 0
+    },
+    "bounds": {
+      "status": "passed",
+      "checked_element_count": 14,
+      "out_of_bounds_count": 0,
+      "issue_count": 0
+    },
+    "overlaps": {
+      "status": "passed",
+      "checked_pair_count": 36,
+      "overlap_count": 0,
+      "issue_count": 0
+    },
+    "images": {
+      "status": "passed",
+      "expected_visual_count": 2,
+      "rendered_visual_count": 2,
+      "image_reference_count": 2,
+      "missing_count": 0,
+      "issue_count": 0
+    },
+    "text_overflow": {
+      "status": "passed",
+      "expected_region_count": 7,
+      "checked_text_element_count": 7,
+      "overflow_count": 0,
+      "issue_count": 0
+    },
+    "font_sizes": {
+      "status": "passed",
+      "checked_count": 12,
+      "failed_count": 0,
+      "issue_count": 0
+    },
+    "image_coverage": {
+      "status": "passed",
+      "checked_count": 2,
+      "failed_count": 0,
+      "issue_count": 0
+    },
+    "asset_hashes": {
+      "status": "passed",
+      "checked_count": 2,
+      "failed_count": 0,
+      "issue_count": 0
+    },
+    "section_occupancy": {
+      "status": "passed",
+      "checked_count": 5,
+      "failed_count": 0,
+      "issue_count": 2
+    },
+    "template_composition": {
+      "status": "passed",
+      "checked_count": 9,
+      "failed_count": 0,
+      "issue_count": 0
+    }
+  },
+  "issues": [
+    {
+      "code": "LOW_SECTION_OCCUPANCY",
+      "severity": "warning",
+      "check": "section_occupancy",
+      "message": "section occupancy 0.255 is below 0.300",
+      "element_id": "render-section-003",
+      "layout_id": "poster-sec-003",
+      "section_id": "poster-sec-003"
+    },
+    {
+      "code": "LOW_SECTION_OCCUPANCY",
+      "severity": "warning",
+      "check": "section_occupancy",
+      "message": "section occupancy 0.219 is below 0.300",
+      "element_id": "render-section-004",
+      "layout_id": "poster-sec-004",
+      "section_id": "poster-sec-004"
+    }
+  ],
+  "summary": {
+    "error_count": 0,
+    "warning_count": 2,
+    "failed_check_count": 0
+  }
+}

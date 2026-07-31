@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1189mm" height="841mm" viewBox="0 0 1189 841"
+     role="img" aria-label="A0 method-heavy blue and white SVG flow template"
+     data-p2p-template-id="method_heavy_v1"
+     data-p2p-template-version="1.0.0"
+     data-p2p-protocol-version="1.0.0">
+  <rect x="0" y="0" width="1189" height="841" fill="#ffffff"/>
+  <rect x="0" y="0" width="1189" height="132" fill="#294f86"/>
+  <rect x="0" y="124" width="1189" height="8" fill="#1e3e6b"/>
+  <circle cx="1138" cy="34" r="48" fill="#ffffff" opacity="0.05"/>
+  <g id="header-slot" data-p2p-slot="true"
+     data-p2p-slot-id="header-slot" data-p2p-placement="anchored">
+    <rect x="0" y="0" width="1189" height="132" fill="none"
+          stroke="none" data-p2p-slot-box="true"/>
+  </g>
+
+  <rect x="20" y="140" width="330" height="681" fill="#ffffff"
+        stroke="none" data-p2p-column-id="column-left"
+        data-p2p-column-box="true"/>
+  <rect x="366" y="140" width="456" height="681" fill="#ffffff"
+        stroke="none" data-p2p-column-id="column-center"
+        data-p2p-column-box="true"/>
+  <rect x="838" y="140" width="331" height="681" fill="#ffffff"
+        stroke="none" data-p2p-column-id="column-right"
+        data-p2p-column-box="true"/>
+  <rect x="20" y="140" width="330" height="681" fill="none" stroke="none"
+        data-p2p-flow-group-id="left-flow"
+        data-p2p-flow-group-box="true"/>
+  <rect x="366" y="140" width="456" height="681" fill="none" stroke="none"
+        data-p2p-flow-group-id="center-flow"
+        data-p2p-flow-group-box="true"/>
+  <rect x="838" y="140" width="331" height="681" fill="none" stroke="none"
+        data-p2p-flow-group-id="right-flow"
+        data-p2p-flow-group-box="true"/>
+
+  <g id="problem-slot" data-p2p-slot="true"
+     data-p2p-slot-id="problem-slot" data-p2p-placement="flow">
+    <rect x="20" y="140" width="330" height="150" rx="3"
+          fill="#ffffff" stroke="#294f86" stroke-width="2.2"
+          data-p2p-slot-box="true"/>
+    <rect x="20" y="140" width="330" height="24" rx="2"
+          fill="#294f86" data-p2p-slot-decoration="top-bar"/>
+  </g>
+  <g id="context-slot" data-p2p-slot="true"
+     data-p2p-slot-id="context-slot" data-p2p-placement="flow">
+    <rect x="20" y="298" width="330" height="100" rx="3"
+          fill="#ffffff" stroke="#5477a5" stroke-width="2.2"
+          data-p2p-slot-box="true"/>
+    <rect x="20" y="298" width="330" height="24" rx="2"
+          fill="#5477a5" data-p2p-slot-decoration="top-bar"/>
+  </g>
+
+  <g id="method-hero-slot" data-p2p-slot="true"
+     data-p2p-slot-id="method-hero-slot" data-p2p-placement="flow">
+    <rect x="366" y="140" width="456" height="350" rx="3"
+          fill="#ffffff" stroke="#1e3e6b" stroke-width="2.8"
+          data-p2p-slot-box="true"/>
+    <rect x="366" y="140" width="456" height="27" rx="2"
+          fill="#1e3e6b" data-p2p-slot-decoration="top-bar"/>
+  </g>
+  <g id="method-detail-slot" data-p2p-slot="true"
+     data-p2p-slot-id="method-detail-slot" data-p2p-placement="flow">
+    <rect x="366" y="498" width="456" height="110" rx="3"
+          fill="#ffffff" stroke="#294f86" stroke-width="2.2"
+          data-p2p-slot-box="true"/>
+    <rect x="366" y="498" width="456" height="24" rx="2"
+          fill="#294f86" data-p2p-slot-decoration="top-bar"/>
+  </g>
+
+  <g id="result-grid-slot" data-p2p-slot="true"
+     data-p2p-slot-id="result-grid-slot" data-p2p-placement="flow">
+    <rect x="838" y="140" width="331" height="250" rx="3"
+          fill="#ffffff" stroke="#1e3e6b" stroke-width="2.8"
+          data-p2p-slot-box="true"/>
+    <rect x="838" y="140" width="331" height="27" rx="2"
+          fill="#1e3e6b" data-p2p-slot-decoration="top-bar"/>
+  </g>
+  <g id="takeaway-slot" data-p2p-slot="true"
+     data-p2p-slot-id="takeaway-slot" data-p2p-placement="flow">
+    <rect x="838" y="398" width="331" height="90" rx="3"
+          fill="#ffffff" stroke="#5477a5" stroke-width="2.2"
+          data-p2p-slot-box="true"/>
+    <rect x="838" y="398" width="331" height="24" rx="2"
+          fill="#5477a5" data-p2p-slot-decoration="top-bar"/>
+  </g>
+
+  <g id="brand-footer-slot" data-p2p-slot="true"
+     data-p2p-slot-id="brand-footer-slot" data-p2p-placement="anchored">
+    <rect x="20" y="747" width="180" height="74" fill="none"
+          stroke="none" data-p2p-slot-box="true"/>
+  </g>
+</svg>

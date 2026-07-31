@@ -1,0 +1,1188 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.flow_text_layout",
+  "schema_version": "1.0.0",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "source": {
+    "slot_assignment": {
+      "path": "slot_assignment.json",
+      "sha256": "6facef712f498c689b62232e7f47b24f0af5eccf64d112021cb6befa1d7a1abd"
+    },
+    "flow_layout": {
+      "path": "flow_layout.json",
+      "sha256": "b6c92b2d6606bb9942f04456d3f4c4883874e6629919423b0e17cd57c5d9d646"
+    },
+    "fitted_content": {
+      "path": "fitted_poster_content.json",
+      "sha256": "595ce6ff89c9a167685babe6d4693e38619f52ff9f74efe00668335ff6ebbf47"
+    },
+    "poster_content_identity": {
+      "path": "poster_content.json",
+      "sha256": "120eef4366c04376d969959b61857b085cd4e11c80004dc68ad9ad9d68ea1697"
+    }
+  },
+  "provenance": {
+    "method": "deterministic_flow_typography",
+    "module": "experimental_svg_flow_typography",
+    "skill": "paper2poster",
+    "skill_version": "1.0.0",
+    "generated_at": "2026-07-30T15:22:11.850918Z"
+  },
+  "template": {
+    "template_id": "react_flow_v1",
+    "template_version": "1.7.0"
+  },
+  "coordinate_system": {
+    "origin": "top_left",
+    "geometry_unit": "mm",
+    "font_unit": "pt"
+  },
+  "measurement": {
+    "engine": "unicode_width_estimator",
+    "engine_version": "1.0.0",
+    "mode": "estimated",
+    "font_dependency": "none",
+    "design_system_id": "paper2poster.a0",
+    "design_system_version": "1.0.0",
+    "font_roles": {
+      "poster_title": {
+        "default_size_pt": 80.0,
+        "minimum_size_pt": 72.0
+      },
+      "section_header": {
+        "default_size_pt": 36.0,
+        "minimum_size_pt": 32.0
+      },
+      "body": {
+        "default_size_pt": 24.0,
+        "minimum_size_pt": 24.0
+      },
+      "bullet": {
+        "default_size_pt": 24.0,
+        "minimum_size_pt": 24.0
+      },
+      "caption": {
+        "default_size_pt": 18.0,
+        "minimum_size_pt": 18.0
+      }
+    },
+    "flow_typography_policy": {
+      "font_family": "Arial Unicode MS",
+      "section_title_size_pt": 48,
+      "section_title_font_weight": 800,
+      "section_title_alignment": "center",
+      "body_size_pt": 36,
+      "caption_size_pt": 28,
+      "header_title_size_pt": 96,
+      "header_title_font_weight": 800,
+      "header_author_min_size_pt": 48,
+      "header_author_max_size_pt": 56,
+      "header_affiliation_size_pt": 30,
+      "header_max_title_lines": 2,
+      "header_vertical_fill_min_ratio": 0.6
+    },
+    "font_size_reduction_used": false
+  },
+  "header": {
+    "slot_id": "header-slot",
+    "bbox": {
+      "x": 0.0,
+      "y": 0.0,
+      "width": 1189.0,
+      "height": 132.0
+    },
+    "identity_sha256": "01cf18081c8955a75552aba28b8676a654a4b94de1d44f52456acb88f5c0d79d",
+    "alignment": "center",
+    "vertical_fill_ratio": 0.7791,
+    "typography_policy": {
+      "font_family": "Arial Unicode MS",
+      "section_title_size_pt": 48,
+      "section_title_font_weight": 800,
+      "section_title_alignment": "center",
+      "body_size_pt": 36,
+      "caption_size_pt": 28,
+      "header_title_size_pt": 96,
+      "header_title_font_weight": 800,
+      "header_author_min_size_pt": 48,
+      "header_author_max_size_pt": 56,
+      "header_affiliation_size_pt": 30,
+      "header_max_title_lines": 2,
+      "header_vertical_fill_min_ratio": 0.6
+    },
+    "brand_slot_id": "brand-footer-slot",
+    "logos": [],
+    "blocks": [
+      {
+        "block_type": "TitleBlock",
+        "source_field": "display_title",
+        "values": [
+          "REACT: SYNERGIZING REASONING AND ACTING IN LANGUAGE MODELS"
+        ],
+        "text_block_ids": [
+          "flow-header-title"
+        ],
+        "render_status": "laid_out"
+      },
+      {
+        "block_type": "AuthorBlock",
+        "source_field": "authors",
+        "values": [
+          "Shunyu Yao∗*,1, Jeffrey Zhao2, Dian Yu2, Nan Du2, Izhak Shafran2, Karthik Narasimhan1, Yuan Cao2"
+        ],
+        "text_block_ids": [
+          "flow-header-authors"
+        ],
+        "render_status": "laid_out"
+      },
+      {
+        "block_type": "AffiliationBlock",
+        "source_field": "affiliations",
+        "values": [],
+        "text_block_ids": [],
+        "render_status": "omitted_missing"
+      },
+      {
+        "block_type": "LogoBlock",
+        "source_field": "logos",
+        "values": [],
+        "text_block_ids": [],
+        "render_status": "omitted_missing"
+      }
+    ]
+  },
+  "text_blocks": [
+    {
+      "id": "flow-header-title",
+      "slot_id": "header-slot",
+      "section_id": null,
+      "content_kind": "poster_title",
+      "text": "REACT: SYNERGIZING REASONING AND ACTING IN LANGUAGE MODELS",
+      "source_ids": [
+        "semantic_representation#/metadata/title",
+        "semantic_representation#/metadata/authors"
+      ],
+      "claim_ids": [],
+      "evidence_ids": [],
+      "lineage": null,
+      "bbox": {
+        "x": 44.7094,
+        "y": 14.5768,
+        "width": 1099.5812,
+        "height": 73.152
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_role": "poster_title",
+        "font_size_pt": 96,
+        "default_size_pt": 80.0,
+        "minimum_size_pt": 96,
+        "font_weight": 800,
+        "line_height_pt": 103.68,
+        "alignment": "center",
+        "size_source": "svg_flow_template_policy"
+      },
+      "lines": [
+        "REACT: SYNERGIZING REASONING AND ACTING IN LANGUAGE",
+        "MODELS"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "REACT: SYNERGIZING REASONING AND ACTING IN LANGUAGE",
+          "x": 44.7094,
+          "y": 14.5768,
+          "width": 1099.5812,
+          "height": 36.576
+        },
+        {
+          "line_index": 2,
+          "text": "MODELS",
+          "x": 525.097,
+          "y": 51.1528,
+          "width": 138.8059,
+          "height": 36.576
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "flow-header-authors",
+      "slot_id": "header-slot",
+      "section_id": null,
+      "content_kind": "authors",
+      "text": "Shunyu Yao∗*,1, Jeffrey Zhao2, Dian Yu2, Nan Du2, Izhak Shafran2, Karthik Narasimhan1, Yuan Cao2",
+      "source_ids": [
+        "semantic_representation#/metadata/title",
+        "semantic_representation#/metadata/authors"
+      ],
+      "claim_ids": [],
+      "evidence_ids": [],
+      "lineage": null,
+      "bbox": {
+        "x": 94.0582,
+        "y": 92.7288,
+        "width": 1000.8836,
+        "height": 24.6944
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_role": "body",
+        "font_size_pt": 56.0,
+        "default_size_pt": 24.0,
+        "minimum_size_pt": 48,
+        "font_weight": 600,
+        "line_height_pt": 70.0,
+        "alignment": "center",
+        "size_source": "svg_flow_template_policy"
+      },
+      "lines": [
+        "Shunyu Yao∗*,1, Jeffrey Zhao2, Dian Yu2, Nan Du2, Izhak Shafran2, Karthik Narasimhan1, Yuan Cao2"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Shunyu Yao∗*,1, Jeffrey Zhao2, Dian Yu2, Nan Du2, Izhak Shafran2, Karthik Narasimhan1, Yuan Cao2",
+          "x": 94.0582,
+          "y": 92.7288,
+          "width": 1000.8836,
+          "height": 24.6944
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "flow-text-0001",
+      "slot_id": "context-slot",
+      "section_id": "poster-sec-002",
+      "content_kind": "section_title",
+      "text": "Interleave, Do Not Isolate",
+      "source_ids": [
+        "sec-0002-p0007"
+      ],
+      "claim_ids": [],
+      "evidence_ids": [],
+      "lineage": null,
+      "bbox": {
+        "x": 86.1134,
+        "y": 142.0094,
+        "width": 240.1062,
+        "height": 19.9813
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_role": "section_header",
+        "font_size_pt": 48,
+        "default_size_pt": 36.0,
+        "minimum_size_pt": 48,
+        "font_weight": 800,
+        "line_height_pt": 56.64,
+        "alignment": "center",
+        "size_source": "svg_flow_template_policy"
+      },
+      "lines": [
+        "Interleave, Do Not Isolate"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Interleave, Do Not Isolate",
+          "x": 86.1134,
+          "y": 142.0094,
+          "width": 240.1062,
+          "height": 19.9813
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "flow-text-0002",
+      "slot_id": "context-slot",
+      "section_id": "poster-sec-002",
+      "content_kind": "section_lede",
+      "text": "Thought, action, and observation become one grounded trajectory.",
+      "source_ids": [
+        "sec-0002-p0007"
+      ],
+      "claim_ids": [],
+      "evidence_ids": [],
+      "lineage": {
+        "original_content_block_ids": [
+          "content-0004"
+        ],
+        "compressed": false,
+        "compression_summary": "Unchanged.",
+        "removed_low_priority_content": []
+      },
+      "bbox": {
+        "x": 28.0,
+        "y": 172.9813,
+        "width": 344.0582,
+        "height": 32.512
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_role": "body",
+        "font_size_pt": 36,
+        "default_size_pt": 24.0,
+        "minimum_size_pt": 36,
+        "font_weight": 600,
+        "line_height_pt": 46.08,
+        "alignment": "left",
+        "size_source": "svg_flow_template_policy"
+      },
+      "lines": [
+        "Thought, action, and observation become one grounded",
+        "trajectory."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Thought, action, and observation become one grounded",
+          "x": 28.0,
+          "y": 172.9813,
+          "width": 344.0582,
+          "height": 16.256
+        },
+        {
+          "line_index": 2,
+          "text": "trajectory.",
+          "x": 28.0,
+          "y": 189.2373,
+          "width": 74.4855,
+          "height": 16.256
+        }
+      ],
+      "overflow": false,
+      "content_block_id": "content-0004"
+    },
+    {
+      "id": "flow-text-0003",
+      "slot_id": "failure-slot",
+      "section_id": "poster-sec-004",
+      "content_kind": "section_title",
+      "text": "Complementary Failure Modes",
+      "source_ids": [
+        "sec-0002-p0006"
+      ],
+      "claim_ids": [],
+      "evidence_ids": [],
+      "lineage": null,
+      "bbox": {
+        "x": 78.9277,
+        "y": 223.5027,
+        "width": 254.4775,
+        "height": 19.9813
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_role": "section_header",
+        "font_size_pt": 48,
+        "default_size_pt": 36.0,
+        "minimum_size_pt": 48,
+        "font_weight": 800,
+        "line_height_pt": 56.64,
+        "alignment": "center",
+        "size_source": "svg_flow_template_policy"
+      },
+      "lines": [
+        "Complementary Failure Modes"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Complementary Failure Modes",
+          "x": 78.9277,
+          "y": 223.5027,
+          "width": 254.4775,
+          "height": 19.9813
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "flow-text-0004",
+      "slot_id": "failure-slot",
+      "section_id": "poster-sec-004",
+      "content_kind": "problem_statement",
+      "text": "Reason-only and action-only agents fail in complementary ways.",
+      "source_ids": [
+        "sec-0002-p0006",
+        "tbl-0002"
+      ],
+      "claim_ids": [],
+      "evidence_ids": [],
+      "lineage": {
+        "original_content_block_ids": [
+          "content-0007"
+        ],
+        "compressed": false,
+        "compression_summary": "Unchanged.",
+        "removed_low_priority_content": []
+      },
+      "bbox": {
+        "x": 28.0,
+        "y": 254.4746,
+        "width": 280.7132,
+        "height": 32.512
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_role": "body",
+        "font_size_pt": 36,
+        "default_size_pt": 24.0,
+        "minimum_size_pt": 36,
+        "font_weight": 600,
+        "line_height_pt": 46.08,
+        "alignment": "left",
+        "size_source": "svg_flow_template_policy"
+      },
+      "lines": [
+        "Reason-only and action-only agents fail in",
+        "complementary ways."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Reason-only and action-only agents fail in",
+          "x": 28.0,
+          "y": 254.4746,
+          "width": 280.7132,
+          "height": 16.256
+        },
+        {
+          "line_index": 2,
+          "text": "complementary ways.",
+          "x": 28.0,
+          "y": 270.7306,
+          "width": 127.7264,
+          "height": 16.256
+        }
+      ],
+      "overflow": false,
+      "content_block_id": "content-0007"
+    },
+    {
+      "id": "flow-text-0005",
+      "slot_id": "failure-slot",
+      "section_id": "poster-sec-004",
+      "content_kind": "figure_caption",
+      "text": "Failure analysis contrasts where ReAct and chain-of-thought trajectories break down.",
+      "source_ids": [
+        "tbl-0002"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0003"
+      ],
+      "lineage": {
+        "original_content_block_ids": [
+          "content-0008"
+        ],
+        "compressed": false,
+        "compression_summary": "Unchanged.",
+        "removed_low_priority_content": []
+      },
+      "bbox": {
+        "x": 28.0,
+        "y": 351.9888,
+        "width": 305.0258,
+        "height": 24.1018
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_role": "caption",
+        "font_size_pt": 28,
+        "default_size_pt": 18.0,
+        "minimum_size_pt": 28,
+        "font_weight": 400,
+        "line_height_pt": 34.16,
+        "alignment": "left",
+        "size_source": "svg_flow_template_policy"
+      },
+      "lines": [
+        "Failure analysis contrasts where ReAct and chain-of-thought",
+        "trajectories break down."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Failure analysis contrasts where ReAct and chain-of-thought",
+          "x": 28.0,
+          "y": 351.9888,
+          "width": 305.0258,
+          "height": 12.0509
+        },
+        {
+          "line_index": 2,
+          "text": "trajectories break down.",
+          "x": 28.0,
+          "y": 364.0397,
+          "width": 121.9906,
+          "height": 12.0509
+        }
+      ],
+      "overflow": false,
+      "content_block_id": "content-0008"
+    },
+    {
+      "id": "flow-text-0006",
+      "slot_id": "method-slot",
+      "section_id": "poster-sec-001",
+      "content_kind": "section_title",
+      "text": "ReAct in One Trajectory",
+      "source_ids": [
+        "sec-0002-p0007"
+      ],
+      "claim_ids": [],
+      "evidence_ids": [],
+      "lineage": null,
+      "bbox": {
+        "x": 486.9775,
+        "y": 143.5094,
+        "width": 215.044,
+        "height": 19.9813
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_role": "section_header",
+        "font_size_pt": 48,
+        "default_size_pt": 36.0,
+        "minimum_size_pt": 48,
+        "font_weight": 800,
+        "line_height_pt": 56.64,
+        "alignment": "center",
+        "size_source": "svg_flow_template_policy"
+      },
+      "lines": [
+        "ReAct in One Trajectory"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "ReAct in One Trajectory",
+          "x": 486.9775,
+          "y": 143.5094,
+          "width": 215.044,
+          "height": 19.9813
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "flow-text-0007",
+      "slot_id": "method-slot",
+      "section_id": "poster-sec-001",
+      "content_kind": "method_steps",
+      "text": "Reasoning guides each action while observations ground the next reasoning step.",
+      "source_ids": [
+        "sec-0002-p0007",
+        "fig-0001"
+      ],
+      "claim_ids": [],
+      "evidence_ids": [],
+      "lineage": {
+        "original_content_block_ids": [
+          "content-0001"
+        ],
+        "compressed": false,
+        "compression_summary": "Unchanged.",
+        "removed_low_priority_content": []
+      },
+      "bbox": {
+        "x": 416.333,
+        "y": 172.9813,
+        "width": 355.854,
+        "height": 32.512
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_role": "bullet",
+        "font_size_pt": 36,
+        "default_size_pt": 24.0,
+        "minimum_size_pt": 36,
+        "font_weight": 400,
+        "line_height_pt": 46.08,
+        "alignment": "left",
+        "size_source": "svg_flow_template_policy"
+      },
+      "lines": [
+        "Reasoning guides each action while observations ground",
+        "the next reasoning step."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Reasoning guides each action while observations ground",
+          "x": 416.333,
+          "y": 172.9813,
+          "width": 355.854,
+          "height": 16.256
+        },
+        {
+          "line_index": 2,
+          "text": "the next reasoning step.",
+          "x": 416.333,
+          "y": 189.2373,
+          "width": 154.178,
+          "height": 16.256
+        }
+      ],
+      "overflow": false,
+      "content_block_id": "content-0001"
+    },
+    {
+      "id": "flow-text-0008",
+      "slot_id": "method-slot",
+      "section_id": "poster-sec-001",
+      "content_kind": "figure_annotation",
+      "text": "The trajectory makes the reasoning-action-observation loop directly inspectable.",
+      "source_ids": [
+        "fig-0001"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0003"
+      ],
+      "lineage": {
+        "original_content_block_ids": [
+          "content-0003"
+        ],
+        "compressed": false,
+        "compression_summary": "Unchanged.",
+        "removed_low_priority_content": []
+      },
+      "bbox": {
+        "x": 416.333,
+        "y": 210.4933,
+        "width": 353.314,
+        "height": 32.512
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_role": "body",
+        "font_size_pt": 36,
+        "default_size_pt": 24.0,
+        "minimum_size_pt": 36,
+        "font_weight": 400,
+        "line_height_pt": 46.08,
+        "alignment": "left",
+        "size_source": "svg_flow_template_policy"
+      },
+      "lines": [
+        "The trajectory makes the reasoning-action-observation",
+        "loop directly inspectable."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "The trajectory makes the reasoning-action-observation",
+          "x": 416.333,
+          "y": 210.4933,
+          "width": 353.314,
+          "height": 16.256
+        },
+        {
+          "line_index": 2,
+          "text": "loop directly inspectable.",
+          "x": 416.333,
+          "y": 226.7493,
+          "width": 170.561,
+          "height": 16.256
+        }
+      ],
+      "overflow": false,
+      "content_block_id": "content-0003"
+    },
+    {
+      "id": "flow-text-0009",
+      "slot_id": "method-slot",
+      "section_id": "poster-sec-001",
+      "content_kind": "figure_caption",
+      "text": "A ReAct trajectory alternates reasoning, action, and environment feedback.",
+      "source_ids": [
+        "fig-0001"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0003"
+      ],
+      "lineage": {
+        "original_content_block_ids": [
+          "content-0002"
+        ],
+        "compressed": false,
+        "compression_summary": "Unchanged.",
+        "removed_low_priority_content": []
+      },
+      "bbox": {
+        "x": 416.333,
+        "y": 543.0053,
+        "width": 326.6581,
+        "height": 24.1018
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_role": "caption",
+        "font_size_pt": 28,
+        "default_size_pt": 18.0,
+        "minimum_size_pt": 28,
+        "font_weight": 400,
+        "line_height_pt": 34.16,
+        "alignment": "left",
+        "size_source": "svg_flow_template_policy"
+      },
+      "lines": [
+        "A ReAct trajectory alternates reasoning, action, and environment",
+        "feedback."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "A ReAct trajectory alternates reasoning, action, and environment",
+          "x": 416.333,
+          "y": 543.0053,
+          "width": 326.6581,
+          "height": 12.0509
+        },
+        {
+          "line_index": 2,
+          "text": "feedback.",
+          "x": 416.333,
+          "y": 555.0562,
+          "width": 46.1292,
+          "height": 12.0509
+        }
+      ],
+      "overflow": false,
+      "content_block_id": "content-0002"
+    },
+    {
+      "id": "flow-text-0010",
+      "slot_id": "result-slot",
+      "section_id": "poster-sec-003",
+      "content_kind": "section_title",
+      "text": "Evidence Across Tasks",
+      "source_ids": [
+        "sec-0002-p0008"
+      ],
+      "claim_ids": [],
+      "evidence_ids": [],
+      "lineage": null,
+      "bbox": {
+        "x": 883.9859,
+        "y": 142.0094,
+        "width": 197.6933,
+        "height": 19.9813
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_role": "section_header",
+        "font_size_pt": 48,
+        "default_size_pt": 36.0,
+        "minimum_size_pt": 48,
+        "font_weight": 800,
+        "line_height_pt": 56.64,
+        "alignment": "center",
+        "size_source": "svg_flow_template_policy"
+      },
+      "lines": [
+        "Evidence Across Tasks"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Evidence Across Tasks",
+          "x": 883.9859,
+          "y": 142.0094,
+          "width": 197.6933,
+          "height": 19.9813
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "flow-text-0011",
+      "slot_id": "result-slot",
+      "section_id": "poster-sec-003",
+      "content_kind": "result_highlight",
+      "text": "Reported evaluations show benefits over reasoning-only and action-only baselines.",
+      "source_ids": [
+        "sec-0002-p0008",
+        "tbl-0001"
+      ],
+      "claim_ids": [
+        "clm-0002"
+      ],
+      "evidence_ids": [
+        "evd-0001"
+      ],
+      "lineage": {
+        "original_content_block_ids": [
+          "content-0005"
+        ],
+        "compressed": false,
+        "compression_summary": "Unchanged.",
+        "removed_low_priority_content": []
+      },
+      "bbox": {
+        "x": 804.666,
+        "y": 172.9813,
+        "width": 279.1892,
+        "height": 32.512
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_role": "body",
+        "font_size_pt": 36,
+        "default_size_pt": 24.0,
+        "minimum_size_pt": 36,
+        "font_weight": 700,
+        "line_height_pt": 46.08,
+        "alignment": "left",
+        "size_source": "svg_flow_template_policy"
+      },
+      "lines": [
+        "Reported evaluations show benefits over",
+        "reasoning-only and action-only baselines."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Reported evaluations show benefits over",
+          "x": 804.666,
+          "y": 172.9813,
+          "width": 267.3591,
+          "height": 16.256
+        },
+        {
+          "line_index": 2,
+          "text": "reasoning-only and action-only baselines.",
+          "x": 804.666,
+          "y": 189.2373,
+          "width": 279.1892,
+          "height": 16.256
+        }
+      ],
+      "overflow": false,
+      "content_block_id": "content-0005"
+    },
+    {
+      "id": "flow-text-0012",
+      "slot_id": "result-slot",
+      "section_id": "poster-sec-003",
+      "content_kind": "figure_caption",
+      "text": "Reported HotpotQA and Fever results compare ReAct with reasoning-only and action-only prompting.",
+      "source_ids": [
+        "tbl-0001"
+      ],
+      "claim_ids": [
+        "clm-0002"
+      ],
+      "evidence_ids": [
+        "evd-0001"
+      ],
+      "lineage": {
+        "original_content_block_ids": [
+          "content-0006"
+        ],
+        "compressed": false,
+        "compression_summary": "Unchanged.",
+        "removed_low_priority_content": []
+      },
+      "bbox": {
+        "x": 804.666,
+        "y": 435.4933,
+        "width": 281.813,
+        "height": 24.1018
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_role": "caption",
+        "font_size_pt": 28,
+        "default_size_pt": 18.0,
+        "minimum_size_pt": 28,
+        "font_weight": 400,
+        "line_height_pt": 34.16,
+        "alignment": "left",
+        "size_source": "svg_flow_template_policy"
+      },
+      "lines": [
+        "Reported HotpotQA and Fever results compare ReAct with",
+        "reasoning-only and action-only prompting."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Reported HotpotQA and Fever results compare ReAct with",
+          "x": 804.666,
+          "y": 435.4933,
+          "width": 281.813,
+          "height": 12.0509
+        },
+        {
+          "line_index": 2,
+          "text": "reasoning-only and action-only prompting.",
+          "x": 804.666,
+          "y": 447.5442,
+          "width": 209.804,
+          "height": 12.0509
+        }
+      ],
+      "overflow": false,
+      "content_block_id": "content-0006"
+    }
+  ],
+  "visuals": [
+    {
+      "source_id": "tbl-0002",
+      "slot_id": "failure-slot",
+      "section_id": "poster-sec-004",
+      "display_role": "comparison",
+      "viewport_bbox": {
+        "x": 28.0,
+        "y": 291.9866,
+        "width": 356.333,
+        "height": 55.0022
+      },
+      "fitted_bbox": {
+        "x": 28.0,
+        "y": 291.9866,
+        "width": 356.333,
+        "height": 55.0022
+      },
+      "fit": "contain",
+      "crop": false,
+      "effective_coverage_ratio": 1.0,
+      "min_readable_height": 32,
+      "readable": true,
+      "caption_content_block_id": "content-0008"
+    },
+    {
+      "source_id": "fig-0001",
+      "slot_id": "method-slot",
+      "section_id": "poster-sec-001",
+      "display_role": "hero",
+      "viewport_bbox": {
+        "x": 416.333,
+        "y": 248.0053,
+        "width": 356.333,
+        "height": 290.0
+      },
+      "fitted_bbox": {
+        "x": 419.272,
+        "y": 248.0053,
+        "width": 350.4551,
+        "height": 290.0
+      },
+      "fit": "contain",
+      "crop": false,
+      "effective_coverage_ratio": 0.9835,
+      "min_readable_height": 90,
+      "readable": true,
+      "caption_content_block_id": "content-0002"
+    },
+    {
+      "source_id": "tbl-0001",
+      "slot_id": "result-slot",
+      "section_id": "poster-sec-003",
+      "display_role": "result_highlight",
+      "viewport_bbox": {
+        "x": 804.666,
+        "y": 210.4933,
+        "width": 356.333,
+        "height": 220.0
+      },
+      "fitted_bbox": {
+        "x": 818.3402,
+        "y": 210.4933,
+        "width": 328.9847,
+        "height": 220.0
+      },
+      "fit": "contain",
+      "crop": false,
+      "effective_coverage_ratio": 0.9233,
+      "min_readable_height": 55,
+      "readable": true,
+      "caption_content_block_id": "content-0006"
+    }
+  ],
+  "slots": [
+    {
+      "slot_id": "header-slot",
+      "section_id": null,
+      "placement": "anchored",
+      "bbox": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1189.0,
+        "height": 132.0
+      },
+      "text_block_ids": [
+        "flow-header-title",
+        "flow-header-authors"
+      ],
+      "visual_source_ids": [],
+      "content_occupancy_ratio": 0.0
+    },
+    {
+      "slot_id": "context-slot",
+      "section_id": "poster-sec-002",
+      "placement": "flow",
+      "bbox": {
+        "x": 20.0,
+        "y": 140.0,
+        "width": 372.333,
+        "height": 73.4933
+      },
+      "text_block_ids": [
+        "flow-text-0001",
+        "flow-text-0002"
+      ],
+      "visual_source_ids": [],
+      "content_occupancy_ratio": 0.5841
+    },
+    {
+      "slot_id": "failure-slot",
+      "section_id": "poster-sec-004",
+      "placement": "flow",
+      "bbox": {
+        "x": 20.0,
+        "y": 221.4933,
+        "width": 372.333,
+        "height": 162.5973
+      },
+      "text_block_ids": [
+        "flow-text-0003",
+        "flow-text-0004",
+        "flow-text-0005"
+      ],
+      "visual_source_ids": [
+        "tbl-0002"
+      ],
+      "content_occupancy_ratio": 0.6799
+    },
+    {
+      "slot_id": "method-slot",
+      "section_id": "poster-sec-001",
+      "placement": "flow",
+      "bbox": {
+        "x": 408.333,
+        "y": 140.0,
+        "width": 372.333,
+        "height": 435.1071
+      },
+      "text_block_ids": [
+        "flow-text-0006",
+        "flow-text-0007",
+        "flow-text-0008",
+        "flow-text-0009"
+      ],
+      "visual_source_ids": [
+        "fig-0001"
+      ],
+      "content_occupancy_ratio": 0.8448
+    },
+    {
+      "slot_id": "mechanism-slot",
+      "section_id": null,
+      "placement": "flow",
+      "bbox": {
+        "x": 408.333,
+        "y": 583.1071,
+        "width": 372.333,
+        "height": 70.0
+      },
+      "text_block_ids": [],
+      "visual_source_ids": [],
+      "content_occupancy_ratio": 0.0
+    },
+    {
+      "slot_id": "result-slot",
+      "section_id": "poster-sec-003",
+      "placement": "flow",
+      "bbox": {
+        "x": 796.666,
+        "y": 140.0,
+        "width": 372.333,
+        "height": 327.5951
+      },
+      "text_block_ids": [
+        "flow-text-0010",
+        "flow-text-0011",
+        "flow-text-0012"
+      ],
+      "visual_source_ids": [
+        "tbl-0001"
+      ],
+      "content_occupancy_ratio": 0.7559
+    },
+    {
+      "slot_id": "evidence-slot",
+      "section_id": null,
+      "placement": "flow",
+      "bbox": {
+        "x": 796.666,
+        "y": 475.5951,
+        "width": 372.333,
+        "height": 70.0
+      },
+      "text_block_ids": [],
+      "visual_source_ids": [],
+      "content_occupancy_ratio": 0.0
+    },
+    {
+      "slot_id": "takeaway-slot",
+      "section_id": null,
+      "placement": "flow",
+      "bbox": {
+        "x": 796.666,
+        "y": 553.5951,
+        "width": 372.333,
+        "height": 60.0
+      },
+      "text_block_ids": [],
+      "visual_source_ids": [],
+      "content_occupancy_ratio": 0.0
+    },
+    {
+      "slot_id": "brand-footer-slot",
+      "section_id": null,
+      "placement": "anchored",
+      "bbox": {
+        "x": 20.0,
+        "y": 747.0,
+        "width": 180.0,
+        "height": 74.0
+      },
+      "text_block_ids": [],
+      "visual_source_ids": [],
+      "content_occupancy_ratio": 0.0
+    }
+  ],
+  "quality": {
+    "status": "complete",
+    "coverage": {
+      "expected_section_count": 4,
+      "laid_out_section_title_count": 4,
+      "expected_content_block_count": 8,
+      "laid_out_content_block_count": 8,
+      "expected_visual_count": 3,
+      "laid_out_visual_count": 3
+    },
+    "overflow": {
+      "any_overflow": false,
+      "overflow_text_block_ids": []
+    },
+    "font_policy": {
+      "font_size_reduction_used": false,
+      "below_minimum_font_size_used": false
+    },
+    "errors": [],
+    "warnings": []
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://paper2poster.local/schemas/experimental/svg-flow/flow-text-layout.schema.json",
+  "title": "Experimental SVG flow text layout",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "artifact_type",
+    "schema_version",
+    "document_id",
+    "source",
+    "provenance",
+    "template",
+    "coordinate_system",
+    "measurement",
+    "header",
+    "text_blocks",
+    "visuals",
+    "slots",
+    "quality"
+  ],
+  "properties": {
+    "artifact_type": {
+      "const": "paper2poster.experimental.svg_flow.flow_text_layout"
+    },
+    "schema_version": {"const": "1.0.0"},
+    "document_id": {"type": "string", "pattern": "^sha256:[0-9a-f]{64}$"},
+    "source": {"type": "object"},
+    "provenance": {"type": "object"},
+    "template": {
+      "type": "object",
+      "required": ["template_id", "template_version"]
+    },
+    "coordinate_system": {
+      "type": "object",
+      "required": ["origin", "geometry_unit", "font_unit"]
+    },
+    "measurement": {"type": "object"},
+    "header": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "slot_id",
+        "bbox",
+        "identity_sha256",
+        "alignment",
+        "vertical_fill_ratio",
+        "typography_policy",
+        "brand_slot_id",
+        "logos",
+        "blocks"
+      ],
+      "properties": {
+        "slot_id": {"type": "string"},
+        "bbox": {"$ref": "#/$defs/bbox"},
+        "identity_sha256": {"$ref": "#/$defs/sha256"},
+        "alignment": {"const": "center"},
+        "vertical_fill_ratio": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "typography_policy": {"type": "object"},
+        "brand_slot_id": {"type": ["string", "null"]},
+        "logos": {
+          "type": "array",
+          "items": {"type": "object"}
+        },
+        "blocks": {"type": "array", "items": {"type": "object"}}
+      }
+    },
+    "text_blocks": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/text_block"}
+    },
+    "visuals": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/visual"}
+    },
+    "slots": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "slot_id",
+          "section_id",
+          "placement",
+          "bbox",
+          "text_block_ids",
+          "visual_source_ids",
+          "content_occupancy_ratio"
+        ]
+      }
+    },
+    "quality": {
+      "type": "object",
+      "required": [
+        "status",
+        "coverage",
+        "overflow",
+        "font_policy",
+        "errors",
+        "warnings"
+      ]
+    }
+  },
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "bbox": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["x", "y", "width", "height"],
+      "properties": {
+        "x": {"type": "number"},
+        "y": {"type": "number"},
+        "width": {"type": "number", "exclusiveMinimum": 0},
+        "height": {"type": "number", "exclusiveMinimum": 0}
+      }
+    },
+    "text_block": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "slot_id",
+        "section_id",
+        "content_kind",
+        "text",
+        "source_ids",
+        "claim_ids",
+        "evidence_ids",
+        "bbox",
+        "typography",
+        "lines",
+        "line_boxes",
+        "overflow"
+      ],
+      "properties": {
+        "id": {"type": "string"},
+        "slot_id": {"type": "string"},
+        "section_id": {"type": ["string", "null"]},
+        "content_block_id": {"type": "string"},
+        "content_kind": {"type": "string"},
+        "text": {"type": "string"},
+        "source_ids": {"type": "array", "items": {"type": "string"}},
+        "claim_ids": {"type": "array", "items": {"type": "string"}},
+        "evidence_ids": {"type": "array", "items": {"type": "string"}},
+        "lineage": {"type": ["object", "null"]},
+        "bbox": {"$ref": "#/$defs/bbox"},
+        "typography": {"type": "object"},
+        "lines": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+        "line_boxes": {"type": "array", "minItems": 1, "items": {"type": "object"}},
+        "overflow": {"type": "boolean"}
+      }
+    },
+    "visual": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source_id",
+        "slot_id",
+        "section_id",
+        "display_role",
+        "viewport_bbox",
+        "fitted_bbox",
+        "fit",
+        "crop",
+        "effective_coverage_ratio",
+        "min_readable_height",
+        "readable",
+        "caption_content_block_id"
+      ],
+      "properties": {
+        "source_id": {"type": "string"},
+        "slot_id": {"type": "string"},
+        "section_id": {"type": "string"},
+        "display_role": {"type": "string"},
+        "viewport_bbox": {"$ref": "#/$defs/bbox"},
+        "fitted_bbox": {"$ref": "#/$defs/bbox"},
+        "fit": {"const": "contain"},
+        "crop": {"const": false},
+        "effective_coverage_ratio": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "min_readable_height": {"type": "number", "exclusiveMinimum": 0},
+        "readable": {"type": "boolean"},
+        "caption_content_block_id": {"type": "string"}
+      }
+    }
+  }
+}

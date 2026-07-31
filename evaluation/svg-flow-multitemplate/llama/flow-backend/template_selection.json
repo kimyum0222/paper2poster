@@ -1,0 +1,50 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.template_selection",
+  "schema_version": "1.0.0",
+  "document_id": "sha256:2e663675ae36ad12adb2f5a05281bac2747ecf8d23d92bedd9f937a89fee7136",
+  "selected_template_id": "story_flow_v1",
+  "selected_template_version": "1.0.0",
+  "selected_family": "story-flow",
+  "recommended_template_id": "story_flow_v1",
+  "candidate_scores": [
+    {
+      "template_id": "react_flow_v1",
+      "score": 3,
+      "matched_signals": ["compact_visual_set", "method_copy_present"]
+    },
+    {
+      "template_id": "method_heavy_v1",
+      "score": 3,
+      "matched_signals": ["method_copy_present"]
+    },
+    {
+      "template_id": "result_heavy_v1",
+      "score": 7,
+      "matched_signals": [
+        "result_or_comparison_copy",
+        "evidence_visuals",
+        "multi_visual_section"
+      ]
+    },
+    {
+      "template_id": "story_flow_v1",
+      "score": 10,
+      "matched_signals": [
+        "five_or_more_sections",
+        "sequential_layout",
+        "several_text_led_sections"
+      ]
+    }
+  ],
+  "selection_rationale": "Five short Sections form a left-to-right argument: opening evidence followed by the inference-budget problem, method choice, deployment trade-off, and accessibility motivation.",
+  "source_refs": {
+    "section_ids": [
+      "poster-sec-001",
+      "poster-sec-002",
+      "poster-sec-003",
+      "poster-sec-004",
+      "poster-sec-005"
+    ],
+    "visual_source_ids": ["fig-0002", "tbl-0003"]
+  }
+}

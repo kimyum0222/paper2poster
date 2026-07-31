@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://paper2poster.local/schemas/experimental/svg-flow/flow-render-report.schema.json",
+  "title": "Experimental SVG flow full render report",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "artifact_type",
+    "schema_version",
+    "document_id",
+    "validation_mode",
+    "source",
+    "provenance",
+    "valid",
+    "status",
+    "checks",
+    "metrics",
+    "issues",
+    "summary"
+  ],
+  "properties": {
+    "artifact_type": {
+      "const": "paper2poster.experimental.svg_flow.flow_render_report"
+    },
+    "schema_version": {"const": "1.0.0"},
+    "document_id": {"type": "string"},
+    "validation_mode": {"const": "full"},
+    "source": {"type": "object"},
+    "provenance": {"type": "object"},
+    "valid": {"type": "boolean"},
+    "status": {"enum": ["passed", "failed"]},
+    "checks": {
+      "type": "object",
+      "required": [
+        "svg_xml",
+        "canvas_viewbox",
+        "slot_coverage",
+        "section_slot_consistency",
+        "selected_visuals",
+        "asset_hashes",
+        "text_overflow",
+        "minimum_font_size",
+        "flow_order",
+        "anchored_geometry",
+        "column_bounds",
+        "slot_overlap",
+        "figure_coverage",
+        "figure_readability",
+        "captions",
+        "header",
+        "required_slots",
+        "fitted_content_coverage",
+        "slot_content_fit",
+        "input_artifact_hashes",
+        "layout_geometry"
+      ],
+      "additionalProperties": {
+        "type": "object",
+        "required": ["status", "issue_count"]
+      }
+    },
+    "metrics": {"type": "object"},
+    "issues": {"type": "array", "items": {"type": "object"}},
+    "summary": {
+      "type": "object",
+      "required": ["error_count", "warning_count", "failed_check_count"]
+    }
+  }
+}

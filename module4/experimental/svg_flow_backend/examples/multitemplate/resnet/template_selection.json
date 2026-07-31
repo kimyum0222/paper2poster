@@ -1,0 +1,59 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.template_selection",
+  "schema_version": "1.0.0",
+  "document_id": "sha256:1e0651b6810ecba34a3dbc5b5b0209226f889004607c1f203540a48d64e5a93a",
+  "selected_template_id": "method_heavy_v1",
+  "selected_template_version": "1.0.0",
+  "selected_family": "method-heavy",
+  "recommended_template_id": "method_heavy_v1",
+  "candidate_scores": [
+    {
+      "template_id": "react_flow_v1",
+      "score": 6,
+      "matched_signals": [
+        "focal_method_visual",
+        "compact_section_set",
+        "method_copy_present"
+      ]
+    },
+    {
+      "template_id": "method_heavy_v1",
+      "score": 10,
+      "matched_signals": [
+        "method_copy_present",
+        "central_method_layout",
+        "focal_method_visual",
+        "supporting_visuals_available"
+      ]
+    },
+    {
+      "template_id": "result_heavy_v1",
+      "score": 7,
+      "matched_signals": [
+        "result_or_comparison_copy",
+        "evidence_visuals",
+        "multi_visual_section"
+      ]
+    },
+    {
+      "template_id": "story_flow_v1",
+      "score": 0,
+      "matched_signals": []
+    }
+  ],
+  "selection_rationale": "The residual block is the focal method, the source layout is central-method, and the final result Section needs one bounded Slot that can retain both its Figure and Table.",
+  "source_refs": {
+    "section_ids": [
+      "poster-sec-001",
+      "poster-sec-002",
+      "poster-sec-003",
+      "poster-sec-004"
+    ],
+    "visual_source_ids": [
+      "fig-0002",
+      "fig-0001",
+      "fig-0004",
+      "tbl-0003"
+    ]
+  }
+}

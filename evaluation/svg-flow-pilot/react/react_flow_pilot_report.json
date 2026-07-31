@@ -1,0 +1,104 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.react_pilot_report",
+  "schema_version": "1.0.0",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "generated_at": "2026-07-30T15:22:15.888816Z",
+  "status": "passed",
+  "scope": {
+    "dataset": "ReAct",
+    "formal_module4_replaced": false,
+    "resnet_processed": false,
+    "llama_processed": false,
+    "module5_refinement_used": false,
+    "external_network_or_api_used": false
+  },
+  "validation": {
+    "slot_assignment": true,
+    "fitted_content": true,
+    "flow_layout": true,
+    "typography": true,
+    "scaffold": true,
+    "full_render": true,
+    "full_render_failed_checks": 0
+  },
+  "baseline_preserved": true,
+  "outputs": {
+    "flow_poster": "/Users/jin/.codex/skills/paper2poster/evaluation/svg-flow-pilot/react/flow-backend/poster_flow.svg",
+    "flow_preview": "/Users/jin/.codex/skills/paper2poster/evaluation/svg-flow-pilot/react/flow-backend/flow_preview.png",
+    "poster_flow_preview": "/Users/jin/.codex/skills/paper2poster/evaluation/svg-flow-pilot/react/flow-backend/poster_flow_preview.png",
+    "side_by_side": "/Users/jin/.codex/skills/paper2poster/evaluation/svg-flow-pilot/react/comparison/side_by_side.png",
+    "comparison_report": "/Users/jin/.codex/skills/paper2poster/evaluation/svg-flow-pilot/react/comparison/comparison_report.md"
+  },
+  "artifact_hashes": {
+    "poster_flow.svg": "eacd3c42b0ba078bcf7f81a39c9a370e544070cdbbfc618ce597c67b2b814bc3",
+    "flow_render_manifest.json": "14b9f628a908017a5a62de0cbdf35bfccedfcf365165fc2303839927c1580b0f",
+    "flow_render_report.json": "742c9caced3b6cf5a00e1e0e9e512059d4d0b0095ff13789ddddd9958040a20c",
+    "poster_flow_preview.png": "360ae91593bc14456cdf3a165967d73084d9d72a8cb139ca930d5aff62be5d0e",
+    "side_by_side.png": "041aa1be8f2ebbf78665f7de526de41ce0dd01b5e06273111a323c536636af13"
+  },
+  "comparison_summary": {
+    "inputs_same": true,
+    "figures_same": true,
+    "compressed_block_count": 0,
+    "baseline": {
+      "validation_valid": true,
+      "validation_status": "passed",
+      "section_count": 4,
+      "visual_count": 3,
+      "visual_area": 58579.577,
+      "visual_areas": {
+        "fig-0001": 24729.4739,
+        "tbl-0001": 31304.5416,
+        "tbl-0002": 2545.5615
+      },
+      "hero_focal_ratio": 0.373845,
+      "effective_image_coverage_mean": 0.8,
+      "geometric_whitespace_ratio": 0.596644,
+      "preview_near_white_pixel_ratio": 0.088978,
+      "section_occupancy": {
+        "poster-sec-001": 0.546205,
+        "poster-sec-002": 0.140509,
+        "poster-sec-003": 0.381612,
+        "poster-sec-004": 0.325178
+      },
+      "minimum_font_size_pt": 18.0,
+      "overflow_count": 0,
+      "artifact_hashes": {
+        "svg": "175126c6b8ae015b4b5abea99af4087108d5c5f03fd89652cc5e889b3b974373",
+        "manifest": "619de3b639429cb02790526cb4a9b3f402278eca0a32d7558ec642430767d0f4",
+        "report": "2553208ec905a099f9b2094a6978d8cb0a871157856a70bf86eacaf8a6f74e6b",
+        "preview": "1ca1705bddcce1b9b6176bdfcd2febbc8857f040b3af2cf716c30d6171cadb94"
+      }
+    },
+    "flow": {
+      "validation_valid": true,
+      "validation_status": "passed",
+      "section_count": 4,
+      "visual_count": 3,
+      "visual_area": 193607.7119,
+      "visual_areas": {
+        "tbl-0002": 19599.0989,
+        "fig-0001": 101631.979,
+        "tbl-0001": 72376.634
+      },
+      "hero_focal_ratio": 0.62734,
+      "effective_image_coverage_mean": 0.968933,
+      "geometric_whitespace_ratio": 0.230404,
+      "preview_near_white_pixel_ratio": 0.701398,
+      "section_occupancy": {
+        "poster-sec-002": 0.5841,
+        "poster-sec-004": 0.6799,
+        "poster-sec-001": 0.8448,
+        "poster-sec-003": 0.7559
+      },
+      "minimum_font_size_pt": 28.0,
+      "overflow_count": 0,
+      "artifact_hashes": {
+        "svg": "eacd3c42b0ba078bcf7f81a39c9a370e544070cdbbfc618ce597c67b2b814bc3",
+        "manifest": "14b9f628a908017a5a62de0cbdf35bfccedfcf365165fc2303839927c1580b0f",
+        "report": "742c9caced3b6cf5a00e1e0e9e512059d4d0b0095ff13789ddddd9958040a20c",
+        "preview": "360ae91593bc14456cdf3a165967d73084d9d72a8cb139ca930d5aff62be5d0e"
+      }
+    }
+  }
+}

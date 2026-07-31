@@ -1,0 +1,246 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.resolved_slot_assignment",
+  "schema_version": "1.0.0",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "template": {
+    "template_id": "react_flow_v1",
+    "template_version": "1.7.0",
+    "template_svg_sha256": "47478865ecbd6467e7d5198ea1cd87d52520632516185a8ff6f334656cb7fdd7",
+    "template_manifest_sha256": "0b9f145517286bb57654bc26aa6ec0921e95a1d4ed14bbb78bcddf38b3102003"
+  },
+  "inputs": {
+    "poster_narrative": {
+      "path": "poster_narrative.json",
+      "sha256": "e444ae7279b760c27c7f702f6f1a2e631f8d594fc64ca31db160f6e3fdadd36c"
+    },
+    "poster_content": {
+      "path": "poster_content.json",
+      "sha256": "120eef4366c04376d969959b61857b085cd4e11c80004dc68ad9ad9d68ea1697"
+    },
+    "poster_spec": {
+      "path": "poster_spec.json",
+      "sha256": "4cd9ce03d68958cfc7baa9865bbf6b4ecc015e78ee16a2e4cf02f0845e35732c"
+    },
+    "poster_assets": {
+      "path": "poster_assets.json",
+      "sha256": "b792fd0474be0b16e194fb9ba9a08a4a6ee436f5ef41e1e9e40b2ba676c56d4f"
+    },
+    "template_svg": {
+      "path": "template.svg",
+      "sha256": "47478865ecbd6467e7d5198ea1cd87d52520632516185a8ff6f334656cb7fdd7"
+    },
+    "template_manifest": {
+      "path": "template_manifest.json",
+      "sha256": "0b9f145517286bb57654bc26aa6ec0921e95a1d4ed14bbb78bcddf38b3102003"
+    },
+    "slot_assignment": {
+      "path": "slot_assignment.json",
+      "sha256": "6facef712f498c689b62232e7f47b24f0af5eccf64d112021cb6befa1d7a1abd"
+    },
+    "fitted_content": {
+      "path": "fitted_poster_content.json",
+      "sha256": "595ce6ff89c9a167685babe6d4693e38619f52ff9f74efe00668335ff6ebbf47"
+    }
+  },
+  "assignment_source": {
+    "mode": "agent_authored_validated",
+    "agent_generated": true,
+    "schema_version": "2.0.0"
+  },
+  "slot_assignments": [
+    {
+      "slot_id": "method-slot",
+      "section_id": "poster-sec-001",
+      "content_type": "figure_text",
+      "source_id": "fig-0001",
+      "section_title": "ReAct in One Trajectory",
+      "content_block_ids": [
+        "content-0001",
+        "content-0002",
+        "content-0003"
+      ],
+      "grounding": {
+        "title_source_ids": [
+          "sec-0002-p0007"
+        ],
+        "content_blocks": [
+          {
+            "block_id": "content-0001",
+            "source_ids": [
+              "sec-0002-p0007",
+              "fig-0001"
+            ],
+            "claim_ids": [],
+            "evidence_ids": []
+          },
+          {
+            "block_id": "content-0002",
+            "source_ids": [
+              "fig-0001"
+            ],
+            "claim_ids": [
+              "clm-0001"
+            ],
+            "evidence_ids": [
+              "evd-0003"
+            ]
+          },
+          {
+            "block_id": "content-0003",
+            "source_ids": [
+              "fig-0001"
+            ],
+            "claim_ids": [
+              "clm-0001"
+            ],
+            "evidence_ids": [
+              "evd-0003"
+            ]
+          }
+        ]
+      },
+      "visual": {
+        "source_id": "fig-0001",
+        "caption_block_id": "content-0002",
+        "display_role": "hero",
+        "size_level": "hero",
+        "aspect_ratio": 1.208466,
+        "width_px": 1142,
+        "height_px": 945
+      }
+    },
+    {
+      "slot_id": "context-slot",
+      "section_id": "poster-sec-002",
+      "content_type": "text",
+      "source_id": null,
+      "section_title": "Interleave, Do Not Isolate",
+      "content_block_ids": [
+        "content-0004"
+      ],
+      "grounding": {
+        "title_source_ids": [
+          "sec-0002-p0007"
+        ],
+        "content_blocks": [
+          {
+            "block_id": "content-0004",
+            "source_ids": [
+              "sec-0002-p0007"
+            ],
+            "claim_ids": [],
+            "evidence_ids": []
+          }
+        ]
+      },
+      "visual": null
+    },
+    {
+      "slot_id": "result-slot",
+      "section_id": "poster-sec-003",
+      "content_type": "figure_text",
+      "source_id": "tbl-0001",
+      "section_title": "Evidence Across Tasks",
+      "content_block_ids": [
+        "content-0005",
+        "content-0006"
+      ],
+      "grounding": {
+        "title_source_ids": [
+          "sec-0002-p0008"
+        ],
+        "content_blocks": [
+          {
+            "block_id": "content-0005",
+            "source_ids": [
+              "sec-0002-p0008",
+              "tbl-0001"
+            ],
+            "claim_ids": [
+              "clm-0002"
+            ],
+            "evidence_ids": [
+              "evd-0001"
+            ]
+          },
+          {
+            "block_id": "content-0006",
+            "source_ids": [
+              "tbl-0001"
+            ],
+            "claim_ids": [
+              "clm-0002"
+            ],
+            "evidence_ids": [
+              "evd-0001"
+            ]
+          }
+        ]
+      },
+      "visual": {
+        "source_id": "tbl-0001",
+        "caption_block_id": "content-0006",
+        "display_role": "result_highlight",
+        "size_level": "primary",
+        "aspect_ratio": 1.495385,
+        "width_px": 486,
+        "height_px": 325
+      }
+    },
+    {
+      "slot_id": "failure-slot",
+      "section_id": "poster-sec-004",
+      "content_type": "figure_text",
+      "source_id": "tbl-0002",
+      "section_title": "Complementary Failure Modes",
+      "content_block_ids": [
+        "content-0007",
+        "content-0008"
+      ],
+      "grounding": {
+        "title_source_ids": [
+          "sec-0002-p0006"
+        ],
+        "content_blocks": [
+          {
+            "block_id": "content-0007",
+            "source_ids": [
+              "sec-0002-p0006",
+              "tbl-0002"
+            ],
+            "claim_ids": [],
+            "evidence_ids": []
+          },
+          {
+            "block_id": "content-0008",
+            "source_ids": [
+              "tbl-0002"
+            ],
+            "claim_ids": [
+              "clm-0001"
+            ],
+            "evidence_ids": [
+              "evd-0003"
+            ]
+          }
+        ]
+      },
+      "visual": {
+        "source_id": "tbl-0002",
+        "caption_block_id": "content-0008",
+        "display_role": "comparison",
+        "size_level": "secondary",
+        "aspect_ratio": 6.478528,
+        "width_px": 1056,
+        "height_px": 163
+      }
+    }
+  ],
+  "unassigned_slot_ids": [
+    "mechanism-slot",
+    "evidence-slot",
+    "takeaway-slot",
+    "header-slot",
+    "brand-footer-slot"
+  ]
+}

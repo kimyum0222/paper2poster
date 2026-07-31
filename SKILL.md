@@ -813,6 +813,74 @@ Action: execute Module 4.5 without changing or evaluating the SVG
 Output: paper2poster-output/preview.png and preview_manifest.json
 ```
 
+## Experimental multi-template SVG Flow backend
+
+The formal Module 4 remains the default. Use the additive backend under
+`module4/experimental/svg_flow_backend/` only when the user explicitly asks
+for SVG Flow work or an experimental comparison. Never silently route a
+normal render through it.
+
+Its validated template catalog has four A0 landscape families:
+
+- `react_flow_v1`: central-hero, 3 columns, 7 flow Slots;
+- `method_heavy_v1`: wide method Hero plus a two-visual result Slot;
+- `result_heavy_v1`: wide result Hero plus a two-visual comparison Slot;
+- `story_flow_v1`: start/middle/end narrative with a two-visual opening Hero.
+
+Each directory must contain both `template.svg` and
+`template_manifest.json`. The SVG owns initial geometry and visual styling;
+the manifest owns Slot semantics, content/budget constraints, typography,
+height bounds, and flow order. All body surfaces must remain opaque white,
+all title roles bold, and all Section titles centered. `flow_layout.json` is
+the final geometry truth.
+
+Run experimental template selection as a Module 3 prepare/save handoff:
+
+```bash
+python -m module4.experimental.svg_flow_backend.template_selection prepare \
+  --poster-narrative poster_narrative.json \
+  --poster-content poster_content.json \
+  --poster-spec poster_spec.json \
+  --poster-assets poster_assets.json \
+  --workspace svg-flow-workspace
+```
+
+Read the generated prompt and use local Codex reasoning to author the response,
+then run `template_selection save`. Do not call an external model or network
+service. The Agent may choose a template, assign Sections/visuals to semantic
+Slots, and fit grounded copy within bounded ranges. It must never output
+coordinates, SVG/XML, new paper facts, or asset metadata. A multi-visual Slot
+may retain multiple existing Figures/Tables only up to its declared
+`max_visuals`, in declared order and without reuse.
+
+Once template selection, Slot Assignment, and fitted content all validate,
+Python alone computes vertical reflow, Typography, SVG population, hashes,
+and the 21-check full validation report. Use:
+
+```bash
+python -m module4.experimental.svg_flow_backend.flow_pilot \
+  --dataset-name PAPER_NAME \
+  --poster-narrative poster_narrative.json \
+  --poster-content poster_content.json \
+  --poster-spec poster_spec.json \
+  --poster-assets poster_assets.json \
+  --template-svg TEMPLATE_DIR/template.svg \
+  --template-manifest TEMPLATE_DIR/template_manifest.json \
+  --template-selection template_selection.json \
+  --slot-assignment slot_assignment.json \
+  --fitted-content fitted_poster_content.json \
+  --baseline-dir FORMAL_MODULE4_OUTPUT \
+  --output-root EXPERIMENT_OUTPUT
+```
+
+The baseline directory is read-only by contract. The pilot must preserve it,
+must stop on infeasibility or validation failure, and must not use Module 5
+refinement. Do not declare the Flow backend more attractive from deterministic
+metrics alone; report area, occupancy, whitespace, font floor, visual
+coverage, overflow, hashes, and the questions still requiring human review.
+Do not make this backend the default without explicit human approval and
+three-paper regression evidence.
+
 For a structured visual critique, first read `module5/README.md`. Run
 `python -m module5.visual_critic prepare` with the seven required Module 3/4
 artifacts, inspect only the locked local preview named in the generated

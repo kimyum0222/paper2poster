@@ -1,0 +1,19 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.template_selection_validation_report",
+  "schema_version": "1.0.0",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "valid": true,
+  "selected_template_id": "react_flow_v1",
+  "recommended_template_id": "react_flow_v1",
+  "agent_override": false,
+  "checks": {
+    "schema": true,
+    "references": true,
+    "deterministic_scores": true,
+    "catalog_match": true,
+    "agent_geometry_absent": true,
+    "svg_xml_absent": true
+  },
+  "errors": [],
+  "warnings": []
+}

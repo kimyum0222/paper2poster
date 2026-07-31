@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://paper2poster.local/schemas/experimental/svg-flow/template-catalog.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["artifact_type", "schema_version", "templates"],
+  "properties": {
+    "artifact_type": {
+      "const": "paper2poster.experimental.svg_flow.template_catalog"
+    },
+    "schema_version": {"const": "1.0.0"},
+    "templates": {
+      "type": "array",
+      "minItems": 4,
+      "items": {"$ref": "#/$defs/template"}
+    }
+  },
+  "$defs": {
+    "id": {"type": "string", "pattern": "^[a-z][a-z0-9_-]+$"},
+    "template": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "template_id",
+        "template_version",
+        "family",
+        "directory",
+        "slot_topology",
+        "suited_for"
+      ],
+      "properties": {
+        "template_id": {"$ref": "#/$defs/id"},
+        "template_version": {
+          "type": "string",
+          "pattern": "^\\d+\\.\\d+\\.\\d+$"
+        },
+        "family": {
+          "enum": [
+            "method-heavy",
+            "result-heavy",
+            "story-flow",
+            "central-hero"
+          ]
+        },
+        "directory": {"$ref": "#/$defs/id"},
+        "slot_topology": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "columns",
+            "flow_slots",
+            "hero_slots",
+            "multi_visual_slots"
+          ],
+          "properties": {
+            "columns": {"type": "integer", "minimum": 3},
+            "flow_slots": {"type": "integer", "minimum": 6},
+            "hero_slots": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {"$ref": "#/$defs/id"}
+            },
+            "multi_visual_slots": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {"$ref": "#/$defs/id"}
+            }
+          }
+        },
+        "suited_for": {
+          "type": "array",
+          "minItems": 2,
+          "items": {"type": "string", "minLength": 1}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://paper2poster.local/schemas/experimental/svg-flow/template-selection.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "artifact_type",
+    "schema_version",
+    "document_id",
+    "selected_template_id",
+    "selected_template_version",
+    "selected_family",
+    "recommended_template_id",
+    "candidate_scores",
+    "selection_rationale",
+    "source_refs"
+  ],
+  "properties": {
+    "artifact_type": {
+      "const": "paper2poster.experimental.svg_flow.template_selection"
+    },
+    "schema_version": {"const": "1.0.0"},
+    "document_id": {"type": "string", "minLength": 1},
+    "selected_template_id": {"$ref": "#/$defs/template_id"},
+    "selected_template_version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "selected_family": {
+      "enum": [
+        "method-heavy",
+        "result-heavy",
+        "story-flow",
+        "central-hero"
+      ]
+    },
+    "recommended_template_id": {"$ref": "#/$defs/template_id"},
+    "candidate_scores": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["template_id", "score", "matched_signals"],
+        "properties": {
+          "template_id": {"$ref": "#/$defs/template_id"},
+          "score": {"type": "integer", "minimum": 0},
+          "matched_signals": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {"type": "string", "minLength": 1}
+          }
+        }
+      }
+    },
+    "selection_rationale": {"type": "string", "minLength": 20},
+    "source_refs": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["section_ids", "visual_source_ids"],
+      "properties": {
+        "section_ids": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {"type": "string", "minLength": 1}
+        },
+        "visual_source_ids": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {"type": "string", "minLength": 1}
+        }
+      }
+    }
+  },
+  "$defs": {
+    "template_id": {
+      "enum": [
+        "react_flow_v1",
+        "method_heavy_v1",
+        "result_heavy_v1",
+        "story_flow_v1"
+      ]
+    }
+  }
+}

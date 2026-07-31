@@ -1,0 +1,83 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.slot_assignment",
+  "schema_version": "2.1.0",
+  "document_id": "sha256:1e0651b6810ecba34a3dbc5b5b0209226f889004607c1f203540a48d64e5a93a",
+  "template_id": "method_heavy_v1",
+  "template_version": "1.0.0",
+  "hero_slot_id": "method-hero-slot",
+  "assignments": [
+    {
+      "slot_id": "method-hero-slot",
+      "section_id": "poster-sec-001",
+      "content_type": "figure_text",
+      "content_block_ids": [
+        "content-0001",
+        "content-0002",
+        "content-0003"
+      ],
+      "visual_source_ids": ["fig-0002"],
+      "display_role": "hero",
+      "priority": "hero",
+      "required": true,
+      "rationale": "The residual block is the focal method and belongs in the wide central Hero Slot with its caption and grounded annotation.",
+      "source_refs": {
+        "source_ids": ["sec-0002-p0030", "fig-0002"],
+        "claim_ids": ["clm-0001"],
+        "evidence_ids": ["evd-0001"]
+      }
+    },
+    {
+      "slot_id": "problem-slot",
+      "section_id": "poster-sec-002",
+      "content_type": "figure_text",
+      "content_block_ids": ["content-0004", "content-0005"],
+      "visual_source_ids": ["fig-0001"],
+      "display_role": "supporting",
+      "priority": "secondary",
+      "required": true,
+      "rationale": "The degradation curves establish the problem before the method, so they stay together in the left problem Slot.",
+      "source_refs": {
+        "source_ids": ["sec-0002-p0020", "fig-0001"],
+        "claim_ids": ["clm-0001"],
+        "evidence_ids": ["evd-0001"]
+      }
+    },
+    {
+      "slot_id": "context-slot",
+      "section_id": "poster-sec-003",
+      "content_type": "text",
+      "content_block_ids": ["content-0006"],
+      "visual_source_ids": [],
+      "display_role": "text_only",
+      "priority": "supporting",
+      "required": false,
+      "rationale": "This grounded bridge is text-only and fits the compact supporting context Slot without inventing a visual.",
+      "source_refs": {
+        "source_ids": ["sec-0002-p0030"],
+        "claim_ids": ["clm-0001"],
+        "evidence_ids": ["evd-0001"]
+      }
+    },
+    {
+      "slot_id": "result-grid-slot",
+      "section_id": "poster-sec-004",
+      "content_type": "figure_text",
+      "content_block_ids": [
+        "content-0007",
+        "content-0008",
+        "content-0009"
+      ],
+      "visual_source_ids": ["fig-0004", "tbl-0003"],
+      "display_role": "result_highlight",
+      "priority": "primary",
+      "required": true,
+      "rationale": "The final evidence Section needs both the matched-depth comparison Figure and the ImageNet Table, preserved in source order in the two-visual result Slot.",
+      "source_refs": {
+        "source_ids": ["sec-0002-p0032", "fig-0004", "tbl-0003"],
+        "claim_ids": ["clm-0001", "clm-0002"],
+        "evidence_ids": ["evd-0001", "evd-0002"]
+      }
+    }
+  ],
+  "empty_slot_ids": ["method-detail-slot", "takeaway-slot"]
+}

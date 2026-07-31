@@ -1,0 +1,54 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.template_selection",
+  "schema_version": "1.0.0",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "selected_template_id": "react_flow_v1",
+  "selected_template_version": "1.7.0",
+  "selected_family": "central-hero",
+  "recommended_template_id": "react_flow_v1",
+  "candidate_scores": [
+    {
+      "template_id": "react_flow_v1",
+      "score": 10,
+      "matched_signals": [
+        "focal_method_visual",
+        "compact_section_set",
+        "compact_visual_set",
+        "story_flow_with_central_focal_point",
+        "method_copy_present"
+      ]
+    },
+    {
+      "template_id": "method_heavy_v1",
+      "score": 6,
+      "matched_signals": [
+        "method_copy_present",
+        "focal_method_visual",
+        "supporting_visuals_available"
+      ]
+    },
+    {
+      "template_id": "result_heavy_v1",
+      "score": 5,
+      "matched_signals": [
+        "result_or_comparison_copy",
+        "evidence_visuals"
+      ]
+    },
+    {
+      "template_id": "story_flow_v1",
+      "score": 2,
+      "matched_signals": ["sequential_layout"]
+    }
+  ],
+  "selection_rationale": "The compact four-section story has one dominant ReAct trajectory and two supporting evidence Tables, matching the central-hero topology without adding unused narrative stages.",
+  "source_refs": {
+    "section_ids": [
+      "poster-sec-001",
+      "poster-sec-002",
+      "poster-sec-003",
+      "poster-sec-004"
+    ],
+    "visual_source_ids": ["fig-0001", "tbl-0001", "tbl-0002"]
+  }
+}

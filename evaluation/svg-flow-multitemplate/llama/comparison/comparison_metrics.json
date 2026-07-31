@@ -1,0 +1,123 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.comparison_metrics",
+  "schema_version": "1.0.0",
+  "document_id": "sha256:2e663675ae36ad12adb2f5a05281bac2747ecf8d23d92bedd9f937a89fee7136",
+  "generated_at": "2026-07-30T17:46:44.646156Z",
+  "inputs": {
+    "artifact_hashes": {
+      "poster_narrative": "945297cad0a40bd02a77190bea34a2232449e41a048c6ae89bef0fcb8f7e50f3",
+      "poster_content": "1a1c5a45d18ead427c6a7e98d088f0ee7dc85750e53895e343ad3081bd89c445",
+      "poster_spec": "310c118de84c623a67897bd0217cf0964466c29981c7bb3e17ca1f4a368cb17b",
+      "poster_assets": "9bf2d43250fc690e299692bf1ee9ecec89980f9480d4cb31808304ec9c551f30"
+    },
+    "baseline_matches_source_inputs": {
+      "poster_spec": true,
+      "poster_content": true,
+      "poster_assets": true,
+      "document_id": true
+    },
+    "flow_matches_source_inputs": {
+      "poster_narrative": true,
+      "poster_content": true,
+      "poster_spec": true,
+      "poster_assets": true,
+      "document_id": true
+    },
+    "verification_scope": {
+      "baseline_direct_hashes": [
+        "poster_spec",
+        "poster_content",
+        "poster_assets"
+      ],
+      "baseline_narrative_hash_recorded": false,
+      "narrative_chain_check": "document_id plus poster_spec hash; the formal baseline does not record poster_narrative hash directly"
+    },
+    "same_inputs": true
+  },
+  "content": {
+    "original_section_count": 5,
+    "baseline_section_count": 5,
+    "flow_section_count": 5,
+    "original_word_count": 78,
+    "baseline_word_count": 78,
+    "flow_word_count": 78,
+    "compressed_block_count": 0,
+    "compressions": []
+  },
+  "figures": {
+    "registry_hashes": {
+      "fig-0002": "d532631cfbf7221bccb29092ad53980dc65c954d1b213ab979d1b9ec7d2bf79f",
+      "tbl-0003": "8cb0eab009b908ef4784e4a01415f032331625682001cfec51f36eb1c018f49c"
+    },
+    "baseline_hashes": {
+      "fig-0002": "d532631cfbf7221bccb29092ad53980dc65c954d1b213ab979d1b9ec7d2bf79f",
+      "tbl-0003": "8cb0eab009b908ef4784e4a01415f032331625682001cfec51f36eb1c018f49c"
+    },
+    "flow_hashes": {
+      "fig-0002": "d532631cfbf7221bccb29092ad53980dc65c954d1b213ab979d1b9ec7d2bf79f",
+      "tbl-0003": "8cb0eab009b908ef4784e4a01415f032331625682001cfec51f36eb1c018f49c"
+    },
+    "same_source_ids": true,
+    "same_asset_hashes": true
+  },
+  "baseline": {
+    "validation_valid": true,
+    "validation_status": "passed",
+    "section_count": 5,
+    "visual_count": 2,
+    "visual_area": 161413.5928,
+    "visual_areas": {
+      "fig-0002": 130738.3926,
+      "tbl-0003": 30675.2002
+    },
+    "hero_focal_ratio": 0.394015,
+    "effective_image_coverage_mean": 0.923431,
+    "geometric_whitespace_ratio": 0.526253,
+    "preview_near_white_pixel_ratio": 0.139599,
+    "section_occupancy": {
+      "poster-sec-001": 0.519293,
+      "poster-sec-002": 0.34283,
+      "poster-sec-003": 0.255065,
+      "poster-sec-004": 0.219076,
+      "poster-sec-005": 0.422644
+    },
+    "minimum_font_size_pt": 18.0,
+    "overflow_count": 0,
+    "artifact_hashes": {
+      "svg": "38b5eb8caa6eae9ec831a1f477c2552befb08e83d12af6010ee01fb1488cc8f0",
+      "manifest": "fd8aa509c857d902c72330cb8148ec8f345797f7bbd11843e28649360ac3eb08",
+      "report": "3022509386b3b6e67a2002b54f0e499589ece60c6217227e966686f89cca03dd",
+      "preview": "4698d407a65ca730b40430ec80561fb1a3e716a639b5c856aa46fba51f91ba5a"
+    }
+  },
+  "flow": {
+    "validation_valid": true,
+    "validation_status": "passed",
+    "section_count": 5,
+    "visual_count": 2,
+    "visual_area": 167662.7304,
+    "visual_areas": {
+      "fig-0002": 77488.884,
+      "tbl-0003": 90173.8464
+    },
+    "hero_focal_ratio": 0.64005,
+    "effective_image_coverage_mean": 0.86385,
+    "geometric_whitespace_ratio": 0.295264,
+    "preview_near_white_pixel_ratio": 0.706523,
+    "section_occupancy": {
+      "poster-sec-001": 0.7442,
+      "poster-sec-002": 0.5154,
+      "poster-sec-003": 0.6863,
+      "poster-sec-004": 0.5866,
+      "poster-sec-005": 0.6945
+    },
+    "minimum_font_size_pt": 28.0,
+    "overflow_count": 0,
+    "artifact_hashes": {
+      "svg": "94e58793736b7bfa6f9f3145327c488145d9d7b1c39b783013dd26dd29a2714e",
+      "manifest": "004e39d68c0b2e1d003e11de679bf79e5e42f5ea722fd2adf5d292025cc237e7",
+      "report": "10d181dc9e2f010bbc066079390baea2d707ac96495ba5852d1f0da168c74b7b",
+      "preview": "9e7a7bb239bfcb2e196206a158d0579de31535a2f7e9f90dfa6312180885a58c"
+    }
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.fitted_content_validation_report",
+  "schema_version": "1.0.0",
+  "document_id": "sha256:1e0651b6810ecba34a3dbc5b5b0209226f889004607c1f203540a48d64e5a93a",
+  "fitting_round": 1,
+  "valid": true,
+  "grounding_valid": true,
+  "budget_valid": true,
+  "checks": {
+    "schema": true,
+    "lineage_complete": true,
+    "claims_preserved": true,
+    "evidence_preserved": true,
+    "sources_preserved": true,
+    "new_numbers_absent": true,
+    "agent_geometry_absent": true,
+    "svg_xml_absent": true
+  },
+  "slot_budget_results": [
+    {
+      "slot_id": "method-hero-slot",
+      "section_id": "poster-sec-001",
+      "word_count": 24,
+      "line_count": 4,
+      "bullet_count": 1,
+      "budget": {
+        "min_words": 10,
+        "target_words": 30,
+        "max_words": 52,
+        "max_lines": 10,
+        "max_bullets": 6,
+        "required": true
+      },
+      "within_max_words": true,
+      "within_max_lines": true,
+      "within_max_bullets": true,
+      "meets_min_words": true,
+      "target_words_reached": false
+    },
+    {
+      "slot_id": "problem-slot",
+      "section_id": "poster-sec-002",
+      "word_count": 14,
+      "line_count": 2,
+      "bullet_count": 0,
+      "budget": {
+        "min_words": 5,
+        "target_words": 22,
+        "max_words": 42,
+        "max_lines": 8,
+        "max_bullets": 4,
+        "required": false
+      },
+      "within_max_words": true,
+      "within_max_lines": true,
+      "within_max_bullets": true,
+      "meets_min_words": true,
+      "target_words_reached": false
+    },
+    {
+      "slot_id": "context-slot",
+      "section_id": "poster-sec-003",
+      "word_count": 14,
+      "line_count": 2,
+      "bullet_count": 0,
+      "budget": {
+        "min_words": 0,
+        "target_words": 18,
+        "max_words": 36,
+        "max_lines": 7,
+        "max_bullets": 4,
+        "required": false
+      },
+      "within_max_words": true,
+      "within_max_lines": true,
+      "within_max_bullets": true,
+      "meets_min_words": true,
+      "target_words_reached": false
+    },
+    {
+      "slot_id": "result-grid-slot",
+      "section_id": "poster-sec-004",
+      "word_count": 11,
+      "line_count": 3,
+      "bullet_count": 0,
+      "budget": {
+        "min_words": 5,
+        "target_words": 28,
+        "max_words": 52,
+        "max_lines": 10,
+        "max_bullets": 5,
+        "required": false
+      },
+      "within_max_words": true,
+      "within_max_lines": true,
+      "within_max_bullets": true,
+      "meets_min_words": true,
+      "target_words_reached": false
+    }
+  ],
+  "errors": [],
+  "warnings": [
+    {
+      "code": "BELOW_ADVISORY_TARGET",
+      "path": "$.sections[0]",
+      "message": "grounded content is within range but below target_words; no filler was added"
+    },
+    {
+      "code": "BELOW_ADVISORY_TARGET",
+      "path": "$.sections[1]",
+      "message": "grounded content is within range but below target_words; no filler was added"
+    },
+    {
+      "code": "BELOW_ADVISORY_TARGET",
+      "path": "$.sections[2]",
+      "message": "grounded content is within range but below target_words; no filler was added"
+    },
+    {
+      "code": "BELOW_ADVISORY_TARGET",
+      "path": "$.sections[3]",
+      "message": "grounded content is within range but below target_words; no filler was added"
+    }
+  ]
+}

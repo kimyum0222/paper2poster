@@ -1,0 +1,377 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.template_manifest",
+  "schema_version": "1.4.0",
+  "protocol_version": "1.0.0",
+  "template_id": "react_flow_v1",
+  "template_version": "1.7.0",
+  "canvas": {
+    "unit": "mm"
+  },
+  "surface_policy": {
+    "content_slot_fill": "#ffffff",
+    "require_opaque_content_surface": true
+  },
+  "content_policy": {
+    "require_exact_module3_text": true,
+    "allow_compression": false,
+    "fit_assigned_slots_to_content": true,
+    "max_internal_blank_height": 18,
+    "max_internal_blank_ratio": 0.2
+  },
+  "typography": {
+    "font_family": "Arial Unicode MS",
+    "section_title_size_pt": 48,
+    "section_title_font_weight": 800,
+    "section_title_alignment": "center",
+    "body_size_pt": 36,
+    "caption_size_pt": 28,
+    "header_title_size_pt": 96,
+    "header_title_font_weight": 800,
+    "header_author_min_size_pt": 48,
+    "header_author_max_size_pt": 56,
+    "header_affiliation_size_pt": 30,
+    "header_max_title_lines": 2,
+    "header_vertical_fill_min_ratio": 0.6
+  },
+  "flow_groups": [
+    {
+      "id": "left-flow",
+      "column_id": "column-left",
+      "slot_ids": [
+        "context-slot",
+        "failure-slot"
+      ],
+      "gap": 8,
+      "min_gap": 4,
+      "max_gap": 8
+    },
+    {
+      "id": "center-flow",
+      "column_id": "column-center",
+      "slot_ids": [
+        "method-slot",
+        "mechanism-slot"
+      ],
+      "gap": 8,
+      "min_gap": 4,
+      "max_gap": 8
+    },
+    {
+      "id": "right-flow",
+      "column_id": "column-right",
+      "slot_ids": [
+        "result-slot",
+        "evidence-slot",
+        "takeaway-slot"
+      ],
+      "gap": 8,
+      "min_gap": 4,
+      "max_gap": 8
+    }
+  ],
+  "slots": [
+    {
+      "id": "header-slot",
+      "placement": "anchored",
+      "column_id": null,
+      "flow_group_id": null,
+      "order": null,
+      "span": 3,
+      "priority": "hero",
+      "allowed_content": [
+        "text"
+      ],
+      "text_budget": {
+        "min_words": 0,
+        "target_words": 24,
+        "max_words": 36,
+        "max_lines": 3,
+        "max_bullets": 0,
+        "required": false
+      },
+      "height": {
+        "min_height": 132,
+        "max_height": 132,
+        "grow_weight": 0,
+        "shrink_weight": 0
+      },
+      "figure": {
+        "min_readable_height": 24,
+        "max_height": 60,
+        "allow_supporting_shrink": false
+      },
+      "padding": 12,
+      "internal_gap": 6
+    },
+    {
+      "id": "context-slot",
+      "placement": "flow",
+      "column_id": "column-left",
+      "flow_group_id": "left-flow",
+      "order": 1,
+      "span": 1,
+      "priority": "supporting",
+      "allowed_content": [
+        "text"
+      ],
+      "text_budget": {
+        "min_words": 5,
+        "target_words": 14,
+        "max_words": 28,
+        "max_lines": 5,
+        "max_bullets": 4,
+        "required": false
+      },
+      "height": {
+        "min_height": 70,
+        "max_height": 200,
+        "grow_weight": 0,
+        "shrink_weight": 1
+      },
+      "figure": {
+        "min_readable_height": 30,
+        "max_height": 150,
+        "allow_supporting_shrink": true
+      },
+      "padding": 8,
+      "internal_gap": 5
+    },
+    {
+      "id": "failure-slot",
+      "placement": "flow",
+      "column_id": "column-left",
+      "flow_group_id": "left-flow",
+      "order": 2,
+      "span": 1,
+      "priority": "secondary",
+      "allowed_content": [
+        "figure",
+        "figure_text"
+      ],
+      "text_budget": {
+        "min_words": 5,
+        "target_words": 14,
+        "max_words": 28,
+        "max_lines": 5,
+        "max_bullets": 3,
+        "required": false
+      },
+      "height": {
+        "min_height": 140,
+        "max_height": 360,
+        "grow_weight": 0,
+        "shrink_weight": 1
+      },
+      "figure": {
+        "min_readable_height": 32,
+        "max_height": 180,
+        "allow_supporting_shrink": true
+      },
+      "padding": 8,
+      "internal_gap": 5
+    },
+    {
+      "id": "method-slot",
+      "placement": "flow",
+      "column_id": "column-center",
+      "flow_group_id": "center-flow",
+      "order": 1,
+      "span": 1,
+      "priority": "hero",
+      "allowed_content": [
+        "figure",
+        "figure_text"
+      ],
+      "text_budget": {
+        "min_words": 15,
+        "target_words": 26,
+        "max_words": 42,
+        "max_lines": 8,
+        "max_bullets": 6,
+        "required": false
+      },
+      "height": {
+        "min_height": 390,
+        "max_height": 500,
+        "grow_weight": 0,
+        "shrink_weight": 1
+      },
+      "figure": {
+        "min_readable_height": 90,
+        "max_height": 290,
+        "allow_supporting_shrink": false
+      },
+      "padding": 8,
+      "internal_gap": 5
+    },
+    {
+      "id": "mechanism-slot",
+      "placement": "flow",
+      "column_id": "column-center",
+      "flow_group_id": "center-flow",
+      "order": 2,
+      "span": 1,
+      "priority": "secondary",
+      "allowed_content": [
+        "text",
+        "figure_text"
+      ],
+      "text_budget": {
+        "min_words": 0,
+        "target_words": 18,
+        "max_words": 35,
+        "max_lines": 6,
+        "max_bullets": 5,
+        "required": false
+      },
+      "height": {
+        "min_height": 70,
+        "max_height": 230,
+        "grow_weight": 0,
+        "shrink_weight": 1
+      },
+      "figure": {
+        "min_readable_height": 36,
+        "max_height": 120,
+        "allow_supporting_shrink": true
+      },
+      "padding": 8,
+      "internal_gap": 5
+    },
+    {
+      "id": "result-slot",
+      "placement": "flow",
+      "column_id": "column-right",
+      "flow_group_id": "right-flow",
+      "order": 1,
+      "span": 1,
+      "priority": "primary",
+      "allowed_content": [
+        "result_highlight",
+        "figure_text"
+      ],
+      "text_budget": {
+        "min_words": 5,
+        "target_words": 16,
+        "max_words": 30,
+        "max_lines": 6,
+        "max_bullets": 4,
+        "required": false
+      },
+      "height": {
+        "min_height": 310,
+        "max_height": 390,
+        "grow_weight": 0,
+        "shrink_weight": 1
+      },
+      "figure": {
+        "min_readable_height": 55,
+        "max_height": 220,
+        "allow_supporting_shrink": false
+      },
+      "padding": 8,
+      "internal_gap": 5
+    },
+    {
+      "id": "evidence-slot",
+      "placement": "flow",
+      "column_id": "column-right",
+      "flow_group_id": "right-flow",
+      "order": 2,
+      "span": 1,
+      "priority": "secondary",
+      "allowed_content": [
+        "figure",
+        "figure_text"
+      ],
+      "text_budget": {
+        "min_words": 0,
+        "target_words": 16,
+        "max_words": 30,
+        "max_lines": 5,
+        "max_bullets": 3,
+        "required": false
+      },
+      "height": {
+        "min_height": 70,
+        "max_height": 300,
+        "grow_weight": 0,
+        "shrink_weight": 1
+      },
+      "figure": {
+        "min_readable_height": 38,
+        "max_height": 170,
+        "allow_supporting_shrink": true
+      },
+      "padding": 8,
+      "internal_gap": 5
+    },
+    {
+      "id": "takeaway-slot",
+      "placement": "flow",
+      "column_id": "column-right",
+      "flow_group_id": "right-flow",
+      "order": 3,
+      "span": 1,
+      "priority": "supporting",
+      "allowed_content": [
+        "text",
+        "result_highlight"
+      ],
+      "text_budget": {
+        "min_words": 0,
+        "target_words": 14,
+        "max_words": 25,
+        "max_lines": 4,
+        "max_bullets": 2,
+        "required": false
+      },
+      "height": {
+        "min_height": 60,
+        "max_height": 210,
+        "grow_weight": 0,
+        "shrink_weight": 1
+      },
+      "figure": {
+        "min_readable_height": 30,
+        "max_height": 120,
+        "allow_supporting_shrink": true
+      },
+      "padding": 8,
+      "internal_gap": 5
+    },
+    {
+      "id": "brand-footer-slot",
+      "placement": "anchored",
+      "column_id": null,
+      "flow_group_id": null,
+      "order": null,
+      "span": 1,
+      "priority": "supporting",
+      "allowed_content": [
+        "figure"
+      ],
+      "text_budget": {
+        "min_words": 0,
+        "target_words": 0,
+        "max_words": 0,
+        "max_lines": 1,
+        "max_bullets": 0,
+        "required": false
+      },
+      "height": {
+        "min_height": 74,
+        "max_height": 74,
+        "grow_weight": 0,
+        "shrink_weight": 0
+      },
+      "figure": {
+        "min_readable_height": 28,
+        "max_height": 62,
+        "allow_supporting_shrink": false
+      },
+      "padding": 4,
+      "internal_gap": 4
+    }
+  ]
+}

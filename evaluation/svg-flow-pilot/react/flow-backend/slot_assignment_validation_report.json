@@ -1,0 +1,22 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.slot_assignment_validation_report",
+  "schema_version": "1.0.0",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "valid": true,
+  "checks": {
+    "schema": true,
+    "references": true,
+    "compatibility": true,
+    "coverage": true,
+    "visuals_unique": true,
+    "agent_geometry_absent": true,
+    "svg_xml_absent": true
+  },
+  "counts": {
+    "assignment_count": 4,
+    "empty_slot_count": 3,
+    "visual_count": 3
+  },
+  "errors": [],
+  "warnings": []
+}

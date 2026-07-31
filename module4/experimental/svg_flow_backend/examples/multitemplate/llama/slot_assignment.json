@@ -1,0 +1,95 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.slot_assignment",
+  "schema_version": "2.1.0",
+  "document_id": "sha256:2e663675ae36ad12adb2f5a05281bac2747ecf8d23d92bedd9f937a89fee7136",
+  "template_id": "story_flow_v1",
+  "template_version": "1.0.0",
+  "hero_slot_id": "story-start-hero-slot",
+  "assignments": [
+    {
+      "slot_id": "story-start-hero-slot",
+      "section_id": "poster-sec-001",
+      "content_type": "figure_text",
+      "content_block_ids": [
+        "content-0001",
+        "content-0002",
+        "content-0003"
+      ],
+      "visual_source_ids": ["fig-0002", "tbl-0003"],
+      "display_role": "hero",
+      "priority": "hero",
+      "required": true,
+      "rationale": "The opening evidence Section combines the late-training curve and benchmark Table, so it anchors the story as the two-visual Hero.",
+      "source_refs": {
+        "source_ids": ["fig-0002", "tbl-0003", "sec-0002-p0006"],
+        "claim_ids": ["clm-0001", "clm-0002"],
+        "evidence_ids": ["evd-0001", "evd-0003"]
+      }
+    },
+    {
+      "slot_id": "story-start-support-slot",
+      "section_id": "poster-sec-002",
+      "content_type": "text",
+      "content_block_ids": ["content-0004"],
+      "visual_source_ids": [],
+      "display_role": "text_only",
+      "priority": "supporting",
+      "required": false,
+      "rationale": "The inference-budget problem is a short grounded transition immediately below the opening evidence.",
+      "source_refs": {
+        "source_ids": ["sec-0002-p0002"],
+        "claim_ids": ["clm-0001"],
+        "evidence_ids": ["evd-0003"]
+      }
+    },
+    {
+      "slot_id": "story-middle-primary-slot",
+      "section_id": "poster-sec-003",
+      "content_type": "text",
+      "content_block_ids": ["content-0005"],
+      "visual_source_ids": [],
+      "display_role": "text_only",
+      "priority": "primary",
+      "required": false,
+      "rationale": "The model-family design is the central method step in the left-to-right narrative and needs no fabricated Figure.",
+      "source_refs": {
+        "source_ids": ["sec-0002-p0006", "sec-0002-p0007"],
+        "claim_ids": ["clm-0001", "clm-0003"],
+        "evidence_ids": ["evd-0002", "evd-0003"]
+      }
+    },
+    {
+      "slot_id": "story-middle-support-slot",
+      "section_id": "poster-sec-004",
+      "content_type": "text",
+      "content_block_ids": ["content-0006"],
+      "visual_source_ids": [],
+      "display_role": "text_only",
+      "priority": "secondary",
+      "required": false,
+      "rationale": "The deployment trade-off follows the method and remains a concise supporting text Section.",
+      "source_refs": {
+        "source_ids": ["sec-0002-p0002", "sec-0002-p0006"],
+        "claim_ids": ["clm-0001"],
+        "evidence_ids": ["evd-0003"]
+      }
+    },
+    {
+      "slot_id": "story-end-primary-slot",
+      "section_id": "poster-sec-005",
+      "content_type": "text",
+      "content_block_ids": ["content-0007"],
+      "visual_source_ids": [],
+      "display_role": "text_only",
+      "priority": "primary",
+      "required": false,
+      "rationale": "The accessibility motivation closes the story in the right column without inventing a visual or new claim.",
+      "source_refs": {
+        "source_ids": ["sec-0002-p0007"],
+        "claim_ids": ["clm-0003"],
+        "evidence_ids": ["evd-0002"]
+      }
+    }
+  ],
+  "empty_slot_ids": ["story-end-support-slot"]
+}

@@ -1,0 +1,267 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.resolved_slot_assignment",
+  "schema_version": "1.0.0",
+  "document_id": "sha256:2e663675ae36ad12adb2f5a05281bac2747ecf8d23d92bedd9f937a89fee7136",
+  "template": {
+    "template_id": "story_flow_v1",
+    "template_version": "1.0.0",
+    "template_svg_sha256": "59166ecb9fb8f0040c7b2ed9972a11b61a9bf14bcf74e4745e8665a6f48a9df0",
+    "template_manifest_sha256": "9aeadaae4fb0e2dfb5473326959500ec613c22d0a38570a77ff9523162c5b798"
+  },
+  "inputs": {
+    "poster_narrative": {
+      "path": "poster_narrative.json",
+      "sha256": "945297cad0a40bd02a77190bea34a2232449e41a048c6ae89bef0fcb8f7e50f3"
+    },
+    "poster_content": {
+      "path": "poster_content.json",
+      "sha256": "1a1c5a45d18ead427c6a7e98d088f0ee7dc85750e53895e343ad3081bd89c445"
+    },
+    "poster_spec": {
+      "path": "poster_spec.json",
+      "sha256": "310c118de84c623a67897bd0217cf0964466c29981c7bb3e17ca1f4a368cb17b"
+    },
+    "poster_assets": {
+      "path": "poster_assets.json",
+      "sha256": "9bf2d43250fc690e299692bf1ee9ecec89980f9480d4cb31808304ec9c551f30"
+    },
+    "template_svg": {
+      "path": "template.svg",
+      "sha256": "59166ecb9fb8f0040c7b2ed9972a11b61a9bf14bcf74e4745e8665a6f48a9df0"
+    },
+    "template_manifest": {
+      "path": "template_manifest.json",
+      "sha256": "9aeadaae4fb0e2dfb5473326959500ec613c22d0a38570a77ff9523162c5b798"
+    },
+    "slot_assignment": {
+      "path": "slot_assignment.json",
+      "sha256": "e814ab02db76c87be37f44ca02403cb75ee995424798a180f2d98ef7170d9a4a"
+    },
+    "fitted_content": {
+      "path": "fitted_poster_content.json",
+      "sha256": "692758b336459be33b8f7f3ea8959cf783cdd3e2cad24752034882023f0c2eed"
+    },
+    "template_selection": {
+      "path": "template_selection.json",
+      "sha256": "0fac1ff86e94a03bdd644e8e4dfdf9f7c4eae413c0ab75ea0c12005832c448e3"
+    }
+  },
+  "assignment_source": {
+    "mode": "agent_authored_validated",
+    "agent_generated": true,
+    "schema_version": "2.1.0"
+  },
+  "slot_assignments": [
+    {
+      "slot_id": "story-start-hero-slot",
+      "section_id": "poster-sec-001",
+      "content_type": "figure_text",
+      "source_id": "fig-0002",
+      "visual_source_ids": [
+        "fig-0002",
+        "tbl-0003"
+      ],
+      "section_title": "Quality Keeps Improving",
+      "content_block_ids": [
+        "content-0001",
+        "content-0002",
+        "content-0003"
+      ],
+      "grounding": {
+        "title_source_ids": [
+          "fig-0002"
+        ],
+        "content_blocks": [
+          {
+            "block_id": "content-0001",
+            "source_ids": [
+              "fig-0002",
+              "tbl-0003",
+              "sec-0002-p0006"
+            ],
+            "claim_ids": [
+              "clm-0001",
+              "clm-0002"
+            ],
+            "evidence_ids": [
+              "evd-0001",
+              "evd-0003"
+            ]
+          },
+          {
+            "block_id": "content-0002",
+            "source_ids": [
+              "fig-0002"
+            ],
+            "claim_ids": [
+              "clm-0001"
+            ],
+            "evidence_ids": [
+              "evd-0003"
+            ]
+          },
+          {
+            "block_id": "content-0003",
+            "source_ids": [
+              "tbl-0003"
+            ],
+            "claim_ids": [
+              "clm-0002"
+            ],
+            "evidence_ids": [
+              "evd-0001"
+            ]
+          }
+        ]
+      },
+      "visual": {
+        "source_id": "fig-0002",
+        "caption_block_id": "content-0002",
+        "display_role": "hero",
+        "size_level": "hero",
+        "aspect_ratio": 1.60101,
+        "width_px": 1268,
+        "height_px": 792
+      },
+      "visuals": [
+        {
+          "source_id": "fig-0002",
+          "caption_block_id": "content-0002",
+          "display_role": "hero",
+          "size_level": "hero",
+          "aspect_ratio": 1.60101,
+          "width_px": 1268,
+          "height_px": 792
+        },
+        {
+          "source_id": "tbl-0003",
+          "caption_block_id": "content-0003",
+          "display_role": "hero",
+          "size_level": "hero",
+          "aspect_ratio": 2.597826,
+          "width_px": 1195,
+          "height_px": 460
+        }
+      ]
+    },
+    {
+      "slot_id": "story-start-support-slot",
+      "section_id": "poster-sec-002",
+      "content_type": "text",
+      "source_id": null,
+      "visual_source_ids": [],
+      "section_title": "Scale Is Not the Goal",
+      "content_block_ids": [
+        "content-0004"
+      ],
+      "grounding": {
+        "title_source_ids": [
+          "sec-0002-p0002"
+        ],
+        "content_blocks": [
+          {
+            "block_id": "content-0004",
+            "source_ids": [
+              "sec-0002-p0002"
+            ],
+            "claim_ids": [],
+            "evidence_ids": []
+          }
+        ]
+      },
+      "visual": null,
+      "visuals": []
+    },
+    {
+      "slot_id": "story-middle-primary-slot",
+      "section_id": "poster-sec-003",
+      "content_type": "text",
+      "source_id": null,
+      "visual_source_ids": [],
+      "section_title": "A Family for Inference Budgets",
+      "content_block_ids": [
+        "content-0005"
+      ],
+      "grounding": {
+        "title_source_ids": [
+          "sec-0002-p0006"
+        ],
+        "content_blocks": [
+          {
+            "block_id": "content-0005",
+            "source_ids": [
+              "sec-0002-p0006",
+              "sec-0002-p0007"
+            ],
+            "claim_ids": [],
+            "evidence_ids": []
+          }
+        ]
+      },
+      "visual": null,
+      "visuals": []
+    },
+    {
+      "slot_id": "story-middle-support-slot",
+      "section_id": "poster-sec-004",
+      "content_type": "text",
+      "source_id": null,
+      "visual_source_ids": [],
+      "section_title": "Spend Tokens, Save Parameters",
+      "content_block_ids": [
+        "content-0006"
+      ],
+      "grounding": {
+        "title_source_ids": [
+          "sec-0002-p0002"
+        ],
+        "content_blocks": [
+          {
+            "block_id": "content-0006",
+            "source_ids": [
+              "sec-0002-p0002",
+              "sec-0002-p0006"
+            ],
+            "claim_ids": [],
+            "evidence_ids": []
+          }
+        ]
+      },
+      "visual": null,
+      "visuals": []
+    },
+    {
+      "slot_id": "story-end-primary-slot",
+      "section_id": "poster-sec-005",
+      "content_type": "text",
+      "source_id": null,
+      "visual_source_ids": [],
+      "section_title": "Accessible Models Were Missing",
+      "content_block_ids": [
+        "content-0007"
+      ],
+      "grounding": {
+        "title_source_ids": [
+          "sec-0002-p0007"
+        ],
+        "content_blocks": [
+          {
+            "block_id": "content-0007",
+            "source_ids": [
+              "sec-0002-p0007"
+            ],
+            "claim_ids": [],
+            "evidence_ids": []
+          }
+        ]
+      },
+      "visual": null,
+      "visuals": []
+    }
+  ],
+  "unassigned_slot_ids": [
+    "story-end-support-slot",
+    "header-slot",
+    "brand-footer-slot"
+  ]
+}

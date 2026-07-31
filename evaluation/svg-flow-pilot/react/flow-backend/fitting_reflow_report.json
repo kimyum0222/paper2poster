@@ -1,0 +1,40 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.fitting_reflow_report",
+  "schema_version": "1.0.0",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "template_id": "react_flow_v1",
+  "template_version": "1.7.0",
+  "maximum_fitting_rounds": 2,
+  "rounds_used": 1,
+  "outcome": "feasible",
+  "next_action": "none",
+  "font_policy": {
+    "font_size_reduction_allowed": false,
+    "below_minimum_font_size_allowed": false
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "layout_status": "feasible",
+      "layout_validation_valid": true,
+      "feasible": true,
+      "overflow_by_flow_group": [
+        {
+          "flow_group_id": "left-flow",
+          "overflow": 0.0
+        },
+        {
+          "flow_group_id": "center-flow",
+          "overflow": 0.0
+        },
+        {
+          "flow_group_id": "right-flow",
+          "overflow": 0.0
+        }
+      ],
+      "issue_codes": [],
+      "font_size_reduction_used": false,
+      "below_minimum_font_size_used": false
+    }
+  ]
+}

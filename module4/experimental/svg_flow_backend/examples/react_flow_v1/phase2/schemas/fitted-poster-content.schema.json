@@ -1,0 +1,248 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://paper2poster.local/schemas/experimental/svg-flow/fitted-poster-content.schema.json",
+  "title": "Template-aware fitted poster content",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "artifact_type",
+    "schema_version",
+    "document_id",
+    "template_id",
+    "template_version",
+    "fitting_round",
+    "sections"
+  ],
+  "properties": {
+    "artifact_type": {
+      "const": "paper2poster.experimental.svg_flow.fitted_poster_content"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "document_id": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "template_id": {
+      "type": "string"
+    },
+    "template_version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "fitting_round": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 2
+    },
+    "sections": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/section"
+      }
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Za-z][A-Za-z0-9_-]*$"
+    },
+    "string_refs": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "lineage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "original_content_block_ids",
+        "compressed",
+        "compression_summary",
+        "removed_low_priority_content"
+      ],
+      "properties": {
+        "original_content_block_ids": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/id"
+          }
+        },
+        "compressed": {
+          "type": "boolean"
+        },
+        "compression_summary": {
+          "type": "string"
+        },
+        "removed_low_priority_content": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "content_block": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "block_id",
+        "type",
+        "text",
+        "source_ids",
+        "claim_ids",
+        "evidence_ids",
+        "lineage"
+      ],
+      "properties": {
+        "block_id": {
+          "$ref": "#/$defs/id"
+        },
+        "type": {
+          "enum": [
+            "section_lede",
+            "problem_statement",
+            "bullet_list",
+            "method_steps",
+            "equation_callout",
+            "key_number",
+            "comparison",
+            "result_highlight",
+            "figure_annotation",
+            "figure_caption",
+            "takeaway"
+          ]
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_ids": {
+          "$ref": "#/$defs/string_refs"
+        },
+        "claim_ids": {
+          "$ref": "#/$defs/string_refs"
+        },
+        "evidence_ids": {
+          "$ref": "#/$defs/string_refs"
+        },
+        "visual_source_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "lineage": {
+          "$ref": "#/$defs/lineage"
+        }
+      }
+    },
+    "budget_status": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "reason"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "within_range",
+            "insufficient_grounded_content"
+          ]
+        },
+        "reason": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "insufficient_grounded_content"
+              }
+            },
+            "required": [
+              "status"
+            ]
+          },
+          "then": {
+            "properties": {
+              "reason": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "reason": {
+                "type": "null"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "section": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "slot_id",
+        "title",
+        "title_source_ids",
+        "content_blocks",
+        "omitted_content_block_ids",
+        "budget_status"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "slot_id": {
+          "$ref": "#/$defs/id"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "title_source_ids": {
+          "$ref": "#/$defs/string_refs"
+        },
+        "content_blocks": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/content_block"
+          }
+        },
+        "omitted_content_block_ids": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/id"
+          }
+        },
+        "budget_status": {
+          "$ref": "#/$defs/budget_status"
+        }
+      }
+    }
+  }
+}

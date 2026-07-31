@@ -1,0 +1,101 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1189mm" height="841mm" viewBox="0 0 1189 841" role="img" aria-label="A0 method-heavy blue and white SVG flow template" data-p2p-template-id="method_heavy_v1" data-p2p-template-version="1.0.0" data-p2p-protocol-version="1.0.0" data-p2p-artifact-type="scaffold_instance" data-p2p-layout-schema-version="1.0.0" data-p2p-scaffold-mode="debug" data-p2p-geometry-source="flow_layout.json">
+  <rect x="0" y="0" width="1189" height="841" fill="#ffffff" />
+  <rect x="0" y="0" width="1189" height="132" fill="#294f86" />
+  <rect x="0" y="124" width="1189" height="8" fill="#1e3e6b" />
+  <circle cx="1138" cy="34" r="48" fill="#ffffff" opacity="0.05" />
+  <g id="header-slot" data-p2p-slot="true" data-p2p-slot-id="header-slot" data-p2p-placement="anchored" data-p2p-scaffold-slot-id="header-slot" data-p2p-section-id="unassigned" data-p2p-content-type="unassigned" data-p2p-final-x="0" data-p2p-final-y="0" data-p2p-final-width="1189" data-p2p-final-height="132">
+    <rect x="0" y="0" width="1189" height="132" fill="none" stroke="none" data-p2p-slot-box="true" />
+  </g>
+  <rect x="20" y="140" width="330" height="681" fill="#ffffff" stroke="none" data-p2p-column-id="column-left" data-p2p-column-box="true" />
+  <rect x="366" y="140" width="456" height="681" fill="#ffffff" stroke="none" data-p2p-column-id="column-center" data-p2p-column-box="true" />
+  <rect x="838" y="140" width="331" height="681" fill="#ffffff" stroke="none" data-p2p-column-id="column-right" data-p2p-column-box="true" />
+  <rect x="20" y="140" width="330" height="681" fill="none" stroke="none" data-p2p-flow-group-id="left-flow" data-p2p-flow-group-box="true" />
+  <rect x="366" y="140" width="456" height="681" fill="none" stroke="none" data-p2p-flow-group-id="center-flow" data-p2p-flow-group-box="true" />
+  <rect x="838" y="140" width="331" height="681" fill="none" stroke="none" data-p2p-flow-group-id="right-flow" data-p2p-flow-group-box="true" />
+  <g id="problem-slot" data-p2p-slot="true" data-p2p-slot-id="problem-slot" data-p2p-placement="flow" data-p2p-scaffold-slot-id="problem-slot" data-p2p-section-id="poster-sec-002" data-p2p-content-type="figure_text" data-p2p-final-x="20" data-p2p-final-y="140" data-p2p-final-width="330" data-p2p-final-height="226.0104">
+    <rect x="20" y="140" width="330" height="226.0104" rx="3" fill="#ffffff" stroke="#294f86" stroke-width="2.2" data-p2p-slot-box="true" />
+    <rect x="20" y="140" width="330" height="24" rx="2" fill="#294f86" data-p2p-slot-decoration="top-bar" />
+  </g>
+  <g id="context-slot" data-p2p-slot="true" data-p2p-slot-id="context-slot" data-p2p-placement="flow" data-p2p-scaffold-slot-id="context-slot" data-p2p-section-id="poster-sec-003" data-p2p-content-type="text" data-p2p-final-x="20" data-p2p-final-y="374.0104" data-p2p-final-width="330" data-p2p-final-height="73.4933">
+    <rect x="20" y="374.0104" width="330" height="73.4933" rx="3" fill="#ffffff" stroke="#5477a5" stroke-width="2.2" data-p2p-slot-box="true" />
+    <rect x="20" y="374.0104" width="330" height="24" rx="2" fill="#5477a5" data-p2p-slot-decoration="top-bar" />
+  </g>
+  <g id="method-hero-slot" data-p2p-slot="true" data-p2p-slot-id="method-hero-slot" data-p2p-placement="flow" data-p2p-scaffold-slot-id="method-hero-slot" data-p2p-section-id="poster-sec-001" data-p2p-content-type="figure_text" data-p2p-final-x="366" data-p2p-final-y="140" data-p2p-final-width="456" data-p2p-final-height="410.0105">
+    <rect x="366" y="140" width="456" height="410.0105" rx="3" fill="#ffffff" stroke="#1e3e6b" stroke-width="2.8" data-p2p-slot-box="true" />
+    <rect x="366" y="140" width="456" height="27" rx="2" fill="#1e3e6b" data-p2p-slot-decoration="top-bar" />
+  </g>
+  <g id="method-detail-slot" data-p2p-slot="true" data-p2p-slot-id="method-detail-slot" data-p2p-placement="flow" data-p2p-scaffold-slot-id="method-detail-slot" data-p2p-section-id="unassigned" data-p2p-content-type="unassigned" data-p2p-final-x="366" data-p2p-final-y="558.0105" data-p2p-final-width="456" data-p2p-final-height="110">
+    <rect x="366" y="558.0105" width="456" height="110" rx="3" fill="#ffffff" stroke="#294f86" stroke-width="2.2" data-p2p-slot-box="true" />
+    <rect x="366" y="558.0105" width="456" height="24" rx="2" fill="#294f86" data-p2p-slot-decoration="top-bar" />
+  </g>
+  <g id="result-grid-slot" data-p2p-slot="true" data-p2p-slot-id="result-grid-slot" data-p2p-placement="flow" data-p2p-scaffold-slot-id="result-grid-slot" data-p2p-section-id="poster-sec-004" data-p2p-content-type="figure_text" data-p2p-final-x="838" data-p2p-final-y="140" data-p2p-final-width="331" data-p2p-final-height="419.0843">
+    <rect x="838" y="140" width="331" height="419.0843" rx="3" fill="#ffffff" stroke="#1e3e6b" stroke-width="2.8" data-p2p-slot-box="true" />
+    <rect x="838" y="140" width="331" height="27" rx="2" fill="#1e3e6b" data-p2p-slot-decoration="top-bar" />
+  </g>
+  <g id="takeaway-slot" data-p2p-slot="true" data-p2p-slot-id="takeaway-slot" data-p2p-placement="flow" data-p2p-scaffold-slot-id="takeaway-slot" data-p2p-section-id="unassigned" data-p2p-content-type="unassigned" data-p2p-final-x="838" data-p2p-final-y="567.0843" data-p2p-final-width="331" data-p2p-final-height="90">
+    <rect x="838" y="567.0843" width="331" height="90" rx="3" fill="#ffffff" stroke="#5477a5" stroke-width="2.2" data-p2p-slot-box="true" />
+    <rect x="838" y="567.0843" width="331" height="24" rx="2" fill="#5477a5" data-p2p-slot-decoration="top-bar" />
+  </g>
+  <g id="brand-footer-slot" data-p2p-slot="true" data-p2p-slot-id="brand-footer-slot" data-p2p-placement="anchored" data-p2p-scaffold-slot-id="brand-footer-slot" data-p2p-section-id="unassigned" data-p2p-content-type="unassigned" data-p2p-final-x="20" data-p2p-final-y="747" data-p2p-final-width="180" data-p2p-final-height="74">
+    <rect x="20" y="747" width="180" height="74" fill="none" stroke="none" data-p2p-slot-box="true" />
+  </g>
+  <g data-p2p-debug-overlay="true" font-family="Arial, sans-serif" fill="#14213d">
+    <g data-p2p-debug-label-for="brand-footer-slot">
+      <rect x="20" y="747" width="180" height="74" fill="none" stroke="#e85d04" stroke-width="1.2" stroke-dasharray="5 3" pointer-events="none" />
+      <text x="27" y="755" font-size="4.3" font-weight="700" fill="#f8fafc">slot: brand-footer-slot</text>
+      <text x="27" y="761.2" font-size="4.3" font-weight="400" fill="#f8fafc">section: unassigned</text>
+      <text x="27" y="767.4" font-size="4.3" font-weight="400" fill="#f8fafc">type: unassigned · anchored</text>
+      <text x="27" y="773.6" font-size="4.3" font-weight="400" fill="#f8fafc">bbox: 20, 747, 180, 74</text>
+    </g>
+    <g data-p2p-debug-label-for="header-slot">
+      <rect x="0" y="0" width="1189" height="132" fill="none" stroke="#e85d04" stroke-width="1.2" stroke-dasharray="5 3" pointer-events="none" />
+      <text x="7" y="8" font-size="4.3" font-weight="700" fill="#f8fafc">slot: header-slot</text>
+      <text x="7" y="14.2" font-size="4.3" font-weight="400" fill="#f8fafc">section: unassigned</text>
+      <text x="7" y="20.4" font-size="4.3" font-weight="400" fill="#f8fafc">type: unassigned · anchored</text>
+      <text x="7" y="26.6" font-size="4.3" font-weight="400" fill="#f8fafc">bbox: 0, 0, 1189, 132</text>
+    </g>
+    <g data-p2p-debug-label-for="method-hero-slot">
+      <rect x="366" y="140" width="456" height="410.0105" fill="none" stroke="#e85d04" stroke-width="1.2" stroke-dasharray="5 3" pointer-events="none" />
+      <text x="373" y="172" font-size="4.3" font-weight="700" fill="#14213d">slot: method-hero-slot</text>
+      <text x="373" y="178.2" font-size="4.3" font-weight="400" fill="#14213d">section: poster-sec-001</text>
+      <text x="373" y="184.4" font-size="4.3" font-weight="400" fill="#14213d">type: figure_text · flow</text>
+      <text x="373" y="190.6" font-size="4.3" font-weight="400" fill="#14213d">bbox: 366, 140, 456, 410.0105</text>
+    </g>
+    <g data-p2p-debug-label-for="method-detail-slot">
+      <rect x="366" y="558.0105" width="456" height="110" fill="none" stroke="#e85d04" stroke-width="1.2" stroke-dasharray="5 3" pointer-events="none" />
+      <text x="373" y="590.0105" font-size="4.3" font-weight="700" fill="#14213d">slot: method-detail-slot</text>
+      <text x="373" y="596.2105" font-size="4.3" font-weight="400" fill="#14213d">section: unassigned</text>
+      <text x="373" y="602.4105" font-size="4.3" font-weight="400" fill="#14213d">type: unassigned · flow</text>
+      <text x="373" y="608.6105" font-size="4.3" font-weight="400" fill="#14213d">bbox: 366, 558.0105, 456, 110</text>
+    </g>
+    <g data-p2p-debug-label-for="problem-slot">
+      <rect x="20" y="140" width="330" height="226.0104" fill="none" stroke="#e85d04" stroke-width="1.2" stroke-dasharray="5 3" pointer-events="none" />
+      <text x="27" y="172" font-size="4.3" font-weight="700" fill="#14213d">slot: problem-slot</text>
+      <text x="27" y="178.2" font-size="4.3" font-weight="400" fill="#14213d">section: poster-sec-002</text>
+      <text x="27" y="184.4" font-size="4.3" font-weight="400" fill="#14213d">type: figure_text · flow</text>
+      <text x="27" y="190.6" font-size="4.3" font-weight="400" fill="#14213d">bbox: 20, 140, 330, 226.0104</text>
+    </g>
+    <g data-p2p-debug-label-for="context-slot">
+      <rect x="20" y="374.0104" width="330" height="73.4933" fill="none" stroke="#e85d04" stroke-width="1.2" stroke-dasharray="5 3" pointer-events="none" />
+      <text x="27" y="406.0104" font-size="4.3" font-weight="700" fill="#14213d">slot: context-slot</text>
+      <text x="27" y="412.2104" font-size="4.3" font-weight="400" fill="#14213d">section: poster-sec-003</text>
+      <text x="27" y="418.4104" font-size="4.3" font-weight="400" fill="#14213d">type: text · flow</text>
+      <text x="27" y="424.6104" font-size="4.3" font-weight="400" fill="#14213d">bbox: 20, 374.0104, 330, 73.4933</text>
+    </g>
+    <g data-p2p-debug-label-for="result-grid-slot">
+      <rect x="838" y="140" width="331" height="419.0843" fill="none" stroke="#e85d04" stroke-width="1.2" stroke-dasharray="5 3" pointer-events="none" />
+      <text x="845" y="172" font-size="4.3" font-weight="700" fill="#14213d">slot: result-grid-slot</text>
+      <text x="845" y="178.2" font-size="4.3" font-weight="400" fill="#14213d">section: poster-sec-004</text>
+      <text x="845" y="184.4" font-size="4.3" font-weight="400" fill="#14213d">type: figure_text · flow</text>
+      <text x="845" y="190.6" font-size="4.3" font-weight="400" fill="#14213d">bbox: 838, 140, 331, 419.0843</text>
+    </g>
+    <g data-p2p-debug-label-for="takeaway-slot">
+      <rect x="838" y="567.0843" width="331" height="90" fill="none" stroke="#e85d04" stroke-width="1.2" stroke-dasharray="5 3" pointer-events="none" />
+      <text x="845" y="599.0843" font-size="4.3" font-weight="700" fill="#14213d">slot: takeaway-slot</text>
+      <text x="845" y="605.2843" font-size="4.3" font-weight="400" fill="#14213d">section: unassigned</text>
+      <text x="845" y="611.4843" font-size="4.3" font-weight="400" fill="#14213d">type: unassigned · flow</text>
+      <text x="845" y="617.6843" font-size="4.3" font-weight="400" fill="#14213d">bbox: 838, 567.0843, 331, 90</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,160 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.fitted_poster_content",
+  "schema_version": "1.0.0",
+  "document_id": "sha256:2e663675ae36ad12adb2f5a05281bac2747ecf8d23d92bedd9f937a89fee7136",
+  "template_id": "story_flow_v1",
+  "template_version": "1.0.0",
+  "fitting_round": 1,
+  "sections": [
+    {
+      "id": "poster-sec-001",
+      "slot_id": "story-start-hero-slot",
+      "title": "Quality Keeps Improving",
+      "title_source_ids": ["fig-0002"],
+      "content_blocks": [
+        {
+          "block_id": "content-0001",
+          "type": "comparison",
+          "text": "Downstream quality continues improving late in training, supporting longer training at fixed model size.",
+          "source_ids": ["fig-0002", "tbl-0003", "sec-0002-p0006"],
+          "claim_ids": ["clm-0001", "clm-0002"],
+          "evidence_ids": ["evd-0001", "evd-0003"],
+          "lineage": {
+            "original_content_block_ids": ["content-0001"],
+            "compressed": false,
+            "compression_summary": "Unchanged.",
+            "removed_low_priority_content": []
+          }
+        },
+        {
+          "block_id": "content-0002",
+          "type": "figure_caption",
+          "text": "Downstream performance keeps improving as training continues.",
+          "source_ids": ["fig-0002"],
+          "claim_ids": ["clm-0001"],
+          "evidence_ids": ["evd-0003"],
+          "visual_source_id": "fig-0002",
+          "lineage": {
+            "original_content_block_ids": ["content-0002"],
+            "compressed": false,
+            "compression_summary": "Unchanged.",
+            "removed_low_priority_content": []
+          }
+        },
+        {
+          "block_id": "content-0003",
+          "type": "figure_caption",
+          "text": "Zero-shot common-sense results compare the model family with reported baselines.",
+          "source_ids": ["tbl-0003"],
+          "claim_ids": ["clm-0002"],
+          "evidence_ids": ["evd-0001"],
+          "visual_source_id": "tbl-0003",
+          "lineage": {
+            "original_content_block_ids": ["content-0003"],
+            "compressed": false,
+            "compression_summary": "Unchanged.",
+            "removed_low_priority_content": []
+          }
+        }
+      ],
+      "omitted_content_block_ids": [],
+      "budget_status": {"status": "within_range", "reason": null}
+    },
+    {
+      "id": "poster-sec-002",
+      "slot_id": "story-start-support-slot",
+      "title": "Scale Is Not the Goal",
+      "title_source_ids": ["sec-0002-p0002"],
+      "content_blocks": [
+        {
+          "block_id": "content-0004",
+          "type": "problem_statement",
+          "text": "The practically useful model depends on inference budget, not training compute alone.",
+          "source_ids": ["sec-0002-p0002"],
+          "claim_ids": [],
+          "evidence_ids": [],
+          "lineage": {
+            "original_content_block_ids": ["content-0004"],
+            "compressed": false,
+            "compression_summary": "Unchanged.",
+            "removed_low_priority_content": []
+          }
+        }
+      ],
+      "omitted_content_block_ids": [],
+      "budget_status": {"status": "within_range", "reason": null}
+    },
+    {
+      "id": "poster-sec-003",
+      "slot_id": "story-middle-primary-slot",
+      "title": "A Family for Inference Budgets",
+      "title_source_ids": ["sec-0002-p0006"],
+      "content_blocks": [
+        {
+          "block_id": "content-0005",
+          "type": "method_steps",
+          "text": "LLaMA combines longer training with documented public data across a family of model sizes.",
+          "source_ids": ["sec-0002-p0006", "sec-0002-p0007"],
+          "claim_ids": [],
+          "evidence_ids": [],
+          "lineage": {
+            "original_content_block_ids": ["content-0005"],
+            "compressed": false,
+            "compression_summary": "Unchanged.",
+            "removed_low_priority_content": []
+          }
+        }
+      ],
+      "omitted_content_block_ids": [],
+      "budget_status": {"status": "within_range", "reason": null}
+    },
+    {
+      "id": "poster-sec-004",
+      "slot_id": "story-middle-support-slot",
+      "title": "Spend Tokens, Save Parameters",
+      "title_source_ids": ["sec-0002-p0002"],
+      "content_blocks": [
+        {
+          "block_id": "content-0006",
+          "type": "section_lede",
+          "text": "Training a smaller model longer can improve its deployment trade-off.",
+          "source_ids": ["sec-0002-p0002", "sec-0002-p0006"],
+          "claim_ids": [],
+          "evidence_ids": [],
+          "lineage": {
+            "original_content_block_ids": ["content-0006"],
+            "compressed": false,
+            "compression_summary": "Unchanged.",
+            "removed_low_priority_content": []
+          }
+        }
+      ],
+      "omitted_content_block_ids": [],
+      "budget_status": {"status": "within_range", "reason": null}
+    },
+    {
+      "id": "poster-sec-005",
+      "slot_id": "story-end-primary-slot",
+      "title": "Accessible Models Were Missing",
+      "title_source_ids": ["sec-0002-p0007"],
+      "content_blocks": [
+        {
+          "block_id": "content-0007",
+          "type": "section_lede",
+          "text": "Competitive foundation models should not depend on inaccessible proprietary training corpora.",
+          "source_ids": ["sec-0002-p0007"],
+          "claim_ids": [],
+          "evidence_ids": [],
+          "lineage": {
+            "original_content_block_ids": ["content-0007"],
+            "compressed": false,
+            "compression_summary": "Unchanged.",
+            "removed_low_priority_content": []
+          }
+        }
+      ],
+      "omitted_content_block_ids": [],
+      "budget_status": {"status": "within_range", "reason": null}
+    }
+  ]
+}

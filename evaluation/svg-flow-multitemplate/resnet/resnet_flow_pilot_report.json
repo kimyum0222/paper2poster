@@ -1,0 +1,107 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.flow_pilot_report",
+  "schema_version": "1.1.0",
+  "document_id": "sha256:1e0651b6810ecba34a3dbc5b5b0209226f889004607c1f203540a48d64e5a93a",
+  "generated_at": "2026-07-30T17:46:45.638971Z",
+  "status": "passed",
+  "scope": {
+    "dataset": "ResNet",
+    "formal_module4_replaced": false,
+    "resnet_processed": true,
+    "llama_processed": false,
+    "module5_refinement_used": false,
+    "external_network_or_api_used": false
+  },
+  "validation": {
+    "template_selection": true,
+    "slot_assignment": true,
+    "fitted_content": true,
+    "flow_layout": true,
+    "typography": true,
+    "scaffold": true,
+    "full_render": true,
+    "full_render_failed_checks": 0
+  },
+  "baseline_preserved": true,
+  "outputs": {
+    "flow_poster": "/Users/jin/.codex/skills/paper2poster/evaluation/svg-flow-multitemplate/resnet/flow-backend/poster_flow.svg",
+    "flow_preview": "/Users/jin/.codex/skills/paper2poster/evaluation/svg-flow-multitemplate/resnet/flow-backend/flow_preview.png",
+    "poster_flow_preview": "/Users/jin/.codex/skills/paper2poster/evaluation/svg-flow-multitemplate/resnet/flow-backend/poster_flow_preview.png",
+    "side_by_side": "/Users/jin/.codex/skills/paper2poster/evaluation/svg-flow-multitemplate/resnet/comparison/side_by_side.png",
+    "comparison_report": "/Users/jin/.codex/skills/paper2poster/evaluation/svg-flow-multitemplate/resnet/comparison/comparison_report.md"
+  },
+  "artifact_hashes": {
+    "poster_flow.svg": "503b4f88c8282e0a7883db8d43fbaea11275413ca9297399ab4001f1459e9efb",
+    "flow_render_manifest.json": "9e8a6cdff55abf184070e9481001bc7abef2cf52ce4e393ef79c8dd7f5cb504b",
+    "flow_render_report.json": "8d0287df4382b7e980a34463a311ed5fde71e16603c26421014220029a8d36d7",
+    "poster_flow_preview.png": "62ae5d1b18eeb69609dde06cb346bad39abcc29a40ae35c7ebf9e6751841b50f",
+    "side_by_side.png": "aabca9c9ca981a801de908811e7c712c08cf27eeda8f4037a23468e911899ebd"
+  },
+  "comparison_summary": {
+    "inputs_same": true,
+    "figures_same": true,
+    "compressed_block_count": 0,
+    "baseline": {
+      "validation_valid": true,
+      "validation_status": "passed",
+      "section_count": 4,
+      "visual_count": 4,
+      "visual_area": 105180.5982,
+      "visual_areas": {
+        "fig-0002": 79844.6194,
+        "fig-0001": 4522.7386,
+        "fig-0004": 6039.7712,
+        "tbl-0003": 14773.4689
+      },
+      "hero_focal_ratio": 0.477338,
+      "effective_image_coverage_mean": 0.864958,
+      "geometric_whitespace_ratio": 0.45913,
+      "preview_near_white_pixel_ratio": 0.262455,
+      "section_occupancy": {
+        "poster-sec-001": 0.544073,
+        "poster-sec-002": 0.449203,
+        "poster-sec-003": 0.352702,
+        "poster-sec-004": 0.529519
+      },
+      "minimum_font_size_pt": 18.0,
+      "overflow_count": 0,
+      "artifact_hashes": {
+        "svg": "2d2849d8b918de1aef83132acf251e4165575da8aa10890657ef6db817e83d06",
+        "manifest": "d1ed851aa375e0dbb0a4d369cc878943b67963682945775490819ee62f6bf1cd",
+        "report": "6561d748e93d19d0c2e25c961a2dd627ca113733c6503bec3f25e74589fba106",
+        "preview": "264786df2b82fc95b239849b83d7039501fd52b5a2c3024032b2ee5eae77417c"
+      }
+    },
+    "flow": {
+      "validation_valid": true,
+      "validation_status": "passed",
+      "section_count": 4,
+      "visual_count": 4,
+      "visual_area": 220121.8822,
+      "visual_areas": {
+        "fig-0001": 37182.4042,
+        "fig-0002": 121859.892,
+        "fig-0004": 35006.391,
+        "tbl-0003": 26073.195
+      },
+      "hero_focal_ratio": 0.65178,
+      "effective_image_coverage_mean": 0.88795,
+      "geometric_whitespace_ratio": 0.240041,
+      "preview_near_white_pixel_ratio": 0.723548,
+      "section_occupancy": {
+        "poster-sec-002": 0.7921,
+        "poster-sec-003": 0.5252,
+        "poster-sec-001": 0.8395,
+        "poster-sec-004": 0.6766
+      },
+      "minimum_font_size_pt": 28.0,
+      "overflow_count": 0,
+      "artifact_hashes": {
+        "svg": "503b4f88c8282e0a7883db8d43fbaea11275413ca9297399ab4001f1459e9efb",
+        "manifest": "9e8a6cdff55abf184070e9481001bc7abef2cf52ce4e393ef79c8dd7f5cb504b",
+        "report": "8d0287df4382b7e980a34463a311ed5fde71e16603c26421014220029a8d36d7",
+        "preview": "62ae5d1b18eeb69609dde06cb346bad39abcc29a40ae35c7ebf9e6751841b50f"
+      }
+    }
+  }
+}

@@ -1125,6 +1125,73 @@ browser, access the network, call an LLM API, or call a visual model. Font
 availability remains part of the deterministic host rendering environment;
 the renderer itself performs no font substitution or text rewriting.
 
+## Experimental Module 4: Multi-template SVG Flow Backend
+
+The formal JSON-template Module 4 above remains the default. An additive
+experimental backend lives at
+`module4/experimental/svg_flow_backend/`; it is not imported by, and does not
+replace, the formal pipeline.
+
+The experimental catalog contains four A0 landscape SVG/manifest pairs:
+
+| Family | Template | Slot topology |
+|---|---|---|
+| central-hero | `react_flow_v1` | 3 columns, 7 flow Slots, central method Hero |
+| method-heavy | `method_heavy_v1` | 3 unequal columns, 6 flow Slots, wide method Hero, two-visual result Slot |
+| result-heavy | `result_heavy_v1` | 3 unequal columns, 6 flow Slots, wide result Hero, two-visual comparison Slot |
+| story-flow | `story_flow_v1` | 3 start/middle/end columns, 6 flow Slots, two-visual opening Hero |
+
+Every pair uses `template.svg` for initial geometry and visual styling and
+`template_manifest.json` for semantic Slot constraints. Body surfaces are
+opaque white so source-paper Figures and Tables blend cleanly. All title roles
+are bold; Section titles are centered. Slot height is content-measured and
+reflowed without reducing body/caption fonts below the template policy.
+
+Template selection is an experimental Module 3 prepare/save boundary:
+
+```bash
+python -m module4.experimental.svg_flow_backend.template_selection prepare \
+  --poster-narrative poster_narrative.json \
+  --poster-content poster_content.json \
+  --poster-spec poster_spec.json \
+  --poster-assets poster_assets.json \
+  --workspace svg-flow-workspace
+```
+
+Codex chooses one catalog entry using the prepared semantic context and
+deterministic candidate scores. The response may contain no geometry, SVG, or
+rewritten paper content. Run `template_selection save` with the same inputs to
+validate and persist `template_selection.json`.
+
+After the existing Slot Assignment and bounded Content Fitting prepare/save
+steps, Python alone performs Flow, Typography, SVG population, full
+validation, preview rendering, and deterministic baseline comparison:
+
+```bash
+DYLD_FALLBACK_LIBRARY_PATH=/opt/homebrew/opt/cairo/lib \
+python -m module4.experimental.svg_flow_backend.flow_pilot \
+  --dataset-name ResNet \
+  --poster-narrative evaluation/full-pipeline/resnet/output/poster_narrative.json \
+  --poster-content evaluation/full-pipeline/resnet/output/poster_content.json \
+  --poster-spec evaluation/full-pipeline/resnet/output/poster_spec.json \
+  --poster-assets evaluation/full-pipeline/resnet/output/poster_assets.json \
+  --template-svg module4/experimental/svg_flow_backend/templates/method_heavy_v1/template.svg \
+  --template-manifest module4/experimental/svg_flow_backend/templates/method_heavy_v1/template_manifest.json \
+  --template-selection module4/experimental/svg_flow_backend/examples/multitemplate/resnet/template_selection.json \
+  --slot-assignment module4/experimental/svg_flow_backend/examples/multitemplate/resnet/slot_assignment.json \
+  --fitted-content module4/experimental/svg_flow_backend/examples/multitemplate/resnet/fitted_poster_content.json \
+  --baseline-dir evaluation/full-pipeline/resnet/output \
+  --output-root evaluation/svg-flow-multitemplate/resnet \
+  --dpi 150
+```
+
+The current ReAct, ResNet, and LLaMA comparisons are under
+`evaluation/svg-flow-multitemplate/`. They retain all selected visuals and
+Module 3 content, use no compression in the checked-in pilot responses, and
+pass the experimental 21-check full renderer. These results are evaluation
+evidence only: human review of hierarchy, whitespace, balance, and Figure
+legibility is still required before considering a default-backend change.
+
 ## Module 1 quick start
 
 Run the complete pipeline:

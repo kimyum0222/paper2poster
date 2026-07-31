@@ -1,0 +1,19 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.flow_text_layout_validation_report",
+  "schema_version": "1.0.0",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "valid": true,
+  "checks": {
+    "schema": true,
+    "source_text_preserved": true,
+    "lineage_preserved": true,
+    "content_coverage_complete": true,
+    "header_identity_preserved": true,
+    "no_text_overflow": true,
+    "minimum_font_size": true,
+    "geometry_inside_slots": true,
+    "figure_readability": true
+  },
+  "errors": [],
+  "warnings": []
+}
