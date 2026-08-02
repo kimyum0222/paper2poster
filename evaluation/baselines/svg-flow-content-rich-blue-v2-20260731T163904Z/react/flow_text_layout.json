@@ -1,0 +1,1719 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.flow_text_layout",
+  "schema_version": "1.0.0",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "source": {
+    "slot_assignment": {
+      "path": "slot_assignment.flow.json",
+      "sha256": "02baa7feb7773fb90fb3b5681831bb0ea1da4bb1501ee7cdfe84855c6669f0c3"
+    },
+    "flow_layout": {
+      "path": "flow_layout.json",
+      "sha256": "029a162c2ada9e927b122db00fc0e989ba1985ddf118666831239a16b48934d3"
+    },
+    "fitted_content": {
+      "path": "fitted_poster_content.flow.json",
+      "sha256": "0db52b5d3d3c5b0ad1b6ac39aebb458e6f5162ac1e3a35eb5122f56c7c97f937"
+    },
+    "poster_content_identity": {
+      "path": "poster_content.flow.json",
+      "sha256": "59dcdc1af35666afd4dffa65b3797a85a6dbdd2d64c419efc91ca10ec2302d6d"
+    }
+  },
+  "provenance": {
+    "method": "deterministic_flow_typography",
+    "module": "experimental_svg_flow_typography",
+    "skill": "paper2poster",
+    "skill_version": "1.0.0",
+    "generated_at": "2026-07-31T12:42:29.267702Z"
+  },
+  "template": {
+    "template_id": "central_hero_v2",
+    "template_version": "2.0.0"
+  },
+  "coordinate_system": {
+    "origin": "top_left",
+    "geometry_unit": "mm",
+    "font_unit": "pt"
+  },
+  "measurement": {
+    "engine": "unicode_width_estimator",
+    "engine_version": "1.0.0",
+    "mode": "estimated",
+    "font_dependency": "none",
+    "design_system_id": "paper2poster.a0",
+    "design_system_version": "1.0.0",
+    "font_roles": {
+      "poster_title": {
+        "default_size_pt": 80.0,
+        "minimum_size_pt": 72.0
+      },
+      "section_header": {
+        "default_size_pt": 36.0,
+        "minimum_size_pt": 32.0
+      },
+      "body": {
+        "default_size_pt": 24.0,
+        "minimum_size_pt": 24.0
+      },
+      "bullet": {
+        "default_size_pt": 24.0,
+        "minimum_size_pt": 24.0
+      },
+      "caption": {
+        "default_size_pt": 18.0,
+        "minimum_size_pt": 18.0
+      }
+    },
+    "flow_typography_policy": {
+      "font_family": "Arial Unicode MS",
+      "section_title_size_pt": 48,
+      "section_title_font_weight": 800,
+      "section_title_alignment": "center",
+      "body_size_pt": 36,
+      "caption_size_pt": 28,
+      "header_title_size_pt": 96,
+      "header_title_font_weight": 800,
+      "header_author_min_size_pt": 52,
+      "header_author_max_size_pt": 72,
+      "header_affiliation_size_pt": 30,
+      "header_max_title_lines": 2,
+      "header_vertical_fill_min_ratio": 0.6
+    },
+    "font_size_reduction_used": false
+  },
+  "header": {
+    "slot_id": "header-slot",
+    "bbox": {
+      "x": 0.0,
+      "y": 0.0,
+      "width": 1189.0,
+      "height": 132.0
+    },
+    "identity_sha256": "01cf18081c8955a75552aba28b8676a654a4b94de1d44f52456acb88f5c0d79d",
+    "alignment": "center",
+    "vertical_fill_ratio": 0.7992,
+    "typography_policy": {
+      "font_family": "Arial Unicode MS",
+      "section_title_size_pt": 48,
+      "section_title_font_weight": 800,
+      "section_title_alignment": "center",
+      "body_size_pt": 36,
+      "caption_size_pt": 28,
+      "header_title_size_pt": 96,
+      "header_title_font_weight": 800,
+      "header_author_min_size_pt": 52,
+      "header_author_max_size_pt": 72,
+      "header_affiliation_size_pt": 30,
+      "header_max_title_lines": 2,
+      "header_vertical_fill_min_ratio": 0.6
+    },
+    "brand_slot_id": null,
+    "logos": [],
+    "blocks": [
+      {
+        "block_type": "TitleBlock",
+        "source_field": "display_title",
+        "values": [
+          "REACT: SYNERGIZING REASONING AND ACTING IN LANGUAGE MODELS"
+        ],
+        "text_block_ids": [
+          "flow-header-title"
+        ],
+        "render_status": "laid_out"
+      },
+      {
+        "block_type": "AuthorBlock",
+        "source_field": "authors",
+        "values": [
+          "Shunyu Yao∗*,1, Jeffrey Zhao2, Dian Yu2, Nan Du2, Izhak Shafran2, Karthik Narasimhan1, Yuan Cao2"
+        ],
+        "text_block_ids": [
+          "flow-header-authors"
+        ],
+        "render_status": "laid_out"
+      },
+      {
+        "block_type": "AffiliationBlock",
+        "source_field": "affiliations",
+        "values": [],
+        "text_block_ids": [],
+        "render_status": "omitted_missing"
+      },
+      {
+        "block_type": "LogoBlock",
+        "source_field": "logos",
+        "values": [],
+        "text_block_ids": [],
+        "render_status": "omitted_missing"
+      }
+    ]
+  },
+  "text_blocks": [
+    {
+      "id": "flow-header-title",
+      "slot_id": "header-slot",
+      "section_id": null,
+      "content_kind": "poster_title",
+      "text": "REACT: SYNERGIZING REASONING AND ACTING IN LANGUAGE MODELS",
+      "source_ids": [
+        "semantic_representation#/metadata/title",
+        "semantic_representation#/metadata/authors"
+      ],
+      "claim_ids": [],
+      "evidence_ids": [],
+      "lineage": null,
+      "bbox": {
+        "x": 44.7094,
+        "y": 13.2538,
+        "width": 1099.5812,
+        "height": 73.152
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_role": "poster_title",
+        "font_size_pt": 96,
+        "default_size_pt": 80.0,
+        "minimum_size_pt": 96,
+        "font_weight": 800,
+        "line_height_pt": 103.68,
+        "alignment": "center",
+        "size_source": "svg_flow_template_policy"
+      },
+      "lines": [
+        "REACT: SYNERGIZING REASONING AND ACTING IN LANGUAGE",
+        "MODELS"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "REACT: SYNERGIZING REASONING AND ACTING IN LANGUAGE",
+          "x": 44.7094,
+          "y": 13.2538,
+          "width": 1099.5812,
+          "height": 36.576
+        },
+        {
+          "line_index": 2,
+          "text": "MODELS",
+          "x": 525.097,
+          "y": 49.8299,
+          "width": 138.8059,
+          "height": 36.576
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "flow-header-authors",
+      "slot_id": "header-slot",
+      "section_id": null,
+      "content_kind": "authors",
+      "text": "Shunyu Yao∗*,1, Jeffrey Zhao2, Dian Yu2, Nan Du2, Izhak Shafran2, Karthik Narasimhan1, Yuan Cao2",
+      "source_ids": [
+        "semantic_representation#/metadata/title",
+        "semantic_representation#/metadata/authors"
+      ],
+      "claim_ids": [],
+      "evidence_ids": [],
+      "lineage": null,
+      "bbox": {
+        "x": 40.4394,
+        "y": 91.4059,
+        "width": 1108.1211,
+        "height": 27.3403
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_role": "body",
+        "font_size_pt": 62.0,
+        "default_size_pt": 24.0,
+        "minimum_size_pt": 52,
+        "font_weight": 600,
+        "line_height_pt": 77.5,
+        "alignment": "center",
+        "size_source": "svg_flow_template_policy"
+      },
+      "lines": [
+        "Shunyu Yao∗*,1, Jeffrey Zhao2, Dian Yu2, Nan Du2, Izhak Shafran2, Karthik Narasimhan1, Yuan Cao2"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Shunyu Yao∗*,1, Jeffrey Zhao2, Dian Yu2, Nan Du2, Izhak Shafran2, Karthik Narasimhan1, Yuan Cao2",
+          "x": 40.4394,
+          "y": 91.4059,
+          "width": 1108.1211,
+          "height": 27.3403
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "flow-text-0001",
+      "slot_id": "overview-slot",
+      "section_id": "poster-sec-001",
+      "content_kind": "section_title",
+      "text": "ReAct at a Glance",
+      "source_ids": [
+        "sec-0002-p0006",
+        "sec-0002-p0007"
+      ],
+      "claim_ids": [],
+      "evidence_ids": [],
+      "lineage": null,
+      "bbox": {
+        "x": 91.9217,
+        "y": 152.0094,
+        "width": 156.1567,
+        "height": 19.9813
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_role": "section_header",
+        "font_size_pt": 48,
+        "default_size_pt": 36.0,
+        "minimum_size_pt": 48,
+        "font_weight": 800,
+        "line_height_pt": 56.64,
+        "alignment": "center",
+        "size_source": "svg_flow_template_policy"
+      },
+      "lines": [
+        "ReAct at a Glance"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "ReAct at a Glance",
+          "x": 91.9217,
+          "y": 152.0094,
+          "width": 156.1567,
+          "height": 19.9813
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "flow-text-0002",
+      "slot_id": "overview-slot",
+      "section_id": "poster-sec-001",
+      "content_kind": "section_lede",
+      "text": "Reason-only traces can drift without environmental grounding, while action-only trajectories can lack high-level planning and recovery. ReAct addresses both weaknesses by interleaving reasoning, actions, and observations in one trajectory. Across the evaluated question-answering, fact-verification, and interactive tasks, the reported comparisons support complementary gains while retaining visible reasoning and search failure modes.",
+      "source_ids": [
+        "sec-0002-p0006",
+        "sec-0002-p0007",
+        "sec-0002-p0008",
+        "sec-0010-p0001"
+      ],
+      "claim_ids": [
+        "clm-0001",
+        "clm-0002",
+        "clm-0003"
+      ],
+      "evidence_ids": [
+        "evd-0001",
+        "evd-0003"
+      ],
+      "lineage": {
+        "original_content_block_ids": [
+          "content-0001"
+        ],
+        "compressed": false,
+        "compression_summary": "",
+        "removed_low_priority_content": []
+      },
+      "bbox": {
+        "x": 28.0,
+        "y": 182.9813,
+        "width": 282.6563,
+        "height": 195.072
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_role": "body",
+        "font_size_pt": 36,
+        "default_size_pt": 24.0,
+        "minimum_size_pt": 36,
+        "font_weight": 600,
+        "line_height_pt": 46.08,
+        "alignment": "left",
+        "size_source": "svg_flow_template_policy"
+      },
+      "lines": [
+        "Reason-only traces can drift without",
+        "environmental grounding, while action-only",
+        "trajectories can lack high-level planning",
+        "and recovery. ReAct addresses both",
+        "weaknesses by interleaving reasoning,",
+        "actions, and observations in one",
+        "trajectory. Across the evaluated",
+        "question-answering, fact-verification, and",
+        "interactive tasks, the reported",
+        "comparisons support complementary gains",
+        "while retaining visible reasoning and",
+        "search failure modes."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Reason-only traces can drift without",
+          "x": 28.0,
+          "y": 182.9813,
+          "width": 241.9807,
+          "height": 16.256
+        },
+        {
+          "line_index": 2,
+          "text": "environmental grounding, while action-only",
+          "x": 28.0,
+          "y": 199.2373,
+          "width": 282.6563,
+          "height": 16.256
+        },
+        {
+          "line_index": 3,
+          "text": "trajectories can lack high-level planning",
+          "x": 28.0,
+          "y": 215.4933,
+          "width": 275.402,
+          "height": 16.256
+        },
+        {
+          "line_index": 4,
+          "text": "and recovery. ReAct addresses both",
+          "x": 28.0,
+          "y": 231.7493,
+          "width": 227.6018,
+          "height": 16.256
+        },
+        {
+          "line_index": 5,
+          "text": "weaknesses by interleaving reasoning,",
+          "x": 28.0,
+          "y": 248.0053,
+          "width": 248.1986,
+          "height": 16.256
+        },
+        {
+          "line_index": 6,
+          "text": "actions, and observations in one",
+          "x": 28.0,
+          "y": 264.2613,
+          "width": 210.5025,
+          "height": 16.256
+        },
+        {
+          "line_index": 7,
+          "text": "trajectory. Across the evaluated",
+          "x": 28.0,
+          "y": 280.5173,
+          "width": 214.7773,
+          "height": 16.256
+        },
+        {
+          "line_index": 8,
+          "text": "question-answering, fact-verification, and",
+          "x": 28.0,
+          "y": 296.7733,
+          "width": 282.3972,
+          "height": 16.256
+        },
+        {
+          "line_index": 9,
+          "text": "interactive tasks, the reported",
+          "x": 28.0,
+          "y": 313.0293,
+          "width": 206.2277,
+          "height": 16.256
+        },
+        {
+          "line_index": 10,
+          "text": "comparisons support complementary gains",
+          "x": 28.0,
+          "y": 329.2853,
+          "width": 264.6502,
+          "height": 16.256
+        },
+        {
+          "line_index": 11,
+          "text": "while retaining visible reasoning and",
+          "x": 28.0,
+          "y": 345.5413,
+          "width": 247.9396,
+          "height": 16.256
+        },
+        {
+          "line_index": 12,
+          "text": "search failure modes.",
+          "x": 28.0,
+          "y": 361.7973,
+          "width": 138.9964,
+          "height": 16.256
+        }
+      ],
+      "overflow": false,
+      "content_block_id": "content-0001"
+    },
+    {
+      "id": "flow-text-0003",
+      "slot_id": "limitation-slot",
+      "section_id": "poster-sec-004",
+      "content_kind": "section_title",
+      "text": "Use the Loop, Keep the Limits",
+      "source_ids": [
+        "sec-0010-p0001",
+        "sec-0002-p0006"
+      ],
+      "claim_ids": [],
+      "evidence_ids": [],
+      "lineage": null,
+      "bbox": {
+        "x": 39.4313,
+        "y": 392.1742,
+        "width": 261.1374,
+        "height": 19.9813
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_role": "section_header",
+        "font_size_pt": 48,
+        "default_size_pt": 36.0,
+        "minimum_size_pt": 48,
+        "font_weight": 800,
+        "line_height_pt": 56.64,
+        "alignment": "center",
+        "size_source": "svg_flow_template_policy"
+      },
+      "lines": [
+        "Use the Loop, Keep the Limits"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Use the Loop, Keep the Limits",
+          "x": 39.4313,
+          "y": 392.1742,
+          "width": 261.1374,
+          "height": 19.9813
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "flow-text-0004",
+      "slot_id": "limitation-slot",
+      "section_id": "poster-sec-004",
+      "content_kind": "bullet_list",
+      "text": "Because thoughts, actions, and observations remain visible in one trajectory, a user can inspect where an agent changed course and can intervene with corrective context. This makes ReAct a practical pattern for grounded tool use and human-in-the-loop correction.",
+      "source_ids": [
+        "sec-0010-p0001",
+        "sec-0002-p0006",
+        "sec-0002-p0008",
+        "tbl-0002"
+      ],
+      "claim_ids": [
+        "clm-0003"
+      ],
+      "evidence_ids": [],
+      "lineage": {
+        "original_content_block_ids": [
+          "content-0008"
+        ],
+        "compressed": false,
+        "compression_summary": "",
+        "removed_low_priority_content": []
+      },
+      "bbox": {
+        "x": 28.0,
+        "y": 423.1462,
+        "width": 280.924,
+        "height": 113.792
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_role": "bullet",
+        "font_size_pt": 36,
+        "default_size_pt": 24.0,
+        "minimum_size_pt": 36,
+        "font_weight": 400,
+        "line_height_pt": 46.08,
+        "alignment": "left",
+        "size_source": "svg_flow_template_policy"
+      },
+      "lines": [
+        "Because thoughts, actions, and observations",
+        "remain visible in one trajectory, a user can",
+        "inspect where an agent changed course and",
+        "can intervene with corrective context. This",
+        "makes ReAct a practical pattern for",
+        "grounded tool use and human-in-the-loop",
+        "correction."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Because thoughts, actions, and observations",
+          "x": 28.0,
+          "y": 423.1462,
+          "width": 280.924,
+          "height": 16.256
+        },
+        {
+          "line_index": 2,
+          "text": "remain visible in one trajectory, a user can",
+          "x": 28.0,
+          "y": 439.4022,
+          "width": 280.67,
+          "height": 16.256
+        },
+        {
+          "line_index": 3,
+          "text": "inspect where an agent changed course and",
+          "x": 28.0,
+          "y": 455.6582,
+          "width": 265.176,
+          "height": 16.256
+        },
+        {
+          "line_index": 4,
+          "text": "can intervene with corrective context. This",
+          "x": 28.0,
+          "y": 471.9142,
+          "width": 280.67,
+          "height": 16.256
+        },
+        {
+          "line_index": 5,
+          "text": "makes ReAct a practical pattern for",
+          "x": 28.0,
+          "y": 488.1702,
+          "width": 229.743,
+          "height": 16.256
+        },
+        {
+          "line_index": 6,
+          "text": "grounded tool use and human-in-the-loop",
+          "x": 28.0,
+          "y": 504.4262,
+          "width": 255.27,
+          "height": 16.256
+        },
+        {
+          "line_index": 7,
+          "text": "correction.",
+          "x": 28.0,
+          "y": 520.6822,
+          "width": 73.025,
+          "height": 16.256
+        }
+      ],
+      "overflow": false,
+      "content_block_id": "content-0008"
+    },
+    {
+      "id": "flow-text-0005",
+      "slot_id": "limitation-slot",
+      "section_id": "poster-sec-004",
+      "content_kind": "bullet_list",
+      "text": "ReAct still depends on useful demonstrations and sufficient context, and its traces retain identifiable reasoning and retrieval failures. The evidence supports improved grounding and inspectability, not the elimination of hallucination or failure.",
+      "source_ids": [
+        "sec-0010-p0001",
+        "sec-0002-p0006",
+        "sec-0002-p0008",
+        "tbl-0002"
+      ],
+      "claim_ids": [
+        "clm-0003"
+      ],
+      "evidence_ids": [
+        "evd-0003"
+      ],
+      "lineage": {
+        "original_content_block_ids": [
+          "content-0009"
+        ],
+        "compressed": false,
+        "compression_summary": "",
+        "removed_low_priority_content": []
+      },
+      "bbox": {
+        "x": 28.0,
+        "y": 541.9382,
+        "width": 274.955,
+        "height": 113.792
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_role": "bullet",
+        "font_size_pt": 36,
+        "default_size_pt": 24.0,
+        "minimum_size_pt": 36,
+        "font_weight": 400,
+        "line_height_pt": 46.08,
+        "alignment": "left",
+        "size_source": "svg_flow_template_policy"
+      },
+      "lines": [
+        "ReAct still depends on useful",
+        "demonstrations and sufficient context, and",
+        "its traces retain identifiable reasoning",
+        "and retrieval failures. The evidence",
+        "supports improved grounding and",
+        "inspectability, not the elimination of",
+        "hallucination or failure."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "ReAct still depends on useful",
+          "x": 28.0,
+          "y": 541.9382,
+          "width": 191.262,
+          "height": 16.256
+        },
+        {
+          "line_index": 2,
+          "text": "demonstrations and sufficient context, and",
+          "x": 28.0,
+          "y": 558.1942,
+          "width": 274.955,
+          "height": 16.256
+        },
+        {
+          "line_index": 3,
+          "text": "its traces retain identifiable reasoning",
+          "x": 28.0,
+          "y": 574.4502,
+          "width": 263.652,
+          "height": 16.256
+        },
+        {
+          "line_index": 4,
+          "text": "and retrieval failures. The evidence",
+          "x": 28.0,
+          "y": 590.7062,
+          "width": 235.331,
+          "height": 16.256
+        },
+        {
+          "line_index": 5,
+          "text": "supports improved grounding and",
+          "x": 28.0,
+          "y": 606.9622,
+          "width": 204.597,
+          "height": 16.256
+        },
+        {
+          "line_index": 6,
+          "text": "inspectability, not the elimination of",
+          "x": 28.0,
+          "y": 623.2182,
+          "width": 247.523,
+          "height": 16.256
+        },
+        {
+          "line_index": 7,
+          "text": "hallucination or failure.",
+          "x": 28.0,
+          "y": 639.4742,
+          "width": 163.703,
+          "height": 16.256
+        }
+      ],
+      "overflow": false,
+      "content_block_id": "content-0009"
+    },
+    {
+      "id": "flow-text-0006",
+      "slot_id": "limitation-slot",
+      "section_id": "poster-sec-004",
+      "content_kind": "takeaway",
+      "text": "Interleave reasoning with environment feedback when a task requires both planning and action, while preserving the trajectory's remaining failure modes for inspection.",
+      "source_ids": [
+        "sec-0010-p0001",
+        "sec-0002-p0006",
+        "sec-0002-p0008",
+        "tbl-0002"
+      ],
+      "claim_ids": [
+        "clm-0002"
+      ],
+      "evidence_ids": [],
+      "lineage": {
+        "original_content_block_ids": [
+          "content-0010"
+        ],
+        "compressed": false,
+        "compression_summary": "",
+        "removed_low_priority_content": []
+      },
+      "bbox": {
+        "x": 28.0,
+        "y": 660.7302,
+        "width": 274.72,
+        "height": 81.28
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_role": "body",
+        "font_size_pt": 36,
+        "default_size_pt": 24.0,
+        "minimum_size_pt": 36,
+        "font_weight": 700,
+        "line_height_pt": 46.08,
+        "alignment": "left",
+        "size_source": "svg_flow_template_policy"
+      },
+      "lines": [
+        "Interleave reasoning with environment",
+        "feedback when a task requires both",
+        "planning and action, while preserving the",
+        "trajectory's remaining failure modes for",
+        "inspection."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Interleave reasoning with environment",
+          "x": 28.0,
+          "y": 660.7302,
+          "width": 255.9234,
+          "height": 16.256
+        },
+        {
+          "line_index": 2,
+          "text": "feedback when a task requires both",
+          "x": 28.0,
+          "y": 676.9862,
+          "width": 227.5313,
+          "height": 16.256
+        },
+        {
+          "line_index": 3,
+          "text": "planning and action, while preserving the",
+          "x": 28.0,
+          "y": 693.2422,
+          "width": 274.72,
+          "height": 16.256
+        },
+        {
+          "line_index": 4,
+          "text": "trajectory's remaining failure modes for",
+          "x": 28.0,
+          "y": 709.4982,
+          "width": 270.3824,
+          "height": 16.256
+        },
+        {
+          "line_index": 5,
+          "text": "inspection.",
+          "x": 28.0,
+          "y": 725.7542,
+          "width": 75.5809,
+          "height": 16.256
+        }
+      ],
+      "overflow": false,
+      "content_block_id": "content-0010"
+    },
+    {
+      "id": "flow-text-0007",
+      "slot_id": "limitation-slot",
+      "section_id": "poster-sec-004",
+      "content_kind": "figure_caption",
+      "text": "The coded failure modes show that grounded interaction improves diagnosis without removing reasoning or search errors.",
+      "source_ids": [
+        "tbl-0002",
+        "sec-0002-p0006"
+      ],
+      "claim_ids": [
+        "clm-0003"
+      ],
+      "evidence_ids": [
+        "evd-0003"
+      ],
+      "lineage": {
+        "original_content_block_ids": [
+          "content-0011"
+        ],
+        "compressed": false,
+        "compression_summary": "",
+        "removed_low_priority_content": []
+      },
+      "bbox": {
+        "x": 28.0,
+        "y": 795.8473,
+        "width": 280.924,
+        "height": 36.1527
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_role": "caption",
+        "font_size_pt": 28,
+        "default_size_pt": 18.0,
+        "minimum_size_pt": 28,
+        "font_weight": 400,
+        "line_height_pt": 34.16,
+        "alignment": "left",
+        "size_source": "svg_flow_template_policy"
+      },
+      "lines": [
+        "The coded failure modes show that grounded interaction",
+        "improves diagnosis without removing reasoning or search",
+        "errors."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "The coded failure modes show that grounded interaction",
+          "x": 28.0,
+          "y": 795.8473,
+          "width": 274.701,
+          "height": 12.0509
+        },
+        {
+          "line_index": 2,
+          "text": "improves diagnosis without removing reasoning or search",
+          "x": 28.0,
+          "y": 807.8982,
+          "width": 280.924,
+          "height": 12.0509
+        },
+        {
+          "line_index": 3,
+          "text": "errors.",
+          "x": 28.0,
+          "y": 819.9491,
+          "width": 35.4612,
+          "height": 12.0509
+        }
+      ],
+      "overflow": false,
+      "content_block_id": "content-0011"
+    },
+    {
+      "id": "flow-text-0008",
+      "slot_id": "method-hero-slot",
+      "section_id": "poster-sec-002",
+      "content_kind": "section_title",
+      "text": "Reason, Act, Observe",
+      "source_ids": [
+        "sec-0002-p0007"
+      ],
+      "claim_ids": [],
+      "evidence_ids": [],
+      "lineage": null,
+      "bbox": {
+        "x": 499.2153,
+        "y": 153.5094,
+        "width": 181.5694,
+        "height": 19.9813
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_role": "section_header",
+        "font_size_pt": 48,
+        "default_size_pt": 36.0,
+        "minimum_size_pt": 48,
+        "font_weight": 800,
+        "line_height_pt": 56.64,
+        "alignment": "center",
+        "size_source": "svg_flow_template_policy"
+      },
+      "lines": [
+        "Reason, Act, Observe"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Reason, Act, Observe",
+          "x": 499.2153,
+          "y": 153.5094,
+          "width": 181.5694,
+          "height": 19.9813
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "flow-text-0009",
+      "slot_id": "method-hero-slot",
+      "section_id": "poster-sec-002",
+      "content_kind": "bullet_list",
+      "text": "ReAct contributes a prompting pattern that places language thoughts, task actions, and environment observations inside a single evolving trajectory. Thoughts update the working context; actions change or query the environment; observations return evidence for what the model should consider next.",
+      "source_ids": [
+        "sec-0002-p0007",
+        "fig-0001"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [],
+      "lineage": {
+        "original_content_block_ids": [
+          "content-0002"
+        ],
+        "compressed": false,
+        "compression_summary": "",
+        "removed_low_priority_content": []
+      },
+      "bbox": {
+        "x": 338.0,
+        "y": 182.9813,
+        "width": 498.094,
+        "height": 65.024
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_role": "bullet",
+        "font_size_pt": 36,
+        "default_size_pt": 24.0,
+        "minimum_size_pt": 36,
+        "font_weight": 400,
+        "line_height_pt": 46.08,
+        "alignment": "left",
+        "size_source": "svg_flow_template_policy"
+      },
+      "lines": [
+        "ReAct contributes a prompting pattern that places language thoughts, task",
+        "actions, and environment observations inside a single evolving trajectory.",
+        "Thoughts update the working context; actions change or query the environment;",
+        "observations return evidence for what the model should consider next."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "ReAct contributes a prompting pattern that places language thoughts, task",
+          "x": 338.0,
+          "y": 182.9813,
+          "width": 477.266,
+          "height": 16.256
+        },
+        {
+          "line_index": 2,
+          "text": "actions, and environment observations inside a single evolving trajectory.",
+          "x": 338.0,
+          "y": 199.2373,
+          "width": 481.33,
+          "height": 16.256
+        },
+        {
+          "line_index": 3,
+          "text": "Thoughts update the working context; actions change or query the environment;",
+          "x": 338.0,
+          "y": 215.4933,
+          "width": 498.094,
+          "height": 16.256
+        },
+        {
+          "line_index": 4,
+          "text": "observations return evidence for what the model should consider next.",
+          "x": 338.0,
+          "y": 231.7493,
+          "width": 446.786,
+          "height": 16.256
+        }
+      ],
+      "overflow": false,
+      "content_block_id": "content-0002"
+    },
+    {
+      "id": "flow-text-0010",
+      "slot_id": "method-hero-slot",
+      "section_id": "poster-sec-002",
+      "content_kind": "section_lede",
+      "text": "The loop works by allowing each reasoning step to guide an external action and each observation to constrain later reasoning. The linked trajectory evidence supports this grounding relationship, but it does not show that hallucination, reasoning errors, or search failures disappear.",
+      "source_ids": [
+        "sec-0002-p0007",
+        "fig-0001"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0003"
+      ],
+      "lineage": {
+        "original_content_block_ids": [
+          "content-0003"
+        ],
+        "compressed": false,
+        "compression_summary": "",
+        "removed_low_priority_content": []
+      },
+      "bbox": {
+        "x": 338.0,
+        "y": 253.0053,
+        "width": 486.5522,
+        "height": 65.024
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_role": "body",
+        "font_size_pt": 36,
+        "default_size_pt": 24.0,
+        "minimum_size_pt": 36,
+        "font_weight": 600,
+        "line_height_pt": 46.08,
+        "alignment": "left",
+        "size_source": "svg_flow_template_policy"
+      },
+      "lines": [
+        "The loop works by allowing each reasoning step to guide an external action",
+        "and each observation to constrain later reasoning. The linked trajectory",
+        "evidence supports this grounding relationship, but it does not show that",
+        "hallucination, reasoning errors, or search failures disappear."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "The loop works by allowing each reasoning step to guide an external action",
+          "x": 338.0,
+          "y": 253.0053,
+          "width": 486.5522,
+          "height": 16.256
+        },
+        {
+          "line_index": 2,
+          "text": "and each observation to constrain later reasoning. The linked trajectory",
+          "x": 338.0,
+          "y": 269.2613,
+          "width": 478.2617,
+          "height": 16.256
+        },
+        {
+          "line_index": 3,
+          "text": "evidence supports this grounding relationship, but it does not show that",
+          "x": 338.0,
+          "y": 285.5173,
+          "width": 473.9869,
+          "height": 16.256
+        },
+        {
+          "line_index": 4,
+          "text": "hallucination, reasoning errors, or search failures disappear.",
+          "x": 338.0,
+          "y": 301.7733,
+          "width": 409.9941,
+          "height": 16.256
+        }
+      ],
+      "overflow": false,
+      "content_block_id": "content-0003"
+    },
+    {
+      "id": "flow-text-0011",
+      "slot_id": "method-hero-slot",
+      "section_id": "poster-sec-002",
+      "content_kind": "method_steps",
+      "text": "Interleaving keeps planning and interaction in the same context rather than running reasoning once before acting. This design lets observations revise the trajectory and keeps the sequence inspectable for later diagnosis or human correction.",
+      "source_ids": [
+        "sec-0002-p0007",
+        "fig-0001"
+      ],
+      "claim_ids": [],
+      "evidence_ids": [
+        "evd-0003"
+      ],
+      "lineage": {
+        "original_content_block_ids": [
+          "content-0004"
+        ],
+        "compressed": false,
+        "compression_summary": "",
+        "removed_low_priority_content": []
+      },
+      "bbox": {
+        "x": 338.0,
+        "y": 323.0293,
+        "width": 489.204,
+        "height": 65.024
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_role": "bullet",
+        "font_size_pt": 36,
+        "default_size_pt": 24.0,
+        "minimum_size_pt": 36,
+        "font_weight": 400,
+        "line_height_pt": 46.08,
+        "alignment": "left",
+        "size_source": "svg_flow_template_policy"
+      },
+      "lines": [
+        "Interleaving keeps planning and interaction in the same context rather than",
+        "running reasoning once before acting. This design lets observations revise",
+        "the trajectory and keeps the sequence inspectable for later diagnosis or",
+        "human correction."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Interleaving keeps planning and interaction in the same context rather than",
+          "x": 338.0,
+          "y": 323.0293,
+          "width": 489.204,
+          "height": 16.256
+        },
+        {
+          "line_index": 2,
+          "text": "running reasoning once before acting. This design lets observations revise",
+          "x": 338.0,
+          "y": 339.2853,
+          "width": 482.6,
+          "height": 16.256
+        },
+        {
+          "line_index": 3,
+          "text": "the trajectory and keeps the sequence inspectable for later diagnosis or",
+          "x": 338.0,
+          "y": 355.5413,
+          "width": 467.106,
+          "height": 16.256
+        },
+        {
+          "line_index": 4,
+          "text": "human correction.",
+          "x": 338.0,
+          "y": 371.7973,
+          "width": 111.506,
+          "height": 16.256
+        }
+      ],
+      "overflow": false,
+      "content_block_id": "content-0004"
+    },
+    {
+      "id": "flow-text-0012",
+      "slot_id": "method-hero-slot",
+      "section_id": "poster-sec-002",
+      "content_kind": "figure_caption",
+      "text": "The example trajectory alternates thoughts, environment-facing actions, and observations, exposing how feedback enters subsequent reasoning.",
+      "source_ids": [
+        "fig-0001",
+        "sec-0002-p0007"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [],
+      "lineage": {
+        "original_content_block_ids": [
+          "content-0005"
+        ],
+        "compressed": false,
+        "compression_summary": "",
+        "removed_low_priority_content": []
+      },
+      "bbox": {
+        "x": 338.0,
+        "y": 698.0533,
+        "width": 499.2229,
+        "height": 24.1018
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_role": "caption",
+        "font_size_pt": 28,
+        "default_size_pt": 18.0,
+        "minimum_size_pt": 28,
+        "font_weight": 400,
+        "line_height_pt": 34.16,
+        "alignment": "left",
+        "size_source": "svg_flow_template_policy"
+      },
+      "lines": [
+        "The example trajectory alternates thoughts, environment-facing actions, and observations, exposing",
+        "how feedback enters subsequent reasoning."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "The example trajectory alternates thoughts, environment-facing actions, and observations, exposing",
+          "x": 338.0,
+          "y": 698.0533,
+          "width": 499.2229,
+          "height": 12.0509
+        },
+        {
+          "line_index": 2,
+          "text": "how feedback enters subsequent reasoning.",
+          "x": 338.0,
+          "y": 710.1042,
+          "width": 208.5199,
+          "height": 12.0509
+        }
+      ],
+      "overflow": false,
+      "content_block_id": "content-0005"
+    },
+    {
+      "id": "flow-text-0013",
+      "slot_id": "evidence-interpretation-slot",
+      "section_id": "poster-sec-003",
+      "content_kind": "section_title",
+      "text": "What the Evidence Supports",
+      "source_ids": [
+        "sec-0002-p0008"
+      ],
+      "claim_ids": [],
+      "evidence_ids": [],
+      "lineage": null,
+      "bbox": {
+        "x": 893.8335,
+        "y": 152.0094,
+        "width": 241.333,
+        "height": 19.9813
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_role": "section_header",
+        "font_size_pt": 48,
+        "default_size_pt": 36.0,
+        "minimum_size_pt": 48,
+        "font_weight": 800,
+        "line_height_pt": 56.64,
+        "alignment": "center",
+        "size_source": "svg_flow_template_policy"
+      },
+      "lines": [
+        "What the Evidence Supports"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "What the Evidence Supports",
+          "x": 893.8335,
+          "y": 152.0094,
+          "width": 241.333,
+          "height": 19.9813
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "flow-text-0014",
+      "slot_id": "evidence-interpretation-slot",
+      "section_id": "poster-sec-003",
+      "content_kind": "result_highlight",
+      "text": "Across the evaluated tasks, ReAct and its hybrid variants improve on action-only or reasoning-only baselines under the reported settings. The breadth of these comparisons supports the claimed synergy between deliberation and interaction, rather than proving that one prompting strategy dominates every task or budget.",
+      "source_ids": [
+        "sec-0002-p0008",
+        "tbl-0001"
+      ],
+      "claim_ids": [
+        "clm-0002"
+      ],
+      "evidence_ids": [
+        "evd-0001"
+      ],
+      "lineage": {
+        "original_content_block_ids": [
+          "content-0006"
+        ],
+        "compressed": false,
+        "compression_summary": "",
+        "removed_low_priority_content": []
+      },
+      "bbox": {
+        "x": 868.0,
+        "y": 182.9813,
+        "width": 276.6917,
+        "height": 130.048
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_role": "body",
+        "font_size_pt": 36,
+        "default_size_pt": 24.0,
+        "minimum_size_pt": 36,
+        "font_weight": 700,
+        "line_height_pt": 46.08,
+        "alignment": "left",
+        "size_source": "svg_flow_template_policy"
+      },
+      "lines": [
+        "Across the evaluated tasks, ReAct and its",
+        "hybrid variants improve on action-only or",
+        "reasoning-only baselines under the",
+        "reported settings. The breadth of these",
+        "comparisons supports the claimed synergy",
+        "between deliberation and interaction,",
+        "rather than proving that one prompting",
+        "strategy dominates every task or budget."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Across the evaluated tasks, ReAct and its",
+          "x": 868.0,
+          "y": 182.9813,
+          "width": 276.6917,
+          "height": 16.256
+        },
+        {
+          "line_index": 2,
+          "text": "hybrid variants improve on action-only or",
+          "x": 868.0,
+          "y": 199.2373,
+          "width": 276.6917,
+          "height": 16.256
+        },
+        {
+          "line_index": 3,
+          "text": "reasoning-only baselines under the",
+          "x": 868.0,
+          "y": 215.4933,
+          "width": 232.5262,
+          "height": 16.256
+        },
+        {
+          "line_index": 4,
+          "text": "reported settings. The breadth of these",
+          "x": 868.0,
+          "y": 231.7493,
+          "width": 262.1013,
+          "height": 16.256
+        },
+        {
+          "line_index": 5,
+          "text": "comparisons supports the claimed synergy",
+          "x": 868.0,
+          "y": 248.0053,
+          "width": 272.8798,
+          "height": 16.256
+        },
+        {
+          "line_index": 6,
+          "text": "between deliberation and interaction,",
+          "x": 868.0,
+          "y": 264.2613,
+          "width": 251.8486,
+          "height": 16.256
+        },
+        {
+          "line_index": 7,
+          "text": "rather than proving that one prompting",
+          "x": 868.0,
+          "y": 280.5173,
+          "width": 255.9234,
+          "height": 16.256
+        },
+        {
+          "line_index": 8,
+          "text": "strategy dominates every task or budget.",
+          "x": 868.0,
+          "y": 296.7733,
+          "width": 267.622,
+          "height": 16.256
+        }
+      ],
+      "overflow": false,
+      "content_block_id": "content-0006"
+    },
+    {
+      "id": "flow-text-0015",
+      "slot_id": "evidence-interpretation-slot",
+      "section_id": "poster-sec-003",
+      "content_kind": "figure_caption",
+      "text": "Reported task results compare ReAct with reasoning-only and action-only prompting baselines.",
+      "source_ids": [
+        "tbl-0001",
+        "sec-0002-p0008"
+      ],
+      "claim_ids": [
+        "clm-0002"
+      ],
+      "evidence_ids": [
+        "evd-0001"
+      ],
+      "lineage": {
+        "original_content_block_ids": [
+          "content-0007"
+        ],
+        "compressed": false,
+        "compression_summary": "",
+        "removed_low_priority_content": []
+      },
+      "bbox": {
+        "x": 868.0,
+        "y": 518.9655,
+        "width": 284.0849,
+        "height": 24.1018
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_role": "caption",
+        "font_size_pt": 28,
+        "default_size_pt": 18.0,
+        "minimum_size_pt": 28,
+        "font_weight": 400,
+        "line_height_pt": 34.16,
+        "alignment": "left",
+        "size_source": "svg_flow_template_policy"
+      },
+      "lines": [
+        "Reported task results compare ReAct with reasoning-only",
+        "and action-only prompting baselines."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Reported task results compare ReAct with reasoning-only",
+          "x": 868.0,
+          "y": 518.9655,
+          "width": 284.0849,
+          "height": 12.0509
+        },
+        {
+          "line_index": 2,
+          "text": "and action-only prompting baselines.",
+          "x": 868.0,
+          "y": 531.0164,
+          "width": 183.5291,
+          "height": 12.0509
+        }
+      ],
+      "overflow": false,
+      "content_block_id": "content-0007"
+    }
+  ],
+  "visuals": [
+    {
+      "source_id": "tbl-0002",
+      "slot_id": "limitation-slot",
+      "section_id": "poster-sec-004",
+      "display_role": "primary",
+      "viewport_bbox": {
+        "x": 28.0,
+        "y": 747.0102,
+        "width": 284.0,
+        "height": 43.8371
+      },
+      "fitted_bbox": {
+        "x": 28.0,
+        "y": 747.0102,
+        "width": 284.0,
+        "height": 43.8371
+      },
+      "fit": "contain",
+      "crop": false,
+      "effective_coverage_ratio": 1.0,
+      "min_readable_height": 40,
+      "readable": true,
+      "caption_content_block_id": "content-0011"
+    },
+    {
+      "source_id": "fig-0001",
+      "slot_id": "method-hero-slot",
+      "section_id": "poster-sec-002",
+      "display_role": "hero",
+      "viewport_bbox": {
+        "x": 338.0,
+        "y": 393.0533,
+        "width": 504.0,
+        "height": 300.0
+      },
+      "fitted_bbox": {
+        "x": 408.7301,
+        "y": 393.0533,
+        "width": 362.5398,
+        "height": 300.0
+      },
+      "fit": "contain",
+      "crop": false,
+      "effective_coverage_ratio": 0.7193,
+      "min_readable_height": 40,
+      "readable": true,
+      "caption_content_block_id": "content-0005"
+    },
+    {
+      "source_id": "tbl-0001",
+      "slot_id": "evidence-interpretation-slot",
+      "section_id": "poster-sec-003",
+      "display_role": "primary",
+      "viewport_bbox": {
+        "x": 868.0,
+        "y": 318.0293,
+        "width": 293.0,
+        "height": 195.9362
+      },
+      "fitted_bbox": {
+        "x": 868.0,
+        "y": 318.0293,
+        "width": 293.0,
+        "height": 195.9362
+      },
+      "fit": "contain",
+      "crop": false,
+      "effective_coverage_ratio": 1.0,
+      "min_readable_height": 40,
+      "readable": true,
+      "caption_content_block_id": "content-0007"
+    }
+  ],
+  "slots": [
+    {
+      "slot_id": "header-slot",
+      "section_id": null,
+      "placement": "anchored",
+      "bbox": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1189.0,
+        "height": 132.0
+      },
+      "text_block_ids": [
+        "flow-header-title",
+        "flow-header-authors"
+      ],
+      "visual_source_ids": [],
+      "content_occupancy_ratio": 0.0
+    },
+    {
+      "slot_id": "overview-slot",
+      "section_id": "poster-sec-001",
+      "placement": "flow",
+      "bbox": {
+        "x": 20.0,
+        "y": 150.0,
+        "width": 300.0,
+        "height": 236.0533
+      },
+      "text_block_ids": [
+        "flow-text-0001",
+        "flow-text-0002"
+      ],
+      "visual_source_ids": [],
+      "content_occupancy_ratio": 0.8227
+    },
+    {
+      "slot_id": "limitation-slot",
+      "section_id": "poster-sec-004",
+      "placement": "flow",
+      "bbox": {
+        "x": 20.0,
+        "y": 390.1649,
+        "width": 300.0,
+        "height": 449.8351
+      },
+      "text_block_ids": [
+        "flow-text-0003",
+        "flow-text-0004",
+        "flow-text-0005",
+        "flow-text-0006",
+        "flow-text-0007"
+      ],
+      "visual_source_ids": [
+        "tbl-0002"
+      ],
+      "content_occupancy_ratio": 0.8404
+    },
+    {
+      "slot_id": "method-hero-slot",
+      "section_id": "poster-sec-002",
+      "placement": "flow",
+      "bbox": {
+        "x": 330.0,
+        "y": 150.0,
+        "width": 520.0,
+        "height": 580.1551
+      },
+      "text_block_ids": [
+        "flow-text-0008",
+        "flow-text-0009",
+        "flow-text-0010",
+        "flow-text-0011",
+        "flow-text-0012"
+      ],
+      "visual_source_ids": [
+        "fig-0001"
+      ],
+      "content_occupancy_ratio": 0.7301
+    },
+    {
+      "slot_id": "analysis-slot",
+      "section_id": null,
+      "placement": "flow",
+      "bbox": {
+        "x": 330.0,
+        "y": 730.1551,
+        "width": 520.0,
+        "height": 0.0
+      },
+      "text_block_ids": [],
+      "visual_source_ids": [],
+      "content_occupancy_ratio": 0.0
+    },
+    {
+      "slot_id": "evidence-interpretation-slot",
+      "section_id": "poster-sec-003",
+      "placement": "flow",
+      "bbox": {
+        "x": 860.0,
+        "y": 150.0,
+        "width": 309.0,
+        "height": 401.0673
+      },
+      "text_block_ids": [
+        "flow-text-0013",
+        "flow-text-0014",
+        "flow-text-0015"
+      ],
+      "visual_source_ids": [
+        "tbl-0001"
+      ],
+      "content_occupancy_ratio": 0.8478
+    },
+    {
+      "slot_id": "implication-slot",
+      "section_id": null,
+      "placement": "flow",
+      "bbox": {
+        "x": 860.0,
+        "y": 551.0673,
+        "width": 309.0,
+        "height": 0.0
+      },
+      "text_block_ids": [],
+      "visual_source_ids": [],
+      "content_occupancy_ratio": 0.0
+    },
+    {
+      "slot_id": "takeaway-slot",
+      "section_id": null,
+      "placement": "flow",
+      "bbox": {
+        "x": 860.0,
+        "y": 551.0673,
+        "width": 309.0,
+        "height": 0.0
+      },
+      "text_block_ids": [],
+      "visual_source_ids": [],
+      "content_occupancy_ratio": 0.0
+    }
+  ],
+  "quality": {
+    "status": "complete",
+    "coverage": {
+      "expected_section_count": 4,
+      "laid_out_section_title_count": 4,
+      "expected_content_block_count": 11,
+      "laid_out_content_block_count": 11,
+      "expected_visual_count": 3,
+      "laid_out_visual_count": 3
+    },
+    "overflow": {
+      "any_overflow": false,
+      "overflow_text_block_ids": []
+    },
+    "font_policy": {
+      "font_size_reduction_used": false,
+      "below_minimum_font_size_used": false
+    },
+    "errors": [],
+    "warnings": []
+  }
+}

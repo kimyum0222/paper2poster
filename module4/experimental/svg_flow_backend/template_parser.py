@@ -38,8 +38,17 @@ PARSED_SCHEMA_PATH = PACKAGE_ROOT / "schemas" / "svg-slot-template.schema.json"
 RICH_MANIFEST_SCHEMA_PATH = (
     PACKAGE_ROOT / "schemas" / "template-manifest-rich.schema.json"
 )
+CAPACITY_MANIFEST_SCHEMA_PATH = (
+    PACKAGE_ROOT / "schemas" / "template-manifest-capacity-v3.schema.json"
+)
 RICH_PARSED_SCHEMA_PATH = (
     PACKAGE_ROOT / "schemas" / "svg-slot-template-rich.schema.json"
+)
+BLUE_FAMILY_CONTRACT_SCHEMA_PATH = (
+    PACKAGE_ROOT / "schemas" / "blue-v2-hierarchical-design-contract.schema.json"
+)
+SLOT_CAPACITY_POLICY_SCHEMA_PATH = (
+    PACKAGE_ROOT / "schemas" / "slot-capacity-policy.schema.json"
 )
 SVG_NS = "http://www.w3.org/2000/svg"
 NUMBER_PATTERN = re.compile(r"^[+-]?(?:\d+(?:\.\d*)?|\.\d+)$")
@@ -320,16 +329,63 @@ def parse_template(
 
     manifest_schema_version = manifest.get("schema_version")
     manifest_schema_path = (
-        RICH_MANIFEST_SCHEMA_PATH
-        if manifest_schema_version == "1.5.0"
+        CAPACITY_MANIFEST_SCHEMA_PATH if manifest_schema_version == "3.0.0"
+        else RICH_MANIFEST_SCHEMA_PATH if manifest_schema_version == "1.5.0"
         else MANIFEST_SCHEMA_PATH
     )
     parsed_schema_path = (
         RICH_PARSED_SCHEMA_PATH
-        if manifest_schema_version == "1.5.0"
+        if manifest_schema_version in {"1.5.0", "3.0.0"}
         else PARSED_SCHEMA_PATH
     )
     issues = _json_schema_issues(manifest, manifest_schema_path)
+    if issues:
+        raise TemplateProtocolError(issues)
+    capacity_policy_record = manifest.get("slot_capacity_policy")
+    capacity_policy = None
+    if capacity_policy_record is not None:
+        capacity_policy_path = (resolved_manifest.parent / capacity_policy_record["path"]).resolve()
+        templates_root = resolved_manifest.parent.parent.resolve()
+        try:
+            capacity_policy_path.relative_to(templates_root)
+        except ValueError:
+            issues.append(ValidationIssue("CAPACITY_POLICY_PATH", "$.manifest.slot_capacity_policy.path", "Slot Capacity Policy must remain inside the template catalog"))
+        else:
+            try:
+                capacity_policy = json.loads(capacity_policy_path.read_text(encoding="utf-8"))
+            except (OSError, json.JSONDecodeError) as exc:
+                issues.append(ValidationIssue("CAPACITY_POLICY_LOAD", "$.manifest.slot_capacity_policy", str(exc)))
+            else:
+                if _sha256(capacity_policy_path) != capacity_policy_record["sha256"]:
+                    issues.append(ValidationIssue("CAPACITY_POLICY_HASH", "$.manifest.slot_capacity_policy.sha256", "Slot Capacity Policy hash mismatch"))
+                issues.extend(_json_schema_issues(capacity_policy, SLOT_CAPACITY_POLICY_SCHEMA_PATH))
+                if capacity_policy.get("policy_id") != capacity_policy_record["policy_id"] or capacity_policy.get("policy_version") != capacity_policy_record["policy_version"]:
+                    issues.append(ValidationIssue("CAPACITY_POLICY_VERSION", "$.manifest.slot_capacity_policy", "Manifest and Slot Capacity Policy identity differ"))
+    if issues:
+        raise TemplateProtocolError(issues)
+    design_contract_record = manifest.get("blue_family_design_contract")
+    design_contract = None
+    design_contract_path = None
+    if design_contract_record is not None:
+        design_contract_path = (resolved_manifest.parent / design_contract_record["path"]).resolve()
+        templates_root = resolved_manifest.parent.parent.resolve()
+        design_contract_inside_catalog = True
+        try:
+            design_contract_path.relative_to(templates_root)
+        except ValueError:
+            design_contract_inside_catalog = False
+            issues.append(ValidationIssue("DESIGN_CONTRACT_PATH", "$.manifest.blue_family_design_contract.path", "Blue-family design contract must remain inside the template catalog"))
+        if design_contract_inside_catalog:
+            try:
+                design_contract = json.loads(design_contract_path.read_text(encoding="utf-8"))
+            except (OSError, json.JSONDecodeError) as exc:
+                issues.append(ValidationIssue("DESIGN_CONTRACT_LOAD", "$.manifest.blue_family_design_contract", str(exc)))
+            else:
+                if _sha256(design_contract_path) != design_contract_record["sha256"]:
+                    issues.append(ValidationIssue("DESIGN_CONTRACT_HASH", "$.manifest.blue_family_design_contract.sha256", "Blue-family design contract hash mismatch"))
+                issues.extend(_json_schema_issues(design_contract, BLUE_FAMILY_CONTRACT_SCHEMA_PATH))
+                if design_contract.get("contract_version") != design_contract_record["contract_version"]:
+                    issues.append(ValidationIssue("DESIGN_CONTRACT_VERSION", "$.manifest.blue_family_design_contract.contract_version", "Manifest and blue-family contract versions differ"))
     if issues:
         raise TemplateProtocolError(issues)
     if manifest["protocol_version"] != PROTOCOL_VERSION:
@@ -738,6 +794,7 @@ def parse_template(
                 max_visuals=int(slot_value.get("max_visuals", 1)),
                 budget=TextBudget(**slot_value["text_budget"]),
                 height_policy=HeightPolicy(**slot_value["height"]),
+                height_policy_v2=slot_value.get("height_v2"),
                 figure_policy=FigurePolicy(**slot_value["figure"]),
                 padding=float(slot_value["padding"]),
                 internal_gap=float(slot_value["internal_gap"]),
@@ -873,6 +930,30 @@ def parse_template(
         surface_policy=surface_policy,
         content_policy=content_policy,
         typography_policy=typography_policy,
+        hierarchical_capabilities=manifest.get("hierarchical_capabilities"),
+        hierarchical_geometry=(design_contract or {}).get("hierarchical_geometry", manifest.get("hierarchical_geometry")),
+        design_tokens=(design_contract or {}).get("design_tokens", manifest.get("design_tokens")),
+        blue_family_design_contract=(
+            {
+                **design_contract_record,
+                "artifact_type": design_contract["artifact_type"],
+                "schema_version": design_contract["schema_version"],
+                "template_family": design_contract["template_family"],
+            }
+            if design_contract_record is not None and design_contract is not None
+            else None
+        ),
+        slot_capacity_policy=(
+            {
+                **capacity_policy,
+                "source": {
+                    "path": capacity_policy_record["path"],
+                    "sha256": capacity_policy_record["sha256"]
+                }
+            }
+            if capacity_policy_record is not None and capacity_policy is not None
+            else None
+        ),
         svg_path=resolved_svg,
         manifest_path=resolved_manifest,
         svg_sha256=_sha256(resolved_svg),

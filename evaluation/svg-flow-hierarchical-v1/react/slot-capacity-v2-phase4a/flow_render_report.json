@@ -1,0 +1,319 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.fragment_hierarchical_render_report",
+  "schema_version": "3.0.0",
+  "profile": "svg_flow_hierarchical",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "validator_version": "3.0.0",
+  "status": "passed",
+  "valid": true,
+  "checks": {
+    "01_manifest_schema_v3": {
+      "status": "passed",
+      "error_count": 0,
+      "details": {}
+    },
+    "02_identity_and_render_rules": {
+      "status": "passed",
+      "error_count": 0,
+      "details": {}
+    },
+    "03_direct_input_hash_chain": {
+      "status": "passed",
+      "error_count": 0,
+      "details": {
+        "count": 19
+      }
+    },
+    "04_svg_hash_and_xml_safety": {
+      "status": "passed",
+      "error_count": 0,
+      "details": {}
+    },
+    "05_build_geometry_text_truth": {
+      "status": "passed",
+      "error_count": 0,
+      "details": {}
+    },
+    "06_upstream_gates": {
+      "status": "passed",
+      "error_count": 0,
+      "details": {}
+    },
+    "07_svg_identity_provenance_and_ids": {
+      "status": "passed",
+      "error_count": 0,
+      "details": {
+        "elements": 331,
+        "ids": 314
+      }
+    },
+    "08_runtime_skeleton_preserved": {
+      "status": "passed",
+      "error_count": 0,
+      "details": {}
+    },
+    "09_runtime_placeholder_consumption": {
+      "status": "passed",
+      "error_count": 0,
+      "details": {
+        "count": 132
+      }
+    },
+    "10_fragment_assignment_verbatim": {
+      "status": "passed",
+      "error_count": 0,
+      "details": {}
+    },
+    "11_fragment_roles_and_capacity_roles": {
+      "status": "passed",
+      "error_count": 0,
+      "details": {
+        "roles": {
+          "home": 2,
+          "hero": 1,
+          "supporting": 1,
+          "evidence": 1,
+          "closing": 1
+        }
+      }
+    },
+    "12_macro_header_unique_home_only": {
+      "status": "passed",
+      "error_count": 0,
+      "details": {
+        "count": 4
+      }
+    },
+    "13_subsection_primitive_once": {
+      "status": "passed",
+      "error_count": 0,
+      "details": {
+        "subsections": 14,
+        "primitives": 20
+      }
+    },
+    "14_hero_bundle_complete": {
+      "status": "passed",
+      "error_count": 0,
+      "details": {}
+    },
+    "15_visible_text_exact_and_complete": {
+      "status": "passed",
+      "error_count": 0,
+      "details": {
+        "blocks": 56
+      }
+    },
+    "16_internal_fields_hidden_and_titles_unique": {
+      "status": "passed",
+      "error_count": 0,
+      "details": {}
+    },
+    "17_caption_annotation_interpretation_separate": {
+      "status": "passed",
+      "error_count": 0,
+      "details": {}
+    },
+    "18_typography_color_alignment_minimum": {
+      "status": "passed",
+      "error_count": 0,
+      "details": {}
+    },
+    "19_line_boxes_and_baselines_verbatim": {
+      "status": "passed",
+      "error_count": 0,
+      "details": {}
+    },
+    "20_flow_layout_bbox_verbatim": {
+      "status": "passed",
+      "error_count": 0,
+      "details": {}
+    },
+    "21_comparison_symmetric_insets": {
+      "status": "passed",
+      "error_count": 0,
+      "details": {
+        "cells": 4
+      }
+    },
+    "22_primitive_inset_contract": {
+      "status": "passed",
+      "error_count": 0,
+      "details": {}
+    },
+    "23_renderer_painted_bounds_and_no_new_cards": {
+      "status": "passed",
+      "error_count": 0,
+      "details": {
+        "bullet_markers": 11
+      }
+    },
+    "24_design_token_palette": {
+      "status": "passed",
+      "error_count": 0,
+      "details": {}
+    },
+    "25_assets_embedded_verified_once": {
+      "status": "passed",
+      "error_count": 0,
+      "details": {
+        "images": 3
+      }
+    },
+    "26_capacity_and_crop_warnings_verbatim": {
+      "status": "passed",
+      "error_count": 0,
+      "details": {
+        "warnings": 12
+      }
+    },
+    "27_flow_group_safety_reserve": {
+      "status": "passed",
+      "error_count": 0,
+      "details": {}
+    },
+    "28_phase_boundary_and_self_containment": {
+      "status": "passed",
+      "error_count": 0,
+      "details": {}
+    },
+    "29_output_metrics": {
+      "status": "passed",
+      "error_count": 0,
+      "details": {
+        "svg_element_count": 331,
+        "svg_element_id_count": 314,
+        "svg_group_count": 200,
+        "svg_text_element_count": 85,
+        "svg_image_element_count": 3,
+        "runtime_placeholder_count": 132,
+        "populated_placeholder_count": 59,
+        "structural_placeholder_count": 73,
+        "text_block_count": 56,
+        "text_line_count": 85,
+        "embedded_image_count": 3,
+        "bullet_marker_count": 11,
+        "renderer_added_surface_count": 0,
+        "renderer_added_stroke_count": 0
+      }
+    },
+    "30_hierarchy_counts_from_runtime": {
+      "status": "passed",
+      "error_count": 0,
+      "details": {
+        "logical_macro_sections": 4,
+        "home_fragments": 4,
+        "support_fragments": 2,
+        "macro_headers": 4,
+        "subsections": 14,
+        "primitives": 20,
+        "text_blocks": 56,
+        "visuals": 3,
+        "captions": 3,
+        "annotations": 2,
+        "comparison_cells": 4,
+        "example_boxes": 1
+      }
+    }
+  },
+  "metrics": {
+    "poster_sha256": "c4daabbbab68808b8a8eb511f43b5a2e7fad4d94de24405cd467b6547505b22d",
+    "element_count": 331,
+    "element_id_count": 314,
+    "runtime_placeholder_count": 132,
+    "text_block_count": 56,
+    "text_line_count": 85,
+    "visual_count": 3,
+    "bullet_marker_count": 11,
+    "runtime_skeleton_sha256": "755f72da537c847bccd44173254bd5850f5dc7ec2bb84fcf4a977f2e9ec6ec3a",
+    "runtime_source_skeleton_sha256": "755f72da537c847bccd44173254bd5850f5dc7ec2bb84fcf4a977f2e9ec6ec3a"
+  },
+  "errors": [],
+  "warnings": [
+    {
+      "code": "SLOT_SOFT_MAX_EXCEEDED",
+      "slot_id": "evidence-interpretation-slot",
+      "soft_overflow": 53.6149
+    },
+    {
+      "code": "SLOT_GROWTH_ALLOCATED",
+      "slot_id": "evidence-interpretation-slot",
+      "growth": 203.6149
+    },
+    {
+      "code": "SLOT_GROWTH_ALLOCATED",
+      "slot_id": "limitation-slot",
+      "growth": 218.1342
+    },
+    {
+      "code": "SLOT_SOFT_MAX_EXCEEDED",
+      "slot_id": "method-hero-slot",
+      "soft_overflow": 24.4249
+    },
+    {
+      "code": "SLOT_GROWTH_ALLOCATED",
+      "slot_id": "method-hero-slot",
+      "growth": 329.4249
+    },
+    {
+      "code": "SLOT_SOFT_MAX_EXCEEDED",
+      "slot_id": "overview-slot",
+      "soft_overflow": 36.6444
+    },
+    {
+      "code": "SLOT_GROWTH_ALLOCATED",
+      "slot_id": "overview-slot",
+      "growth": 86.6444
+    },
+    {
+      "code": "SUPPORT_FRAGMENT_ALLOCATED",
+      "subsection_id": "poster-subsec-005",
+      "slot_id": "implication-slot",
+      "route_id": "method-text-to-right-support",
+      "move_cost": 20,
+      "cross_flow": true,
+      "route_contract_sha256": "b8679a382cc56a32c2db03c320c8d9a9c7fd488006d68516c925c86524c8b8fe",
+      "destination_placement_role": "supporting",
+      "target_slot_capacity_role": "support",
+      "placement_role_derivation_source": "manifest_route.destination_placement_role"
+    },
+    {
+      "code": "SUPPORT_FRAGMENT_ALLOCATED",
+      "subsection_id": "poster-subsec-014",
+      "slot_id": "takeaway-slot",
+      "route_id": "closing-text-to-right-support",
+      "move_cost": 20,
+      "cross_flow": true,
+      "route_contract_sha256": "8abd33a0efca69c2af22204f9e45a589b1ff7a73841b0c1ab067457b8708f7ce",
+      "destination_placement_role": "closing",
+      "target_slot_capacity_role": "support",
+      "placement_role_derivation_source": "manifest_route.destination_placement_role"
+    },
+    {
+      "code": "FLOW_GROUP_NEAR_CAPACITY",
+      "flow_group_id": "left-flow",
+      "remaining_height": 10.2214
+    },
+    {
+      "code": "FLOW_GROUP_NEAR_CAPACITY",
+      "flow_group_id": "center-flow",
+      "remaining_height": 3.5751
+    },
+    {
+      "code": "FLOW_GROUP_NEAR_CAPACITY",
+      "flow_group_id": "right-flow",
+      "remaining_height": 9.0712
+    }
+  ],
+  "failure_routing": {},
+  "phase_boundary": {
+    "phase": "4A-v2",
+    "inputs_mutated": false,
+    "poster_repaired": false,
+    "preview_generated": false,
+    "visual_critic_invoked": false,
+    "revision_or_refinement_invoked": false,
+    "module5_invoked": false,
+    "external_api_or_network_invoked": false
+  }
+}

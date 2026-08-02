@@ -1,0 +1,212 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.capacity_phase2_summary",
+  "schema_version": "1.0.0",
+  "profile": "svg_flow_hierarchical",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "status": "passed",
+  "output_directory": "evaluation/svg-flow-hierarchical-v1/react/slot-capacity-v2-phase2",
+  "capacity_allocation_hash": "ccfded442837c246815ef0ff90ea3006f519ea730c9c973b03fd1050b7aa4bb6",
+  "support_fragments": [
+    {
+      "subsection_id": "poster-subsec-005",
+      "slot_id": "implication-slot",
+      "route_id": "method-text-to-right-support",
+      "move_cost": 20,
+      "cross_flow": true,
+      "route_contract_sha256": "b8679a382cc56a32c2db03c320c8d9a9c7fd488006d68516c925c86524c8b8fe",
+      "destination_placement_role": "supporting",
+      "target_slot_capacity_role": "support",
+      "placement_role_derivation_source": "manifest_route.destination_placement_role"
+    },
+    {
+      "subsection_id": "poster-subsec-014",
+      "slot_id": "takeaway-slot",
+      "route_id": "closing-text-to-right-support",
+      "move_cost": 20,
+      "cross_flow": true,
+      "route_contract_sha256": "8abd33a0efca69c2af22204f9e45a589b1ff7a73841b0c1ab067457b8708f7ce",
+      "destination_placement_role": "closing",
+      "target_slot_capacity_role": "support",
+      "placement_role_derivation_source": "manifest_route.destination_placement_role"
+    }
+  ],
+  "flow_groups": [
+    {
+      "flow_group_id": "left-flow",
+      "available_height": 690.0,
+      "safety_reserve": 12.0,
+      "usable_height": 678.0,
+      "active_slot_ids": [
+        "overview-slot",
+        "limitation-slot"
+      ],
+      "resolved_gap": 8.0,
+      "used_height": 667.7786,
+      "remaining_height": 10.2214
+    },
+    {
+      "flow_group_id": "center-flow",
+      "available_height": 690.0,
+      "safety_reserve": 12.0,
+      "usable_height": 678.0,
+      "active_slot_ids": [
+        "method-hero-slot"
+      ],
+      "resolved_gap": 4.0,
+      "used_height": 674.4249,
+      "remaining_height": 3.5751
+    },
+    {
+      "flow_group_id": "right-flow",
+      "available_height": 690.0,
+      "safety_reserve": 12.0,
+      "usable_height": 678.0,
+      "active_slot_ids": [
+        "evidence-interpretation-slot",
+        "implication-slot",
+        "takeaway-slot"
+      ],
+      "resolved_gap": 4.0,
+      "used_height": 668.9288,
+      "remaining_height": 9.0712
+    }
+  ],
+  "warnings": [
+    {
+      "code": "SLOT_SOFT_MAX_EXCEEDED",
+      "slot_id": "evidence-interpretation-slot",
+      "soft_overflow": 53.6149
+    },
+    {
+      "code": "SLOT_GROWTH_ALLOCATED",
+      "slot_id": "evidence-interpretation-slot",
+      "growth": 203.6149
+    },
+    {
+      "code": "SLOT_GROWTH_ALLOCATED",
+      "slot_id": "limitation-slot",
+      "growth": 218.1342
+    },
+    {
+      "code": "SLOT_SOFT_MAX_EXCEEDED",
+      "slot_id": "method-hero-slot",
+      "soft_overflow": 24.4249
+    },
+    {
+      "code": "SLOT_GROWTH_ALLOCATED",
+      "slot_id": "method-hero-slot",
+      "growth": 329.4249
+    },
+    {
+      "code": "SLOT_SOFT_MAX_EXCEEDED",
+      "slot_id": "overview-slot",
+      "soft_overflow": 36.6444
+    },
+    {
+      "code": "SLOT_GROWTH_ALLOCATED",
+      "slot_id": "overview-slot",
+      "growth": 86.6444
+    },
+    {
+      "code": "SUPPORT_FRAGMENT_ALLOCATED",
+      "subsection_id": "poster-subsec-005",
+      "slot_id": "implication-slot",
+      "route_id": "method-text-to-right-support",
+      "move_cost": 20,
+      "cross_flow": true,
+      "route_contract_sha256": "b8679a382cc56a32c2db03c320c8d9a9c7fd488006d68516c925c86524c8b8fe",
+      "destination_placement_role": "supporting",
+      "target_slot_capacity_role": "support",
+      "placement_role_derivation_source": "manifest_route.destination_placement_role"
+    },
+    {
+      "code": "SUPPORT_FRAGMENT_ALLOCATED",
+      "subsection_id": "poster-subsec-014",
+      "slot_id": "takeaway-slot",
+      "route_id": "closing-text-to-right-support",
+      "move_cost": 20,
+      "cross_flow": true,
+      "route_contract_sha256": "8abd33a0efca69c2af22204f9e45a589b1ff7a73841b0c1ab067457b8708f7ce",
+      "destination_placement_role": "closing",
+      "target_slot_capacity_role": "support",
+      "placement_role_derivation_source": "manifest_route.destination_placement_role"
+    },
+    {
+      "code": "FLOW_GROUP_NEAR_CAPACITY",
+      "flow_group_id": "left-flow",
+      "remaining_height": 10.2214
+    },
+    {
+      "code": "FLOW_GROUP_NEAR_CAPACITY",
+      "flow_group_id": "center-flow",
+      "remaining_height": 3.5751
+    },
+    {
+      "code": "FLOW_GROUP_NEAR_CAPACITY",
+      "flow_group_id": "right-flow",
+      "remaining_height": 9.0712
+    }
+  ],
+  "failures": [],
+  "immutable_hashes": {
+    "compact_inputs": {
+      "poster_content": {
+        "path": "evaluation/svg-flow-hierarchical-v1/react/blue-contract-v2-copy-compact/poster_content.flow.json",
+        "expected_sha256": "964b2eb5c496a2e175cad11b20efa8842717a7c3cb67ec235ab21dc2f2a0824c",
+        "actual_sha256": "964b2eb5c496a2e175cad11b20efa8842717a7c3cb67ec235ab21dc2f2a0824c",
+        "unchanged": true
+      },
+      "poster_spec": {
+        "path": "evaluation/svg-flow-hierarchical-v1/react/blue-contract-v2-copy-compact/poster_spec.flow.json",
+        "expected_sha256": "30c75835f43f7131e3e8bf4b89de2a032ccab08ddf1a652e69fbc156f8c71241",
+        "actual_sha256": "30c75835f43f7131e3e8bf4b89de2a032ccab08ddf1a652e69fbc156f8c71241",
+        "unchanged": true
+      },
+      "poster_assets": {
+        "path": "evaluation/svg-flow-hierarchical-v1/react/blue-contract-v2-copy-compact/poster_assets.flow.json",
+        "expected_sha256": "1f0a0fff7d7a41cbe31aaaed1bf0833eec161171e4491d42cdb03768dd3a3711",
+        "actual_sha256": "1f0a0fff7d7a41cbe31aaaed1bf0833eec161171e4491d42cdb03768dd3a3711",
+        "unchanged": true
+      }
+    },
+    "all_compact_inputs_unchanged": true,
+    "source_templates": {
+      "central_hero_v2": {
+        "path": "module4/experimental/svg_flow_backend/templates/central_hero_v2/template.svg",
+        "expected_sha256": "b2210d428646991700446e29edc85072641024544e4951876ca6e68b96cfc63e",
+        "actual_sha256": "b2210d428646991700446e29edc85072641024544e4951876ca6e68b96cfc63e",
+        "unchanged": true
+      },
+      "method_heavy_v2": {
+        "path": "module4/experimental/svg_flow_backend/templates/method_heavy_v2/template.svg",
+        "expected_sha256": "186ac28b731fd13b70c6a1cac928a91a93c37476a6b83710d5a0d63f91e59b8a",
+        "actual_sha256": "186ac28b731fd13b70c6a1cac928a91a93c37476a6b83710d5a0d63f91e59b8a",
+        "unchanged": true
+      },
+      "result_heavy_v2": {
+        "path": "module4/experimental/svg_flow_backend/templates/result_heavy_v2/template.svg",
+        "expected_sha256": "0d8ba2d39cbd0985295242b60fe9ba7e841929e546b7bd862159a8cafed1d108",
+        "actual_sha256": "0d8ba2d39cbd0985295242b60fe9ba7e841929e546b7bd862159a8cafed1d108",
+        "unchanged": true
+      }
+    },
+    "all_source_templates_unchanged": true,
+    "blue_design_contract": {
+      "path": "module4/experimental/svg_flow_backend/templates/blue_v2_hierarchical_design_contract.json",
+      "expected_sha256": "4fa2313bf7f18edb967b29411aa974c1c600c2c3a67cf3fced6f60db568751e4",
+      "actual_sha256": "4fa2313bf7f18edb967b29411aa974c1c600c2c3a67cf3fced6f60db568751e4",
+      "unchanged": true
+    }
+  },
+  "phase_boundary": {
+    "paper": "react",
+    "phase": 2,
+    "template_id": "central_hero_v2",
+    "terminal_artifact": "flow_text_layout.json",
+    "runtime_template_compiler_invoked": false,
+    "renderer_invoked": false,
+    "preview_invoked": false,
+    "module5_invoked": false,
+    "external_api_or_network_invoked": false
+  }
+}

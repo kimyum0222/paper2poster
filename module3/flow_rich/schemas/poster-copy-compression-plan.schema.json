@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://paper2poster.local/schemas/module3/poster-copy-compression-plan.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["artifact_type", "schema_version", "profile_id", "source_content_sha256", "replacements"],
+  "properties": {
+    "artifact_type": {"const": "paper2poster.poster_copy_compression_plan"},
+    "schema_version": {"const": "1.0.0"},
+    "profile_id": {"const": "a0_concise_copy_v1"},
+    "source_content_sha256": {"$ref": "#/$defs/sha256"},
+    "replacements": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/replacement"}}
+  },
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "replacement": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["atomic_unit_id", "after_text", "removed_redundancy_categories", "compression_status", "semantic_assertions"],
+      "properties": {
+        "atomic_unit_id": {"type": "string", "pattern": "^primitive-[0-9]{4}:payload/"},
+        "after_text": {"type": "string", "minLength": 1},
+        "removed_redundancy_categories": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+        "compression_status": {"enum": ["compressed", "compression_blocked_by_semantic_integrity"]},
+        "semantic_assertions": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["core_relation_preserved", "entity_scope_preserved", "comparison_direction_preserved", "negation_preserved", "qualifier_preserved", "no_new_conclusion", "no_filler", "single_claim_preserved"],
+          "properties": {
+            "core_relation_preserved": {"type": "boolean"},
+            "entity_scope_preserved": {"type": "boolean"},
+            "comparison_direction_preserved": {"type": "boolean"},
+            "negation_preserved": {"type": "boolean"},
+            "qualifier_preserved": {"type": "boolean"},
+            "no_new_conclusion": {"type": "boolean"},
+            "no_filler": {"type": "boolean"},
+            "single_claim_preserved": {"type": "boolean"}
+          }
+        }
+      }
+    }
+  }
+}

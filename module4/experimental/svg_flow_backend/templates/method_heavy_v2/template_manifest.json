@@ -33,6 +33,187 @@
     "header_max_title_lines": 2,
     "header_vertical_fill_min_ratio": 0.6
   },
+  "blue_family_design_contract": {
+    "path": "../blue_v2_hierarchical_design_contract.json",
+    "sha256": "4fa2313bf7f18edb967b29411aa974c1c600c2c3a67cf3fced6f60db568751e4",
+    "contract_version": "2.0.0",
+    "resolution_policy": "family_contract_overrides_inline_hierarchical_tokens"
+  },
+  "hierarchical_capabilities": {
+    "allowed_macro_section_roles": [
+      "overview", "background", "related_work", "problem", "method",
+      "experiments", "benchmarks", "results", "analysis", "discussion",
+      "limitations", "conclusion", "references"
+    ],
+    "max_macro_sections": 7,
+    "allowed_subsection_roles": [
+      "paper_overview", "background_context", "related_work_contrast",
+      "problem", "gap", "core_contribution", "method_component",
+      "procedure", "why_it_works", "design_rationale", "experiment_setup",
+      "benchmark", "result", "evidence_interpretation", "analysis",
+      "practical_implication", "limitation", "takeaway", "references"
+    ],
+    "allowed_primitives": [
+      "short_lede", "bullet_list", "numbered_steps", "equation_callout",
+      "key_number", "comparison", "compact_table", "example_box", "figure",
+      "figure_caption", "figure_annotation", "evidence_interpretation",
+      "limitation_callout", "takeaway"
+    ],
+    "preferred_primitives": [
+      "short_lede", "bullet_list", "numbered_steps", "comparison",
+      "example_box", "figure", "figure_caption", "figure_annotation",
+      "evidence_interpretation", "takeaway"
+    ],
+    "unsupported_primitives": [],
+    "collapse_rules": {
+      "optional_only": true,
+      "forbid_required_intent": true,
+      "forbid_unique_grounding": true,
+      "forbid_visual": true,
+      "forbid_unique_number": true
+    },
+    "slot_capabilities": [
+      {
+        "slot_id": "overview-slot",
+        "max_hierarchical_height": 500,
+        "allowed_macro_section_roles": ["overview", "background", "problem"],
+        "max_subsections_per_slot": 3,
+        "allowed_primitives": ["short_lede", "bullet_list", "figure", "figure_caption", "figure_annotation", "evidence_interpretation"],
+        "preferred_primitives": ["bullet_list", "short_lede", "figure"],
+        "unsupported_primitives": ["equation_callout", "key_number", "compact_table", "limitation_callout"],
+        "max_visuals": 1
+      },
+      {
+        "slot_id": "method-hero-slot",
+        "max_hierarchical_height": 690,
+        "allowed_macro_section_roles": ["method"],
+        "max_subsections_per_slot": 5,
+        "allowed_primitives": ["short_lede", "bullet_list", "numbered_steps", "equation_callout", "comparison", "example_box", "figure", "figure_caption", "figure_annotation", "evidence_interpretation", "takeaway"],
+        "preferred_primitives": ["short_lede", "numbered_steps", "example_box", "figure"],
+        "unsupported_primitives": ["key_number", "compact_table", "limitation_callout"],
+        "max_visuals": 1
+      },
+      {
+        "slot_id": "evidence-interpretation-slot",
+        "max_hierarchical_height": 690,
+        "allowed_macro_section_roles": ["experiments", "benchmarks", "results", "analysis"],
+        "max_subsections_per_slot": 5,
+        "allowed_primitives": ["short_lede", "bullet_list", "numbered_steps", "key_number", "comparison", "compact_table", "figure", "figure_caption", "figure_annotation", "evidence_interpretation", "takeaway"],
+        "preferred_primitives": ["comparison", "figure", "figure_caption", "evidence_interpretation"],
+        "unsupported_primitives": ["equation_callout", "example_box", "limitation_callout"],
+        "max_visuals": 2
+      },
+      {
+        "slot_id": "limitation-slot",
+        "max_hierarchical_height": 500,
+        "allowed_macro_section_roles": ["discussion", "limitations"],
+        "max_subsections_per_slot": 3,
+        "allowed_primitives": ["short_lede", "bullet_list", "evidence_interpretation", "limitation_callout", "takeaway"],
+        "preferred_primitives": ["evidence_interpretation", "takeaway"],
+        "unsupported_primitives": ["numbered_steps", "equation_callout", "key_number", "comparison", "compact_table", "example_box", "figure", "figure_caption", "figure_annotation"],
+        "max_visuals": 0
+      },
+      {
+        "slot_id": "takeaway-slot",
+        "max_hierarchical_height": 205,
+        "allowed_macro_section_roles": ["conclusion", "references"],
+        "max_subsections_per_slot": 3,
+        "allowed_primitives": ["short_lede", "bullet_list", "evidence_interpretation", "takeaway"],
+        "preferred_primitives": ["takeaway"],
+        "unsupported_primitives": ["numbered_steps", "equation_callout", "key_number", "comparison", "compact_table", "example_box", "figure", "figure_caption", "figure_annotation", "limitation_callout"],
+        "max_visuals": 0
+      }
+    ]
+  },
+  "hierarchical_geometry": {
+    "subsection_gap": 4,
+    "minimum_subsection_gap": 2.5,
+    "primitive_gap": 3,
+    "minimum_primitive_gap": 2,
+    "primitive_padding": 2,
+    "minimum_primitive_height": 6,
+    "maximum_text_measure_width": 474,
+    "figure_bundle": {
+      "caption_gap": 2,
+      "annotation_gap": 2,
+      "minimum_readable_figure_height": 40,
+      "fit": "contain",
+      "crop": false
+    },
+    "optional_primitive_collapse": {
+      "enabled": true,
+      "silent_collapse": false
+    },
+    "macro_header_policy": {
+      "horizontal_padding": 8,
+      "vertical_padding": 4,
+      "compact_vertical_padding": 2,
+      "minimum_height": 20,
+      "maximum_lines": 2
+    },
+    "subsection_header_policy": {
+      "horizontal_padding": 2,
+      "vertical_padding": 2,
+      "compact_vertical_padding": 1,
+      "minimum_height": 10,
+      "maximum_lines": 2
+    }
+  },
+  "design_tokens": {
+    "theme_id": "blue_content_rich_v2",
+    "font_family_roles": {
+      "sans_primary": "Arial Unicode MS",
+      "sans_fallback": "Noto Sans"
+    },
+    "text_roles": {
+      "poster_title": {"font_family_role": "sans_primary", "font_size_pt": 96, "minimum_font_size_pt": 80, "font_weight_role": "extra_bold", "line_height_ratio": 1.08, "paragraph_spacing": 0, "item_spacing": 0, "padding": 0, "surface_role_id": "blue_header", "border_role_id": "none"},
+      "authors": {"font_family_role": "sans_primary", "font_size_pt": 72, "minimum_font_size_pt": 44, "font_weight_role": "semibold", "line_height_ratio": 1.2, "paragraph_spacing": 0, "item_spacing": 0, "padding": 0, "surface_role_id": "blue_header", "border_role_id": "none"},
+      "macro_section_title": {"font_family_role": "sans_primary", "font_size_pt": 48, "minimum_font_size_pt": 48, "font_weight_role": "extra_bold", "line_height_ratio": 1.18, "paragraph_spacing": 0, "item_spacing": 0, "padding": 4, "surface_role_id": "blue_macro_header", "border_role_id": "blue_macro_border"},
+      "subsection_title": {"font_family_role": "sans_primary", "font_size_pt": 30, "minimum_font_size_pt": 28, "font_weight_role": "semibold", "line_height_ratio": 1.18, "paragraph_spacing": 0, "item_spacing": 0, "padding": 2, "surface_role_id": "white_body", "border_role_id": "blue_left_rule"},
+      "inline_label": {"font_family_role": "sans_primary", "font_size_pt": 24, "minimum_font_size_pt": 22, "font_weight_role": "semibold", "line_height_ratio": 1.15, "paragraph_spacing": 0, "item_spacing": 1, "padding": 1.5, "surface_role_id": "light_blue_label", "border_role_id": "none"},
+      "short_lede": {"font_family_role": "sans_primary", "font_size_pt": 26, "minimum_font_size_pt": 24, "font_weight_role": "regular", "line_height_ratio": 1.26, "paragraph_spacing": 2, "item_spacing": 0, "padding": 2, "surface_role_id": "white_body", "border_role_id": "none"},
+      "body": {"font_family_role": "sans_primary", "font_size_pt": 25, "minimum_font_size_pt": 24, "font_weight_role": "regular", "line_height_ratio": 1.26, "paragraph_spacing": 2, "item_spacing": 0, "padding": 2, "surface_role_id": "white_body", "border_role_id": "none"},
+      "bullet": {"font_family_role": "sans_primary", "font_size_pt": 25, "minimum_font_size_pt": 24, "font_weight_role": "regular", "line_height_ratio": 1.24, "paragraph_spacing": 0, "item_spacing": 2, "padding": 2, "surface_role_id": "white_body", "border_role_id": "none"},
+      "numbered_step": {"font_family_role": "sans_primary", "font_size_pt": 25, "minimum_font_size_pt": 24, "font_weight_role": "regular", "line_height_ratio": 1.24, "paragraph_spacing": 0, "item_spacing": 2, "padding": 2, "surface_role_id": "white_body", "border_role_id": "blue_step_rule"},
+      "comparison_label": {"font_family_role": "sans_primary", "font_size_pt": 24, "minimum_font_size_pt": 22, "font_weight_role": "semibold", "line_height_ratio": 1.18, "paragraph_spacing": 0, "item_spacing": 1, "padding": 1, "surface_role_id": "light_blue_label", "border_role_id": "none"},
+      "comparison_body": {"font_family_role": "sans_primary", "font_size_pt": 24, "minimum_font_size_pt": 22, "font_weight_role": "regular", "line_height_ratio": 1.24, "paragraph_spacing": 0, "item_spacing": 2, "padding": 2, "surface_role_id": "white_body", "border_role_id": "blue_comparison_rule"},
+      "example_box": {"font_family_role": "sans_primary", "font_size_pt": 24, "minimum_font_size_pt": 22, "font_weight_role": "regular", "line_height_ratio": 1.24, "paragraph_spacing": 1, "item_spacing": 1, "padding": 3, "surface_role_id": "light_blue_surface", "border_role_id": "blue_thin_border"},
+      "evidence_interpretation": {"font_family_role": "sans_primary", "font_size_pt": 25, "minimum_font_size_pt": 24, "font_weight_role": "regular", "line_height_ratio": 1.26, "paragraph_spacing": 1, "item_spacing": 1, "padding": 3, "surface_role_id": "light_blue_surface", "border_role_id": "blue_left_rule"},
+      "caption": {"font_family_role": "sans_primary", "font_size_pt": 22, "minimum_font_size_pt": 18, "font_weight_role": "regular", "line_height_ratio": 1.2, "paragraph_spacing": 0, "item_spacing": 0, "padding": 1, "surface_role_id": "white_body", "border_role_id": "none"},
+      "annotation": {"font_family_role": "sans_primary", "font_size_pt": 20, "minimum_font_size_pt": 18, "font_weight_role": "regular", "line_height_ratio": 1.2, "paragraph_spacing": 0, "item_spacing": 1, "padding": 1, "surface_role_id": "light_blue_label", "border_role_id": "blue_annotation_rule"},
+      "takeaway": {"font_family_role": "sans_primary", "font_size_pt": 27, "minimum_font_size_pt": 24, "font_weight_role": "semibold", "line_height_ratio": 1.22, "paragraph_spacing": 0, "item_spacing": 0, "padding": 3, "surface_role_id": "light_blue_surface", "border_role_id": "blue_thin_border"}
+    },
+    "alignment_roles": {
+      "poster_title": {"alignment": "center", "text_anchor": "middle", "padding_policy": "layout_text_region", "padding_left": 0, "padding_right": 0},
+      "authors": {"alignment": "center", "text_anchor": "middle", "padding_policy": "layout_text_region", "padding_left": 0, "padding_right": 0},
+      "macro_section_title": {"alignment": "center", "text_anchor": "middle", "padding_policy": "layout_text_region", "padding_left": 0, "padding_right": 0},
+      "subsection_title": {"alignment": "left", "text_anchor": "start", "padding_policy": "layout_text_region_already_inset", "padding_left": 0, "padding_right": 0},
+      "inline_label": {"alignment": "left", "text_anchor": "start", "padding_policy": "layout_text_region_already_inset", "padding_left": 0, "padding_right": 0},
+      "short_lede": {"alignment": "left", "text_anchor": "start", "padding_policy": "layout_text_region_already_inset", "padding_left": 0, "padding_right": 0},
+      "body": {"alignment": "left", "text_anchor": "start", "padding_policy": "layout_text_region_already_inset", "padding_left": 0, "padding_right": 0},
+      "bullet": {"alignment": "left", "text_anchor": "start", "padding_policy": "layout_text_region_already_inset", "padding_left": 0, "padding_right": 0},
+      "numbered_step": {"alignment": "left", "text_anchor": "start", "padding_policy": "layout_text_region_already_inset", "padding_left": 0, "padding_right": 0},
+      "comparison_label": {"alignment": "center", "text_anchor": "middle", "padding_policy": "layout_text_region", "padding_left": 0, "padding_right": 0},
+      "comparison_body": {"alignment": "left", "text_anchor": "start", "padding_policy": "layout_text_region_already_inset", "padding_left": 0, "padding_right": 0},
+      "example_box": {"alignment": "left", "text_anchor": "start", "padding_policy": "layout_text_region_already_inset", "padding_left": 0, "padding_right": 0},
+      "evidence_interpretation": {"alignment": "left", "text_anchor": "start", "padding_policy": "layout_text_region_already_inset", "padding_left": 0, "padding_right": 0},
+      "caption": {"alignment": "center", "text_anchor": "middle", "padding_policy": "layout_text_region", "padding_left": 0, "padding_right": 0},
+      "annotation": {"alignment": "left", "text_anchor": "start", "padding_policy": "layout_text_region_already_inset", "padding_left": 0, "padding_right": 0},
+      "takeaway": {"alignment": "left", "text_anchor": "start", "padding_policy": "layout_text_region_already_inset", "padding_left": 0, "padding_right": 0},
+      "equation": {"alignment": "center", "text_anchor": "middle", "padding_policy": "layout_text_region", "padding_left": 0, "padding_right": 0},
+      "equation_interpretation": {"alignment": "left", "text_anchor": "start", "padding_policy": "layout_text_region_already_inset", "padding_left": 0, "padding_right": 0},
+      "key_number_value": {"alignment": "center", "text_anchor": "middle", "padding_policy": "layout_text_region", "padding_left": 0, "padding_right": 0},
+      "key_number_context": {"alignment": "center", "text_anchor": "middle", "padding_policy": "layout_text_region", "padding_left": 0, "padding_right": 0},
+      "table_header": {"alignment": "center", "text_anchor": "middle", "padding_policy": "layout_text_region", "padding_left": 0, "padding_right": 0},
+      "table_label_column": {"alignment": "left", "text_anchor": "start", "padding_policy": "layout_text_region_already_inset", "padding_left": 0, "padding_right": 0},
+      "table_numeric_cell": {"alignment": "center", "text_anchor": "middle", "padding_policy": "layout_text_region", "padding_left": 0, "padding_right": 0}
+    },
+    "font_weight_roles": {
+      "regular": 400,
+      "semibold": 600,
+      "extra_bold": 800
+    }
+  },
   "flow_groups": [
     {
       "id": "left-flow",

@@ -1,0 +1,25 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.resolved_fragment_assignment_validation_report",
+  "schema_version": "2.0.0",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "valid": true,
+  "feasible": true,
+  "checks": {
+    "schema": true,
+    "whole_subsection_migration": true,
+    "primitive_exactly_once": true,
+    "figure_bundle_atomic": true,
+    "hero_anchor_not_moved": true,
+    "support_routes_legal": true,
+    "route_destination_roles_declared": true,
+    "fragment_placement_roles_match_routes": true,
+    "slot_capacity_roles_validated_independently": true,
+    "route_contract_hash": true,
+    "destination_measurement_hash": true,
+    "macro_header_exactly_once": true,
+    "content_grounding_visual_hashes": true,
+    "deterministic_allocation_hash": true
+  },
+  "errors": [],
+  "warnings": []
+}

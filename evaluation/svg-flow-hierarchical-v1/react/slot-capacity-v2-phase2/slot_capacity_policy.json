@@ -1,0 +1,114 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.slot_capacity_policy",
+  "schema_version": "2.0.0",
+  "policy_id": "blue_v2_slot_capacity_v2",
+  "policy_version": "2.1.0",
+  "template_family": "blue_v2",
+  "geometry_unit": "mm",
+  "safety_reserve": {
+    "absolute_minimum": 12.0,
+    "flow_group_fraction": 0.015,
+    "resolution": "max_absolute_or_fraction"
+  },
+  "gap_compression": {
+    "allowed": true,
+    "order": [
+      "flow_group_gap_to_minimum",
+      "subsection_gap_to_minimum",
+      "release_unused_allocation",
+      "release_decorative_growth"
+    ],
+    "forbidden": [
+      "font_size_reduction",
+      "minimum_font_reduction",
+      "header_padding_reduction",
+      "primitive_inset_reduction",
+      "caption_annotation_contract_reduction",
+      "content_rewrite"
+    ]
+  },
+  "height_semantics": {
+    "soft_max_is_preference": true,
+    "flow_slots_default_hard_max_mode": "flow_group_derived",
+    "allocated_height_floor": "max_min_height_or_intrinsic_height",
+    "empty_collapsible_slots_consume_height": false,
+    "empty_collapsible_slots_create_gap": false
+  },
+  "allocator_stages": [
+    "measure",
+    "absorb_with_preferred_gaps",
+    "legal_compact_mode",
+    "support_reallocation",
+    "fail"
+  ],
+  "support_routing": {
+    "migration_unit": "whole_subsection",
+    "macro_header_policy": "home_fragment_only",
+    "primitive_reuse": false,
+    "visual_bundle_atomic": true,
+    "hero_anchor_movable": false,
+    "destination_measurement_required": true,
+    "destination_placement_role_source": "manifest_route_contract",
+    "allowed_destination_placement_roles": [
+      "supporting",
+      "evidence",
+      "closing"
+    ],
+    "slot_capacity_role_is_placement_role": false,
+    "missing_destination_role_policy": "fail_without_default"
+  },
+  "visual_shrink_policy": {
+    "ordering": "after_gap_compression_unused_space_release_and_text_support_reallocation",
+    "hero": {
+      "remain_in_home_hero_slot": true,
+      "bounded_shrink_requires_manifest_permission": true,
+      "minimum_readable_height_required": true,
+      "minimum_focal_area_ratio_required_when_declared": true,
+      "crop_allowed": false,
+      "failure": "HERO_READABILITY_LIMIT"
+    },
+    "supporting": {
+      "bounded_shrink_requires_manifest_permission": true,
+      "minimum_readable_height_required": true,
+      "crop_allowed": false,
+      "failure": "SUPPORTING_VISUAL_READABILITY_LIMIT"
+    }
+  },
+  "deterministic_objective": [
+    "hard_constraints_pass",
+    "moved_subsection_count",
+    "total_move_cost",
+    "total_soft_max_excess",
+    "negative_minimum_remaining_capacity",
+    "cross_flow_fragment_count",
+    "reading_order_deviation",
+    "route_id",
+    "subsection_order",
+    "slot_id"
+  ],
+  "warnings": [
+    "SLOT_SOFT_MAX_EXCEEDED",
+    "SLOT_GROWTH_ALLOCATED",
+    "FLOW_GROUP_NEAR_CAPACITY",
+    "SUPPORT_FRAGMENT_ALLOCATED"
+  ],
+  "replanning_statuses": [
+    "SUPPORT_SLOT_REALLOCATION_REQUIRED",
+    "DESTINATION_MEASUREMENT_REQUIRED"
+  ],
+  "failures": [
+    "DESTINATION_MEASUREMENT_MISSING",
+    "FLOW_GROUP_CAPACITY_EXCEEDED",
+    "NO_VALID_SUPPORT_ROUTE",
+    "HERO_READABILITY_LIMIT",
+    "SUPPORTING_VISUAL_READABILITY_LIMIT",
+    "HARD_CAPACITY_EXCEEDED",
+    "TEMPLATE_CAPACITY_INFEASIBLE",
+    "ROUTE_DESTINATION_ROLE_MISSING",
+    "ROUTE_DESTINATION_ROLE_INVALID",
+    "FRAGMENT_PLACEMENT_ROLE_MISMATCH",
+    "CLOSING_ROUTE_REQUIRED",
+    "ROUTE_CONTRACT_HASH_MISMATCH"
+  ],
+  "runtime_gate": "capacity_and_typography_feasibility_passed_only"
+}

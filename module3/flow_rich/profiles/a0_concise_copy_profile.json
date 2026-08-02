@@ -1,0 +1,49 @@
+{
+  "artifact_type": "paper2poster.poster_copy_compression_profile",
+  "schema_version": "1.0.0",
+  "profile_id": "a0_concise_copy_v1",
+  "scope": "paper_independent_hierarchical_poster_copy",
+  "budgets": {
+    "short_lede": {"recommended_min_words": 14, "recommended_max_words": 28, "hard_max_words": 36, "maximum_sentences": 2},
+    "bullet_item": {"recommended_min_words": 6, "recommended_max_words": 14, "hard_max_words": 18, "minimum_items": 2, "maximum_items": 4},
+    "numbered_step_title": {"recommended_min_words": 2, "recommended_max_words": 5, "hard_max_words": 5},
+    "numbered_step_description": {"recommended_min_words": 7, "recommended_max_words": 15, "hard_max_words": 18},
+    "comparison_label": {"recommended_min_words": 2, "recommended_max_words": 5, "hard_max_words": 5},
+    "comparison_body": {"recommended_min_words": 10, "recommended_max_words": 20, "hard_max_words": 24},
+    "example_box_title": {"recommended_min_words": 2, "recommended_max_words": 6, "hard_max_words": 8},
+    "example_box_body": {"recommended_min_words": 8, "recommended_max_words": 20, "hard_max_words": 40, "primitive_total_hard_max_words": 40},
+    "evidence_interpretation": {"recommended_min_words": 16, "recommended_max_words": 28, "hard_max_words": 34},
+    "evidence_condition": {"recommended_min_words": 3, "recommended_max_words": 14, "hard_max_words": 18},
+    "figure_caption": {"recommended_min_words": 10, "recommended_max_words": 22, "hard_max_words": 28},
+    "figure_annotation_label": {"recommended_min_words": 1, "recommended_max_words": 5, "hard_max_words": 6},
+    "figure_annotation": {"recommended_min_words": 5, "recommended_max_words": 12, "hard_max_words": 16},
+    "limitation_statement": {"recommended_min_words": 10, "recommended_max_words": 24, "hard_max_words": 34},
+    "limitation_scope": {"recommended_min_words": 8, "recommended_max_words": 20, "hard_max_words": 28},
+    "takeaway": {"recommended_min_words": 12, "recommended_max_words": 20, "hard_max_words": 26}
+  },
+  "global_rules": {
+    "target_total_reduction_min_ratio": 0.15,
+    "target_total_reduction_max_ratio": 0.25,
+    "maximum_consecutive_prose_sentences": 2,
+    "allow_primitive_deletion": false,
+    "allow_mechanical_truncation": false,
+    "allow_filler": false,
+    "require_exact_grounding_identity": true,
+    "require_exact_numeric_token_identity": true,
+    "require_qualifier_preservation": true,
+    "require_negation_preservation": true,
+    "require_comparison_direction_preservation": true
+  },
+  "deduplication_categories": [
+    "summary_detail_overlap",
+    "core_idea_method_overlap",
+    "method_annotation_overlap",
+    "caption_interpretation_overlap",
+    "result_takeaway_overlap",
+    "failure_limitation_overlap",
+    "abstract_prose",
+    "redundant_transition",
+    "redundant_modifier",
+    "none"
+  ]
+}

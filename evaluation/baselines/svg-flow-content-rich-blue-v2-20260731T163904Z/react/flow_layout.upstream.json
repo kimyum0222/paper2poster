@@ -1,0 +1,1111 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.flow_layout",
+  "schema_version": "1.1.0",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "template": {
+    "template_id": "central_hero_v2",
+    "template_version": "2.0.0",
+    "template_svg_sha256": "b2210d428646991700446e29edc85072641024544e4951876ca6e68b96cfc63e",
+    "template_manifest_sha256": "15f98441ea8ec5dd144b5a43f581d02775ac4bbdd65801a49f23e51b9685a0d4"
+  },
+  "inputs": {
+    "poster_narrative": {
+      "path": "poster_narrative.flow.json",
+      "sha256": "a573bd72191216088c23372d2646031a235435517d314ea26b4da9feac6ba798",
+      "schema_version": "3.0.0",
+      "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69"
+    },
+    "poster_content": {
+      "path": "poster_content.flow.json",
+      "sha256": "59dcdc1af35666afd4dffa65b3797a85a6dbdd2d64c419efc91ca10ec2302d6d",
+      "schema_version": "4.0.0",
+      "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69"
+    },
+    "poster_spec": {
+      "path": "poster_spec.flow.json",
+      "sha256": "412639c3c7de034360b7abbcf798d4c7e3b6d1092bbb5e9f9c637f2633625b24",
+      "schema_version": "2.0.0",
+      "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69"
+    },
+    "poster_assets": {
+      "path": "poster_assets.flow.json",
+      "sha256": "63d6fa3e46a20dd22bd2efeb87f81b96e7fa453966e9b997696d3ba063ba8332",
+      "schema_version": "1.0.0",
+      "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69"
+    },
+    "template_selection": {
+      "path": "template_selection.flow.json",
+      "sha256": "49c36acec1b4930539f071583fc26d726324b044780bc3420c39c95380c844a5",
+      "schema_version": "1.1.0",
+      "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69"
+    },
+    "slot_assignment": {
+      "path": "slot_assignment.flow.json",
+      "sha256": "02baa7feb7773fb90fb3b5681831bb0ea1da4bb1501ee7cdfe84855c6669f0c3",
+      "schema_version": "3.0.0",
+      "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69"
+    },
+    "fitted_content_round_1": {
+      "path": "fitted_poster_content.flow.json",
+      "sha256": "0db52b5d3d3c5b0ad1b6ac39aebb458e6f5162ac1e3a35eb5122f56c7c97f937",
+      "schema_version": "2.0.0",
+      "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69"
+    }
+  },
+  "coordinate_system": {
+    "origin": "top_left",
+    "x_direction": "right",
+    "y_direction": "down",
+    "unit": "mm"
+  },
+  "canvas": {
+    "width": 1189.0,
+    "height": 841.0
+  },
+  "status": "feasible",
+  "font_policy": {
+    "source": "module4.design_system",
+    "font_size_reduction_used": false,
+    "below_minimum_font_size_used": false
+  },
+  "columns": [
+    {
+      "id": "column-left",
+      "bbox": {
+        "x": 20.0,
+        "y": 145.0,
+        "width": 300.0,
+        "height": 696.0
+      },
+      "flow_group_ids": [
+        "left-flow"
+      ]
+    },
+    {
+      "id": "column-center",
+      "bbox": {
+        "x": 330.0,
+        "y": 145.0,
+        "width": 520.0,
+        "height": 696.0
+      },
+      "flow_group_ids": [
+        "center-flow"
+      ]
+    },
+    {
+      "id": "column-right",
+      "bbox": {
+        "x": 860.0,
+        "y": 145.0,
+        "width": 309.0,
+        "height": 696.0
+      },
+      "flow_group_ids": [
+        "right-flow"
+      ]
+    }
+  ],
+  "flow_groups": [
+    {
+      "flow_group_id": "left-flow",
+      "column_id": "column-left",
+      "bbox": {
+        "x": 20.0,
+        "y": 150.0,
+        "width": 300.0,
+        "height": 690.0
+      },
+      "slot_ids": [
+        "overview-slot",
+        "limitation-slot"
+      ],
+      "gap": {
+        "preferred": 8.0,
+        "min": 4.0,
+        "max": 8.0,
+        "actual": 4.1116
+      },
+      "available_height": 690.0,
+      "used_height": 690.0,
+      "remaining_space": 0.0,
+      "overflow": 0.0,
+      "repair_log": [
+        {
+          "phase": "compress_gaps",
+          "recovered": 3.8884,
+          "actual_gap": 4.1116
+        }
+      ]
+    },
+    {
+      "flow_group_id": "center-flow",
+      "column_id": "column-center",
+      "bbox": {
+        "x": 330.0,
+        "y": 150.0,
+        "width": 520.0,
+        "height": 690.0
+      },
+      "slot_ids": [
+        "method-hero-slot",
+        "analysis-slot"
+      ],
+      "gap": {
+        "preferred": 8.0,
+        "min": 4.0,
+        "max": 8.0,
+        "actual": 8.0
+      },
+      "available_height": 690.0,
+      "used_height": 580.1551,
+      "remaining_space": 109.8449,
+      "overflow": 0.0,
+      "repair_log": []
+    },
+    {
+      "flow_group_id": "right-flow",
+      "column_id": "column-right",
+      "bbox": {
+        "x": 860.0,
+        "y": 150.0,
+        "width": 309.0,
+        "height": 690.0
+      },
+      "slot_ids": [
+        "evidence-interpretation-slot",
+        "implication-slot",
+        "takeaway-slot"
+      ],
+      "gap": {
+        "preferred": 8.0,
+        "min": 4.0,
+        "max": 8.0,
+        "actual": 8.0
+      },
+      "available_height": 690.0,
+      "used_height": 401.0673,
+      "remaining_space": 288.9327,
+      "overflow": 0.0,
+      "repair_log": []
+    }
+  ],
+  "slots": [
+    {
+      "slot_id": "header-slot",
+      "section_id": null,
+      "content_type": null,
+      "source_id": null,
+      "placement": "anchored",
+      "column_id": null,
+      "flow_group_id": null,
+      "order": null,
+      "span": 3,
+      "priority": "hero",
+      "initial_bbox": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1189.0,
+        "height": 132.0
+      },
+      "bbox": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1189.0,
+        "height": 132.0
+      },
+      "moved": false,
+      "height_changed": false,
+      "measurement": {
+        "assigned": false,
+        "required_height": 132,
+        "content_min_height": 132,
+        "text": {
+          "word_count": 0,
+          "line_count": 0,
+          "bullet_count": 0,
+          "blocks": []
+        },
+        "figure": null,
+        "figures": [],
+        "caption": null,
+        "captions": [],
+        "components": []
+      },
+      "allocation": {
+        "base_height": 132.0,
+        "min_height": 132,
+        "max_height": 132,
+        "grow_weight": 0,
+        "shrink_weight": 0,
+        "events": [
+          {
+            "phase": "anchored_preserved",
+            "delta": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "slot_id": "method-hero-slot",
+      "section_id": "poster-sec-002",
+      "content_type": "figure_text",
+      "source_id": "fig-0001",
+      "placement": "flow",
+      "column_id": "column-center",
+      "flow_group_id": "center-flow",
+      "order": 1,
+      "span": 1,
+      "priority": "hero",
+      "initial_bbox": {
+        "x": 330.0,
+        "y": 150.0,
+        "width": 520.0,
+        "height": 345.0
+      },
+      "bbox": {
+        "x": 330.0,
+        "y": 150.0,
+        "width": 520.0,
+        "height": 580.1551
+      },
+      "moved": false,
+      "height_changed": true,
+      "measurement": {
+        "assigned": true,
+        "required_height": 580.1551,
+        "content_min_height": 580.1551,
+        "text": {
+          "word_count": 115,
+          "line_count": 12,
+          "bullet_count": 2,
+          "budget": {
+            "min_words": 35,
+            "target_words": 95,
+            "max_words": 210,
+            "max_lines": 30,
+            "max_bullets": 12,
+            "required": true
+          },
+          "blocks": [
+            {
+              "block_id": "content-0002",
+              "content_kind": "bullet_list",
+              "line_count": 4,
+              "height": 65.024,
+              "font_size_pt": 36,
+              "minimum_font_size_pt": 36,
+              "line_height_pt": 46.08,
+              "glyph_overflow": false
+            },
+            {
+              "block_id": "content-0003",
+              "content_kind": "section_lede",
+              "line_count": 4,
+              "height": 65.024,
+              "font_size_pt": 36,
+              "minimum_font_size_pt": 36,
+              "line_height_pt": 46.08,
+              "glyph_overflow": false
+            },
+            {
+              "block_id": "content-0004",
+              "content_kind": "method_steps",
+              "line_count": 4,
+              "height": 65.024,
+              "font_size_pt": 36,
+              "minimum_font_size_pt": 36,
+              "line_height_pt": 46.08,
+              "glyph_overflow": false
+            }
+          ],
+          "below_target_range": false
+        },
+        "figure": {
+          "source_id": "fig-0001",
+          "source_aspect_ratio": 1.208466,
+          "fit": "contain",
+          "crop": false,
+          "available_width": 504.0,
+          "natural_width": 504.0,
+          "natural_height": 417.0577,
+          "fitted_width": 362.5398,
+          "fitted_height": 300,
+          "min_readable_height": 40,
+          "max_height": 300,
+          "limited_by_max_height": true,
+          "readable": true,
+          "display_role": "hero",
+          "size_level": "hero"
+        },
+        "figures": [
+          {
+            "source_id": "fig-0001",
+            "source_aspect_ratio": 1.208466,
+            "fit": "contain",
+            "crop": false,
+            "available_width": 504.0,
+            "natural_width": 504.0,
+            "natural_height": 417.0577,
+            "fitted_width": 362.5398,
+            "fitted_height": 300,
+            "min_readable_height": 40,
+            "max_height": 300,
+            "limited_by_max_height": true,
+            "readable": true,
+            "display_role": "hero",
+            "size_level": "hero"
+          }
+        ],
+        "caption": {
+          "block_id": "content-0005",
+          "visual_source_id": "fig-0001",
+          "content_kind": "figure_caption",
+          "line_count": 2,
+          "height": 24.1018,
+          "font_size_pt": 28,
+          "minimum_font_size_pt": 28,
+          "line_height_pt": 34.16,
+          "glyph_overflow": false
+        },
+        "captions": [
+          {
+            "block_id": "content-0005",
+            "visual_source_id": "fig-0001",
+            "content_kind": "figure_caption",
+            "line_count": 2,
+            "height": 24.1018,
+            "font_size_pt": 28,
+            "minimum_font_size_pt": 28,
+            "line_height_pt": 34.16,
+            "glyph_overflow": false
+          }
+        ],
+        "components": [
+          {
+            "role": "section_header",
+            "content_kind": "section_title",
+            "line_count": 1,
+            "height": 19.9813,
+            "font_size_pt": 48,
+            "minimum_font_size_pt": 48,
+            "line_height_pt": 56.64,
+            "glyph_overflow": false
+          },
+          {
+            "role": "body",
+            "block_id": "content-0002",
+            "content_kind": "bullet_list",
+            "line_count": 4,
+            "height": 65.024,
+            "font_size_pt": 36,
+            "minimum_font_size_pt": 36,
+            "line_height_pt": 46.08,
+            "glyph_overflow": false
+          },
+          {
+            "role": "body",
+            "block_id": "content-0003",
+            "content_kind": "section_lede",
+            "line_count": 4,
+            "height": 65.024,
+            "font_size_pt": 36,
+            "minimum_font_size_pt": 36,
+            "line_height_pt": 46.08,
+            "glyph_overflow": false
+          },
+          {
+            "role": "body",
+            "block_id": "content-0004",
+            "content_kind": "method_steps",
+            "line_count": 4,
+            "height": 65.024,
+            "font_size_pt": 36,
+            "minimum_font_size_pt": 36,
+            "line_height_pt": 46.08,
+            "glyph_overflow": false
+          },
+          {
+            "role": "figure",
+            "source_id": "fig-0001",
+            "height": 300,
+            "width": 362.5398
+          },
+          {
+            "role": "caption",
+            "block_id": "content-0005",
+            "visual_source_id": "fig-0001",
+            "content_kind": "figure_caption",
+            "line_count": 2,
+            "height": 24.1018,
+            "font_size_pt": 28,
+            "minimum_font_size_pt": 28,
+            "line_height_pt": 34.16,
+            "glyph_overflow": false
+          }
+        ]
+      },
+      "allocation": {
+        "base_height": 345.0,
+        "min_height": 170,
+        "max_height": 650,
+        "grow_weight": 0,
+        "shrink_weight": 1,
+        "events": [
+          {
+            "phase": "fit_assigned_slot_to_content",
+            "delta": 235.1551
+          }
+        ]
+      }
+    },
+    {
+      "slot_id": "analysis-slot",
+      "section_id": null,
+      "content_type": null,
+      "source_id": null,
+      "placement": "flow",
+      "column_id": "column-center",
+      "flow_group_id": "center-flow",
+      "order": 2,
+      "span": 1,
+      "priority": "secondary",
+      "initial_bbox": {
+        "x": 330.0,
+        "y": 503.0,
+        "width": 520.0,
+        "height": 165.0
+      },
+      "bbox": {
+        "x": 330.0,
+        "y": 730.1551,
+        "width": 520.0,
+        "height": 0.0
+      },
+      "moved": true,
+      "height_changed": true,
+      "measurement": {
+        "assigned": false,
+        "required_height": 70,
+        "content_min_height": 70,
+        "text": {
+          "word_count": 0,
+          "line_count": 0,
+          "bullet_count": 0,
+          "blocks": []
+        },
+        "figure": null,
+        "figures": [],
+        "caption": null,
+        "captions": [],
+        "components": []
+      },
+      "allocation": {
+        "base_height": 165.0,
+        "min_height": 70,
+        "max_height": 235,
+        "grow_weight": 0,
+        "shrink_weight": 1,
+        "events": [
+          {
+            "phase": "collapse_empty_optional_slot",
+            "delta": -165.0
+          }
+        ]
+      }
+    },
+    {
+      "slot_id": "overview-slot",
+      "section_id": "poster-sec-001",
+      "content_type": "text",
+      "source_id": null,
+      "placement": "flow",
+      "column_id": "column-left",
+      "flow_group_id": "left-flow",
+      "order": 1,
+      "span": 1,
+      "priority": "primary",
+      "initial_bbox": {
+        "x": 20.0,
+        "y": 150.0,
+        "width": 300.0,
+        "height": 230.0
+      },
+      "bbox": {
+        "x": 20.0,
+        "y": 150.0,
+        "width": 300.0,
+        "height": 236.0533
+      },
+      "moved": false,
+      "height_changed": true,
+      "measurement": {
+        "assigned": true,
+        "required_height": 236.0533,
+        "content_min_height": 236.0533,
+        "text": {
+          "word_count": 51,
+          "line_count": 12,
+          "bullet_count": 0,
+          "budget": {
+            "min_words": 45,
+            "target_words": 65,
+            "max_words": 100,
+            "max_lines": 14,
+            "max_bullets": 12,
+            "required": true
+          },
+          "blocks": [
+            {
+              "block_id": "content-0001",
+              "content_kind": "section_lede",
+              "line_count": 12,
+              "height": 195.072,
+              "font_size_pt": 36,
+              "minimum_font_size_pt": 36,
+              "line_height_pt": 46.08,
+              "glyph_overflow": false
+            }
+          ],
+          "below_target_range": false
+        },
+        "figure": null,
+        "figures": [],
+        "caption": null,
+        "captions": [],
+        "components": [
+          {
+            "role": "section_header",
+            "content_kind": "section_title",
+            "line_count": 1,
+            "height": 19.9813,
+            "font_size_pt": 48,
+            "minimum_font_size_pt": 48,
+            "line_height_pt": 56.64,
+            "glyph_overflow": false
+          },
+          {
+            "role": "body",
+            "block_id": "content-0001",
+            "content_kind": "section_lede",
+            "line_count": 12,
+            "height": 195.072,
+            "font_size_pt": 36,
+            "minimum_font_size_pt": 36,
+            "line_height_pt": 46.08,
+            "glyph_overflow": false
+          }
+        ]
+      },
+      "allocation": {
+        "base_height": 230.0,
+        "min_height": 95,
+        "max_height": 280,
+        "grow_weight": 0,
+        "shrink_weight": 1,
+        "events": [
+          {
+            "phase": "fit_assigned_slot_to_content",
+            "delta": 6.0533
+          }
+        ]
+      }
+    },
+    {
+      "slot_id": "limitation-slot",
+      "section_id": "poster-sec-004",
+      "content_type": "figure_text",
+      "source_id": "tbl-0002",
+      "placement": "flow",
+      "column_id": "column-left",
+      "flow_group_id": "left-flow",
+      "order": 2,
+      "span": 1,
+      "priority": "secondary",
+      "initial_bbox": {
+        "x": 20.0,
+        "y": 388.0,
+        "width": 300.0,
+        "height": 125.0
+      },
+      "bbox": {
+        "x": 20.0,
+        "y": 390.1649,
+        "width": 300.0,
+        "height": 449.8351
+      },
+      "moved": true,
+      "height_changed": true,
+      "measurement": {
+        "assigned": true,
+        "required_height": 449.8351,
+        "content_min_height": 449.8351,
+        "text": {
+          "word_count": 92,
+          "line_count": 19,
+          "bullet_count": 2,
+          "budget": {
+            "min_words": 15,
+            "target_words": 65,
+            "max_words": 135,
+            "max_lines": 24,
+            "max_bullets": 12,
+            "required": false
+          },
+          "blocks": [
+            {
+              "block_id": "content-0008",
+              "content_kind": "bullet_list",
+              "line_count": 7,
+              "height": 113.792,
+              "font_size_pt": 36,
+              "minimum_font_size_pt": 36,
+              "line_height_pt": 46.08,
+              "glyph_overflow": false
+            },
+            {
+              "block_id": "content-0009",
+              "content_kind": "bullet_list",
+              "line_count": 7,
+              "height": 113.792,
+              "font_size_pt": 36,
+              "minimum_font_size_pt": 36,
+              "line_height_pt": 46.08,
+              "glyph_overflow": false
+            },
+            {
+              "block_id": "content-0010",
+              "content_kind": "takeaway",
+              "line_count": 5,
+              "height": 81.28,
+              "font_size_pt": 36,
+              "minimum_font_size_pt": 36,
+              "line_height_pt": 46.08,
+              "glyph_overflow": false
+            }
+          ],
+          "below_target_range": false
+        },
+        "figure": {
+          "source_id": "tbl-0002",
+          "source_aspect_ratio": 6.478528,
+          "fit": "contain",
+          "crop": false,
+          "available_width": 284.0,
+          "natural_width": 284.0,
+          "natural_height": 43.8371,
+          "fitted_width": 284.0,
+          "fitted_height": 43.8371,
+          "min_readable_height": 40,
+          "max_height": 300,
+          "limited_by_max_height": false,
+          "readable": true,
+          "display_role": "primary",
+          "size_level": "secondary"
+        },
+        "figures": [
+          {
+            "source_id": "tbl-0002",
+            "source_aspect_ratio": 6.478528,
+            "fit": "contain",
+            "crop": false,
+            "available_width": 284.0,
+            "natural_width": 284.0,
+            "natural_height": 43.8371,
+            "fitted_width": 284.0,
+            "fitted_height": 43.8371,
+            "min_readable_height": 40,
+            "max_height": 300,
+            "limited_by_max_height": false,
+            "readable": true,
+            "display_role": "primary",
+            "size_level": "secondary"
+          }
+        ],
+        "caption": {
+          "block_id": "content-0011",
+          "visual_source_id": "tbl-0002",
+          "content_kind": "figure_caption",
+          "line_count": 3,
+          "height": 36.1527,
+          "font_size_pt": 28,
+          "minimum_font_size_pt": 28,
+          "line_height_pt": 34.16,
+          "glyph_overflow": false
+        },
+        "captions": [
+          {
+            "block_id": "content-0011",
+            "visual_source_id": "tbl-0002",
+            "content_kind": "figure_caption",
+            "line_count": 3,
+            "height": 36.1527,
+            "font_size_pt": 28,
+            "minimum_font_size_pt": 28,
+            "line_height_pt": 34.16,
+            "glyph_overflow": false
+          }
+        ],
+        "components": [
+          {
+            "role": "section_header",
+            "content_kind": "section_title",
+            "line_count": 1,
+            "height": 19.9813,
+            "font_size_pt": 48,
+            "minimum_font_size_pt": 48,
+            "line_height_pt": 56.64,
+            "glyph_overflow": false
+          },
+          {
+            "role": "body",
+            "block_id": "content-0008",
+            "content_kind": "bullet_list",
+            "line_count": 7,
+            "height": 113.792,
+            "font_size_pt": 36,
+            "minimum_font_size_pt": 36,
+            "line_height_pt": 46.08,
+            "glyph_overflow": false
+          },
+          {
+            "role": "body",
+            "block_id": "content-0009",
+            "content_kind": "bullet_list",
+            "line_count": 7,
+            "height": 113.792,
+            "font_size_pt": 36,
+            "minimum_font_size_pt": 36,
+            "line_height_pt": 46.08,
+            "glyph_overflow": false
+          },
+          {
+            "role": "body",
+            "block_id": "content-0010",
+            "content_kind": "takeaway",
+            "line_count": 5,
+            "height": 81.28,
+            "font_size_pt": 36,
+            "minimum_font_size_pt": 36,
+            "line_height_pt": 46.08,
+            "glyph_overflow": false
+          },
+          {
+            "role": "figure",
+            "source_id": "tbl-0002",
+            "height": 43.8371,
+            "width": 284.0
+          },
+          {
+            "role": "caption",
+            "block_id": "content-0011",
+            "visual_source_id": "tbl-0002",
+            "content_kind": "figure_caption",
+            "line_count": 3,
+            "height": 36.1527,
+            "font_size_pt": 28,
+            "minimum_font_size_pt": 28,
+            "line_height_pt": 34.16,
+            "glyph_overflow": false
+          }
+        ]
+      },
+      "allocation": {
+        "base_height": 125.0,
+        "min_height": 65,
+        "max_height": 470,
+        "grow_weight": 0,
+        "shrink_weight": 1,
+        "events": [
+          {
+            "phase": "fit_assigned_slot_to_content",
+            "delta": 324.8351
+          }
+        ]
+      }
+    },
+    {
+      "slot_id": "evidence-interpretation-slot",
+      "section_id": "poster-sec-003",
+      "content_type": "figure_text",
+      "source_id": "tbl-0001",
+      "placement": "flow",
+      "column_id": "column-right",
+      "flow_group_id": "right-flow",
+      "order": 1,
+      "span": 1,
+      "priority": "primary",
+      "initial_bbox": {
+        "x": 860.0,
+        "y": 150.0,
+        "width": 309.0,
+        "height": 280.0
+      },
+      "bbox": {
+        "x": 860.0,
+        "y": 150.0,
+        "width": 309.0,
+        "height": 401.0673
+      },
+      "moved": false,
+      "height_changed": true,
+      "measurement": {
+        "assigned": true,
+        "required_height": 401.0673,
+        "content_min_height": 401.0673,
+        "text": {
+          "word_count": 44,
+          "line_count": 8,
+          "bullet_count": 0,
+          "budget": {
+            "min_words": 25,
+            "target_words": 75,
+            "max_words": 170,
+            "max_lines": 25,
+            "max_bullets": 12,
+            "required": false
+          },
+          "blocks": [
+            {
+              "block_id": "content-0006",
+              "content_kind": "result_highlight",
+              "line_count": 8,
+              "height": 130.048,
+              "font_size_pt": 36,
+              "minimum_font_size_pt": 36,
+              "line_height_pt": 46.08,
+              "glyph_overflow": false
+            }
+          ],
+          "below_target_range": false
+        },
+        "figure": {
+          "source_id": "tbl-0001",
+          "source_aspect_ratio": 1.495385,
+          "fit": "contain",
+          "crop": false,
+          "available_width": 293.0,
+          "natural_width": 293.0,
+          "natural_height": 195.9362,
+          "fitted_width": 293.0,
+          "fitted_height": 195.9362,
+          "min_readable_height": 40,
+          "max_height": 300,
+          "limited_by_max_height": false,
+          "readable": true,
+          "display_role": "primary",
+          "size_level": "primary"
+        },
+        "figures": [
+          {
+            "source_id": "tbl-0001",
+            "source_aspect_ratio": 1.495385,
+            "fit": "contain",
+            "crop": false,
+            "available_width": 293.0,
+            "natural_width": 293.0,
+            "natural_height": 195.9362,
+            "fitted_width": 293.0,
+            "fitted_height": 195.9362,
+            "min_readable_height": 40,
+            "max_height": 300,
+            "limited_by_max_height": false,
+            "readable": true,
+            "display_role": "primary",
+            "size_level": "primary"
+          }
+        ],
+        "caption": {
+          "block_id": "content-0007",
+          "visual_source_id": "tbl-0001",
+          "content_kind": "figure_caption",
+          "line_count": 2,
+          "height": 24.1018,
+          "font_size_pt": 28,
+          "minimum_font_size_pt": 28,
+          "line_height_pt": 34.16,
+          "glyph_overflow": false
+        },
+        "captions": [
+          {
+            "block_id": "content-0007",
+            "visual_source_id": "tbl-0001",
+            "content_kind": "figure_caption",
+            "line_count": 2,
+            "height": 24.1018,
+            "font_size_pt": 28,
+            "minimum_font_size_pt": 28,
+            "line_height_pt": 34.16,
+            "glyph_overflow": false
+          }
+        ],
+        "components": [
+          {
+            "role": "section_header",
+            "content_kind": "section_title",
+            "line_count": 1,
+            "height": 19.9813,
+            "font_size_pt": 48,
+            "minimum_font_size_pt": 48,
+            "line_height_pt": 56.64,
+            "glyph_overflow": false
+          },
+          {
+            "role": "body",
+            "block_id": "content-0006",
+            "content_kind": "result_highlight",
+            "line_count": 8,
+            "height": 130.048,
+            "font_size_pt": 36,
+            "minimum_font_size_pt": 36,
+            "line_height_pt": 46.08,
+            "glyph_overflow": false
+          },
+          {
+            "role": "figure",
+            "source_id": "tbl-0001",
+            "height": 195.9362,
+            "width": 293.0
+          },
+          {
+            "role": "caption",
+            "block_id": "content-0007",
+            "visual_source_id": "tbl-0001",
+            "content_kind": "figure_caption",
+            "line_count": 2,
+            "height": 24.1018,
+            "font_size_pt": 28,
+            "minimum_font_size_pt": 28,
+            "line_height_pt": 34.16,
+            "glyph_overflow": false
+          }
+        ]
+      },
+      "allocation": {
+        "base_height": 280.0,
+        "min_height": 120,
+        "max_height": 410,
+        "grow_weight": 0,
+        "shrink_weight": 1,
+        "events": [
+          {
+            "phase": "fit_assigned_slot_to_content",
+            "delta": 121.0673
+          }
+        ]
+      }
+    },
+    {
+      "slot_id": "implication-slot",
+      "section_id": null,
+      "content_type": null,
+      "source_id": null,
+      "placement": "flow",
+      "column_id": "column-right",
+      "flow_group_id": "right-flow",
+      "order": 2,
+      "span": 1,
+      "priority": "secondary",
+      "initial_bbox": {
+        "x": 860.0,
+        "y": 438.0,
+        "width": 309.0,
+        "height": 120.0
+      },
+      "bbox": {
+        "x": 860.0,
+        "y": 551.0673,
+        "width": 309.0,
+        "height": 0.0
+      },
+      "moved": true,
+      "height_changed": true,
+      "measurement": {
+        "assigned": false,
+        "required_height": 60,
+        "content_min_height": 60,
+        "text": {
+          "word_count": 0,
+          "line_count": 0,
+          "bullet_count": 0,
+          "blocks": []
+        },
+        "figure": null,
+        "figures": [],
+        "caption": null,
+        "captions": [],
+        "components": []
+      },
+      "allocation": {
+        "base_height": 120.0,
+        "min_height": 60,
+        "max_height": 175,
+        "grow_weight": 0,
+        "shrink_weight": 1,
+        "events": [
+          {
+            "phase": "collapse_empty_optional_slot",
+            "delta": -120.0
+          }
+        ]
+      }
+    },
+    {
+      "slot_id": "takeaway-slot",
+      "section_id": null,
+      "content_type": null,
+      "source_id": null,
+      "placement": "flow",
+      "column_id": "column-right",
+      "flow_group_id": "right-flow",
+      "order": 3,
+      "span": 1,
+      "priority": "supporting",
+      "initial_bbox": {
+        "x": 860.0,
+        "y": 566.0,
+        "width": 309.0,
+        "height": 130.0
+      },
+      "bbox": {
+        "x": 860.0,
+        "y": 551.0673,
+        "width": 309.0,
+        "height": 0.0
+      },
+      "moved": true,
+      "height_changed": true,
+      "measurement": {
+        "assigned": false,
+        "required_height": 65,
+        "content_min_height": 65,
+        "text": {
+          "word_count": 0,
+          "line_count": 0,
+          "bullet_count": 0,
+          "blocks": []
+        },
+        "figure": null,
+        "figures": [],
+        "caption": null,
+        "captions": [],
+        "components": []
+      },
+      "allocation": {
+        "base_height": 130.0,
+        "min_height": 65,
+        "max_height": 230,
+        "grow_weight": 0,
+        "shrink_weight": 1,
+        "events": [
+          {
+            "phase": "collapse_empty_optional_slot",
+            "delta": -130.0
+          }
+        ]
+      }
+    }
+  ],
+  "issues": [],
+  "warnings": []
+}

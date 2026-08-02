@@ -33,6 +33,12 @@
     "header_max_title_lines": 2,
     "header_vertical_fill_min_ratio": 0.6
   },
+  "blue_family_design_contract": {
+    "path": "../blue_v2_hierarchical_design_contract.json",
+    "sha256": "4fa2313bf7f18edb967b29411aa974c1c600c2c3a67cf3fced6f60db568751e4",
+    "contract_version": "2.0.0",
+    "resolution_policy": "family_contract_overrides_inline_hierarchical_tokens"
+  },
   "flow_groups": [
     {
       "id": "left-flow",

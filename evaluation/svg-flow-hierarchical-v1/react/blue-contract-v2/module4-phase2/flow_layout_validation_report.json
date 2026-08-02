@@ -1,0 +1,216 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.hierarchical_layout_validation_report",
+  "schema_version": "1.0.0",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "valid": false,
+  "feasible": false,
+  "checks": {
+    "schema": true,
+    "hierarchy": false,
+    "macro_subsection_primitive_coverage": true,
+    "visual_coverage": true,
+    "visual_semantics": true,
+    "flow_order": true,
+    "bounds": false,
+    "overlap": true,
+    "header_heights": true,
+    "subsection_header_and_gaps": true,
+    "figure_bundles": true,
+    "figure_readability": true,
+    "optional_collapse": true,
+    "primitive_insets": true,
+    "font_sizes_unchanged": true,
+    "content_unchanged": true
+  },
+  "errors": [
+    {
+      "code": "SLOT_MAX_HEIGHT_OVERFLOW",
+      "path": "$.slots[overview-slot]",
+      "message": "Intrinsic hierarchical content exceeds the manifest hierarchical Slot maximum",
+      "severity": "error",
+      "context": {
+        "required_height": 320.3849,
+        "maximum_height": 280.0
+      }
+    },
+    {
+      "code": "FLOW_GROUP_OVERFLOW",
+      "path": "$.flow_groups[left-flow]",
+      "message": "Required Slot heights exceed the fixed flow-group bounds after permitted repairs",
+      "severity": "error",
+      "context": {
+        "required_height": 743.9663,
+        "available_height": 690.0
+      }
+    },
+    {
+      "code": "SLOT_MAX_HEIGHT_OVERFLOW",
+      "path": "$.slots[method-hero-slot]",
+      "message": "Intrinsic hierarchical content exceeds the manifest hierarchical Slot maximum",
+      "severity": "error",
+      "context": {
+        "required_height": 754.6369,
+        "maximum_height": 650.0
+      }
+    },
+    {
+      "code": "FLOW_GROUP_OVERFLOW",
+      "path": "$.flow_groups[center-flow]",
+      "message": "Required Slot heights exceed the fixed flow-group bounds after permitted repairs",
+      "severity": "error",
+      "context": {
+        "required_height": 754.6369,
+        "available_height": 690.0
+      }
+    },
+    {
+      "code": "SLOT_MAX_HEIGHT_OVERFLOW",
+      "path": "$.slots[evidence-interpretation-slot]",
+      "message": "Intrinsic hierarchical content exceeds the manifest hierarchical Slot maximum",
+      "severity": "error",
+      "context": {
+        "required_height": 494.9037,
+        "maximum_height": 430.0
+      }
+    },
+    {
+      "code": "CHILD_OUT_OF_BOUNDS",
+      "path": "$.objects[36].bbox",
+      "message": "Child geometry exceeds parent bounds",
+      "severity": "error"
+    },
+    {
+      "code": "CANVAS_OVERFLOW",
+      "path": "$.objects[36].bbox",
+      "message": "Object exceeds canvas bounds",
+      "severity": "error"
+    },
+    {
+      "code": "CANVAS_OVERFLOW",
+      "path": "$.objects[37].bbox",
+      "message": "Object exceeds canvas bounds",
+      "severity": "error"
+    },
+    {
+      "code": "CANVAS_OVERFLOW",
+      "path": "$.objects[40].bbox",
+      "message": "Object exceeds canvas bounds",
+      "severity": "error"
+    },
+    {
+      "code": "CANVAS_OVERFLOW",
+      "path": "$.objects[63].bbox",
+      "message": "Object exceeds canvas bounds",
+      "severity": "error"
+    },
+    {
+      "code": "CANVAS_OVERFLOW",
+      "path": "$.objects[66].bbox",
+      "message": "Object exceeds canvas bounds",
+      "severity": "error"
+    },
+    {
+      "code": "CANVAS_OVERFLOW",
+      "path": "$.objects[67].bbox",
+      "message": "Object exceeds canvas bounds",
+      "severity": "error"
+    },
+    {
+      "code": "CHILD_OUT_OF_BOUNDS",
+      "path": "$.objects[68].bbox",
+      "message": "Child geometry exceeds parent bounds",
+      "severity": "error"
+    },
+    {
+      "code": "CANVAS_OVERFLOW",
+      "path": "$.objects[68].bbox",
+      "message": "Object exceeds canvas bounds",
+      "severity": "error"
+    },
+    {
+      "code": "CANVAS_OVERFLOW",
+      "path": "$.objects[69].bbox",
+      "message": "Object exceeds canvas bounds",
+      "severity": "error"
+    },
+    {
+      "code": "CANVAS_OVERFLOW",
+      "path": "$.objects[72].bbox",
+      "message": "Object exceeds canvas bounds",
+      "severity": "error"
+    },
+    {
+      "code": "CANVAS_OVERFLOW",
+      "path": "$.objects[92].bbox",
+      "message": "Object exceeds canvas bounds",
+      "severity": "error"
+    },
+    {
+      "code": "CANVAS_OVERFLOW",
+      "path": "$.objects[100].bbox",
+      "message": "Object exceeds canvas bounds",
+      "severity": "error"
+    },
+    {
+      "code": "CANVAS_OVERFLOW",
+      "path": "$.objects[101].bbox",
+      "message": "Object exceeds canvas bounds",
+      "severity": "error"
+    },
+    {
+      "code": "CANVAS_OVERFLOW",
+      "path": "$.objects[102].bbox",
+      "message": "Object exceeds canvas bounds",
+      "severity": "error"
+    },
+    {
+      "code": "CANVAS_OVERFLOW",
+      "path": "$.objects[103].bbox",
+      "message": "Object exceeds canvas bounds",
+      "severity": "error"
+    },
+    {
+      "code": "CANVAS_OVERFLOW",
+      "path": "$.objects[104].bbox",
+      "message": "Object exceeds canvas bounds",
+      "severity": "error"
+    },
+    {
+      "code": "CANVAS_OVERFLOW",
+      "path": "$.objects[105].bbox",
+      "message": "Object exceeds canvas bounds",
+      "severity": "error"
+    },
+    {
+      "code": "CANVAS_OVERFLOW",
+      "path": "$.objects[106].bbox",
+      "message": "Object exceeds canvas bounds",
+      "severity": "error"
+    },
+    {
+      "code": "CHILD_OUT_OF_BOUNDS",
+      "path": "$.objects[107].bbox",
+      "message": "Child geometry exceeds parent bounds",
+      "severity": "error"
+    },
+    {
+      "code": "CANVAS_OVERFLOW",
+      "path": "$.objects[107].bbox",
+      "message": "Object exceeds canvas bounds",
+      "severity": "error"
+    },
+    {
+      "code": "COLUMN_OVERFLOW",
+      "path": "$.flow_groups[left-flow]",
+      "message": "Flow group exceeds its fixed column height",
+      "severity": "error"
+    },
+    {
+      "code": "COLUMN_OVERFLOW",
+      "path": "$.flow_groups[center-flow]",
+      "message": "Flow group exceeds its fixed column height",
+      "severity": "error"
+    }
+  ],
+  "warnings": []
+}

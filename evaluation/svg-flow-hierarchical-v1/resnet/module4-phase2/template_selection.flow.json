@@ -1,0 +1,71 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.pinned_template_selection",
+  "schema_version": "2.0.0",
+  "profile": "svg_flow_hierarchical",
+  "document_id": "sha256:1e0651b6810ecba34a3dbc5b5b0209226f889004607c1f203540a48d64e5a93a",
+  "source": {
+    "poster_narrative": {
+      "path": "../module3/poster_narrative.flow.json",
+      "sha256": "58ac452fad402f2b2bbcdbbc8004b73b464cb7f6e4d2778ca844b96b8ce08473",
+      "schema_version": "4.0.0",
+      "document_id": "sha256:1e0651b6810ecba34a3dbc5b5b0209226f889004607c1f203540a48d64e5a93a",
+      "artifact_type": "paper2poster.poster_narrative"
+    },
+    "poster_content": {
+      "path": "../module3/poster_content.flow.json",
+      "sha256": "f23a2e5c66ece16938229955ec3b41ff4ddfa2f34f415852599d1f15dc4dd5fb",
+      "schema_version": "5.0.0",
+      "document_id": "sha256:1e0651b6810ecba34a3dbc5b5b0209226f889004607c1f203540a48d64e5a93a",
+      "artifact_type": "paper2poster.poster_content"
+    },
+    "poster_spec": {
+      "path": "../module3/poster_spec.flow.json",
+      "sha256": "30287f1a2fff89545d607ea6a3b0b474a7e6aa33fa38aab16bbf04b180e27e0e",
+      "schema_version": "3.0.0",
+      "document_id": "sha256:1e0651b6810ecba34a3dbc5b5b0209226f889004607c1f203540a48d64e5a93a",
+      "artifact_type": "paper2poster.poster_spec"
+    },
+    "poster_assets": {
+      "path": "../module3/poster_assets.flow.json",
+      "sha256": "a12988de8b92bdc51f5372555e09cd97fd49904ece237783079908dd702aa03a",
+      "schema_version": "1.1.0",
+      "document_id": "sha256:1e0651b6810ecba34a3dbc5b5b0209226f889004607c1f203540a48d64e5a93a",
+      "artifact_type": "paper2poster.poster_assets"
+    },
+    "previous_template_selection": {
+      "path": "../../../svg-flow-content-rich/resnet/template_selection.flow.json",
+      "sha256": "dc769c7947dd657673a4ad78b81532caf28538f9987b0358e52b04ba594ee988",
+      "schema_version": "1.1.0",
+      "document_id": "sha256:1e0651b6810ecba34a3dbc5b5b0209226f889004607c1f203540a48d64e5a93a",
+      "artifact_type": "paper2poster.experimental.svg_flow.template_selection"
+    },
+    "template_svg": {
+      "path": "/Users/jin/.codex/skills/paper2poster/module4/experimental/svg_flow_backend/templates/method_heavy_v2/template.svg",
+      "sha256": "186ac28b731fd13b70c6a1cac928a91a93c37476a6b83710d5a0d63f91e59b8a",
+      "schema_version": "2.0.0",
+      "document_id": "sha256:1e0651b6810ecba34a3dbc5b5b0209226f889004607c1f203540a48d64e5a93a"
+    },
+    "template_manifest": {
+      "path": "/Users/jin/.codex/skills/paper2poster/module4/experimental/svg_flow_backend/templates/method_heavy_v2/template_manifest.json",
+      "sha256": "7e06a95b75815567ee11969451771b26450b9a06749e97079aa83c349da63ee0",
+      "schema_version": "1.5.0",
+      "document_id": "sha256:1e0651b6810ecba34a3dbc5b5b0209226f889004607c1f203540a48d64e5a93a"
+    }
+  },
+  "selected_template_id": "method_heavy_v2",
+  "selected_template_version": "2.0.0",
+  "template_family": "method-heavy",
+  "migration": {
+    "previous_selected_template_id": "method_heavy_v2",
+    "selection_changed": false,
+    "scoring_executed": false,
+    "selection_rationale_generated": false,
+    "visual_or_content_changed": false
+  },
+  "quality": {
+    "status": "complete",
+    "hashes_checked": true,
+    "pinned": true,
+    "warnings": []
+  }
+}

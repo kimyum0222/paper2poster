@@ -1,0 +1,154 @@
+{
+  "artifact_type": "paper2poster.experimental.visual_design_bundle_manifest",
+  "schema_version": "0.1.0",
+  "profile": "visual_design_exploration_v0",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "status": "prepared",
+  "build_timestamp": "1970-01-01T00:00:00Z",
+  "source_bundle_sha256": "497588477eef8b9957246b7cf11274fabb1770cc45dac39729f84c2db4a3e902",
+  "input_bundle_lock_sha256": "129d586a01d9eb93af15b17fc10b99044aeb62252de548d433be48248c402489",
+  "locked_inputs": {
+    "paper_type": "agent_method_interactive_reasoning_system",
+    "template_id": "central_hero_v2",
+    "template_version": "2.0.0",
+    "source_template_sha256": "b2210d428646991700446e29edc85072641024544e4951876ca6e68b96cfc63e",
+    "preview_sha256": "09bfd1c71edf5b291934f05291b550cb212ba4c631d9cb513f7d9bcd76b6fb5c",
+    "highres_preview_sha256": "b5fd41768508d7d085d8452c7e72793269599e872359f4ec1395d55a9d8d71d0",
+    "layout_sha256": "f3411c395f2ac2adf439098b6cf6b3305d03502ecd14d924520f22c3c7b0180d",
+    "text_layout_sha256": "00daf69a135dd01cadf50c82f8fe0da4ed4aaa9a4f01bc588578cf3690018b5f",
+    "content_sha256": "964b2eb5c496a2e175cad11b20efa8842717a7c3cb67ec235ab21dc2f2a0824c",
+    "narrative_sha256": "54a9b8d539bee889260b2007cb405124aa670bca14558297bea1a9025aa70269",
+    "asset_hashes": [
+      {
+        "source_id": "fig-0001",
+        "asset_type": "figure",
+        "sha256": "9abdb52b02469e45361d55688aca78b629c1b41ffeaad9a01a54b13b54c3ff37",
+        "scientific_role": "key_insight",
+        "communication_role": "illustrate_example",
+        "section_id": "poster-sec-002",
+        "subsection_id": "poster-subsec-007",
+        "pixel_width": 1142,
+        "pixel_height": 945,
+        "aspect_ratio": 1.20846561,
+        "bbox": {
+          "x": 340.5,
+          "y": 387.3445,
+          "width": 499.0,
+          "height": 388.0954
+        },
+        "placement_role": "hero",
+        "fragment_id": "fragment-poster-sec-002-hero-method-hero-slot"
+      },
+      {
+        "source_id": "tbl-0001",
+        "asset_type": "table",
+        "sha256": "b5abf8cb44fbc1c37eaf6916cce692b36749d3a7a535f7607b44d2d71e970a81",
+        "scientific_role": "evidence",
+        "communication_role": "show_evidence",
+        "section_id": "poster-sec-003",
+        "subsection_id": "poster-subsec-008",
+        "pixel_width": 486,
+        "pixel_height": 325,
+        "aspect_ratio": 1.49538462,
+        "bbox": {
+          "x": 870.5,
+          "y": 207.1347,
+          "width": 288.0,
+          "height": 192.5926
+        },
+        "placement_role": "evidence",
+        "fragment_id": "fragment-poster-sec-003-evidence-evidence-interpretation-slot"
+      },
+      {
+        "source_id": "tbl-0002",
+        "asset_type": "table",
+        "sha256": "52c27077adbe0abcc1df4930d30ad3137a21be557c9027b2d970542682ca9f27",
+        "scientific_role": "evidence",
+        "communication_role": "show_evidence",
+        "section_id": "poster-sec-004",
+        "subsection_id": "poster-subsec-011",
+        "pixel_width": 1056,
+        "pixel_height": 163,
+        "aspect_ratio": 6.47852761,
+        "bbox": {
+          "x": 30.5,
+          "y": 535.7791,
+          "width": 279.0,
+          "height": 43.0653
+        },
+        "placement_role": "home",
+        "fragment_id": "fragment-poster-sec-004-home-limitation-slot"
+      }
+    ],
+    "story_archetype": "problem_solution",
+    "narrative_summary": "ReAct interleaves reasoning, actions, and observations so language-model agents can plan, gather feedback, and revise a visible trajectory; evaluated results show gains while retaining identifiable reasoning and search failures.",
+    "narrative_summary_sha256": "fa73ff0a854b41099a9d0faed9256a7ad2e97e1e6f12bb12a00d67c85cf59157",
+    "hero_and_evidence_roles": {
+      "hero": [
+        {
+          "fragment_id": "fragment-poster-sec-002-hero-method-hero-slot",
+          "section_id": "poster-sec-002",
+          "visual_source_ids": [
+            "fig-0001"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "fragment_id": "fragment-poster-sec-003-evidence-evidence-interpretation-slot",
+          "section_id": "poster-sec-003",
+          "visual_source_ids": [
+            "tbl-0001"
+          ]
+        }
+      ]
+    }
+  },
+  "outputs": [
+    {
+      "role": "input_bundle_lock",
+      "path": "evaluation/svg-flow-visual-design-v0/react/input_bundle_lock.json",
+      "sha256": "129d586a01d9eb93af15b17fc10b99044aeb62252de548d433be48248c402489"
+    },
+    {
+      "role": "protected_regions",
+      "path": "evaluation/svg-flow-visual-design-v0/react/protected_regions.json",
+      "sha256": "37a3e27f2e33c532993311f23a148e64da637db771e4c945d143e0d31ff9ecbc"
+    },
+    {
+      "role": "visual_design_context",
+      "path": "evaluation/svg-flow-visual-design-v0/react/visual_design_context.json",
+      "sha256": "2ee4c299750d52b08e1f1f27a78c49a5cbd5f58ba45a276846d977f645973c2d"
+    },
+    {
+      "role": "poster_style_scaffold",
+      "path": "evaluation/svg-flow-visual-design-v0/react/poster_style_scaffold.png",
+      "sha256": "d2b6d8241a1dbf7fe0896ca3ec83662d4910dfd277613ce9ad51d120b04323c5",
+      "width_px": 4494,
+      "height_px": 3179
+    },
+    {
+      "role": "mockup_prompt_package",
+      "path": "evaluation/svg-flow-visual-design-v0/react/mockup_prompt_package.md",
+      "sha256": "6604f0f798568cdf215c729ed4828d5117e081208dcd45705fd97bd890a7b5b0"
+    }
+  ],
+  "hash_chain": {
+    "source_bundle_to_protected_regions": "68a5198bb1db7dda46a603baa4a66a3aa1f67c10fec8fa21641ca0f86561bc46",
+    "protected_regions_to_context": "c153bf0c06f38499d01e3e729ed7323c318335ad82646a82c48e89b9b5342a7f",
+    "context_to_prompt_package": "5182b2a3698b8b35b22c9bbdf358fe43819546fbe851f2ae00cfd939672c5189"
+  },
+  "capabilities": {
+    "python_model_calls": false,
+    "network_access": false,
+    "browser_access": false,
+    "image_generation_performed": false,
+    "prompt_package_complete": true
+  },
+  "phase_boundary": {
+    "module1_to_4_modified": false,
+    "poster_artifacts_modified": false,
+    "refinement_loop_started": false,
+    "module5_mockup_is_final_artifact": false
+  }
+}

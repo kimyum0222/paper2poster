@@ -1,0 +1,44 @@
+{
+  "artifact_type": "paper2poster.flow_rich_content_coverage_report",
+  "schema_version": "1.0.0",
+  "document_id": "sha256:1e0651b6810ecba34a3dbc5b5b0209226f889004607c1f203540a48d64e5a93a",
+  "source": {
+    "poster_content_path": "poster_content.flow.json",
+    "poster_content_sha256": "f874a4559a2ad91c4fc64be8829464075026697742491207d60893d90ef0eee1",
+    "poster_content_schema_version": "4.0.0"
+  },
+  "available_content_roles": [
+    "core_contribution",
+    "design_rationale",
+    "evidence_interpretation",
+    "limitation",
+    "paper_overview",
+    "practical_implication",
+    "takeaway",
+    "why_it_works"
+  ],
+  "covered_content_roles": [
+    "core_contribution",
+    "design_rationale",
+    "evidence_interpretation",
+    "limitation",
+    "paper_overview",
+    "practical_implication",
+    "takeaway",
+    "why_it_works"
+  ],
+  "omitted_content_roles": [],
+  "primary_owners": {
+    "intent-001": "content-0001",
+    "intent-002": "content-0002",
+    "intent-003": "content-0003",
+    "intent-004": "content-0004",
+    "intent-005": "content-0006",
+    "intent-006": "content-0009",
+    "intent-007": "content-0010",
+    "intent-008": "content-0011"
+  },
+  "duplicate_warnings": [],
+  "grounded_block_ratio": 1.0,
+  "valid": true
+}

@@ -1,0 +1,45 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.runtime_template_validation_report",
+  "schema_version": "1.0.0",
+  "profile": "svg_flow_hierarchical",
+  "document_id": "sha256:1e0651b6810ecba34a3dbc5b5b0209226f889004607c1f203540a48d64e5a93a",
+  "valid": true,
+  "checks": {
+    "record_schema_valid": true,
+    "direct_input_hashes_valid": true,
+    "runtime_xml_safe": true,
+    "source_template_invariants_preserved": true,
+    "flow_layout_geometry_exact": true,
+    "flow_text_layout_exact": true,
+    "hierarchy_complete": true,
+    "no_content_or_asset_leakage": true,
+    "legacy_patch_absent": true,
+    "phase_boundary_respected": true
+  },
+  "metrics": {
+    "runtime_sha256": "ba10e8c70a8f3bc0b5bad6f4100b7135f5c4c7608a1944fd9f67e1f95c526c76",
+    "element_count": 237,
+    "element_id_count": 219,
+    "unique_element_id_count": 219,
+    "placeholder_count": 124,
+    "embedded_image_count": 0,
+    "text_node_count": 0
+  },
+  "errors": [],
+  "warnings": [
+    {
+      "code": "COLUMN_NEAR_CAPACITY",
+      "column_id": "column-right",
+      "flow_group_id": "right-flow",
+      "used_height": 689.568,
+      "available_height": 690.0,
+      "remaining_height": 0.432,
+      "severity": "warning"
+    }
+  ],
+  "phase_boundary": {
+    "validated_artifact": "runtime_template.svg",
+    "renderer_invoked": false,
+    "poster_outputs_validated": false
+  }
+}

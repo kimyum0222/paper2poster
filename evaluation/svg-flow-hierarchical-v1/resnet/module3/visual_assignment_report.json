@@ -1,0 +1,131 @@
+{
+  "artifact_type": "paper2poster.visual_assignment_report",
+  "schema_version": "1.0.0",
+  "profile": "svg_flow_hierarchical",
+  "document_id": "sha256:1e0651b6810ecba34a3dbc5b5b0209226f889004607c1f203540a48d64e5a93a",
+  "source": {
+    "poster_content_path": "poster_content.flow.json",
+    "poster_content_sha256": "f23a2e5c66ece16938229955ec3b41ff4ddfa2f34f415852599d1f15dc4dd5fb",
+    "poster_content_schema_version": "5.0.0",
+    "poster_narrative_path": "poster_narrative.flow.json",
+    "poster_narrative_sha256": "58ac452fad402f2b2bbcdbbc8004b73b464cb7f6e4d2778ca844b96b8ce08473",
+    "poster_narrative_schema_version": "4.0.0"
+  },
+  "selected_source_ids": [
+    "fig-0001",
+    "fig-0002",
+    "fig-0004",
+    "tbl-0003"
+  ],
+  "assignments": [
+    {
+      "source_id": "fig-0001",
+      "section_id": "poster-sec-001",
+      "subsection_id": "poster-subsec-002",
+      "scientific_role": "problem",
+      "communication_role": "explain_problem",
+      "content_intent": "Distinguish optimization degradation from overfitting.",
+      "reason": "Show the deeper plain network's higher training error.",
+      "primary": true,
+      "source_ids": [
+        "sec-0001-p0001",
+        "sec-0002-p0020",
+        "fig-0001"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0001"
+      ],
+      "contribution_ids": [],
+      "semantic_field_lineage": [
+        "semantic_representation#/content_elements/6"
+      ]
+    },
+    {
+      "source_id": "fig-0002",
+      "section_id": "poster-sec-002",
+      "subsection_id": "poster-subsec-006",
+      "scientific_role": "key_insight",
+      "communication_role": "explain_method",
+      "content_intent": "Tie the method copy to the selected residual-block figure.",
+      "reason": "Explain the residual block and identity shortcut.",
+      "primary": true,
+      "source_ids": [
+        "sec-0002-p0030",
+        "fig-0002"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0001"
+      ],
+      "contribution_ids": [
+        "con-0001"
+      ],
+      "semantic_field_lineage": [
+        "semantic_representation#/content_elements/7"
+      ]
+    },
+    {
+      "source_id": "fig-0004",
+      "section_id": "poster-sec-003",
+      "subsection_id": "poster-subsec-007",
+      "scientific_role": "evidence",
+      "communication_role": "compare_baseline",
+      "content_intent": "Compare matched plain and residual optimization behavior.",
+      "reason": "Compare matched plain and residual optimization curves.",
+      "primary": true,
+      "source_ids": [
+        "fig-0004",
+        "sec-0002-p0032"
+      ],
+      "claim_ids": [
+        "clm-0001",
+        "clm-0002"
+      ],
+      "evidence_ids": [
+        "evd-0001"
+      ],
+      "contribution_ids": [
+        "con-0002"
+      ],
+      "semantic_field_lineage": [
+        "semantic_representation#/content_elements/9"
+      ]
+    },
+    {
+      "source_id": "tbl-0003",
+      "section_id": "poster-sec-003",
+      "subsection_id": "poster-subsec-008",
+      "scientific_role": "evidence",
+      "communication_role": "show_evidence",
+      "content_intent": "Present the selected benchmark table as a visual without reconstructing cells.",
+      "reason": "Show the selected ImageNet validation benchmark.",
+      "primary": true,
+      "source_ids": [
+        "tbl-0003",
+        "sec-0002-p0032"
+      ],
+      "claim_ids": [
+        "clm-0002"
+      ],
+      "evidence_ids": [
+        "evd-0002"
+      ],
+      "contribution_ids": [],
+      "semantic_field_lineage": [
+        "semantic_representation#/content_elements/15"
+      ]
+    }
+  ],
+  "checks": {
+    "selection_set_preserved": true,
+    "unique_primary_assignment": true,
+    "figure_caption_pairs_complete": true,
+    "asset_content_unchanged": true
+  },
+  "valid": true
+}

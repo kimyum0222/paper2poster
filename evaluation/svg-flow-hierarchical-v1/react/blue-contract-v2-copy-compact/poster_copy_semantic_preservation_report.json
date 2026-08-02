@@ -1,0 +1,849 @@
+{
+  "artifact_type": "paper2poster.poster_copy_semantic_preservation_report",
+  "schema_version": "1.0.0",
+  "profile_id": "a0_concise_copy_v1",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "source": {
+    "source_content_sha256": "84daf357d2b656dbe791d8c58315e34f7cb78af636e339a9aae17a152b257524",
+    "compact_content_sha256": "964b2eb5c496a2e175cad11b20efa8842717a7c3cb67ec235ab21dc2f2a0824c",
+    "compact_spec_sha256": "30c75835f43f7131e3e8bf4b89de2a032ccab08ddf1a652e69fbc156f8c71241",
+    "compact_assets_sha256": "1f0a0fff7d7a41cbe31aaaed1bf0833eec161171e4491d42cdb03768dd3a3711",
+    "compression_plan_sha256": "24b9c53e65d3ea6d555c93299cf3c38a613f7a0176d694b636fefdb095b22af3",
+    "compression_profile_sha256": "433bbd8c4e23cf82102612462979cafb711e7dc6aec74004e6834322c6eaded9"
+  },
+  "checks": {
+    "structure_fingerprint_preserved": true,
+    "numeric_identity_preserved": true,
+    "qualifiers_preserved": true,
+    "negation_preserved": true,
+    "comparison_direction_preserved": true,
+    "content_validator_passed": true
+  },
+  "units": [
+    {
+      "atomic_unit_id": "primitive-0001:payload/items/0/text",
+      "primitive_id": "primitive-0001",
+      "checks": {
+        "numbers_preserved": true,
+        "entities_preserved": true,
+        "negation_preserved": true,
+        "qualifiers_preserved": true,
+        "comparison_direction_preserved": true,
+        "not_mechanical_truncation": true,
+        "lexical_lineage_signal": true,
+        "maximum_two_sentences": true,
+        "agent_core_relation_preserved": true,
+        "agent_entity_scope_preserved": true,
+        "agent_comparison_direction_preserved": true,
+        "agent_negation_preserved": true,
+        "agent_qualifier_preserved": true,
+        "agent_no_new_conclusion": true,
+        "agent_no_filler": true,
+        "agent_single_claim_preserved": true
+      },
+      "semantic_status": "preserved"
+    },
+    {
+      "atomic_unit_id": "primitive-0001:payload/items/1/text",
+      "primitive_id": "primitive-0001",
+      "checks": {
+        "numbers_preserved": true,
+        "entities_preserved": true,
+        "negation_preserved": true,
+        "qualifiers_preserved": true,
+        "comparison_direction_preserved": true,
+        "not_mechanical_truncation": true,
+        "lexical_lineage_signal": true,
+        "maximum_two_sentences": true,
+        "agent_core_relation_preserved": true,
+        "agent_entity_scope_preserved": true,
+        "agent_comparison_direction_preserved": true,
+        "agent_negation_preserved": true,
+        "agent_qualifier_preserved": true,
+        "agent_no_new_conclusion": true,
+        "agent_no_filler": true,
+        "agent_single_claim_preserved": true
+      },
+      "semantic_status": "preserved"
+    },
+    {
+      "atomic_unit_id": "primitive-0001:payload/items/2/text",
+      "primitive_id": "primitive-0001",
+      "checks": {
+        "numbers_preserved": true,
+        "entities_preserved": true,
+        "negation_preserved": true,
+        "qualifiers_preserved": true,
+        "comparison_direction_preserved": true,
+        "not_mechanical_truncation": true,
+        "lexical_lineage_signal": true,
+        "maximum_two_sentences": true,
+        "agent_core_relation_preserved": true,
+        "agent_entity_scope_preserved": true,
+        "agent_comparison_direction_preserved": true,
+        "agent_negation_preserved": true,
+        "agent_qualifier_preserved": true,
+        "agent_no_new_conclusion": true,
+        "agent_no_filler": true,
+        "agent_single_claim_preserved": true
+      },
+      "semantic_status": "preserved"
+    },
+    {
+      "atomic_unit_id": "primitive-0002:payload/items/0/label",
+      "primitive_id": "primitive-0002",
+      "checks": {
+        "numbers_preserved": true,
+        "entities_preserved": true,
+        "negation_preserved": true,
+        "qualifiers_preserved": true,
+        "comparison_direction_preserved": true,
+        "not_mechanical_truncation": true,
+        "lexical_lineage_signal": true,
+        "maximum_two_sentences": true
+      },
+      "semantic_status": "preserved"
+    },
+    {
+      "atomic_unit_id": "primitive-0002:payload/items/0/statement",
+      "primitive_id": "primitive-0002",
+      "checks": {
+        "numbers_preserved": true,
+        "entities_preserved": true,
+        "negation_preserved": true,
+        "qualifiers_preserved": true,
+        "comparison_direction_preserved": true,
+        "not_mechanical_truncation": true,
+        "lexical_lineage_signal": true,
+        "maximum_two_sentences": true,
+        "agent_core_relation_preserved": true,
+        "agent_entity_scope_preserved": true,
+        "agent_comparison_direction_preserved": true,
+        "agent_negation_preserved": true,
+        "agent_qualifier_preserved": true,
+        "agent_no_new_conclusion": true,
+        "agent_no_filler": true,
+        "agent_single_claim_preserved": true
+      },
+      "semantic_status": "preserved"
+    },
+    {
+      "atomic_unit_id": "primitive-0002:payload/items/1/label",
+      "primitive_id": "primitive-0002",
+      "checks": {
+        "numbers_preserved": true,
+        "entities_preserved": true,
+        "negation_preserved": true,
+        "qualifiers_preserved": true,
+        "comparison_direction_preserved": true,
+        "not_mechanical_truncation": true,
+        "lexical_lineage_signal": true,
+        "maximum_two_sentences": true
+      },
+      "semantic_status": "preserved"
+    },
+    {
+      "atomic_unit_id": "primitive-0002:payload/items/1/statement",
+      "primitive_id": "primitive-0002",
+      "checks": {
+        "numbers_preserved": true,
+        "entities_preserved": true,
+        "negation_preserved": true,
+        "qualifiers_preserved": true,
+        "comparison_direction_preserved": true,
+        "not_mechanical_truncation": true,
+        "lexical_lineage_signal": true,
+        "maximum_two_sentences": true,
+        "agent_core_relation_preserved": true,
+        "agent_entity_scope_preserved": true,
+        "agent_comparison_direction_preserved": true,
+        "agent_negation_preserved": true,
+        "agent_qualifier_preserved": true,
+        "agent_no_new_conclusion": true,
+        "agent_no_filler": true,
+        "agent_single_claim_preserved": true
+      },
+      "semantic_status": "preserved"
+    },
+    {
+      "atomic_unit_id": "primitive-0003:payload/items/0/text",
+      "primitive_id": "primitive-0003",
+      "checks": {
+        "numbers_preserved": true,
+        "entities_preserved": true,
+        "negation_preserved": true,
+        "qualifiers_preserved": true,
+        "comparison_direction_preserved": true,
+        "not_mechanical_truncation": true,
+        "lexical_lineage_signal": true,
+        "maximum_two_sentences": true,
+        "agent_core_relation_preserved": true,
+        "agent_entity_scope_preserved": true,
+        "agent_comparison_direction_preserved": true,
+        "agent_negation_preserved": true,
+        "agent_qualifier_preserved": true,
+        "agent_no_new_conclusion": true,
+        "agent_no_filler": true,
+        "agent_single_claim_preserved": true
+      },
+      "semantic_status": "preserved"
+    },
+    {
+      "atomic_unit_id": "primitive-0003:payload/items/1/text",
+      "primitive_id": "primitive-0003",
+      "checks": {
+        "numbers_preserved": true,
+        "entities_preserved": true,
+        "negation_preserved": true,
+        "qualifiers_preserved": true,
+        "comparison_direction_preserved": true,
+        "not_mechanical_truncation": true,
+        "lexical_lineage_signal": true,
+        "maximum_two_sentences": true,
+        "agent_core_relation_preserved": true,
+        "agent_entity_scope_preserved": true,
+        "agent_comparison_direction_preserved": true,
+        "agent_negation_preserved": true,
+        "agent_qualifier_preserved": true,
+        "agent_no_new_conclusion": true,
+        "agent_no_filler": true,
+        "agent_single_claim_preserved": true
+      },
+      "semantic_status": "preserved"
+    },
+    {
+      "atomic_unit_id": "primitive-0004:payload/steps/0/title",
+      "primitive_id": "primitive-0004",
+      "checks": {
+        "numbers_preserved": true,
+        "entities_preserved": true,
+        "negation_preserved": true,
+        "qualifiers_preserved": true,
+        "comparison_direction_preserved": true,
+        "not_mechanical_truncation": true,
+        "lexical_lineage_signal": true,
+        "maximum_two_sentences": true
+      },
+      "semantic_status": "preserved"
+    },
+    {
+      "atomic_unit_id": "primitive-0004:payload/steps/0/description",
+      "primitive_id": "primitive-0004",
+      "checks": {
+        "numbers_preserved": true,
+        "entities_preserved": true,
+        "negation_preserved": true,
+        "qualifiers_preserved": true,
+        "comparison_direction_preserved": true,
+        "not_mechanical_truncation": true,
+        "lexical_lineage_signal": true,
+        "maximum_two_sentences": true,
+        "agent_core_relation_preserved": true,
+        "agent_entity_scope_preserved": true,
+        "agent_comparison_direction_preserved": true,
+        "agent_negation_preserved": true,
+        "agent_qualifier_preserved": true,
+        "agent_no_new_conclusion": true,
+        "agent_no_filler": true,
+        "agent_single_claim_preserved": true
+      },
+      "semantic_status": "preserved"
+    },
+    {
+      "atomic_unit_id": "primitive-0004:payload/steps/1/title",
+      "primitive_id": "primitive-0004",
+      "checks": {
+        "numbers_preserved": true,
+        "entities_preserved": true,
+        "negation_preserved": true,
+        "qualifiers_preserved": true,
+        "comparison_direction_preserved": true,
+        "not_mechanical_truncation": true,
+        "lexical_lineage_signal": true,
+        "maximum_two_sentences": true
+      },
+      "semantic_status": "preserved"
+    },
+    {
+      "atomic_unit_id": "primitive-0004:payload/steps/1/description",
+      "primitive_id": "primitive-0004",
+      "checks": {
+        "numbers_preserved": true,
+        "entities_preserved": true,
+        "negation_preserved": true,
+        "qualifiers_preserved": true,
+        "comparison_direction_preserved": true,
+        "not_mechanical_truncation": true,
+        "lexical_lineage_signal": true,
+        "maximum_two_sentences": true,
+        "agent_core_relation_preserved": true,
+        "agent_entity_scope_preserved": true,
+        "agent_comparison_direction_preserved": true,
+        "agent_negation_preserved": true,
+        "agent_qualifier_preserved": true,
+        "agent_no_new_conclusion": true,
+        "agent_no_filler": true,
+        "agent_single_claim_preserved": true
+      },
+      "semantic_status": "preserved"
+    },
+    {
+      "atomic_unit_id": "primitive-0004:payload/steps/2/title",
+      "primitive_id": "primitive-0004",
+      "checks": {
+        "numbers_preserved": true,
+        "entities_preserved": true,
+        "negation_preserved": true,
+        "qualifiers_preserved": true,
+        "comparison_direction_preserved": true,
+        "not_mechanical_truncation": true,
+        "lexical_lineage_signal": true,
+        "maximum_two_sentences": true
+      },
+      "semantic_status": "preserved"
+    },
+    {
+      "atomic_unit_id": "primitive-0004:payload/steps/2/description",
+      "primitive_id": "primitive-0004",
+      "checks": {
+        "numbers_preserved": true,
+        "entities_preserved": true,
+        "negation_preserved": true,
+        "qualifiers_preserved": true,
+        "comparison_direction_preserved": true,
+        "not_mechanical_truncation": true,
+        "lexical_lineage_signal": true,
+        "maximum_two_sentences": true,
+        "agent_core_relation_preserved": true,
+        "agent_entity_scope_preserved": true,
+        "agent_comparison_direction_preserved": true,
+        "agent_negation_preserved": true,
+        "agent_qualifier_preserved": true,
+        "agent_no_new_conclusion": true,
+        "agent_no_filler": true,
+        "agent_single_claim_preserved": true
+      },
+      "semantic_status": "preserved"
+    },
+    {
+      "atomic_unit_id": "primitive-0005:payload/items/0/text",
+      "primitive_id": "primitive-0005",
+      "checks": {
+        "numbers_preserved": true,
+        "entities_preserved": true,
+        "negation_preserved": true,
+        "qualifiers_preserved": true,
+        "comparison_direction_preserved": true,
+        "not_mechanical_truncation": true,
+        "lexical_lineage_signal": true,
+        "maximum_two_sentences": true,
+        "agent_core_relation_preserved": true,
+        "agent_entity_scope_preserved": true,
+        "agent_comparison_direction_preserved": true,
+        "agent_negation_preserved": true,
+        "agent_qualifier_preserved": true,
+        "agent_no_new_conclusion": true,
+        "agent_no_filler": true,
+        "agent_single_claim_preserved": true
+      },
+      "semantic_status": "preserved"
+    },
+    {
+      "atomic_unit_id": "primitive-0005:payload/items/1/text",
+      "primitive_id": "primitive-0005",
+      "checks": {
+        "numbers_preserved": true,
+        "entities_preserved": true,
+        "negation_preserved": true,
+        "qualifiers_preserved": true,
+        "comparison_direction_preserved": true,
+        "not_mechanical_truncation": true,
+        "lexical_lineage_signal": true,
+        "maximum_two_sentences": true,
+        "agent_core_relation_preserved": true,
+        "agent_entity_scope_preserved": true,
+        "agent_comparison_direction_preserved": true,
+        "agent_negation_preserved": true,
+        "agent_qualifier_preserved": true,
+        "agent_no_new_conclusion": true,
+        "agent_no_filler": true,
+        "agent_single_claim_preserved": true
+      },
+      "semantic_status": "preserved"
+    },
+    {
+      "atomic_unit_id": "primitive-0006:payload/items/0/text",
+      "primitive_id": "primitive-0006",
+      "checks": {
+        "numbers_preserved": true,
+        "entities_preserved": true,
+        "negation_preserved": true,
+        "qualifiers_preserved": true,
+        "comparison_direction_preserved": true,
+        "not_mechanical_truncation": true,
+        "lexical_lineage_signal": true,
+        "maximum_two_sentences": true,
+        "agent_core_relation_preserved": true,
+        "agent_entity_scope_preserved": true,
+        "agent_comparison_direction_preserved": true,
+        "agent_negation_preserved": true,
+        "agent_qualifier_preserved": true,
+        "agent_no_new_conclusion": true,
+        "agent_no_filler": true,
+        "agent_single_claim_preserved": true
+      },
+      "semantic_status": "preserved"
+    },
+    {
+      "atomic_unit_id": "primitive-0006:payload/items/1/text",
+      "primitive_id": "primitive-0006",
+      "checks": {
+        "numbers_preserved": true,
+        "entities_preserved": true,
+        "negation_preserved": true,
+        "qualifiers_preserved": true,
+        "comparison_direction_preserved": true,
+        "not_mechanical_truncation": true,
+        "lexical_lineage_signal": true,
+        "maximum_two_sentences": true,
+        "agent_core_relation_preserved": true,
+        "agent_entity_scope_preserved": true,
+        "agent_comparison_direction_preserved": true,
+        "agent_negation_preserved": true,
+        "agent_qualifier_preserved": true,
+        "agent_no_new_conclusion": true,
+        "agent_no_filler": true,
+        "agent_single_claim_preserved": true
+      },
+      "semantic_status": "preserved"
+    },
+    {
+      "atomic_unit_id": "primitive-0007:payload/title",
+      "primitive_id": "primitive-0007",
+      "checks": {
+        "numbers_preserved": true,
+        "entities_preserved": true,
+        "negation_preserved": true,
+        "qualifiers_preserved": true,
+        "comparison_direction_preserved": true,
+        "not_mechanical_truncation": true,
+        "lexical_lineage_signal": true,
+        "maximum_two_sentences": true
+      },
+      "semantic_status": "preserved"
+    },
+    {
+      "atomic_unit_id": "primitive-0007:payload/setup/text",
+      "primitive_id": "primitive-0007",
+      "checks": {
+        "numbers_preserved": true,
+        "entities_preserved": true,
+        "negation_preserved": true,
+        "qualifiers_preserved": true,
+        "comparison_direction_preserved": true,
+        "not_mechanical_truncation": true,
+        "lexical_lineage_signal": true,
+        "maximum_two_sentences": true,
+        "agent_core_relation_preserved": true,
+        "agent_entity_scope_preserved": true,
+        "agent_comparison_direction_preserved": true,
+        "agent_negation_preserved": true,
+        "agent_qualifier_preserved": true,
+        "agent_no_new_conclusion": true,
+        "agent_no_filler": true,
+        "agent_single_claim_preserved": true
+      },
+      "semantic_status": "preserved"
+    },
+    {
+      "atomic_unit_id": "primitive-0007:payload/observation/text",
+      "primitive_id": "primitive-0007",
+      "checks": {
+        "numbers_preserved": true,
+        "entities_preserved": true,
+        "negation_preserved": true,
+        "qualifiers_preserved": true,
+        "comparison_direction_preserved": true,
+        "not_mechanical_truncation": true,
+        "lexical_lineage_signal": true,
+        "maximum_two_sentences": true,
+        "agent_core_relation_preserved": true,
+        "agent_entity_scope_preserved": true,
+        "agent_comparison_direction_preserved": true,
+        "agent_negation_preserved": true,
+        "agent_qualifier_preserved": true,
+        "agent_no_new_conclusion": true,
+        "agent_no_filler": true,
+        "agent_single_claim_preserved": true
+      },
+      "semantic_status": "preserved"
+    },
+    {
+      "atomic_unit_id": "primitive-0016:payload/text",
+      "primitive_id": "primitive-0016",
+      "checks": {
+        "numbers_preserved": true,
+        "entities_preserved": true,
+        "negation_preserved": true,
+        "qualifiers_preserved": true,
+        "comparison_direction_preserved": true,
+        "not_mechanical_truncation": true,
+        "lexical_lineage_signal": true,
+        "maximum_two_sentences": true
+      },
+      "semantic_status": "preserved"
+    },
+    {
+      "atomic_unit_id": "primitive-0017:payload/annotations/0/target_label",
+      "primitive_id": "primitive-0017",
+      "checks": {
+        "numbers_preserved": true,
+        "entities_preserved": true,
+        "negation_preserved": true,
+        "qualifiers_preserved": true,
+        "comparison_direction_preserved": true,
+        "not_mechanical_truncation": true,
+        "lexical_lineage_signal": true,
+        "maximum_two_sentences": true
+      },
+      "semantic_status": "preserved"
+    },
+    {
+      "atomic_unit_id": "primitive-0017:payload/annotations/0/text",
+      "primitive_id": "primitive-0017",
+      "checks": {
+        "numbers_preserved": true,
+        "entities_preserved": true,
+        "negation_preserved": true,
+        "qualifiers_preserved": true,
+        "comparison_direction_preserved": true,
+        "not_mechanical_truncation": true,
+        "lexical_lineage_signal": true,
+        "maximum_two_sentences": true,
+        "agent_core_relation_preserved": true,
+        "agent_entity_scope_preserved": true,
+        "agent_comparison_direction_preserved": true,
+        "agent_negation_preserved": true,
+        "agent_qualifier_preserved": true,
+        "agent_no_new_conclusion": true,
+        "agent_no_filler": true,
+        "agent_single_claim_preserved": true
+      },
+      "semantic_status": "preserved"
+    },
+    {
+      "atomic_unit_id": "primitive-0018:payload/text",
+      "primitive_id": "primitive-0018",
+      "checks": {
+        "numbers_preserved": true,
+        "entities_preserved": true,
+        "negation_preserved": true,
+        "qualifiers_preserved": true,
+        "comparison_direction_preserved": true,
+        "not_mechanical_truncation": true,
+        "lexical_lineage_signal": true,
+        "maximum_two_sentences": true
+      },
+      "semantic_status": "preserved"
+    },
+    {
+      "atomic_unit_id": "primitive-0009:payload/items/0/label",
+      "primitive_id": "primitive-0009",
+      "checks": {
+        "numbers_preserved": true,
+        "entities_preserved": true,
+        "negation_preserved": true,
+        "qualifiers_preserved": true,
+        "comparison_direction_preserved": true,
+        "not_mechanical_truncation": true,
+        "lexical_lineage_signal": true,
+        "maximum_two_sentences": true
+      },
+      "semantic_status": "preserved"
+    },
+    {
+      "atomic_unit_id": "primitive-0009:payload/items/0/statement",
+      "primitive_id": "primitive-0009",
+      "checks": {
+        "numbers_preserved": true,
+        "entities_preserved": true,
+        "negation_preserved": true,
+        "qualifiers_preserved": true,
+        "comparison_direction_preserved": true,
+        "not_mechanical_truncation": true,
+        "lexical_lineage_signal": true,
+        "maximum_two_sentences": true,
+        "agent_core_relation_preserved": true,
+        "agent_entity_scope_preserved": true,
+        "agent_comparison_direction_preserved": true,
+        "agent_negation_preserved": true,
+        "agent_qualifier_preserved": true,
+        "agent_no_new_conclusion": true,
+        "agent_no_filler": true,
+        "agent_single_claim_preserved": true
+      },
+      "semantic_status": "preserved"
+    },
+    {
+      "atomic_unit_id": "primitive-0009:payload/items/1/label",
+      "primitive_id": "primitive-0009",
+      "checks": {
+        "numbers_preserved": true,
+        "entities_preserved": true,
+        "negation_preserved": true,
+        "qualifiers_preserved": true,
+        "comparison_direction_preserved": true,
+        "not_mechanical_truncation": true,
+        "lexical_lineage_signal": true,
+        "maximum_two_sentences": true
+      },
+      "semantic_status": "preserved"
+    },
+    {
+      "atomic_unit_id": "primitive-0009:payload/items/1/statement",
+      "primitive_id": "primitive-0009",
+      "checks": {
+        "numbers_preserved": true,
+        "entities_preserved": true,
+        "negation_preserved": true,
+        "qualifiers_preserved": true,
+        "comparison_direction_preserved": true,
+        "not_mechanical_truncation": true,
+        "lexical_lineage_signal": true,
+        "maximum_two_sentences": true,
+        "agent_core_relation_preserved": true,
+        "agent_entity_scope_preserved": true,
+        "agent_comparison_direction_preserved": true,
+        "agent_negation_preserved": true,
+        "agent_qualifier_preserved": true,
+        "agent_no_new_conclusion": true,
+        "agent_no_filler": true,
+        "agent_single_claim_preserved": true
+      },
+      "semantic_status": "preserved"
+    },
+    {
+      "atomic_unit_id": "primitive-0010:payload/statement",
+      "primitive_id": "primitive-0010",
+      "checks": {
+        "numbers_preserved": true,
+        "entities_preserved": true,
+        "negation_preserved": true,
+        "qualifiers_preserved": true,
+        "comparison_direction_preserved": true,
+        "not_mechanical_truncation": true,
+        "lexical_lineage_signal": true,
+        "maximum_two_sentences": true,
+        "agent_core_relation_preserved": true,
+        "agent_entity_scope_preserved": true,
+        "agent_comparison_direction_preserved": true,
+        "agent_negation_preserved": true,
+        "agent_qualifier_preserved": true,
+        "agent_no_new_conclusion": true,
+        "agent_no_filler": true,
+        "agent_single_claim_preserved": true
+      },
+      "semantic_status": "preserved"
+    },
+    {
+      "atomic_unit_id": "primitive-0010:payload/conditions/0",
+      "primitive_id": "primitive-0010",
+      "checks": {
+        "numbers_preserved": true,
+        "entities_preserved": true,
+        "negation_preserved": true,
+        "qualifiers_preserved": true,
+        "comparison_direction_preserved": true,
+        "not_mechanical_truncation": true,
+        "lexical_lineage_signal": true,
+        "maximum_two_sentences": true
+      },
+      "semantic_status": "preserved"
+    },
+    {
+      "atomic_unit_id": "primitive-0010:payload/conditions/1",
+      "primitive_id": "primitive-0010",
+      "checks": {
+        "numbers_preserved": true,
+        "entities_preserved": true,
+        "negation_preserved": true,
+        "qualifiers_preserved": true,
+        "comparison_direction_preserved": true,
+        "not_mechanical_truncation": true,
+        "lexical_lineage_signal": true,
+        "maximum_two_sentences": true
+      },
+      "semantic_status": "preserved"
+    },
+    {
+      "atomic_unit_id": "primitive-0019:payload/text",
+      "primitive_id": "primitive-0019",
+      "checks": {
+        "numbers_preserved": true,
+        "entities_preserved": true,
+        "negation_preserved": true,
+        "qualifiers_preserved": true,
+        "comparison_direction_preserved": true,
+        "not_mechanical_truncation": true,
+        "lexical_lineage_signal": true,
+        "maximum_two_sentences": true
+      },
+      "semantic_status": "preserved"
+    },
+    {
+      "atomic_unit_id": "primitive-0020:payload/annotations/0/target_label",
+      "primitive_id": "primitive-0020",
+      "checks": {
+        "numbers_preserved": true,
+        "entities_preserved": true,
+        "negation_preserved": true,
+        "qualifiers_preserved": true,
+        "comparison_direction_preserved": true,
+        "not_mechanical_truncation": true,
+        "lexical_lineage_signal": true,
+        "maximum_two_sentences": true
+      },
+      "semantic_status": "preserved"
+    },
+    {
+      "atomic_unit_id": "primitive-0020:payload/annotations/0/text",
+      "primitive_id": "primitive-0020",
+      "checks": {
+        "numbers_preserved": true,
+        "entities_preserved": true,
+        "negation_preserved": true,
+        "qualifiers_preserved": true,
+        "comparison_direction_preserved": true,
+        "not_mechanical_truncation": true,
+        "lexical_lineage_signal": true,
+        "maximum_two_sentences": true,
+        "agent_core_relation_preserved": true,
+        "agent_entity_scope_preserved": true,
+        "agent_comparison_direction_preserved": true,
+        "agent_negation_preserved": true,
+        "agent_qualifier_preserved": true,
+        "agent_no_new_conclusion": true,
+        "agent_no_filler": true,
+        "agent_single_claim_preserved": true
+      },
+      "semantic_status": "preserved"
+    },
+    {
+      "atomic_unit_id": "primitive-0012:payload/items/0/text",
+      "primitive_id": "primitive-0012",
+      "checks": {
+        "numbers_preserved": true,
+        "entities_preserved": true,
+        "negation_preserved": true,
+        "qualifiers_preserved": true,
+        "comparison_direction_preserved": true,
+        "not_mechanical_truncation": true,
+        "lexical_lineage_signal": true,
+        "maximum_two_sentences": true,
+        "agent_core_relation_preserved": true,
+        "agent_entity_scope_preserved": true,
+        "agent_comparison_direction_preserved": true,
+        "agent_negation_preserved": true,
+        "agent_qualifier_preserved": true,
+        "agent_no_new_conclusion": true,
+        "agent_no_filler": true,
+        "agent_single_claim_preserved": true
+      },
+      "semantic_status": "preserved"
+    },
+    {
+      "atomic_unit_id": "primitive-0012:payload/items/1/text",
+      "primitive_id": "primitive-0012",
+      "checks": {
+        "numbers_preserved": true,
+        "entities_preserved": true,
+        "negation_preserved": true,
+        "qualifiers_preserved": true,
+        "comparison_direction_preserved": true,
+        "not_mechanical_truncation": true,
+        "lexical_lineage_signal": true,
+        "maximum_two_sentences": true,
+        "agent_core_relation_preserved": true,
+        "agent_entity_scope_preserved": true,
+        "agent_comparison_direction_preserved": true,
+        "agent_negation_preserved": true,
+        "agent_qualifier_preserved": true,
+        "agent_no_new_conclusion": true,
+        "agent_no_filler": true,
+        "agent_single_claim_preserved": true
+      },
+      "semantic_status": "preserved"
+    },
+    {
+      "atomic_unit_id": "primitive-0013:payload/statement",
+      "primitive_id": "primitive-0013",
+      "checks": {
+        "numbers_preserved": true,
+        "entities_preserved": true,
+        "negation_preserved": true,
+        "qualifiers_preserved": true,
+        "comparison_direction_preserved": true,
+        "not_mechanical_truncation": true,
+        "lexical_lineage_signal": true,
+        "maximum_two_sentences": true,
+        "agent_core_relation_preserved": true,
+        "agent_entity_scope_preserved": true,
+        "agent_comparison_direction_preserved": true,
+        "agent_negation_preserved": true,
+        "agent_qualifier_preserved": true,
+        "agent_no_new_conclusion": true,
+        "agent_no_filler": true,
+        "agent_single_claim_preserved": true
+      },
+      "semantic_status": "preserved"
+    },
+    {
+      "atomic_unit_id": "primitive-0013:payload/scope",
+      "primitive_id": "primitive-0013",
+      "checks": {
+        "numbers_preserved": true,
+        "entities_preserved": true,
+        "negation_preserved": true,
+        "qualifiers_preserved": true,
+        "comparison_direction_preserved": true,
+        "not_mechanical_truncation": true,
+        "lexical_lineage_signal": true,
+        "maximum_two_sentences": true,
+        "agent_core_relation_preserved": true,
+        "agent_entity_scope_preserved": true,
+        "agent_comparison_direction_preserved": true,
+        "agent_negation_preserved": true,
+        "agent_qualifier_preserved": true,
+        "agent_no_new_conclusion": true,
+        "agent_no_filler": true,
+        "agent_single_claim_preserved": true
+      },
+      "semantic_status": "preserved"
+    },
+    {
+      "atomic_unit_id": "primitive-0014:payload/text",
+      "primitive_id": "primitive-0014",
+      "checks": {
+        "numbers_preserved": true,
+        "entities_preserved": true,
+        "negation_preserved": true,
+        "qualifiers_preserved": true,
+        "comparison_direction_preserved": true,
+        "not_mechanical_truncation": true,
+        "lexical_lineage_signal": true,
+        "maximum_two_sentences": true,
+        "agent_core_relation_preserved": true,
+        "agent_entity_scope_preserved": true,
+        "agent_comparison_direction_preserved": true,
+        "agent_negation_preserved": true,
+        "agent_qualifier_preserved": true,
+        "agent_no_new_conclusion": true,
+        "agent_no_filler": true,
+        "agent_single_claim_preserved": true
+      },
+      "semantic_status": "preserved"
+    }
+  ],
+  "errors": [],
+  "valid": true
+}

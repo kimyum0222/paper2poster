@@ -1,0 +1,4641 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.hierarchical_text_layout",
+  "schema_version": "4.0.0",
+  "profile": "svg_flow_hierarchical",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "source": {
+    "flow_layout": {
+      "path": "flow_layout.json",
+      "sha256": "f3411c395f2ac2adf439098b6cf6b3305d03502ecd14d924520f22c3c7b0180d",
+      "schema_version": "4.0.0",
+      "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+      "artifact_type": "paper2poster.experimental.svg_flow.hierarchical_layout"
+    },
+    "typography_measurement": {
+      "path": "flow_typography_measurement.json",
+      "sha256": "3f0038cebbf66e859d79ef9fbb4b114f08b8a2c34cc5b8b5b5f3937daef6f537",
+      "schema_version": "3.0.0",
+      "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+      "artifact_type": "paper2poster.experimental.svg_flow.typography_measurement"
+    }
+  },
+  "geometry_unit": "mm",
+  "text_blocks": [
+    {
+      "id": "text-measure-header-title",
+      "measurement_id": "measure-header-title",
+      "layout_object_id": "text-region-measure-header-title",
+      "parent_id": "header-slot",
+      "text_role": "poster_title",
+      "alignment_role": "poster_title",
+      "text": "REACT: SYNERGIZING REASONING AND ACTING IN LANGUAGE MODELS",
+      "bbox": {
+        "x": 40.0,
+        "y": 10.0,
+        "width": 1109.0,
+        "height": 73.152
+      },
+      "container_bbox": {
+        "x": 40.0,
+        "y": 10.0,
+        "width": 1109.0,
+        "height": 73.152
+      },
+      "alignment": "center",
+      "text_anchor": "middle",
+      "anchor_x": 594.5,
+      "anchor_y": 39.2608,
+      "padding_policy": "layout_text_region",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "poster_title",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 96.0,
+        "minimum_font_size_pt": 80,
+        "font_weight": 800,
+        "line_height_pt": 103.68,
+        "color_role": "on_blue",
+        "fill": "#ffffff",
+        "measurement_source": "measure-header-title",
+        "design_contract_version": "2.0.0",
+        "font_family_role": "sans_primary",
+        "requested_font_family": "Arial Unicode MS",
+        "font_family_candidates": [
+          "Arial Unicode MS",
+          "Noto Sans",
+          "Noto Sans CJK",
+          "DejaVu Sans",
+          "Arial",
+          "sans-serif"
+        ],
+        "resolved_font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_fallback": false,
+        "font_fallback_state": "requested_match",
+        "font_resolution_method": "fontconfig_exact_family_v1"
+      },
+      "lines": [
+        "REACT: SYNERGIZING REASONING AND ACTING IN LANGUAGE",
+        "MODELS"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "REACT: SYNERGIZING REASONING AND ACTING IN LANGUAGE",
+          "bbox": {
+            "x": 44.7094,
+            "y": 10.0,
+            "width": 1099.5812,
+            "height": 36.576
+          },
+          "anchor_x": 594.5,
+          "baseline_y": 39.2608,
+          "text_anchor": "middle"
+        },
+        {
+          "line_index": 2,
+          "text": "MODELS",
+          "bbox": {
+            "x": 525.097,
+            "y": 46.576,
+            "width": 138.8059,
+            "height": 36.576
+          },
+          "anchor_x": 594.5,
+          "baseline_y": 75.8368,
+          "text_anchor": "middle"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-header-authors",
+      "measurement_id": "measure-header-authors",
+      "layout_object_id": "text-region-measure-header-authors",
+      "parent_id": "header-slot",
+      "text_role": "authors",
+      "alignment_role": "authors",
+      "text": "Shunyu Yao∗*,1, Jeffrey Zhao2, Dian Yu2, Nan Du2, Izhak Shafran2, Karthik Narasimhan1, Yuan Cao2",
+      "bbox": {
+        "x": 40.0,
+        "y": 88.152,
+        "width": 1109.0,
+        "height": 26.2467
+      },
+      "container_bbox": {
+        "x": 40.0,
+        "y": 88.152,
+        "width": 1109.0,
+        "height": 26.2467
+      },
+      "alignment": "center",
+      "text_anchor": "middle",
+      "anchor_x": 594.5,
+      "anchor_y": 109.1493,
+      "padding_policy": "layout_text_region",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "authors",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 62.0,
+        "minimum_font_size_pt": 44,
+        "font_weight": 600,
+        "line_height_pt": 74.4,
+        "color_role": "on_blue",
+        "fill": "#ffffff",
+        "measurement_source": "measure-header-authors",
+        "design_contract_version": "2.0.0",
+        "font_family_role": "sans_primary",
+        "requested_font_family": "Arial Unicode MS",
+        "font_family_candidates": [
+          "Arial Unicode MS",
+          "Noto Sans",
+          "Noto Sans CJK",
+          "DejaVu Sans",
+          "Arial",
+          "sans-serif"
+        ],
+        "resolved_font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_fallback": false,
+        "font_fallback_state": "requested_match",
+        "font_resolution_method": "fontconfig_exact_family_v1"
+      },
+      "lines": [
+        "Shunyu Yao∗*,1, Jeffrey Zhao2, Dian Yu2, Nan Du2, Izhak Shafran2, Karthik Narasimhan1, Yuan Cao2"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Shunyu Yao∗*,1, Jeffrey Zhao2, Dian Yu2, Nan Du2, Izhak Shafran2, Karthik Narasimhan1, Yuan Cao2",
+          "bbox": {
+            "x": 40.4394,
+            "y": 88.152,
+            "width": 1108.1211,
+            "height": 26.2467
+          },
+          "anchor_x": 594.5,
+          "baseline_y": 109.1493,
+          "text_anchor": "middle"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-macro-poster-sec-001",
+      "measurement_id": "measure-macro-poster-sec-001",
+      "layout_object_id": "text-region-measure-macro-poster-sec-001",
+      "parent_id": "poster-sec-001",
+      "text_role": "macro_section_title",
+      "alignment_role": "macro_section_title",
+      "text": "Background",
+      "bbox": {
+        "x": 36.0,
+        "y": 162.0,
+        "width": 268.0,
+        "height": 19.9813
+      },
+      "container_bbox": {
+        "x": 36.0,
+        "y": 162.0,
+        "width": 268.0,
+        "height": 19.9813
+      },
+      "alignment": "center",
+      "text_anchor": "middle",
+      "anchor_x": 170.0,
+      "anchor_y": 177.9851,
+      "padding_policy": "layout_text_region",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "macro_section_title",
+      "alignment_source": "template_manifest",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 48,
+        "minimum_font_size_pt": 48,
+        "font_weight": 800,
+        "line_height_pt": 56.64,
+        "color_role": "on_blue",
+        "fill": "#ffffff",
+        "measurement_source": "measure-macro-poster-sec-001",
+        "design_contract_version": "2.0.0",
+        "font_family_role": "sans_primary",
+        "requested_font_family": "Arial Unicode MS",
+        "font_family_candidates": [
+          "Arial Unicode MS",
+          "Noto Sans",
+          "Noto Sans CJK",
+          "DejaVu Sans",
+          "Arial",
+          "sans-serif"
+        ],
+        "resolved_font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_fallback": false,
+        "font_fallback_state": "requested_match",
+        "font_resolution_method": "fontconfig_exact_family_v1"
+      },
+      "lines": [
+        "Background"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Background",
+          "bbox": {
+            "x": 121.6283,
+            "y": 162.0,
+            "width": 96.7435,
+            "height": 19.9813
+          },
+          "anchor_x": 170.0,
+          "baseline_y": 177.9851,
+          "text_anchor": "middle"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-macro-poster-sec-002",
+      "measurement_id": "measure-macro-poster-sec-002",
+      "layout_object_id": "text-region-measure-macro-poster-sec-002",
+      "parent_id": "poster-sec-002",
+      "text_role": "macro_section_title",
+      "alignment_role": "macro_section_title",
+      "text": "Method",
+      "bbox": {
+        "x": 346.0,
+        "y": 160.0,
+        "width": 488.0,
+        "height": 19.9813
+      },
+      "container_bbox": {
+        "x": 346.0,
+        "y": 160.0,
+        "width": 488.0,
+        "height": 19.9813
+      },
+      "alignment": "center",
+      "text_anchor": "middle",
+      "anchor_x": 590.0,
+      "anchor_y": 175.9851,
+      "padding_policy": "layout_text_region",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "macro_section_title",
+      "alignment_source": "template_manifest",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 48,
+        "minimum_font_size_pt": 48,
+        "font_weight": 800,
+        "line_height_pt": 56.64,
+        "color_role": "on_blue",
+        "fill": "#ffffff",
+        "measurement_source": "measure-macro-poster-sec-002",
+        "design_contract_version": "2.0.0",
+        "font_family_role": "sans_primary",
+        "requested_font_family": "Arial Unicode MS",
+        "font_family_candidates": [
+          "Arial Unicode MS",
+          "Noto Sans",
+          "Noto Sans CJK",
+          "DejaVu Sans",
+          "Arial",
+          "sans-serif"
+        ],
+        "resolved_font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_fallback": false,
+        "font_fallback_state": "requested_match",
+        "font_resolution_method": "fontconfig_exact_family_v1"
+      },
+      "lines": [
+        "Method"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Method",
+          "bbox": {
+            "x": 560.5563,
+            "y": 160.0,
+            "width": 58.8874,
+            "height": 19.9813
+          },
+          "anchor_x": 590.0,
+          "baseline_y": 175.9851,
+          "text_anchor": "middle"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-macro-poster-sec-003",
+      "measurement_id": "measure-macro-poster-sec-003",
+      "layout_object_id": "text-region-measure-macro-poster-sec-003",
+      "parent_id": "poster-sec-003",
+      "text_role": "macro_section_title",
+      "alignment_role": "macro_section_title",
+      "text": "Experiments & Results",
+      "bbox": {
+        "x": 876.0,
+        "y": 160.0,
+        "width": 277.0,
+        "height": 19.9813
+      },
+      "container_bbox": {
+        "x": 876.0,
+        "y": 160.0,
+        "width": 277.0,
+        "height": 19.9813
+      },
+      "alignment": "center",
+      "text_anchor": "middle",
+      "anchor_x": 1014.5,
+      "anchor_y": 175.9851,
+      "padding_policy": "layout_text_region",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "macro_section_title",
+      "alignment_source": "template_manifest",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 48,
+        "minimum_font_size_pt": 48,
+        "font_weight": 800,
+        "line_height_pt": 56.64,
+        "color_role": "on_blue",
+        "fill": "#ffffff",
+        "measurement_source": "measure-macro-poster-sec-003",
+        "design_contract_version": "2.0.0",
+        "font_family_role": "sans_primary",
+        "requested_font_family": "Arial Unicode MS",
+        "font_family_candidates": [
+          "Arial Unicode MS",
+          "Noto Sans",
+          "Noto Sans CJK",
+          "DejaVu Sans",
+          "Arial",
+          "sans-serif"
+        ],
+        "resolved_font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_fallback": false,
+        "font_fallback_state": "requested_match",
+        "font_resolution_method": "fontconfig_exact_family_v1"
+      },
+      "lines": [
+        "Experiments & Results"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Experiments & Results",
+          "bbox": {
+            "x": 917.0554,
+            "y": 160.0,
+            "width": 194.8891,
+            "height": 19.9813
+          },
+          "anchor_x": 1014.5,
+          "baseline_y": 175.9851,
+          "text_anchor": "middle"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-macro-poster-sec-004",
+      "measurement_id": "measure-macro-poster-sec-004",
+      "layout_object_id": "text-region-measure-macro-poster-sec-004",
+      "parent_id": "poster-sec-004",
+      "text_role": "macro_section_title",
+      "alignment_role": "macro_section_title",
+      "text": "Discussion",
+      "bbox": {
+        "x": 36.0,
+        "y": 486.6444,
+        "width": 268.0,
+        "height": 19.9813
+      },
+      "container_bbox": {
+        "x": 36.0,
+        "y": 486.6444,
+        "width": 268.0,
+        "height": 19.9813
+      },
+      "alignment": "center",
+      "text_anchor": "middle",
+      "anchor_x": 170.0,
+      "anchor_y": 502.6295,
+      "padding_policy": "layout_text_region",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "macro_section_title",
+      "alignment_source": "template_manifest",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 48,
+        "minimum_font_size_pt": 48,
+        "font_weight": 800,
+        "line_height_pt": 56.64,
+        "color_role": "on_blue",
+        "fill": "#ffffff",
+        "measurement_source": "measure-macro-poster-sec-004",
+        "design_contract_version": "2.0.0",
+        "font_family_role": "sans_primary",
+        "requested_font_family": "Arial Unicode MS",
+        "font_family_candidates": [
+          "Arial Unicode MS",
+          "Noto Sans",
+          "Noto Sans CJK",
+          "DejaVu Sans",
+          "Arial",
+          "sans-serif"
+        ],
+        "resolved_font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_fallback": false,
+        "font_fallback_state": "requested_match",
+        "font_resolution_method": "fontconfig_exact_family_v1"
+      },
+      "lines": [
+        "Discussion"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Discussion",
+          "bbox": {
+            "x": 121.6283,
+            "y": 486.6444,
+            "width": 96.7435,
+            "height": 19.9813
+          },
+          "anchor_x": 170.0,
+          "baseline_y": 502.6295,
+          "text_anchor": "middle"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-subsection-poster-subsec-001",
+      "measurement_id": "measure-subsection-poster-subsec-001",
+      "layout_object_id": "text-region-measure-subsection-poster-subsec-001",
+      "parent_id": "poster-subsec-001",
+      "text_role": "subsection_title",
+      "alignment_role": "subsection_title",
+      "text": "At a Glance",
+      "bbox": {
+        "x": 32.0,
+        "y": 188.9813,
+        "width": 276.0,
+        "height": 14.1534
+      },
+      "container_bbox": {
+        "x": 32.0,
+        "y": 188.9813,
+        "width": 276.0,
+        "height": 14.1534
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 32.0,
+      "anchor_y": 200.3041,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "subsection_title",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 34,
+        "minimum_font_size_pt": 32,
+        "font_weight": 700,
+        "line_height_pt": 40.12,
+        "color_role": "subsection_accent",
+        "fill": "#244f88",
+        "measurement_source": "measure-subsection-poster-subsec-001",
+        "design_contract_version": "2.0.0",
+        "font_family_role": "sans_primary",
+        "requested_font_family": "Arial Unicode MS",
+        "font_family_candidates": [
+          "Arial Unicode MS",
+          "Noto Sans",
+          "Noto Sans CJK",
+          "DejaVu Sans",
+          "Arial",
+          "sans-serif"
+        ],
+        "resolved_font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_fallback": false,
+        "font_fallback_state": "requested_match",
+        "font_resolution_method": "fontconfig_exact_family_v1"
+      },
+      "lines": [
+        "At a Glance"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "At a Glance",
+          "bbox": {
+            "x": 32.0,
+            "y": 188.9813,
+            "width": 71.5061,
+            "height": 14.1534
+          },
+          "anchor_x": 32.0,
+          "baseline_y": 200.3041,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0001-01",
+      "measurement_id": "measure-primitive-0001-01",
+      "layout_object_id": "text-region-measure-primitive-0001-01",
+      "parent_id": "primitive-0001",
+      "text_role": "bullet",
+      "alignment_role": "bullet",
+      "text": "Challenge: isolated reasoning can hallucinate; action-only agents lack planning and recovery.",
+      "bbox": {
+        "x": 30.5,
+        "y": 211.1347,
+        "width": 279.0,
+        "height": 23.4809
+      },
+      "container_bbox": {
+        "x": 30.5,
+        "y": 211.1347,
+        "width": 279.0,
+        "height": 23.4809
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 30.5,
+      "anchor_y": 220.5271,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "bullet",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 26,
+        "minimum_font_size_pt": 25,
+        "font_weight": 400,
+        "line_height_pt": 33.28,
+        "color_role": "body_ink",
+        "fill": "#1f2933",
+        "measurement_source": "measure-primitive-0001-01",
+        "design_contract_version": "2.0.0",
+        "font_family_role": "sans_primary",
+        "requested_font_family": "Arial Unicode MS",
+        "font_family_candidates": [
+          "Arial Unicode MS",
+          "Noto Sans",
+          "Noto Sans CJK",
+          "DejaVu Sans",
+          "Arial",
+          "sans-serif"
+        ],
+        "resolved_font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_fallback": false,
+        "font_fallback_state": "requested_match",
+        "font_resolution_method": "fontconfig_exact_family_v1"
+      },
+      "lines": [
+        "Challenge: isolated reasoning can hallucinate; action-only",
+        "agents lack planning and recovery."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Challenge: isolated reasoning can hallucinate; action-only",
+          "bbox": {
+            "x": 30.5,
+            "y": 211.1347,
+            "width": 274.8915,
+            "height": 11.7404
+          },
+          "anchor_x": 30.5,
+          "baseline_y": 220.5271,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 2,
+          "text": "agents lack planning and recovery.",
+          "bbox": {
+            "x": 30.5,
+            "y": 222.8751,
+            "width": 158.9546,
+            "height": 11.7404
+          },
+          "anchor_x": 30.5,
+          "baseline_y": 232.2675,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0001-02",
+      "measurement_id": "measure-primitive-0001-02",
+      "layout_object_id": "text-region-measure-primitive-0001-02",
+      "parent_id": "primitive-0001",
+      "text_role": "bullet",
+      "alignment_role": "bullet",
+      "text": "Core Idea: interleave thoughts, actions, and observations in one evolving trajectory.",
+      "bbox": {
+        "x": 30.5,
+        "y": 237.1156,
+        "width": 279.0,
+        "height": 23.4809
+      },
+      "container_bbox": {
+        "x": 30.5,
+        "y": 237.1156,
+        "width": 279.0,
+        "height": 23.4809
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 30.5,
+      "anchor_y": 246.508,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "bullet",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 26,
+        "minimum_font_size_pt": 25,
+        "font_weight": 400,
+        "line_height_pt": 33.28,
+        "color_role": "body_ink",
+        "fill": "#1f2933",
+        "measurement_source": "measure-primitive-0001-02",
+        "design_contract_version": "2.0.0",
+        "font_family_role": "sans_primary",
+        "requested_font_family": "Arial Unicode MS",
+        "font_family_candidates": [
+          "Arial Unicode MS",
+          "Noto Sans",
+          "Noto Sans CJK",
+          "DejaVu Sans",
+          "Arial",
+          "sans-serif"
+        ],
+        "resolved_font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_fallback": false,
+        "font_fallback_state": "requested_match",
+        "font_resolution_method": "fontconfig_exact_family_v1"
+      },
+      "lines": [
+        "Core Idea: interleave thoughts, actions, and observations",
+        "in one evolving trajectory."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Core Idea: interleave thoughts, actions, and observations",
+          "bbox": {
+            "x": 30.5,
+            "y": 237.1156,
+            "width": 267.7372,
+            "height": 11.7404
+          },
+          "anchor_x": 30.5,
+          "baseline_y": 246.508,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 2,
+          "text": "in one evolving trajectory.",
+          "bbox": {
+            "x": 30.5,
+            "y": 248.856,
+            "width": 126.2098,
+            "height": 11.7404
+          },
+          "anchor_x": 30.5,
+          "baseline_y": 258.2484,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0001-03",
+      "measurement_id": "measure-primitive-0001-03",
+      "layout_object_id": "text-region-measure-primitive-0001-03",
+      "parent_id": "primitive-0001",
+      "text_role": "bullet",
+      "alignment_role": "bullet",
+      "text": "Evidence: benchmarks and failure analyses show gains plus identifiable reasoning and search errors.",
+      "bbox": {
+        "x": 30.5,
+        "y": 263.0965,
+        "width": 279.0,
+        "height": 23.4809
+      },
+      "container_bbox": {
+        "x": 30.5,
+        "y": 263.0965,
+        "width": 279.0,
+        "height": 23.4809
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 30.5,
+      "anchor_y": 272.4889,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "bullet",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 26,
+        "minimum_font_size_pt": 25,
+        "font_weight": 400,
+        "line_height_pt": 33.28,
+        "color_role": "body_ink",
+        "fill": "#1f2933",
+        "measurement_source": "measure-primitive-0001-03",
+        "design_contract_version": "2.0.0",
+        "font_family_role": "sans_primary",
+        "requested_font_family": "Arial Unicode MS",
+        "font_family_candidates": [
+          "Arial Unicode MS",
+          "Noto Sans",
+          "Noto Sans CJK",
+          "DejaVu Sans",
+          "Arial",
+          "sans-serif"
+        ],
+        "resolved_font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_fallback": false,
+        "font_fallback_state": "requested_match",
+        "font_resolution_method": "fontconfig_exact_family_v1"
+      },
+      "lines": [
+        "Evidence: benchmarks and failure analyses show gains plus",
+        "identifiable reasoning and search errors."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Evidence: benchmarks and failure analyses show gains plus",
+          "bbox": {
+            "x": 30.5,
+            "y": 263.0965,
+            "width": 268.1958,
+            "height": 11.7404
+          },
+          "anchor_x": 30.5,
+          "baseline_y": 272.4889,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 2,
+          "text": "identifiable reasoning and search errors.",
+          "bbox": {
+            "x": 30.5,
+            "y": 274.8369,
+            "width": 193.6256,
+            "height": 11.7404
+          },
+          "anchor_x": 30.5,
+          "baseline_y": 284.2293,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-subsection-poster-subsec-002",
+      "measurement_id": "measure-subsection-poster-subsec-002",
+      "layout_object_id": "text-region-measure-subsection-poster-subsec-002",
+      "parent_id": "poster-subsec-002",
+      "text_role": "subsection_title",
+      "alignment_role": "subsection_title",
+      "text": "Why Existing Approaches Fail",
+      "bbox": {
+        "x": 32.0,
+        "y": 298.0774,
+        "width": 276.0,
+        "height": 14.1534
+      },
+      "container_bbox": {
+        "x": 32.0,
+        "y": 298.0774,
+        "width": 276.0,
+        "height": 14.1534
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 32.0,
+      "anchor_y": 309.4002,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "subsection_title",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 34,
+        "minimum_font_size_pt": 32,
+        "font_weight": 700,
+        "line_height_pt": 40.12,
+        "color_role": "subsection_accent",
+        "fill": "#244f88",
+        "measurement_source": "measure-subsection-poster-subsec-002",
+        "design_contract_version": "2.0.0",
+        "font_family_role": "sans_primary",
+        "requested_font_family": "Arial Unicode MS",
+        "font_family_candidates": [
+          "Arial Unicode MS",
+          "Noto Sans",
+          "Noto Sans CJK",
+          "DejaVu Sans",
+          "Arial",
+          "sans-serif"
+        ],
+        "resolved_font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_fallback": false,
+        "font_fallback_state": "requested_match",
+        "font_resolution_method": "fontconfig_exact_family_v1"
+      },
+      "lines": [
+        "Why Existing Approaches Fail"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Why Existing Approaches Fail",
+          "bbox": {
+            "x": 32.0,
+            "y": 298.0774,
+            "width": 185.8413,
+            "height": 14.1534
+          },
+          "anchor_x": 32.0,
+          "baseline_y": 309.4002,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0002-01",
+      "measurement_id": "measure-primitive-0002-01",
+      "layout_object_id": "text-region-measure-primitive-0002-01",
+      "parent_id": "primitive-0002",
+      "text_role": "comparison_label",
+      "alignment_role": "comparison_label",
+      "text": "Reason Only",
+      "bbox": {
+        "x": 34.4,
+        "y": 323.6308,
+        "width": 129.7,
+        "height": 10.5833
+      },
+      "container_bbox": {
+        "x": 34.4,
+        "y": 323.6308,
+        "width": 129.7,
+        "height": 10.5833
+      },
+      "alignment": "center",
+      "text_anchor": "middle",
+      "anchor_x": 99.25,
+      "anchor_y": 332.0975,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "comparison_label",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 25,
+        "minimum_font_size_pt": 24,
+        "font_weight": 700,
+        "line_height_pt": 30.0,
+        "color_role": "subsection_accent",
+        "fill": "#244f88",
+        "measurement_source": "measure-primitive-0002-01",
+        "design_contract_version": "2.0.0",
+        "font_family_role": "sans_primary",
+        "requested_font_family": "Arial Unicode MS",
+        "font_family_candidates": [
+          "Arial Unicode MS",
+          "Noto Sans",
+          "Noto Sans CJK",
+          "DejaVu Sans",
+          "Arial",
+          "sans-serif"
+        ],
+        "resolved_font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_fallback": false,
+        "font_fallback_state": "requested_match",
+        "font_resolution_method": "fontconfig_exact_family_v1"
+      },
+      "lines": [
+        "Reason Only"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Reason Only",
+          "bbox": {
+            "x": 72.0025,
+            "y": 323.6308,
+            "width": 54.4949,
+            "height": 10.5833
+          },
+          "anchor_x": 99.25,
+          "baseline_y": 332.0975,
+          "text_anchor": "middle"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0002-02",
+      "measurement_id": "measure-primitive-0002-02",
+      "layout_object_id": "text-region-measure-primitive-0002-02",
+      "parent_id": "primitive-0002",
+      "text_role": "comparison_body",
+      "alignment_role": "comparison_body",
+      "text": "Ungrounded reasoning can hallucinate facts and propagate errors to later steps.",
+      "bbox": {
+        "x": 34.4,
+        "y": 336.2141,
+        "width": 129.7,
+        "height": 45.1556
+      },
+      "container_bbox": {
+        "x": 34.4,
+        "y": 336.2141,
+        "width": 129.7,
+        "height": 45.1556
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 34.4,
+      "anchor_y": 345.2452,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "comparison_body",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 25,
+        "minimum_font_size_pt": 24,
+        "font_weight": 400,
+        "line_height_pt": 32.0,
+        "color_role": "body_ink",
+        "fill": "#1f2933",
+        "measurement_source": "measure-primitive-0002-02",
+        "design_contract_version": "2.0.0",
+        "font_family_role": "sans_primary",
+        "requested_font_family": "Arial Unicode MS",
+        "font_family_candidates": [
+          "Arial Unicode MS",
+          "Noto Sans",
+          "Noto Sans CJK",
+          "DejaVu Sans",
+          "Arial",
+          "sans-serif"
+        ],
+        "resolved_font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_fallback": false,
+        "font_fallback_state": "requested_match",
+        "font_resolution_method": "fontconfig_exact_family_v1"
+      },
+      "lines": [
+        "Ungrounded reasoning can",
+        "hallucinate facts and",
+        "propagate errors to later",
+        "steps."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Ungrounded reasoning can",
+          "bbox": {
+            "x": 34.4,
+            "y": 336.2141,
+            "width": 111.6542,
+            "height": 11.2889
+          },
+          "anchor_x": 34.4,
+          "baseline_y": 345.2452,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 2,
+          "text": "hallucinate facts and",
+          "bbox": {
+            "x": 34.4,
+            "y": 347.503,
+            "width": 96.3083,
+            "height": 11.2889
+          },
+          "anchor_x": 34.4,
+          "baseline_y": 356.5341,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 3,
+          "text": "propagate errors to later",
+          "bbox": {
+            "x": 34.4,
+            "y": 358.7919,
+            "width": 113.5062,
+            "height": 11.2889
+          },
+          "anchor_x": 34.4,
+          "baseline_y": 367.823,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 4,
+          "text": "steps.",
+          "bbox": {
+            "x": 34.4,
+            "y": 370.0808,
+            "width": 26.8993,
+            "height": 11.2889
+          },
+          "anchor_x": 34.4,
+          "baseline_y": 379.1119,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0002-03",
+      "measurement_id": "measure-primitive-0002-03",
+      "layout_object_id": "text-region-measure-primitive-0002-03",
+      "parent_id": "primitive-0002",
+      "text_role": "comparison_label",
+      "alignment_role": "comparison_label",
+      "text": "Act Only",
+      "bbox": {
+        "x": 175.9,
+        "y": 323.6308,
+        "width": 129.7,
+        "height": 10.5833
+      },
+      "container_bbox": {
+        "x": 175.9,
+        "y": 323.6308,
+        "width": 129.7,
+        "height": 10.5833
+      },
+      "alignment": "center",
+      "text_anchor": "middle",
+      "anchor_x": 240.75,
+      "anchor_y": 332.0975,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "comparison_label",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 25,
+        "minimum_font_size_pt": 24,
+        "font_weight": 700,
+        "line_height_pt": 30.0,
+        "color_role": "subsection_accent",
+        "fill": "#244f88",
+        "measurement_source": "measure-primitive-0002-03",
+        "design_contract_version": "2.0.0",
+        "font_family_role": "sans_primary",
+        "requested_font_family": "Arial Unicode MS",
+        "font_family_candidates": [
+          "Arial Unicode MS",
+          "Noto Sans",
+          "Noto Sans CJK",
+          "DejaVu Sans",
+          "Arial",
+          "sans-serif"
+        ],
+        "resolved_font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_fallback": false,
+        "font_fallback_state": "requested_match",
+        "font_resolution_method": "fontconfig_exact_family_v1"
+      },
+      "lines": [
+        "Act Only"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Act Only",
+          "bbox": {
+            "x": 220.8964,
+            "y": 323.6308,
+            "width": 39.7073,
+            "height": 10.5833
+          },
+          "anchor_x": 240.75,
+          "baseline_y": 332.0975,
+          "text_anchor": "middle"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0002-04",
+      "measurement_id": "measure-primitive-0002-04",
+      "layout_object_id": "text-region-measure-primitive-0002-04",
+      "parent_id": "primitive-0002",
+      "text_role": "comparison_body",
+      "alignment_role": "comparison_body",
+      "text": "Action-only trajectories lack planning, working memory, and recovery from unexpected outcomes.",
+      "bbox": {
+        "x": 175.9,
+        "y": 336.2141,
+        "width": 129.7,
+        "height": 45.1556
+      },
+      "container_bbox": {
+        "x": 175.9,
+        "y": 336.2141,
+        "width": 129.7,
+        "height": 45.1556
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 175.9,
+      "anchor_y": 345.2452,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "comparison_body",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 25,
+        "minimum_font_size_pt": 24,
+        "font_weight": 400,
+        "line_height_pt": 32.0,
+        "color_role": "body_ink",
+        "fill": "#1f2933",
+        "measurement_source": "measure-primitive-0002-04",
+        "design_contract_version": "2.0.0",
+        "font_family_role": "sans_primary",
+        "requested_font_family": "Arial Unicode MS",
+        "font_family_candidates": [
+          "Arial Unicode MS",
+          "Noto Sans",
+          "Noto Sans CJK",
+          "DejaVu Sans",
+          "Arial",
+          "sans-serif"
+        ],
+        "resolved_font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_fallback": false,
+        "font_fallback_state": "requested_match",
+        "font_resolution_method": "fontconfig_exact_family_v1"
+      },
+      "lines": [
+        "Action-only trajectories",
+        "lack planning, working",
+        "memory, and recovery from",
+        "unexpected outcomes."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Action-only trajectories",
+          "bbox": {
+            "x": 175.9,
+            "y": 336.2141,
+            "width": 113.1535,
+            "height": 11.2889
+          },
+          "anchor_x": 175.9,
+          "baseline_y": 345.2452,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 2,
+          "text": "lack planning, working",
+          "bbox": {
+            "x": 175.9,
+            "y": 347.503,
+            "width": 99.3951,
+            "height": 11.2889
+          },
+          "anchor_x": 175.9,
+          "baseline_y": 356.5341,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 3,
+          "text": "memory, and recovery from",
+          "bbox": {
+            "x": 175.9,
+            "y": 358.7919,
+            "width": 111.8306,
+            "height": 11.2889
+          },
+          "anchor_x": 175.9,
+          "baseline_y": 367.823,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 4,
+          "text": "unexpected outcomes.",
+          "bbox": {
+            "x": 175.9,
+            "y": 370.0808,
+            "width": 91.7222,
+            "height": 11.2889
+          },
+          "anchor_x": 175.9,
+          "baseline_y": 379.1119,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-subsection-poster-subsec-003",
+      "measurement_id": "measure-subsection-poster-subsec-003",
+      "layout_object_id": "text-region-measure-subsection-poster-subsec-003",
+      "parent_id": "poster-subsec-003",
+      "text_role": "subsection_title",
+      "alignment_role": "subsection_title",
+      "text": "Core Challenge",
+      "bbox": {
+        "x": 32.0,
+        "y": 396.2697,
+        "width": 276.0,
+        "height": 14.1534
+      },
+      "container_bbox": {
+        "x": 32.0,
+        "y": 396.2697,
+        "width": 276.0,
+        "height": 14.1534
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 32.0,
+      "anchor_y": 407.5925,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "subsection_title",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 34,
+        "minimum_font_size_pt": 32,
+        "font_weight": 700,
+        "line_height_pt": 40.12,
+        "color_role": "subsection_accent",
+        "fill": "#244f88",
+        "measurement_source": "measure-subsection-poster-subsec-003",
+        "design_contract_version": "2.0.0",
+        "font_family_role": "sans_primary",
+        "requested_font_family": "Arial Unicode MS",
+        "font_family_candidates": [
+          "Arial Unicode MS",
+          "Noto Sans",
+          "Noto Sans CJK",
+          "DejaVu Sans",
+          "Arial",
+          "sans-serif"
+        ],
+        "resolved_font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_fallback": false,
+        "font_fallback_state": "requested_match",
+        "font_resolution_method": "fontconfig_exact_family_v1"
+      },
+      "lines": [
+        "Core Challenge"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Core Challenge",
+          "bbox": {
+            "x": 32.0,
+            "y": 396.2697,
+            "width": 94.2242,
+            "height": 14.1534
+          },
+          "anchor_x": 32.0,
+          "baseline_y": 407.5925,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0003-01",
+      "measurement_id": "measure-primitive-0003-01",
+      "layout_object_id": "text-region-measure-primitive-0003-01",
+      "parent_id": "primitive-0003",
+      "text_role": "bullet",
+      "alignment_role": "bullet",
+      "text": "Prior work studies reasoning traces and action generation separately.",
+      "bbox": {
+        "x": 30.5,
+        "y": 418.4231,
+        "width": 279.0,
+        "height": 23.4809
+      },
+      "container_bbox": {
+        "x": 30.5,
+        "y": 418.4231,
+        "width": 279.0,
+        "height": 23.4809
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 30.5,
+      "anchor_y": 427.8155,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "bullet",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 26,
+        "minimum_font_size_pt": 25,
+        "font_weight": 400,
+        "line_height_pt": 33.28,
+        "color_role": "body_ink",
+        "fill": "#1f2933",
+        "measurement_source": "measure-primitive-0003-01",
+        "design_contract_version": "2.0.0",
+        "font_family_role": "sans_primary",
+        "requested_font_family": "Arial Unicode MS",
+        "font_family_candidates": [
+          "Arial Unicode MS",
+          "Noto Sans",
+          "Noto Sans CJK",
+          "DejaVu Sans",
+          "Arial",
+          "sans-serif"
+        ],
+        "resolved_font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_fallback": false,
+        "font_fallback_state": "requested_match",
+        "font_resolution_method": "fontconfig_exact_family_v1"
+      },
+      "lines": [
+        "Prior work studies reasoning traces and action generation",
+        "separately."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Prior work studies reasoning traces and action generation",
+          "bbox": {
+            "x": 30.5,
+            "y": 418.4231,
+            "width": 269.9385,
+            "height": 11.7404
+          },
+          "anchor_x": 30.5,
+          "baseline_y": 427.8155,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 2,
+          "text": "separately.",
+          "bbox": {
+            "x": 30.5,
+            "y": 430.1635,
+            "width": 52.7403,
+            "height": 11.7404
+          },
+          "anchor_x": 30.5,
+          "baseline_y": 439.5559,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0003-02",
+      "measurement_id": "measure-primitive-0003-02",
+      "layout_object_id": "text-region-measure-primitive-0003-02",
+      "parent_id": "primitive-0003",
+      "text_role": "bullet",
+      "alignment_role": "bullet",
+      "text": "In a closed loop, feedback can update later reasoning.",
+      "bbox": {
+        "x": 30.5,
+        "y": 444.404,
+        "width": 279.0,
+        "height": 11.7404
+      },
+      "container_bbox": {
+        "x": 30.5,
+        "y": 444.404,
+        "width": 279.0,
+        "height": 11.7404
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 30.5,
+      "anchor_y": 453.7964,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "bullet",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 26,
+        "minimum_font_size_pt": 25,
+        "font_weight": 400,
+        "line_height_pt": 33.28,
+        "color_role": "body_ink",
+        "fill": "#1f2933",
+        "measurement_source": "measure-primitive-0003-02",
+        "design_contract_version": "2.0.0",
+        "font_family_role": "sans_primary",
+        "requested_font_family": "Arial Unicode MS",
+        "font_family_candidates": [
+          "Arial Unicode MS",
+          "Noto Sans",
+          "Noto Sans CJK",
+          "DejaVu Sans",
+          "Arial",
+          "sans-serif"
+        ],
+        "resolved_font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_fallback": false,
+        "font_fallback_state": "requested_match",
+        "font_resolution_method": "fontconfig_exact_family_v1"
+      },
+      "lines": [
+        "In a closed loop, feedback can update later reasoning."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "In a closed loop, feedback can update later reasoning.",
+          "bbox": {
+            "x": 30.5,
+            "y": 444.404,
+            "width": 249.6679,
+            "height": 11.7404
+          },
+          "anchor_x": 30.5,
+          "baseline_y": 453.7964,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-subsection-poster-subsec-004",
+      "measurement_id": "measure-subsection-poster-subsec-004",
+      "layout_object_id": "text-region-measure-subsection-poster-subsec-004",
+      "parent_id": "poster-subsec-004",
+      "text_role": "subsection_title",
+      "alignment_role": "subsection_title",
+      "text": "Reason–Act–Observe",
+      "bbox": {
+        "x": 342.0,
+        "y": 184.9813,
+        "width": 496.0,
+        "height": 14.1534
+      },
+      "container_bbox": {
+        "x": 342.0,
+        "y": 184.9813,
+        "width": 496.0,
+        "height": 14.1534
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 342.0,
+      "anchor_y": 196.3041,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "subsection_title",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 34,
+        "minimum_font_size_pt": 32,
+        "font_weight": 700,
+        "line_height_pt": 40.12,
+        "color_role": "subsection_accent",
+        "fill": "#244f88",
+        "measurement_source": "measure-subsection-poster-subsec-004",
+        "design_contract_version": "2.0.0",
+        "font_family_role": "sans_primary",
+        "requested_font_family": "Arial Unicode MS",
+        "font_family_candidates": [
+          "Arial Unicode MS",
+          "Noto Sans",
+          "Noto Sans CJK",
+          "DejaVu Sans",
+          "Arial",
+          "sans-serif"
+        ],
+        "resolved_font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_fallback": false,
+        "font_fallback_state": "requested_match",
+        "font_resolution_method": "fontconfig_exact_family_v1"
+      },
+      "lines": [
+        "Reason–Act–Observe"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Reason–Act–Observe",
+          "bbox": {
+            "x": 342.0,
+            "y": 184.9813,
+            "width": 124.1425,
+            "height": 14.1534
+          },
+          "anchor_x": 342.0,
+          "baseline_y": 196.3041,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0004-01",
+      "measurement_id": "measure-primitive-0004-01",
+      "layout_object_id": "text-region-measure-primitive-0004-01",
+      "parent_id": "primitive-0004",
+      "text_role": "numbered_step",
+      "alignment_role": "numbered_step",
+      "text": "1. Reason — Track goals, plan the next move, or handle exceptions.",
+      "bbox": {
+        "x": 340.5,
+        "y": 207.1347,
+        "width": 499.0,
+        "height": 11.7404
+      },
+      "container_bbox": {
+        "x": 340.5,
+        "y": 207.1347,
+        "width": 499.0,
+        "height": 11.7404
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 340.5,
+      "anchor_y": 216.5271,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "numbered_step",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 26,
+        "minimum_font_size_pt": 25,
+        "font_weight": 400,
+        "line_height_pt": 33.28,
+        "color_role": "body_ink",
+        "fill": "#1f2933",
+        "measurement_source": "measure-primitive-0004-01",
+        "design_contract_version": "2.0.0",
+        "font_family_role": "sans_primary",
+        "requested_font_family": "Arial Unicode MS",
+        "font_family_candidates": [
+          "Arial Unicode MS",
+          "Noto Sans",
+          "Noto Sans CJK",
+          "DejaVu Sans",
+          "Arial",
+          "sans-serif"
+        ],
+        "resolved_font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_fallback": false,
+        "font_fallback_state": "requested_match",
+        "font_resolution_method": "fontconfig_exact_family_v1"
+      },
+      "lines": [
+        "1. Reason — Track goals, plan the next move, or handle exceptions."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "1. Reason — Track goals, plan the next move, or handle exceptions.",
+          "bbox": {
+            "x": 340.5,
+            "y": 207.1347,
+            "width": 300.7572,
+            "height": 11.7404
+          },
+          "anchor_x": 340.5,
+          "baseline_y": 216.5271,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0004-02",
+      "measurement_id": "measure-primitive-0004-02",
+      "layout_object_id": "text-region-measure-primitive-0004-02",
+      "parent_id": "primitive-0004",
+      "text_role": "numbered_step",
+      "alignment_role": "numbered_step",
+      "text": "2. Act — Query a source or change the environment with task-specific actions.",
+      "bbox": {
+        "x": 340.5,
+        "y": 221.3751,
+        "width": 499.0,
+        "height": 11.7404
+      },
+      "container_bbox": {
+        "x": 340.5,
+        "y": 221.3751,
+        "width": 499.0,
+        "height": 11.7404
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 340.5,
+      "anchor_y": 230.7675,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "numbered_step",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 26,
+        "minimum_font_size_pt": 25,
+        "font_weight": 400,
+        "line_height_pt": 33.28,
+        "color_role": "body_ink",
+        "fill": "#1f2933",
+        "measurement_source": "measure-primitive-0004-02",
+        "design_contract_version": "2.0.0",
+        "font_family_role": "sans_primary",
+        "requested_font_family": "Arial Unicode MS",
+        "font_family_candidates": [
+          "Arial Unicode MS",
+          "Noto Sans",
+          "Noto Sans CJK",
+          "DejaVu Sans",
+          "Arial",
+          "sans-serif"
+        ],
+        "resolved_font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_fallback": false,
+        "font_fallback_state": "requested_match",
+        "font_resolution_method": "fontconfig_exact_family_v1"
+      },
+      "lines": [
+        "2. Act — Query a source or change the environment with task-specific actions."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "2. Act — Query a source or change the environment with task-specific actions.",
+          "bbox": {
+            "x": 340.5,
+            "y": 221.3751,
+            "width": 356.4326,
+            "height": 11.7404
+          },
+          "anchor_x": 340.5,
+          "baseline_y": 230.7675,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0004-03",
+      "measurement_id": "measure-primitive-0004-03",
+      "layout_object_id": "text-region-measure-primitive-0004-03",
+      "parent_id": "primitive-0004",
+      "text_role": "numbered_step",
+      "alignment_role": "numbered_step",
+      "text": "3. Observe — Append feedback before the next thought or action.",
+      "bbox": {
+        "x": 340.5,
+        "y": 235.6155,
+        "width": 499.0,
+        "height": 11.7404
+      },
+      "container_bbox": {
+        "x": 340.5,
+        "y": 235.6155,
+        "width": 499.0,
+        "height": 11.7404
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 340.5,
+      "anchor_y": 245.0079,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "numbered_step",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 26,
+        "minimum_font_size_pt": 25,
+        "font_weight": 400,
+        "line_height_pt": 33.28,
+        "color_role": "body_ink",
+        "fill": "#1f2933",
+        "measurement_source": "measure-primitive-0004-03",
+        "design_contract_version": "2.0.0",
+        "font_family_role": "sans_primary",
+        "requested_font_family": "Arial Unicode MS",
+        "font_family_candidates": [
+          "Arial Unicode MS",
+          "Noto Sans",
+          "Noto Sans CJK",
+          "DejaVu Sans",
+          "Arial",
+          "sans-serif"
+        ],
+        "resolved_font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_fallback": false,
+        "font_fallback_state": "requested_match",
+        "font_resolution_method": "fontconfig_exact_family_v1"
+      },
+      "lines": [
+        "3. Observe — Append feedback before the next thought or action."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "3. Observe — Append feedback before the next thought or action.",
+          "bbox": {
+            "x": 340.5,
+            "y": 235.6155,
+            "width": 291.3098,
+            "height": 11.7404
+          },
+          "anchor_x": 340.5,
+          "baseline_y": 245.0079,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-subsection-poster-subsec-006",
+      "measurement_id": "measure-subsection-poster-subsec-006",
+      "layout_object_id": "text-region-measure-subsection-poster-subsec-006",
+      "parent_id": "poster-subsec-006",
+      "text_role": "subsection_title",
+      "alignment_role": "subsection_title",
+      "text": "Why Interleaving Helps",
+      "bbox": {
+        "x": 342.0,
+        "y": 256.8559,
+        "width": 496.0,
+        "height": 14.1534
+      },
+      "container_bbox": {
+        "x": 342.0,
+        "y": 256.8559,
+        "width": 496.0,
+        "height": 14.1534
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 342.0,
+      "anchor_y": 268.1787,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "subsection_title",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 34,
+        "minimum_font_size_pt": 32,
+        "font_weight": 700,
+        "line_height_pt": 40.12,
+        "color_role": "subsection_accent",
+        "fill": "#244f88",
+        "measurement_source": "measure-subsection-poster-subsec-006",
+        "design_contract_version": "2.0.0",
+        "font_family_role": "sans_primary",
+        "requested_font_family": "Arial Unicode MS",
+        "font_family_candidates": [
+          "Arial Unicode MS",
+          "Noto Sans",
+          "Noto Sans CJK",
+          "DejaVu Sans",
+          "Arial",
+          "sans-serif"
+        ],
+        "resolved_font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_fallback": false,
+        "font_fallback_state": "requested_match",
+        "font_resolution_method": "fontconfig_exact_family_v1"
+      },
+      "lines": [
+        "Why Interleaving Helps"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Why Interleaving Helps",
+          "bbox": {
+            "x": 342.0,
+            "y": 256.8559,
+            "width": 146.7364,
+            "height": 14.1534
+          },
+          "anchor_x": 342.0,
+          "baseline_y": 268.1787,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0006-01",
+      "measurement_id": "measure-primitive-0006-01",
+      "layout_object_id": "text-region-measure-primitive-0006-01",
+      "parent_id": "primitive-0006",
+      "text_role": "bullet",
+      "alignment_role": "bullet",
+      "text": "Reasoning selects external actions and identifies needed evidence.",
+      "bbox": {
+        "x": 340.5,
+        "y": 279.0093,
+        "width": 499.0,
+        "height": 11.7404
+      },
+      "container_bbox": {
+        "x": 340.5,
+        "y": 279.0093,
+        "width": 499.0,
+        "height": 11.7404
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 340.5,
+      "anchor_y": 288.4017,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "bullet",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 26,
+        "minimum_font_size_pt": 25,
+        "font_weight": 400,
+        "line_height_pt": 33.28,
+        "color_role": "body_ink",
+        "fill": "#1f2933",
+        "measurement_source": "measure-primitive-0006-01",
+        "design_contract_version": "2.0.0",
+        "font_family_role": "sans_primary",
+        "requested_font_family": "Arial Unicode MS",
+        "font_family_candidates": [
+          "Arial Unicode MS",
+          "Noto Sans",
+          "Noto Sans CJK",
+          "DejaVu Sans",
+          "Arial",
+          "sans-serif"
+        ],
+        "resolved_font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_fallback": false,
+        "font_fallback_state": "requested_match",
+        "font_resolution_method": "fontconfig_exact_family_v1"
+      },
+      "lines": [
+        "Reasoning selects external actions and identifies needed evidence."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Reasoning selects external actions and identifies needed evidence.",
+          "bbox": {
+            "x": 340.5,
+            "y": 279.0093,
+            "width": 312.7728,
+            "height": 11.7404
+          },
+          "anchor_x": 340.5,
+          "baseline_y": 288.4017,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0006-02",
+      "measurement_id": "measure-primitive-0006-02",
+      "layout_object_id": "text-region-measure-primitive-0006-02",
+      "parent_id": "primitive-0006",
+      "text_role": "bullet",
+      "alignment_role": "bullet",
+      "text": "Observations ground later reasoning and support plan revision.",
+      "bbox": {
+        "x": 340.5,
+        "y": 293.2497,
+        "width": 499.0,
+        "height": 11.7404
+      },
+      "container_bbox": {
+        "x": 340.5,
+        "y": 293.2497,
+        "width": 499.0,
+        "height": 11.7404
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 340.5,
+      "anchor_y": 302.6421,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "bullet",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 26,
+        "minimum_font_size_pt": 25,
+        "font_weight": 400,
+        "line_height_pt": 33.28,
+        "color_role": "body_ink",
+        "fill": "#1f2933",
+        "measurement_source": "measure-primitive-0006-02",
+        "design_contract_version": "2.0.0",
+        "font_family_role": "sans_primary",
+        "requested_font_family": "Arial Unicode MS",
+        "font_family_candidates": [
+          "Arial Unicode MS",
+          "Noto Sans",
+          "Noto Sans CJK",
+          "DejaVu Sans",
+          "Arial",
+          "sans-serif"
+        ],
+        "resolved_font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_fallback": false,
+        "font_fallback_state": "requested_match",
+        "font_resolution_method": "fontconfig_exact_family_v1"
+      },
+      "lines": [
+        "Observations ground later reasoning and support plan revision."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Observations ground later reasoning and support plan revision.",
+          "bbox": {
+            "x": 340.5,
+            "y": 293.2497,
+            "width": 292.9608,
+            "height": 11.7404
+          },
+          "anchor_x": 340.5,
+          "baseline_y": 302.6421,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-subsection-poster-subsec-007",
+      "measurement_id": "measure-subsection-poster-subsec-007",
+      "layout_object_id": "text-region-measure-subsection-poster-subsec-007",
+      "parent_id": "poster-subsec-007",
+      "text_role": "subsection_title",
+      "alignment_role": "subsection_title",
+      "text": "ReAct Trajectory",
+      "bbox": {
+        "x": 342.0,
+        "y": 314.4901,
+        "width": 496.0,
+        "height": 14.1534
+      },
+      "container_bbox": {
+        "x": 342.0,
+        "y": 314.4901,
+        "width": 496.0,
+        "height": 14.1534
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 342.0,
+      "anchor_y": 325.8129,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "subsection_title",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 34,
+        "minimum_font_size_pt": 32,
+        "font_weight": 700,
+        "line_height_pt": 40.12,
+        "color_role": "subsection_accent",
+        "fill": "#244f88",
+        "measurement_source": "measure-subsection-poster-subsec-007",
+        "design_contract_version": "2.0.0",
+        "font_family_role": "sans_primary",
+        "requested_font_family": "Arial Unicode MS",
+        "font_family_candidates": [
+          "Arial Unicode MS",
+          "Noto Sans",
+          "Noto Sans CJK",
+          "DejaVu Sans",
+          "Arial",
+          "sans-serif"
+        ],
+        "resolved_font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_fallback": false,
+        "font_fallback_state": "requested_match",
+        "font_resolution_method": "fontconfig_exact_family_v1"
+      },
+      "lines": [
+        "ReAct Trajectory"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "ReAct Trajectory",
+          "bbox": {
+            "x": 342.0,
+            "y": 314.4901,
+            "width": 109.1213,
+            "height": 14.1534
+          },
+          "anchor_x": 342.0,
+          "baseline_y": 325.8129,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0007-01",
+      "measurement_id": "measure-primitive-0007-01",
+      "layout_object_id": "text-region-measure-primitive-0007-01",
+      "parent_id": "primitive-0007",
+      "text_role": "inline_label",
+      "alignment_role": "inline_label",
+      "text": "Two Domains, One Loop",
+      "bbox": {
+        "x": 342.4,
+        "y": 338.5435,
+        "width": 495.2,
+        "height": 10.8232
+      },
+      "container_bbox": {
+        "x": 342.4,
+        "y": 338.5435,
+        "width": 495.2,
+        "height": 10.8232
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 342.4,
+      "anchor_y": 347.2021,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "inline_label",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 26,
+        "minimum_font_size_pt": 24,
+        "font_weight": 700,
+        "line_height_pt": 30.68,
+        "color_role": "subsection_accent",
+        "fill": "#244f88",
+        "measurement_source": "measure-primitive-0007-01",
+        "design_contract_version": "2.0.0",
+        "font_family_role": "sans_primary",
+        "requested_font_family": "Arial Unicode MS",
+        "font_family_candidates": [
+          "Arial Unicode MS",
+          "Noto Sans",
+          "Noto Sans CJK",
+          "DejaVu Sans",
+          "Arial",
+          "sans-serif"
+        ],
+        "resolved_font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_fallback": false,
+        "font_fallback_state": "requested_match",
+        "font_resolution_method": "fontconfig_exact_family_v1"
+      },
+      "lines": [
+        "Two Domains, One Loop"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Two Domains, One Loop",
+          "bbox": {
+            "x": 342.4,
+            "y": 338.5435,
+            "width": 104.4257,
+            "height": 10.8232
+          },
+          "anchor_x": 342.4,
+          "baseline_y": 347.2021,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0007-02",
+      "measurement_id": "measure-primitive-0007-02",
+      "layout_object_id": "text-region-measure-primitive-0007-02",
+      "parent_id": "primitive-0007",
+      "text_role": "example_box_body",
+      "alignment_role": "example_box_body",
+      "text": "The figure compares four prompting strategies on HotpotQA and ALFWorld.",
+      "bbox": {
+        "x": 342.4,
+        "y": 351.8667,
+        "width": 495.2,
+        "height": 11.2889
+      },
+      "container_bbox": {
+        "x": 342.4,
+        "y": 351.8667,
+        "width": 495.2,
+        "height": 11.2889
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 342.4,
+      "anchor_y": 360.8978,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "example_box_body",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 25,
+        "minimum_font_size_pt": 24,
+        "font_weight": 400,
+        "line_height_pt": 32.0,
+        "color_role": "body_ink",
+        "fill": "#1f2933",
+        "measurement_source": "measure-primitive-0007-02",
+        "design_contract_version": "2.0.0",
+        "font_family_role": "sans_primary",
+        "requested_font_family": "Arial Unicode MS",
+        "font_family_candidates": [
+          "Arial Unicode MS",
+          "Noto Sans",
+          "Noto Sans CJK",
+          "DejaVu Sans",
+          "Arial",
+          "sans-serif"
+        ],
+        "resolved_font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_fallback": false,
+        "font_fallback_state": "requested_match",
+        "font_resolution_method": "fontconfig_exact_family_v1"
+      },
+      "lines": [
+        "The figure compares four prompting strategies on HotpotQA and ALFWorld."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "The figure compares four prompting strategies on HotpotQA and ALFWorld.",
+          "bbox": {
+            "x": 342.4,
+            "y": 351.8667,
+            "width": 328.2597,
+            "height": 11.2889
+          },
+          "anchor_x": 342.4,
+          "baseline_y": 360.8978,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0007-03",
+      "measurement_id": "measure-primitive-0007-03",
+      "layout_object_id": "text-region-measure-primitive-0007-03",
+      "parent_id": "primitive-0007",
+      "text_role": "example_box_body",
+      "alignment_role": "example_box_body",
+      "text": "ReAct alternates thoughts and actions, using observations to continue the visible trajectory.",
+      "bbox": {
+        "x": 342.4,
+        "y": 365.1556,
+        "width": 495.2,
+        "height": 11.2889
+      },
+      "container_bbox": {
+        "x": 342.4,
+        "y": 365.1556,
+        "width": 495.2,
+        "height": 11.2889
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 342.4,
+      "anchor_y": 374.1867,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "example_box_body",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 25,
+        "minimum_font_size_pt": 24,
+        "font_weight": 400,
+        "line_height_pt": 32.0,
+        "color_role": "body_ink",
+        "fill": "#1f2933",
+        "measurement_source": "measure-primitive-0007-03",
+        "design_contract_version": "2.0.0",
+        "font_family_role": "sans_primary",
+        "requested_font_family": "Arial Unicode MS",
+        "font_family_candidates": [
+          "Arial Unicode MS",
+          "Noto Sans",
+          "Noto Sans CJK",
+          "DejaVu Sans",
+          "Arial",
+          "sans-serif"
+        ],
+        "resolved_font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_fallback": false,
+        "font_fallback_state": "requested_match",
+        "font_resolution_method": "fontconfig_exact_family_v1"
+      },
+      "lines": [
+        "ReAct alternates thoughts and actions, using observations to continue the visible trajectory."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "ReAct alternates thoughts and actions, using observations to continue the visible trajectory.",
+          "bbox": {
+            "x": 342.4,
+            "y": 365.1556,
+            "width": 421.3049,
+            "height": 11.2889
+          },
+          "anchor_x": 342.4,
+          "baseline_y": 374.1867,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0016-01",
+      "measurement_id": "measure-primitive-0016-01",
+      "layout_object_id": "text-region-measure-primitive-0016-01",
+      "parent_id": "primitive-0016",
+      "text_role": "caption",
+      "alignment_role": "caption",
+      "text": "Generated task-solving trajectories for HotpotQA and ALFWorld under four prompting strategies.",
+      "bbox": {
+        "x": 342.0,
+        "y": 783.9399,
+        "width": 496.0,
+        "height": 10.0612
+      },
+      "container_bbox": {
+        "x": 342.0,
+        "y": 783.9399,
+        "width": 496.0,
+        "height": 10.0612
+      },
+      "alignment": "center",
+      "text_anchor": "middle",
+      "anchor_x": 590.0,
+      "anchor_y": 791.9889,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "caption",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 23,
+        "minimum_font_size_pt": 20,
+        "font_weight": 400,
+        "line_height_pt": 28.52,
+        "color_role": "secondary_ink",
+        "fill": "#364152",
+        "measurement_source": "measure-primitive-0016-01",
+        "design_contract_version": "2.0.0",
+        "font_family_role": "sans_primary",
+        "requested_font_family": "Arial Unicode MS",
+        "font_family_candidates": [
+          "Arial Unicode MS",
+          "Noto Sans",
+          "Noto Sans CJK",
+          "DejaVu Sans",
+          "Arial",
+          "sans-serif"
+        ],
+        "resolved_font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_fallback": false,
+        "font_fallback_state": "requested_match",
+        "font_resolution_method": "fontconfig_exact_family_v1"
+      },
+      "lines": [
+        "Generated task-solving trajectories for HotpotQA and ALFWorld under four prompting strategies."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Generated task-solving trajectories for HotpotQA and ALFWorld under four prompting strategies.",
+          "bbox": {
+            "x": 389.6275,
+            "y": 783.9399,
+            "width": 400.745,
+            "height": 10.0612
+          },
+          "anchor_x": 590.0,
+          "baseline_y": 791.9889,
+          "text_anchor": "middle"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0017-01",
+      "measurement_id": "measure-primitive-0017-01",
+      "layout_object_id": "text-region-measure-primitive-0017-01",
+      "parent_id": "primitive-0017",
+      "text_role": "annotation",
+      "alignment_role": "annotation",
+      "text": "ReAct panels: Thoughts plan; actions interact; observations ground the next step.",
+      "bbox": {
+        "x": 342.4,
+        "y": 803.4011,
+        "width": 495.2,
+        "height": 9.6238
+      },
+      "container_bbox": {
+        "x": 342.4,
+        "y": 803.4011,
+        "width": 495.2,
+        "height": 9.6238
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 342.4,
+      "anchor_y": 811.1001,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "annotation",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 22,
+        "minimum_font_size_pt": 20,
+        "font_weight": 400,
+        "line_height_pt": 27.28,
+        "color_role": "secondary_ink",
+        "fill": "#364152",
+        "measurement_source": "measure-primitive-0017-01",
+        "design_contract_version": "2.0.0",
+        "font_family_role": "sans_primary",
+        "requested_font_family": "Arial Unicode MS",
+        "font_family_candidates": [
+          "Arial Unicode MS",
+          "Noto Sans",
+          "Noto Sans CJK",
+          "DejaVu Sans",
+          "Arial",
+          "sans-serif"
+        ],
+        "resolved_font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_fallback": false,
+        "font_fallback_state": "requested_match",
+        "font_resolution_method": "fontconfig_exact_family_v1"
+      },
+      "lines": [
+        "ReAct panels: Thoughts plan; actions interact; observations ground the next step."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "ReAct panels: Thoughts plan; actions interact; observations ground the next step.",
+          "bbox": {
+            "x": 342.4,
+            "y": 803.4011,
+            "width": 320.0682,
+            "height": 9.6238
+          },
+          "anchor_x": 342.4,
+          "baseline_y": 811.1001,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-subsection-poster-subsec-005",
+      "measurement_id": "measure-subsection-poster-subsec-005",
+      "layout_object_id": "text-region-measure-subsection-poster-subsec-005",
+      "parent_id": "poster-subsec-005",
+      "text_role": "subsection_title",
+      "alignment_role": "subsection_title",
+      "text": "Interaction Loop",
+      "bbox": {
+        "x": 872.0,
+        "y": 648.6149,
+        "width": 285.0,
+        "height": 14.1534
+      },
+      "container_bbox": {
+        "x": 872.0,
+        "y": 648.6149,
+        "width": 285.0,
+        "height": 14.1534
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 872.0,
+      "anchor_y": 659.9377,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "subsection_title",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 34,
+        "minimum_font_size_pt": 32,
+        "font_weight": 700,
+        "line_height_pt": 40.12,
+        "color_role": "subsection_accent",
+        "fill": "#244f88",
+        "measurement_source": "measure-subsection-poster-subsec-005",
+        "design_contract_version": "2.0.0",
+        "font_family_role": "sans_primary",
+        "requested_font_family": "Arial Unicode MS",
+        "font_family_candidates": [
+          "Arial Unicode MS",
+          "Noto Sans",
+          "Noto Sans CJK",
+          "DejaVu Sans",
+          "Arial",
+          "sans-serif"
+        ],
+        "resolved_font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_fallback": false,
+        "font_fallback_state": "requested_match",
+        "font_resolution_method": "fontconfig_exact_family_v1"
+      },
+      "lines": [
+        "Interaction Loop"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Interaction Loop",
+          "bbox": {
+            "x": 872.0,
+            "y": 648.6149,
+            "width": 107.6315,
+            "height": 14.1534
+          },
+          "anchor_x": 872.0,
+          "baseline_y": 659.9377,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0005-01",
+      "measurement_id": "measure-primitive-0005-01",
+      "layout_object_id": "text-region-measure-primitive-0005-01",
+      "parent_id": "primitive-0005",
+      "text_role": "bullet",
+      "alignment_role": "bullet",
+      "text": "Thoughts update context without changing the external environment.",
+      "bbox": {
+        "x": 870.5,
+        "y": 670.7683,
+        "width": 288.0,
+        "height": 23.4809
+      },
+      "container_bbox": {
+        "x": 870.5,
+        "y": 670.7683,
+        "width": 288.0,
+        "height": 23.4809
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 870.5,
+      "anchor_y": 680.1607,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "bullet",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 26,
+        "minimum_font_size_pt": 25,
+        "font_weight": 400,
+        "line_height_pt": 33.28,
+        "color_role": "body_ink",
+        "fill": "#1f2933",
+        "measurement_source": "measure-primitive-0005-01",
+        "design_contract_version": "2.0.0",
+        "font_family_role": "sans_primary",
+        "requested_font_family": "Arial Unicode MS",
+        "font_family_candidates": [
+          "Arial Unicode MS",
+          "Noto Sans",
+          "Noto Sans CJK",
+          "DejaVu Sans",
+          "Arial",
+          "sans-serif"
+        ],
+        "resolved_font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_fallback": false,
+        "font_fallback_state": "requested_match",
+        "font_resolution_method": "fontconfig_exact_family_v1"
+      },
+      "lines": [
+        "Thoughts update context without changing the external",
+        "environment."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Thoughts update context without changing the external",
+          "bbox": {
+            "x": 870.5,
+            "y": 670.7683,
+            "width": 252.0527,
+            "height": 11.7404
+          },
+          "anchor_x": 870.5,
+          "baseline_y": 680.1607,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 2,
+          "text": "environment.",
+          "bbox": {
+            "x": 870.5,
+            "y": 682.5087,
+            "width": 57.6933,
+            "height": 11.7404
+          },
+          "anchor_x": 870.5,
+          "baseline_y": 691.9011,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0005-02",
+      "measurement_id": "measure-primitive-0005-02",
+      "layout_object_id": "text-region-measure-primitive-0005-02",
+      "parent_id": "primitive-0005",
+      "text_role": "bullet",
+      "alignment_role": "bullet",
+      "text": "Actions change state or gather information; observations return feedback.",
+      "bbox": {
+        "x": 870.5,
+        "y": 696.7492,
+        "width": 288.0,
+        "height": 23.4809
+      },
+      "container_bbox": {
+        "x": 870.5,
+        "y": 696.7492,
+        "width": 288.0,
+        "height": 23.4809
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 870.5,
+      "anchor_y": 706.1416,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "bullet",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 26,
+        "minimum_font_size_pt": 25,
+        "font_weight": 400,
+        "line_height_pt": 33.28,
+        "color_role": "body_ink",
+        "fill": "#1f2933",
+        "measurement_source": "measure-primitive-0005-02",
+        "design_contract_version": "2.0.0",
+        "font_family_role": "sans_primary",
+        "requested_font_family": "Arial Unicode MS",
+        "font_family_candidates": [
+          "Arial Unicode MS",
+          "Noto Sans",
+          "Noto Sans CJK",
+          "DejaVu Sans",
+          "Arial",
+          "sans-serif"
+        ],
+        "resolved_font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_fallback": false,
+        "font_fallback_state": "requested_match",
+        "font_resolution_method": "fontconfig_exact_family_v1"
+      },
+      "lines": [
+        "Actions change state or gather information; observations",
+        "return feedback."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Actions change state or gather information; observations",
+          "bbox": {
+            "x": 870.5,
+            "y": 696.7492,
+            "width": 265.1689,
+            "height": 11.7404
+          },
+          "anchor_x": 870.5,
+          "baseline_y": 706.1416,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 2,
+          "text": "return feedback.",
+          "bbox": {
+            "x": 870.5,
+            "y": 708.4896,
+            "width": 75.5791,
+            "height": 11.7404
+          },
+          "anchor_x": 870.5,
+          "baseline_y": 717.882,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-subsection-poster-subsec-008",
+      "measurement_id": "measure-subsection-poster-subsec-008",
+      "layout_object_id": "text-region-measure-subsection-poster-subsec-008",
+      "parent_id": "poster-subsec-008",
+      "text_role": "subsection_title",
+      "alignment_role": "subsection_title",
+      "text": "Knowledge Tasks",
+      "bbox": {
+        "x": 872.0,
+        "y": 184.9813,
+        "width": 285.0,
+        "height": 14.1534
+      },
+      "container_bbox": {
+        "x": 872.0,
+        "y": 184.9813,
+        "width": 285.0,
+        "height": 14.1534
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 872.0,
+      "anchor_y": 196.3041,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "subsection_title",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 34,
+        "minimum_font_size_pt": 32,
+        "font_weight": 700,
+        "line_height_pt": 40.12,
+        "color_role": "subsection_accent",
+        "fill": "#244f88",
+        "measurement_source": "measure-subsection-poster-subsec-008",
+        "design_contract_version": "2.0.0",
+        "font_family_role": "sans_primary",
+        "requested_font_family": "Arial Unicode MS",
+        "font_family_candidates": [
+          "Arial Unicode MS",
+          "Noto Sans",
+          "Noto Sans CJK",
+          "DejaVu Sans",
+          "Arial",
+          "sans-serif"
+        ],
+        "resolved_font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_fallback": false,
+        "font_fallback_state": "requested_match",
+        "font_resolution_method": "fontconfig_exact_family_v1"
+      },
+      "lines": [
+        "Knowledge Tasks"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Knowledge Tasks",
+          "bbox": {
+            "x": 872.0,
+            "y": 184.9813,
+            "width": 100.9279,
+            "height": 14.1534
+          },
+          "anchor_x": 872.0,
+          "baseline_y": 196.3041,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0018-01",
+      "measurement_id": "measure-primitive-0018-01",
+      "layout_object_id": "text-region-measure-primitive-0018-01",
+      "parent_id": "primitive-0018",
+      "text_role": "caption",
+      "alignment_role": "caption",
+      "text": "PaLM-540B prompting results on HotpotQA exact match and FEVER accuracy.",
+      "bbox": {
+        "x": 872.0,
+        "y": 408.2273,
+        "width": 285.0,
+        "height": 20.1224
+      },
+      "container_bbox": {
+        "x": 872.0,
+        "y": 408.2273,
+        "width": 285.0,
+        "height": 20.1224
+      },
+      "alignment": "center",
+      "text_anchor": "middle",
+      "anchor_x": 1014.5,
+      "anchor_y": 416.2763,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "caption",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 23,
+        "minimum_font_size_pt": 20,
+        "font_weight": 400,
+        "line_height_pt": 28.52,
+        "color_role": "secondary_ink",
+        "fill": "#364152",
+        "measurement_source": "measure-primitive-0018-01",
+        "design_contract_version": "2.0.0",
+        "font_family_role": "sans_primary",
+        "requested_font_family": "Arial Unicode MS",
+        "font_family_candidates": [
+          "Arial Unicode MS",
+          "Noto Sans",
+          "Noto Sans CJK",
+          "DejaVu Sans",
+          "Arial",
+          "sans-serif"
+        ],
+        "resolved_font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_fallback": false,
+        "font_fallback_state": "requested_match",
+        "font_resolution_method": "fontconfig_exact_family_v1"
+      },
+      "lines": [
+        "PaLM-540B prompting results on HotpotQA exact match and FEVER",
+        "accuracy."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "PaLM-540B prompting results on HotpotQA exact match and FEVER",
+          "bbox": {
+            "x": 881.7568,
+            "y": 408.2273,
+            "width": 265.4864,
+            "height": 10.0612
+          },
+          "anchor_x": 1014.5,
+          "baseline_y": 416.2763,
+          "text_anchor": "middle"
+        },
+        {
+          "line_index": 2,
+          "text": "accuracy.",
+          "bbox": {
+            "x": 995.554,
+            "y": 418.2885,
+            "width": 37.8919,
+            "height": 10.0612
+          },
+          "anchor_x": 1014.5,
+          "baseline_y": 426.3375,
+          "text_anchor": "middle"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-subsection-poster-subsec-009",
+      "measurement_id": "measure-subsection-poster-subsec-009",
+      "layout_object_id": "text-region-measure-subsection-poster-subsec-009",
+      "parent_id": "poster-subsec-009",
+      "text_role": "subsection_title",
+      "alignment_role": "subsection_title",
+      "text": "Baseline Comparison",
+      "bbox": {
+        "x": 872.0,
+        "y": 437.3497,
+        "width": 285.0,
+        "height": 14.1534
+      },
+      "container_bbox": {
+        "x": 872.0,
+        "y": 437.3497,
+        "width": 285.0,
+        "height": 14.1534
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 872.0,
+      "anchor_y": 448.6725,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "subsection_title",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 34,
+        "minimum_font_size_pt": 32,
+        "font_weight": 700,
+        "line_height_pt": 40.12,
+        "color_role": "subsection_accent",
+        "fill": "#244f88",
+        "measurement_source": "measure-subsection-poster-subsec-009",
+        "design_contract_version": "2.0.0",
+        "font_family_role": "sans_primary",
+        "requested_font_family": "Arial Unicode MS",
+        "font_family_candidates": [
+          "Arial Unicode MS",
+          "Noto Sans",
+          "Noto Sans CJK",
+          "DejaVu Sans",
+          "Arial",
+          "sans-serif"
+        ],
+        "resolved_font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_fallback": false,
+        "font_fallback_state": "requested_match",
+        "font_resolution_method": "fontconfig_exact_family_v1"
+      },
+      "lines": [
+        "Baseline Comparison"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Baseline Comparison",
+          "bbox": {
+            "x": 872.0,
+            "y": 437.3497,
+            "width": 127.7426,
+            "height": 14.1534
+          },
+          "anchor_x": 872.0,
+          "baseline_y": 448.6725,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0009-01",
+      "measurement_id": "measure-primitive-0009-01",
+      "layout_object_id": "text-region-measure-primitive-0009-01",
+      "parent_id": "primitive-0009",
+      "text_role": "comparison_label",
+      "alignment_role": "comparison_label",
+      "text": "Single Mode",
+      "bbox": {
+        "x": 874.4,
+        "y": 462.9031,
+        "width": 134.2,
+        "height": 10.5833
+      },
+      "container_bbox": {
+        "x": 874.4,
+        "y": 462.9031,
+        "width": 134.2,
+        "height": 10.5833
+      },
+      "alignment": "center",
+      "text_anchor": "middle",
+      "anchor_x": 941.5,
+      "anchor_y": 471.3698,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "comparison_label",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 25,
+        "minimum_font_size_pt": 24,
+        "font_weight": 700,
+        "line_height_pt": 30.0,
+        "color_role": "subsection_accent",
+        "fill": "#244f88",
+        "measurement_source": "measure-primitive-0009-01",
+        "design_contract_version": "2.0.0",
+        "font_family_role": "sans_primary",
+        "requested_font_family": "Arial Unicode MS",
+        "font_family_candidates": [
+          "Arial Unicode MS",
+          "Noto Sans",
+          "Noto Sans CJK",
+          "DejaVu Sans",
+          "Arial",
+          "sans-serif"
+        ],
+        "resolved_font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_fallback": false,
+        "font_fallback_state": "requested_match",
+        "font_resolution_method": "fontconfig_exact_family_v1"
+      },
+      "lines": [
+        "Single Mode"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Single Mode",
+          "bbox": {
+            "x": 914.2526,
+            "y": 462.9031,
+            "width": 54.4949,
+            "height": 10.5833
+          },
+          "anchor_x": 941.5,
+          "baseline_y": 471.3698,
+          "text_anchor": "middle"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0009-02",
+      "measurement_id": "measure-primitive-0009-02",
+      "layout_object_id": "text-region-measure-primitive-0009-02",
+      "parent_id": "primitive-0009",
+      "text_role": "comparison_body",
+      "alignment_role": "comparison_body",
+      "text": "Reasoning-only and action-only baselines show complementary weaknesses.",
+      "bbox": {
+        "x": 874.4,
+        "y": 475.4864,
+        "width": 134.2,
+        "height": 33.8667
+      },
+      "container_bbox": {
+        "x": 874.4,
+        "y": 475.4864,
+        "width": 134.2,
+        "height": 33.8667
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 874.4,
+      "anchor_y": 484.5175,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "comparison_body",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 25,
+        "minimum_font_size_pt": 24,
+        "font_weight": 400,
+        "line_height_pt": 32.0,
+        "color_role": "body_ink",
+        "fill": "#1f2933",
+        "measurement_source": "measure-primitive-0009-02",
+        "design_contract_version": "2.0.0",
+        "font_family_role": "sans_primary",
+        "requested_font_family": "Arial Unicode MS",
+        "font_family_candidates": [
+          "Arial Unicode MS",
+          "Noto Sans",
+          "Noto Sans CJK",
+          "DejaVu Sans",
+          "Arial",
+          "sans-serif"
+        ],
+        "resolved_font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_fallback": false,
+        "font_fallback_state": "requested_match",
+        "font_resolution_method": "fontconfig_exact_family_v1"
+      },
+      "lines": [
+        "Reasoning-only and",
+        "action-only baselines show",
+        "complementary weaknesses."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Reasoning-only and",
+          "bbox": {
+            "x": 874.4,
+            "y": 475.4864,
+            "width": 84.5785,
+            "height": 11.2889
+          },
+          "anchor_x": 874.4,
+          "baseline_y": 484.5175,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 2,
+          "text": "action-only baselines show",
+          "bbox": {
+            "x": 874.4,
+            "y": 486.7753,
+            "width": 119.7681,
+            "height": 11.2889
+          },
+          "anchor_x": 874.4,
+          "baseline_y": 495.8064,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 3,
+          "text": "complementary weaknesses.",
+          "bbox": {
+            "x": 874.4,
+            "y": 498.0642,
+            "width": 115.5347,
+            "height": 11.2889
+          },
+          "anchor_x": 874.4,
+          "baseline_y": 507.0953,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0009-03",
+      "measurement_id": "measure-primitive-0009-03",
+      "layout_object_id": "text-region-measure-primitive-0009-03",
+      "parent_id": "primitive-0009",
+      "text_role": "comparison_label",
+      "alignment_role": "comparison_label",
+      "text": "Hybrid",
+      "bbox": {
+        "x": 1020.4,
+        "y": 462.9031,
+        "width": 134.2,
+        "height": 10.5833
+      },
+      "container_bbox": {
+        "x": 1020.4,
+        "y": 462.9031,
+        "width": 134.2,
+        "height": 10.5833
+      },
+      "alignment": "center",
+      "text_anchor": "middle",
+      "anchor_x": 1087.5,
+      "anchor_y": 471.3698,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "comparison_label",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 25,
+        "minimum_font_size_pt": 24,
+        "font_weight": 700,
+        "line_height_pt": 30.0,
+        "color_role": "subsection_accent",
+        "fill": "#244f88",
+        "measurement_source": "measure-primitive-0009-03",
+        "design_contract_version": "2.0.0",
+        "font_family_role": "sans_primary",
+        "requested_font_family": "Arial Unicode MS",
+        "font_family_candidates": [
+          "Arial Unicode MS",
+          "Noto Sans",
+          "Noto Sans CJK",
+          "DejaVu Sans",
+          "Arial",
+          "sans-serif"
+        ],
+        "resolved_font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_fallback": false,
+        "font_fallback_state": "requested_match",
+        "font_resolution_method": "fontconfig_exact_family_v1"
+      },
+      "lines": [
+        "Hybrid"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Hybrid",
+          "bbox": {
+            "x": 1072.1647,
+            "y": 462.9031,
+            "width": 30.6705,
+            "height": 10.5833
+          },
+          "anchor_x": 1087.5,
+          "baseline_y": 471.3698,
+          "text_anchor": "middle"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0009-04",
+      "measurement_id": "measure-primitive-0009-04",
+      "layout_object_id": "text-region-measure-primitive-0009-04",
+      "parent_id": "primitive-0009",
+      "text_role": "comparison_body",
+      "alignment_role": "comparison_body",
+      "text": "ReAct hybrids improve over compared single-mode baselines under evaluated tasks and budgets.",
+      "bbox": {
+        "x": 1020.4,
+        "y": 475.4864,
+        "width": 134.2,
+        "height": 45.1556
+      },
+      "container_bbox": {
+        "x": 1020.4,
+        "y": 475.4864,
+        "width": 134.2,
+        "height": 45.1556
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 1020.4,
+      "anchor_y": 484.5175,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "comparison_body",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 25,
+        "minimum_font_size_pt": 24,
+        "font_weight": 400,
+        "line_height_pt": 32.0,
+        "color_role": "body_ink",
+        "fill": "#1f2933",
+        "measurement_source": "measure-primitive-0009-04",
+        "design_contract_version": "2.0.0",
+        "font_family_role": "sans_primary",
+        "requested_font_family": "Arial Unicode MS",
+        "font_family_candidates": [
+          "Arial Unicode MS",
+          "Noto Sans",
+          "Noto Sans CJK",
+          "DejaVu Sans",
+          "Arial",
+          "sans-serif"
+        ],
+        "resolved_font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_fallback": false,
+        "font_fallback_state": "requested_match",
+        "font_resolution_method": "fontconfig_exact_family_v1"
+      },
+      "lines": [
+        "ReAct hybrids improve over",
+        "compared single-mode",
+        "baselines under evaluated",
+        "tasks and budgets."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "ReAct hybrids improve over",
+          "bbox": {
+            "x": 1020.4,
+            "y": 475.4864,
+            "width": 120.3854,
+            "height": 11.2889
+          },
+          "anchor_x": 1020.4,
+          "baseline_y": 484.5175,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 2,
+          "text": "compared single-mode",
+          "bbox": {
+            "x": 1020.4,
+            "y": 486.7753,
+            "width": 93.0451,
+            "height": 11.2889
+          },
+          "anchor_x": 1020.4,
+          "baseline_y": 495.8064,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 3,
+          "text": "baselines under evaluated",
+          "bbox": {
+            "x": 1020.4,
+            "y": 498.0642,
+            "width": 115.3583,
+            "height": 11.2889
+          },
+          "anchor_x": 1020.4,
+          "baseline_y": 507.0953,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 4,
+          "text": "tasks and budgets.",
+          "bbox": {
+            "x": 1020.4,
+            "y": 509.3531,
+            "width": 80.3451,
+            "height": 11.2889
+          },
+          "anchor_x": 1020.4,
+          "baseline_y": 518.3842,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-subsection-poster-subsec-010",
+      "measurement_id": "measure-subsection-poster-subsec-010",
+      "layout_object_id": "text-region-measure-subsection-poster-subsec-010",
+      "parent_id": "poster-subsec-010",
+      "text_role": "subsection_title",
+      "alignment_role": "subsection_title",
+      "text": "What Evidence Shows",
+      "bbox": {
+        "x": 872.0,
+        "y": 533.542,
+        "width": 285.0,
+        "height": 14.1534
+      },
+      "container_bbox": {
+        "x": 872.0,
+        "y": 533.542,
+        "width": 285.0,
+        "height": 14.1534
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 872.0,
+      "anchor_y": 544.8648,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "subsection_title",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 34,
+        "minimum_font_size_pt": 32,
+        "font_weight": 700,
+        "line_height_pt": 40.12,
+        "color_role": "subsection_accent",
+        "fill": "#244f88",
+        "measurement_source": "measure-subsection-poster-subsec-010",
+        "design_contract_version": "2.0.0",
+        "font_family_role": "sans_primary",
+        "requested_font_family": "Arial Unicode MS",
+        "font_family_candidates": [
+          "Arial Unicode MS",
+          "Noto Sans",
+          "Noto Sans CJK",
+          "DejaVu Sans",
+          "Arial",
+          "sans-serif"
+        ],
+        "resolved_font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_fallback": false,
+        "font_fallback_state": "requested_match",
+        "font_resolution_method": "fontconfig_exact_family_v1"
+      },
+      "lines": [
+        "What Evidence Shows"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "What Evidence Shows",
+          "bbox": {
+            "x": 872.0,
+            "y": 533.542,
+            "width": 126.6253,
+            "height": 14.1534
+          },
+          "anchor_x": 872.0,
+          "baseline_y": 544.8648,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0010-01",
+      "measurement_id": "measure-primitive-0010-01",
+      "layout_object_id": "text-region-measure-primitive-0010-01",
+      "parent_id": "primitive-0010",
+      "text_role": "evidence_interpretation",
+      "alignment_role": "evidence_interpretation",
+      "text": "Reported results support interleaving reasoning and action on evaluated knowledge and interactive tasks, not universal superiority.",
+      "bbox": {
+        "x": 872.4,
+        "y": 557.5954,
+        "width": 284.2,
+        "height": 35.7717
+      },
+      "container_bbox": {
+        "x": 872.4,
+        "y": 557.5954,
+        "width": 284.2,
+        "height": 35.7717
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 872.4,
+      "anchor_y": 567.1345,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "evidence_interpretation",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 26,
+        "minimum_font_size_pt": 25,
+        "font_weight": 400,
+        "line_height_pt": 33.8,
+        "color_role": "body_ink",
+        "fill": "#1f2933",
+        "measurement_source": "measure-primitive-0010-01",
+        "design_contract_version": "2.0.0",
+        "font_family_role": "sans_primary",
+        "requested_font_family": "Arial Unicode MS",
+        "font_family_candidates": [
+          "Arial Unicode MS",
+          "Noto Sans",
+          "Noto Sans CJK",
+          "DejaVu Sans",
+          "Arial",
+          "sans-serif"
+        ],
+        "resolved_font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_fallback": false,
+        "font_fallback_state": "requested_match",
+        "font_resolution_method": "fontconfig_exact_family_v1"
+      },
+      "lines": [
+        "Reported results support interleaving reasoning and action",
+        "on evaluated knowledge and interactive tasks, not universal",
+        "superiority."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Reported results support interleaving reasoning and action",
+          "bbox": {
+            "x": 872.4,
+            "y": 557.5954,
+            "width": 276.8177,
+            "height": 11.9239
+          },
+          "anchor_x": 872.4,
+          "baseline_y": 567.1345,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 2,
+          "text": "on evaluated knowledge and interactive tasks, not universal",
+          "bbox": {
+            "x": 872.4,
+            "y": 569.5193,
+            "width": 277.0011,
+            "height": 11.9239
+          },
+          "anchor_x": 872.4,
+          "baseline_y": 579.0584,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 3,
+          "text": "superiority.",
+          "bbox": {
+            "x": 872.4,
+            "y": 581.4432,
+            "width": 57.6933,
+            "height": 11.9239
+          },
+          "anchor_x": 872.4,
+          "baseline_y": 590.9823,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0010-02",
+      "measurement_id": "measure-primitive-0010-02",
+      "layout_object_id": "text-region-measure-primitive-0010-02",
+      "parent_id": "primitive-0010",
+      "text_role": "body",
+      "alignment_role": "body",
+      "text": "HotpotQA, FEVER, ALFWorld, and WebShop evaluations",
+      "bbox": {
+        "x": 872.4,
+        "y": 595.3671,
+        "width": 284.2,
+        "height": 11.9239
+      },
+      "container_bbox": {
+        "x": 872.4,
+        "y": 595.3671,
+        "width": 284.2,
+        "height": 11.9239
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 872.4,
+      "anchor_y": 604.9062,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "body",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 26,
+        "minimum_font_size_pt": 25,
+        "font_weight": 400,
+        "line_height_pt": 33.8,
+        "color_role": "body_ink",
+        "fill": "#1f2933",
+        "measurement_source": "measure-primitive-0010-02",
+        "design_contract_version": "2.0.0",
+        "font_family_role": "sans_primary",
+        "requested_font_family": "Arial Unicode MS",
+        "font_family_candidates": [
+          "Arial Unicode MS",
+          "Noto Sans",
+          "Noto Sans CJK",
+          "DejaVu Sans",
+          "Arial",
+          "sans-serif"
+        ],
+        "resolved_font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_fallback": false,
+        "font_fallback_state": "requested_match",
+        "font_resolution_method": "fontconfig_exact_family_v1"
+      },
+      "lines": [
+        "HotpotQA, FEVER, ALFWorld, and WebShop evaluations"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "HotpotQA, FEVER, ALFWorld, and WebShop evaluations",
+          "bbox": {
+            "x": 872.4,
+            "y": 595.3671,
+            "width": 248.2003,
+            "height": 11.9239
+          },
+          "anchor_x": 872.4,
+          "baseline_y": 604.9062,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0010-03",
+      "measurement_id": "measure-primitive-0010-03",
+      "layout_object_id": "text-region-measure-primitive-0010-03",
+      "parent_id": "primitive-0010",
+      "text_role": "body",
+      "alignment_role": "body",
+      "text": "Reported prompting and sample-budget settings",
+      "bbox": {
+        "x": 872.4,
+        "y": 609.291,
+        "width": 284.2,
+        "height": 11.9239
+      },
+      "container_bbox": {
+        "x": 872.4,
+        "y": 609.291,
+        "width": 284.2,
+        "height": 11.9239
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 872.4,
+      "anchor_y": 618.8301,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "body",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 26,
+        "minimum_font_size_pt": 25,
+        "font_weight": 400,
+        "line_height_pt": 33.8,
+        "color_role": "body_ink",
+        "fill": "#1f2933",
+        "measurement_source": "measure-primitive-0010-03",
+        "design_contract_version": "2.0.0",
+        "font_family_role": "sans_primary",
+        "requested_font_family": "Arial Unicode MS",
+        "font_family_candidates": [
+          "Arial Unicode MS",
+          "Noto Sans",
+          "Noto Sans CJK",
+          "DejaVu Sans",
+          "Arial",
+          "sans-serif"
+        ],
+        "resolved_font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_fallback": false,
+        "font_fallback_state": "requested_match",
+        "font_resolution_method": "fontconfig_exact_family_v1"
+      },
+      "lines": [
+        "Reported prompting and sample-budget settings"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Reported prompting and sample-budget settings",
+          "bbox": {
+            "x": 872.4,
+            "y": 609.291,
+            "width": 215.9141,
+            "height": 11.9239
+          },
+          "anchor_x": 872.4,
+          "baseline_y": 618.8301,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-subsection-poster-subsec-011",
+      "measurement_id": "measure-subsection-poster-subsec-011",
+      "layout_object_id": "text-region-measure-subsection-poster-subsec-011",
+      "parent_id": "poster-subsec-011",
+      "text_role": "subsection_title",
+      "alignment_role": "subsection_title",
+      "text": "Failure Modes",
+      "bbox": {
+        "x": 32.0,
+        "y": 513.6257,
+        "width": 276.0,
+        "height": 14.1534
+      },
+      "container_bbox": {
+        "x": 32.0,
+        "y": 513.6257,
+        "width": 276.0,
+        "height": 14.1534
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 32.0,
+      "anchor_y": 524.9485,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "subsection_title",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 34,
+        "minimum_font_size_pt": 32,
+        "font_weight": 700,
+        "line_height_pt": 40.12,
+        "color_role": "subsection_accent",
+        "fill": "#244f88",
+        "measurement_source": "measure-subsection-poster-subsec-011",
+        "design_contract_version": "2.0.0",
+        "font_family_role": "sans_primary",
+        "requested_font_family": "Arial Unicode MS",
+        "font_family_candidates": [
+          "Arial Unicode MS",
+          "Noto Sans",
+          "Noto Sans CJK",
+          "DejaVu Sans",
+          "Arial",
+          "sans-serif"
+        ],
+        "resolved_font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_fallback": false,
+        "font_fallback_state": "requested_match",
+        "font_resolution_method": "fontconfig_exact_family_v1"
+      },
+      "lines": [
+        "Failure Modes"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Failure Modes",
+          "bbox": {
+            "x": 32.0,
+            "y": 513.6257,
+            "width": 87.5205,
+            "height": 14.1534
+          },
+          "anchor_x": 32.0,
+          "baseline_y": 524.9485,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0019-01",
+      "measurement_id": "measure-primitive-0019-01",
+      "layout_object_id": "text-region-measure-primitive-0019-01",
+      "parent_id": "primitive-0019",
+      "text_role": "caption",
+      "alignment_role": "caption",
+      "text": "Human-coded success and failure categories for ReAct and CoT on HotpotQA.",
+      "bbox": {
+        "x": 32.0,
+        "y": 587.3444,
+        "width": 276.0,
+        "height": 20.1224
+      },
+      "container_bbox": {
+        "x": 32.0,
+        "y": 587.3444,
+        "width": 276.0,
+        "height": 20.1224
+      },
+      "alignment": "center",
+      "text_anchor": "middle",
+      "anchor_x": 170.0,
+      "anchor_y": 595.3934,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "caption",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 23,
+        "minimum_font_size_pt": 20,
+        "font_weight": 400,
+        "line_height_pt": 28.52,
+        "color_role": "secondary_ink",
+        "fill": "#364152",
+        "measurement_source": "measure-primitive-0019-01",
+        "design_contract_version": "2.0.0",
+        "font_family_role": "sans_primary",
+        "requested_font_family": "Arial Unicode MS",
+        "font_family_candidates": [
+          "Arial Unicode MS",
+          "Noto Sans",
+          "Noto Sans CJK",
+          "DejaVu Sans",
+          "Arial",
+          "sans-serif"
+        ],
+        "resolved_font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_fallback": false,
+        "font_fallback_state": "requested_match",
+        "font_resolution_method": "fontconfig_exact_family_v1"
+      },
+      "lines": [
+        "Human-coded success and failure categories for ReAct and CoT on",
+        "HotpotQA."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Human-coded success and failure categories for ReAct and CoT on",
+          "bbox": {
+            "x": 37.3785,
+            "y": 587.3444,
+            "width": 265.243,
+            "height": 10.0612
+          },
+          "anchor_x": 170.0,
+          "baseline_y": 595.3934,
+          "text_anchor": "middle"
+        },
+        {
+          "line_index": 2,
+          "text": "HotpotQA.",
+          "bbox": {
+            "x": 149.5935,
+            "y": 597.4056,
+            "width": 40.8129,
+            "height": 10.0612
+          },
+          "anchor_x": 170.0,
+          "baseline_y": 605.4546,
+          "text_anchor": "middle"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0020-01",
+      "measurement_id": "measure-primitive-0020-01",
+      "layout_object_id": "text-region-measure-primitive-0020-01",
+      "parent_id": "primitive-0020",
+      "text_role": "annotation",
+      "alignment_role": "annotation",
+      "text": "Failure rows: ReAct retains reasoning and search errors despite different hallucination behavior from CoT.",
+      "bbox": {
+        "x": 32.4,
+        "y": 616.8668,
+        "width": 275.2,
+        "height": 19.2476
+      },
+      "container_bbox": {
+        "x": 32.4,
+        "y": 616.8668,
+        "width": 275.2,
+        "height": 19.2476
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 32.4,
+      "anchor_y": 624.5658,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "annotation",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 22,
+        "minimum_font_size_pt": 20,
+        "font_weight": 400,
+        "line_height_pt": 27.28,
+        "color_role": "secondary_ink",
+        "fill": "#364152",
+        "measurement_source": "measure-primitive-0020-01",
+        "design_contract_version": "2.0.0",
+        "font_family_role": "sans_primary",
+        "requested_font_family": "Arial Unicode MS",
+        "font_family_candidates": [
+          "Arial Unicode MS",
+          "Noto Sans",
+          "Noto Sans CJK",
+          "DejaVu Sans",
+          "Arial",
+          "sans-serif"
+        ],
+        "resolved_font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_fallback": false,
+        "font_fallback_state": "requested_match",
+        "font_resolution_method": "fontconfig_exact_family_v1"
+      },
+      "lines": [
+        "Failure rows: ReAct retains reasoning and search errors despite",
+        "different hallucination behavior from CoT."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Failure rows: ReAct retains reasoning and search errors despite",
+          "bbox": {
+            "x": 32.4,
+            "y": 616.8668,
+            "width": 252.3137,
+            "height": 9.6238
+          },
+          "anchor_x": 32.4,
+          "baseline_y": 624.5658,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 2,
+          "text": "different hallucination behavior from CoT.",
+          "bbox": {
+            "x": 32.4,
+            "y": 626.4906,
+            "width": 169.8907,
+            "height": 9.6238
+          },
+          "anchor_x": 32.4,
+          "baseline_y": 634.1896,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-subsection-poster-subsec-012",
+      "measurement_id": "measure-subsection-poster-subsec-012",
+      "layout_object_id": "text-region-measure-subsection-poster-subsec-012",
+      "parent_id": "poster-subsec-012",
+      "text_role": "subsection_title",
+      "alignment_role": "subsection_title",
+      "text": "Human Correction",
+      "bbox": {
+        "x": 32.0,
+        "y": 648.5144,
+        "width": 276.0,
+        "height": 14.1534
+      },
+      "container_bbox": {
+        "x": 32.0,
+        "y": 648.5144,
+        "width": 276.0,
+        "height": 14.1534
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 32.0,
+      "anchor_y": 659.8372,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "subsection_title",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 34,
+        "minimum_font_size_pt": 32,
+        "font_weight": 700,
+        "line_height_pt": 40.12,
+        "color_role": "subsection_accent",
+        "fill": "#244f88",
+        "measurement_source": "measure-subsection-poster-subsec-012",
+        "design_contract_version": "2.0.0",
+        "font_family_role": "sans_primary",
+        "requested_font_family": "Arial Unicode MS",
+        "font_family_candidates": [
+          "Arial Unicode MS",
+          "Noto Sans",
+          "Noto Sans CJK",
+          "DejaVu Sans",
+          "Arial",
+          "sans-serif"
+        ],
+        "resolved_font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_fallback": false,
+        "font_fallback_state": "requested_match",
+        "font_resolution_method": "fontconfig_exact_family_v1"
+      },
+      "lines": [
+        "Human Correction"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Human Correction",
+          "bbox": {
+            "x": 32.0,
+            "y": 648.5144,
+            "width": 107.6315,
+            "height": 14.1534
+          },
+          "anchor_x": 32.0,
+          "baseline_y": 659.8372,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0012-01",
+      "measurement_id": "measure-primitive-0012-01",
+      "layout_object_id": "text-region-measure-primitive-0012-01",
+      "parent_id": "primitive-0012",
+      "text_role": "bullet",
+      "alignment_role": "bullet",
+      "text": "Visible trajectories expose where agent reasoning or action failed.",
+      "bbox": {
+        "x": 30.5,
+        "y": 670.6678,
+        "width": 279.0,
+        "height": 23.4809
+      },
+      "container_bbox": {
+        "x": 30.5,
+        "y": 670.6678,
+        "width": 279.0,
+        "height": 23.4809
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 30.5,
+      "anchor_y": 680.0602,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "bullet",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 26,
+        "minimum_font_size_pt": 25,
+        "font_weight": 400,
+        "line_height_pt": 33.28,
+        "color_role": "body_ink",
+        "fill": "#1f2933",
+        "measurement_source": "measure-primitive-0012-01",
+        "design_contract_version": "2.0.0",
+        "font_family_role": "sans_primary",
+        "requested_font_family": "Arial Unicode MS",
+        "font_family_candidates": [
+          "Arial Unicode MS",
+          "Noto Sans",
+          "Noto Sans CJK",
+          "DejaVu Sans",
+          "Arial",
+          "sans-serif"
+        ],
+        "resolved_font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_fallback": false,
+        "font_fallback_state": "requested_match",
+        "font_resolution_method": "fontconfig_exact_family_v1"
+      },
+      "lines": [
+        "Visible trajectories expose where agent reasoning or",
+        "action failed."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Visible trajectories expose where agent reasoning or",
+          "bbox": {
+            "x": 30.5,
+            "y": 670.6678,
+            "width": 247.0997,
+            "height": 11.7404
+          },
+          "anchor_x": 30.5,
+          "baseline_y": 680.0602,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 2,
+          "text": "action failed.",
+          "bbox": {
+            "x": 30.5,
+            "y": 682.4082,
+            "width": 65.6731,
+            "height": 11.7404
+          },
+          "anchor_x": 30.5,
+          "baseline_y": 691.8006,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0012-02",
+      "measurement_id": "measure-primitive-0012-02",
+      "layout_object_id": "text-region-measure-primitive-0012-02",
+      "parent_id": "primitive-0012",
+      "text_role": "bullet",
+      "alignment_role": "bullet",
+      "text": "Inspectable steps support human correction and grounded tool use.",
+      "bbox": {
+        "x": 30.5,
+        "y": 696.6487,
+        "width": 279.0,
+        "height": 23.4809
+      },
+      "container_bbox": {
+        "x": 30.5,
+        "y": 696.6487,
+        "width": 279.0,
+        "height": 23.4809
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 30.5,
+      "anchor_y": 706.0411,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "bullet",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 26,
+        "minimum_font_size_pt": 25,
+        "font_weight": 400,
+        "line_height_pt": 33.28,
+        "color_role": "body_ink",
+        "fill": "#1f2933",
+        "measurement_source": "measure-primitive-0012-02",
+        "design_contract_version": "2.0.0",
+        "font_family_role": "sans_primary",
+        "requested_font_family": "Arial Unicode MS",
+        "font_family_candidates": [
+          "Arial Unicode MS",
+          "Noto Sans",
+          "Noto Sans CJK",
+          "DejaVu Sans",
+          "Arial",
+          "sans-serif"
+        ],
+        "resolved_font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_fallback": false,
+        "font_fallback_state": "requested_match",
+        "font_resolution_method": "fontconfig_exact_family_v1"
+      },
+      "lines": [
+        "Inspectable steps support human correction and grounded",
+        "tool use."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Inspectable steps support human correction and grounded",
+          "bbox": {
+            "x": 30.5,
+            "y": 696.6487,
+            "width": 261.9587,
+            "height": 11.7404
+          },
+          "anchor_x": 30.5,
+          "baseline_y": 706.0411,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 2,
+          "text": "tool use.",
+          "bbox": {
+            "x": 30.5,
+            "y": 708.3891,
+            "width": 40.9081,
+            "height": 11.7404
+          },
+          "anchor_x": 30.5,
+          "baseline_y": 717.7815,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-subsection-poster-subsec-013",
+      "measurement_id": "measure-subsection-poster-subsec-013",
+      "layout_object_id": "text-region-measure-subsection-poster-subsec-013",
+      "parent_id": "poster-subsec-013",
+      "text_role": "subsection_title",
+      "alignment_role": "subsection_title",
+      "text": "Scope & Limitations",
+      "bbox": {
+        "x": 32.0,
+        "y": 731.6296,
+        "width": 276.0,
+        "height": 14.1534
+      },
+      "container_bbox": {
+        "x": 32.0,
+        "y": 731.6296,
+        "width": 276.0,
+        "height": 14.1534
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 32.0,
+      "anchor_y": 742.9524,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "subsection_title",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 34,
+        "minimum_font_size_pt": 32,
+        "font_weight": 700,
+        "line_height_pt": 40.12,
+        "color_role": "subsection_accent",
+        "fill": "#244f88",
+        "measurement_source": "measure-subsection-poster-subsec-013",
+        "design_contract_version": "2.0.0",
+        "font_family_role": "sans_primary",
+        "requested_font_family": "Arial Unicode MS",
+        "font_family_candidates": [
+          "Arial Unicode MS",
+          "Noto Sans",
+          "Noto Sans CJK",
+          "DejaVu Sans",
+          "Arial",
+          "sans-serif"
+        ],
+        "resolved_font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_fallback": false,
+        "font_fallback_state": "requested_match",
+        "font_resolution_method": "fontconfig_exact_family_v1"
+      },
+      "lines": [
+        "Scope & Limitations"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Scope & Limitations",
+          "bbox": {
+            "x": 32.0,
+            "y": 731.6296,
+            "width": 124.6391,
+            "height": 14.1534
+          },
+          "anchor_x": 32.0,
+          "baseline_y": 742.9524,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0013-01",
+      "measurement_id": "measure-primitive-0013-01",
+      "layout_object_id": "text-region-measure-primitive-0013-01",
+      "parent_id": "primitive-0013",
+      "text_role": "evidence_interpretation",
+      "alignment_role": "evidence_interpretation",
+      "text": "ReAct retains reasoning and retrieval failures; interleaving does not eliminate errors.",
+      "bbox": {
+        "x": 32.4,
+        "y": 755.683,
+        "width": 275.2,
+        "height": 23.8478
+      },
+      "container_bbox": {
+        "x": 32.4,
+        "y": 755.683,
+        "width": 275.2,
+        "height": 23.8478
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 32.4,
+      "anchor_y": 765.2221,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "evidence_interpretation",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 26,
+        "minimum_font_size_pt": 25,
+        "font_weight": 400,
+        "line_height_pt": 33.8,
+        "color_role": "body_ink",
+        "fill": "#1f2933",
+        "measurement_source": "measure-primitive-0013-01",
+        "design_contract_version": "2.0.0",
+        "font_family_role": "sans_primary",
+        "requested_font_family": "Arial Unicode MS",
+        "font_family_candidates": [
+          "Arial Unicode MS",
+          "Noto Sans",
+          "Noto Sans CJK",
+          "DejaVu Sans",
+          "Arial",
+          "sans-serif"
+        ],
+        "resolved_font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_fallback": false,
+        "font_fallback_state": "requested_match",
+        "font_resolution_method": "fontconfig_exact_family_v1"
+      },
+      "lines": [
+        "ReAct retains reasoning and retrieval failures;",
+        "interleaving does not eliminate errors."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "ReAct retains reasoning and retrieval failures;",
+          "bbox": {
+            "x": 32.4,
+            "y": 755.683,
+            "width": 223.6188,
+            "height": 11.9239
+          },
+          "anchor_x": 32.4,
+          "baseline_y": 765.2221,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 2,
+          "text": "interleaving does not eliminate errors.",
+          "bbox": {
+            "x": 32.4,
+            "y": 767.6069,
+            "width": 183.7196,
+            "height": 11.9239
+          },
+          "anchor_x": 32.4,
+          "baseline_y": 777.146,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0013-02",
+      "measurement_id": "measure-primitive-0013-02",
+      "layout_object_id": "text-region-measure-primitive-0013-02",
+      "parent_id": "primitive-0013",
+      "text_role": "body",
+      "alignment_role": "body",
+      "text": "Claims cover only evaluated tasks, prompting setups, and sample budgets.",
+      "bbox": {
+        "x": 32.4,
+        "y": 781.5308,
+        "width": 275.2,
+        "height": 23.8478
+      },
+      "container_bbox": {
+        "x": 32.4,
+        "y": 781.5308,
+        "width": 275.2,
+        "height": 23.8478
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 32.4,
+      "anchor_y": 791.0699,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "body",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 26,
+        "minimum_font_size_pt": 25,
+        "font_weight": 400,
+        "line_height_pt": 33.8,
+        "color_role": "body_ink",
+        "fill": "#1f2933",
+        "measurement_source": "measure-primitive-0013-02",
+        "design_contract_version": "2.0.0",
+        "font_family_role": "sans_primary",
+        "requested_font_family": "Arial Unicode MS",
+        "font_family_candidates": [
+          "Arial Unicode MS",
+          "Noto Sans",
+          "Noto Sans CJK",
+          "DejaVu Sans",
+          "Arial",
+          "sans-serif"
+        ],
+        "resolved_font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_fallback": false,
+        "font_fallback_state": "requested_match",
+        "font_resolution_method": "fontconfig_exact_family_v1"
+      },
+      "lines": [
+        "Claims cover only evaluated tasks, prompting setups, and",
+        "sample budgets."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Claims cover only evaluated tasks, prompting setups, and",
+          "bbox": {
+            "x": 32.4,
+            "y": 781.5308,
+            "width": 261.5001,
+            "height": 11.9239
+          },
+          "anchor_x": 32.4,
+          "baseline_y": 791.0699,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 2,
+          "text": "sample budgets.",
+          "bbox": {
+            "x": 32.4,
+            "y": 793.4547,
+            "width": 70.6261,
+            "height": 11.9239
+          },
+          "anchor_x": 32.4,
+          "baseline_y": 802.9938,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-subsection-poster-subsec-014",
+      "measurement_id": "measure-subsection-poster-subsec-014",
+      "layout_object_id": "text-region-measure-subsection-poster-subsec-014",
+      "parent_id": "poster-subsec-014",
+      "text_role": "subsection_title",
+      "alignment_role": "subsection_title",
+      "text": "Takeaway",
+      "bbox": {
+        "x": 872.0,
+        "y": 745.7301,
+        "width": 285.0,
+        "height": 14.1534
+      },
+      "container_bbox": {
+        "x": 872.0,
+        "y": 745.7301,
+        "width": 285.0,
+        "height": 14.1534
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 872.0,
+      "anchor_y": 757.0529,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "subsection_title",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 34,
+        "minimum_font_size_pt": 32,
+        "font_weight": 700,
+        "line_height_pt": 40.12,
+        "color_role": "subsection_accent",
+        "fill": "#244f88",
+        "measurement_source": "measure-subsection-poster-subsec-014",
+        "design_contract_version": "2.0.0",
+        "font_family_role": "sans_primary",
+        "requested_font_family": "Arial Unicode MS",
+        "font_family_candidates": [
+          "Arial Unicode MS",
+          "Noto Sans",
+          "Noto Sans CJK",
+          "DejaVu Sans",
+          "Arial",
+          "sans-serif"
+        ],
+        "resolved_font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_fallback": false,
+        "font_fallback_state": "requested_match",
+        "font_resolution_method": "fontconfig_exact_family_v1"
+      },
+      "lines": [
+        "Takeaway"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Takeaway",
+          "bbox": {
+            "x": 872.0,
+            "y": 745.7301,
+            "width": 55.1193,
+            "height": 14.1534
+          },
+          "anchor_x": 872.0,
+          "baseline_y": 757.0529,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0014-01",
+      "measurement_id": "measure-primitive-0014-01",
+      "layout_object_id": "text-region-measure-primitive-0014-01",
+      "parent_id": "primitive-0014",
+      "text_role": "takeaway",
+      "alignment_role": "takeaway",
+      "text": "ReAct grounds reasoning in environment interaction, improving evaluated performance while preserving inspectable failures.",
+      "bbox": {
+        "x": 872.4,
+        "y": 769.7835,
+        "width": 284.2,
+        "height": 36.7453
+      },
+      "container_bbox": {
+        "x": 872.4,
+        "y": 769.7835,
+        "width": 284.2,
+        "height": 36.7453
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 872.4,
+      "anchor_y": 779.5823,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "takeaway",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 28,
+        "minimum_font_size_pt": 26,
+        "font_weight": 700,
+        "line_height_pt": 34.72,
+        "color_role": "body_ink",
+        "fill": "#1f2933",
+        "measurement_source": "measure-primitive-0014-01",
+        "design_contract_version": "2.0.0",
+        "font_family_role": "sans_primary",
+        "requested_font_family": "Arial Unicode MS",
+        "font_family_candidates": [
+          "Arial Unicode MS",
+          "Noto Sans",
+          "Noto Sans CJK",
+          "DejaVu Sans",
+          "Arial",
+          "sans-serif"
+        ],
+        "resolved_font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_fallback": false,
+        "font_fallback_state": "requested_match",
+        "font_resolution_method": "fontconfig_exact_family_v1"
+      },
+      "lines": [
+        "ReAct grounds reasoning in environment interaction,",
+        "improving evaluated performance while preserving",
+        "inspectable failures."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "ReAct grounds reasoning in environment interaction,",
+          "bbox": {
+            "x": 872.4,
+            "y": 769.7835,
+            "width": 271.3317,
+            "height": 12.2484
+          },
+          "anchor_x": 872.4,
+          "baseline_y": 779.5823,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 2,
+          "text": "improving evaluated performance while preserving",
+          "bbox": {
+            "x": 872.4,
+            "y": 782.0319,
+            "width": 256.4054,
+            "height": 12.2484
+          },
+          "anchor_x": 872.4,
+          "baseline_y": 791.8307,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 3,
+          "text": "inspectable failures.",
+          "bbox": {
+            "x": 872.4,
+            "y": 794.2804,
+            "width": 111.8451,
+            "height": 12.2484
+          },
+          "anchor_x": 872.4,
+          "baseline_y": 804.0791,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    }
+  ],
+  "status": "placed",
+  "issues": [],
+  "quality": {
+    "status": "complete",
+    "measurement_line_breaks_preserved": true,
+    "font_sizes_preserved": true,
+    "layout_bbox_changed": false,
+    "text_block_count": 56,
+    "overflow_count": 0
+  }
+}

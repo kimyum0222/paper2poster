@@ -1,0 +1,257 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.hierarchical_render_report",
+  "schema_version": "2.0.0",
+  "profile": "svg_flow_hierarchical",
+  "document_id": "sha256:1e0651b6810ecba34a3dbc5b5b0209226f889004607c1f203540a48d64e5a93a",
+  "validator_version": "2.0.0",
+  "status": "passed",
+  "valid": true,
+  "checks": {
+    "manifest_schema": {
+      "status": "passed",
+      "error_count": 0,
+      "details": {}
+    },
+    "manifest_identity_and_rule": {
+      "status": "passed",
+      "error_count": 0,
+      "details": {}
+    },
+    "direct_input_hash_chain": {
+      "status": "passed",
+      "error_count": 0,
+      "details": {
+        "input_count": 12
+      }
+    },
+    "build_geometry_text_runtime_provenance": {
+      "status": "passed",
+      "error_count": 0,
+      "details": {}
+    },
+    "poster_hash_and_xml_safety": {
+      "status": "passed",
+      "error_count": 0,
+      "details": {}
+    },
+    "upstream_phase_gates": {
+      "status": "passed",
+      "error_count": 0,
+      "details": {}
+    },
+    "svg_identity_and_ids": {
+      "status": "passed",
+      "error_count": 0,
+      "details": {
+        "element_count": 380,
+        "element_id_count": 362
+      }
+    },
+    "runtime_skeleton_preservation": {
+      "status": "passed",
+      "error_count": 0,
+      "details": {}
+    },
+    "placeholder_coverage_and_single_consumption": {
+      "status": "passed",
+      "error_count": 0,
+      "details": {
+        "placeholder_count": 124
+      }
+    },
+    "hierarchy_and_primitive_counts": {
+      "status": "passed",
+      "error_count": 0,
+      "details": {
+        "macro_sections": 4,
+        "subsections": 12,
+        "primitives": 24,
+        "visuals": 4,
+        "captions": 4,
+        "annotations": 3
+      }
+    },
+    "primitive_payload_cardinality": {
+      "status": "passed",
+      "error_count": 0,
+      "details": {}
+    },
+    "text_content_grounding_geometry_typography": {
+      "status": "passed",
+      "error_count": 0,
+      "details": {
+        "text_block_count": 52
+      }
+    },
+    "header_typography_and_no_legacy_patch": {
+      "status": "passed",
+      "error_count": 0,
+      "details": {
+        "poster_title": 96.0,
+        "authors": 72.0
+      }
+    },
+    "design_tokens_and_palette": {
+      "status": "passed",
+      "error_count": 0,
+      "details": {}
+    },
+    "no_new_cards_and_bullet_markers": {
+      "status": "passed",
+      "error_count": 0,
+      "details": {
+        "bullet_marker_count": 7,
+        "renderer_added_surface_count": 0
+      }
+    },
+    "asset_hash_media_dimensions_geometry_semantics": {
+      "status": "passed",
+      "error_count": 0,
+      "details": {
+        "embedded_image_count": 4
+      }
+    },
+    "caption_annotation_interpretation_separation": {
+      "status": "passed",
+      "error_count": 0,
+      "details": {
+        "figure_caption": 4,
+        "figure_annotation": 3,
+        "evidence_interpretation": 2,
+        "caption_visual_cardinality": {
+          "fig-0001": 1,
+          "fig-0002": 1,
+          "fig-0004": 1,
+          "tbl-0003": 1
+        },
+        "annotation_visual_cardinality": {
+          "fig-0001": 1,
+          "fig-0002": 1,
+          "fig-0004": 1
+        }
+      }
+    },
+    "layout_canvas_parent_sibling_header_bundle_geometry": {
+      "status": "passed",
+      "error_count": 0,
+      "details": {}
+    },
+    "painted_bounds_and_existing_strokes": {
+      "status": "passed",
+      "error_count": 0,
+      "details": {
+        "stroke_element_count": 27,
+        "immutable_source_stroke_overflow_count": 3,
+        "renderer_added_stroke_count": 0
+      }
+    },
+    "crop_warning_policy": {
+      "status": "passed",
+      "error_count": 0,
+      "details": {
+        "crop_warning_count": 0
+      }
+    },
+    "phase_boundary_and_self_containment": {
+      "status": "passed",
+      "error_count": 0,
+      "details": {}
+    },
+    "output_element_text_image_group_counts": {
+      "status": "passed",
+      "error_count": 0,
+      "details": {
+        "svg_element_count": 380,
+        "svg_element_id_count": 362,
+        "svg_group_count": 190,
+        "svg_text_element_count": 76,
+        "svg_image_element_count": 4,
+        "placeholder_count": 124,
+        "populated_placeholder_count": 56,
+        "structural_placeholder_count": 68,
+        "text_block_count": 52,
+        "text_line_count": 76,
+        "embedded_image_count": 4,
+        "bullet_marker_count": 7,
+        "renderer_added_surface_count": 0,
+        "renderer_added_stroke_count": 0
+      }
+    }
+  },
+  "metrics": {
+    "poster_sha256": "abbb5e60d1caf4f6c2983c736fe72733e208a7e8c61f59da93747e11924a6d19",
+    "element_count": 380,
+    "element_id_count": 362,
+    "placeholder_count": 124,
+    "rendered_group_count": 56,
+    "text_block_count": 52,
+    "text_line_count": 76,
+    "embedded_image_count": 4,
+    "bullet_marker_count": 7,
+    "macro_section_count": 4,
+    "subsection_count": 12,
+    "primitive_count": 24,
+    "runtime_skeleton_sha256": "7d8b1d5f1d3670c7c9fcfc19fffe4712409b02a1b9d44e760787b37b9f1b1ef7",
+    "runtime_source_skeleton_sha256": "7d8b1d5f1d3670c7c9fcfc19fffe4712409b02a1b9d44e760787b37b9f1b1ef7",
+    "crop_warning_count": 0
+  },
+  "errors": [],
+  "warnings": [
+    {
+      "code": "SOURCE_OWNED_STROKE_PAINTED_BOUNDS",
+      "severity": "warning",
+      "message": "Immutable blue-v2 column strokes extend 0.75 unit past the A0 bottom edge; Phase 4A preserved the validated runtime skeleton and added no strokes.",
+      "elements": [
+        {
+          "element_id": null,
+          "column_id": "column-left",
+          "painted_bbox": {
+            "x": 19.25,
+            "y": 144.25,
+            "width": 331.5,
+            "height": 697.5
+          }
+        },
+        {
+          "element_id": null,
+          "column_id": "column-center",
+          "painted_bbox": {
+            "x": 359.25,
+            "y": 144.25,
+            "width": 491.5,
+            "height": 697.5
+          }
+        },
+        {
+          "element_id": null,
+          "column_id": "column-right",
+          "painted_bbox": {
+            "x": 859.25,
+            "y": 144.25,
+            "width": 310.5,
+            "height": 697.5
+          }
+        }
+      ]
+    },
+    {
+      "code": "COLUMN_NEAR_CAPACITY",
+      "column_id": "column-right",
+      "flow_group_id": "right-flow",
+      "used_height": 689.568,
+      "available_height": 690.0,
+      "remaining_height": 0.432,
+      "severity": "warning"
+    }
+  ],
+  "failure_routing": {},
+  "phase_boundary": {
+    "phase": "4A",
+    "inputs_mutated": false,
+    "poster_repaired": false,
+    "preview_generated": false,
+    "phase4b_invoked": false,
+    "module5_invoked": false,
+    "external_api_or_network_invoked": false
+  }
+}

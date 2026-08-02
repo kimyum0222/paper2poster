@@ -1,0 +1,883 @@
+{
+  "artifact_type": "paper2poster.poster_copy_grounding_report",
+  "schema_version": "1.0.0",
+  "profile_id": "a0_concise_copy_v1",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "source": {
+    "source_content_sha256": "84daf357d2b656dbe791d8c58315e34f7cb78af636e339a9aae17a152b257524",
+    "compact_content_sha256": "964b2eb5c496a2e175cad11b20efa8842717a7c3cb67ec235ab21dc2f2a0824c",
+    "compact_spec_sha256": "30c75835f43f7131e3e8bf4b89de2a032ccab08ddf1a652e69fbc156f8c71241",
+    "compact_assets_sha256": "1f0a0fff7d7a41cbe31aaaed1bf0833eec161171e4491d42cdb03768dd3a3711",
+    "compression_plan_sha256": "24b9c53e65d3ea6d555c93299cf3c38a613f7a0176d694b636fefdb095b22af3",
+    "compression_profile_sha256": "433bbd8c4e23cf82102612462979cafb711e7dc6aec74004e6834322c6eaded9"
+  },
+  "atomic_units": 41,
+  "checks": {
+    "atomic_unit_set_preserved": true,
+    "grounding_identity_preserved": true,
+    "content_grounding_validator_passed": true
+  },
+  "units": [
+    {
+      "atomic_unit_id": "primitive-0001:payload/items/0/text",
+      "primitive_id": "primitive-0001",
+      "source_ids": [
+        "sec-0002-p0006"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [],
+      "contribution_ids": [],
+      "semantic_field_lineage": [
+        "semantic_representation#/paper_story/problem/items/0"
+      ],
+      "grounding_unchanged": true
+    },
+    {
+      "atomic_unit_id": "primitive-0001:payload/items/1/text",
+      "primitive_id": "primitive-0001",
+      "source_ids": [
+        "sec-0002-p0007",
+        "fig-0001"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [],
+      "contribution_ids": [
+        "con-0001"
+      ],
+      "semantic_field_lineage": [
+        "semantic_representation#/paper_story/solution/items/0",
+        "semantic_representation#/content_elements/7"
+      ],
+      "grounding_unchanged": true
+    },
+    {
+      "atomic_unit_id": "primitive-0001:payload/items/2/text",
+      "primitive_id": "primitive-0001",
+      "source_ids": [
+        "sec-0010-p0001",
+        "tbl-0002"
+      ],
+      "claim_ids": [
+        "clm-0003"
+      ],
+      "evidence_ids": [
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0002"
+      ],
+      "semantic_field_lineage": [
+        "semantic_representation#/paper_story/impact/items/0",
+        "semantic_representation#/content_elements/13",
+        "semantic_representation#/evidence_map/evidence/2"
+      ],
+      "grounding_unchanged": true
+    },
+    {
+      "atomic_unit_id": "primitive-0002:payload/items/0/label",
+      "primitive_id": "primitive-0002",
+      "source_ids": [
+        "sec-0002-p0006"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [],
+      "contribution_ids": [],
+      "semantic_field_lineage": [
+        "semantic_representation#/paper_story/problem/items/0"
+      ],
+      "grounding_unchanged": true
+    },
+    {
+      "atomic_unit_id": "primitive-0002:payload/items/0/statement",
+      "primitive_id": "primitive-0002",
+      "source_ids": [
+        "sec-0002-p0006"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [],
+      "contribution_ids": [],
+      "semantic_field_lineage": [
+        "semantic_representation#/paper_story/problem/items/0"
+      ],
+      "grounding_unchanged": true
+    },
+    {
+      "atomic_unit_id": "primitive-0002:payload/items/1/label",
+      "primitive_id": "primitive-0002",
+      "source_ids": [
+        "sec-0002-p0006"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [],
+      "contribution_ids": [],
+      "semantic_field_lineage": [
+        "semantic_representation#/paper_story/problem/items/0"
+      ],
+      "grounding_unchanged": true
+    },
+    {
+      "atomic_unit_id": "primitive-0002:payload/items/1/statement",
+      "primitive_id": "primitive-0002",
+      "source_ids": [
+        "sec-0002-p0006"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [],
+      "contribution_ids": [],
+      "semantic_field_lineage": [
+        "semantic_representation#/paper_story/problem/items/0"
+      ],
+      "grounding_unchanged": true
+    },
+    {
+      "atomic_unit_id": "primitive-0003:payload/items/0/text",
+      "primitive_id": "primitive-0003",
+      "source_ids": [
+        "sec-0001-p0001",
+        "sec-0002-p0006"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [],
+      "contribution_ids": [],
+      "semantic_field_lineage": [
+        "semantic_representation#/paper_story/research_gap/items/0"
+      ],
+      "grounding_unchanged": true
+    },
+    {
+      "atomic_unit_id": "primitive-0003:payload/items/1/text",
+      "primitive_id": "primitive-0003",
+      "source_ids": [
+        "sec-0001-p0001",
+        "sec-0002-p0006"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [],
+      "contribution_ids": [],
+      "semantic_field_lineage": [
+        "semantic_representation#/paper_story/research_gap/items/0"
+      ],
+      "grounding_unchanged": true
+    },
+    {
+      "atomic_unit_id": "primitive-0004:payload/steps/0/title",
+      "primitive_id": "primitive-0004",
+      "source_ids": [
+        "sec-0002-p0007",
+        "fig-0001"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [],
+      "contribution_ids": [
+        "con-0001"
+      ],
+      "semantic_field_lineage": [
+        "semantic_representation#/paper_story/solution/items/0",
+        "semantic_representation#/content_elements/7"
+      ],
+      "grounding_unchanged": true
+    },
+    {
+      "atomic_unit_id": "primitive-0004:payload/steps/0/description",
+      "primitive_id": "primitive-0004",
+      "source_ids": [
+        "sec-0002-p0007",
+        "fig-0001"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [],
+      "contribution_ids": [
+        "con-0001"
+      ],
+      "semantic_field_lineage": [
+        "semantic_representation#/paper_story/solution/items/0",
+        "semantic_representation#/content_elements/7"
+      ],
+      "grounding_unchanged": true
+    },
+    {
+      "atomic_unit_id": "primitive-0004:payload/steps/1/title",
+      "primitive_id": "primitive-0004",
+      "source_ids": [
+        "sec-0002-p0007",
+        "fig-0001"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [],
+      "contribution_ids": [
+        "con-0001"
+      ],
+      "semantic_field_lineage": [
+        "semantic_representation#/paper_story/solution/items/0",
+        "semantic_representation#/content_elements/7"
+      ],
+      "grounding_unchanged": true
+    },
+    {
+      "atomic_unit_id": "primitive-0004:payload/steps/1/description",
+      "primitive_id": "primitive-0004",
+      "source_ids": [
+        "sec-0002-p0007",
+        "fig-0001"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [],
+      "contribution_ids": [
+        "con-0001"
+      ],
+      "semantic_field_lineage": [
+        "semantic_representation#/paper_story/solution/items/0",
+        "semantic_representation#/content_elements/7"
+      ],
+      "grounding_unchanged": true
+    },
+    {
+      "atomic_unit_id": "primitive-0004:payload/steps/2/title",
+      "primitive_id": "primitive-0004",
+      "source_ids": [
+        "sec-0002-p0007",
+        "fig-0001"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0001"
+      ],
+      "semantic_field_lineage": [
+        "semantic_representation#/paper_story/key_insight/items/0",
+        "semantic_representation#/content_elements/7"
+      ],
+      "grounding_unchanged": true
+    },
+    {
+      "atomic_unit_id": "primitive-0004:payload/steps/2/description",
+      "primitive_id": "primitive-0004",
+      "source_ids": [
+        "sec-0002-p0007",
+        "fig-0001"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0001"
+      ],
+      "semantic_field_lineage": [
+        "semantic_representation#/paper_story/key_insight/items/0",
+        "semantic_representation#/content_elements/7"
+      ],
+      "grounding_unchanged": true
+    },
+    {
+      "atomic_unit_id": "primitive-0005:payload/items/0/text",
+      "primitive_id": "primitive-0005",
+      "source_ids": [
+        "sec-0002-p0007",
+        "fig-0001"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0001"
+      ],
+      "semantic_field_lineage": [
+        "semantic_representation#/paper_story/key_insight/items/0",
+        "semantic_representation#/content_elements/7"
+      ],
+      "grounding_unchanged": true
+    },
+    {
+      "atomic_unit_id": "primitive-0005:payload/items/1/text",
+      "primitive_id": "primitive-0005",
+      "source_ids": [
+        "sec-0002-p0007",
+        "fig-0001"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [],
+      "contribution_ids": [
+        "con-0001"
+      ],
+      "semantic_field_lineage": [
+        "semantic_representation#/paper_story/solution/items/0",
+        "semantic_representation#/content_elements/7"
+      ],
+      "grounding_unchanged": true
+    },
+    {
+      "atomic_unit_id": "primitive-0006:payload/items/0/text",
+      "primitive_id": "primitive-0006",
+      "source_ids": [
+        "sec-0002-p0007",
+        "fig-0001"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0001"
+      ],
+      "semantic_field_lineage": [
+        "semantic_representation#/paper_story/key_insight/items/0",
+        "semantic_representation#/content_elements/7"
+      ],
+      "grounding_unchanged": true
+    },
+    {
+      "atomic_unit_id": "primitive-0006:payload/items/1/text",
+      "primitive_id": "primitive-0006",
+      "source_ids": [
+        "sec-0002-p0007",
+        "fig-0001"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0001"
+      ],
+      "semantic_field_lineage": [
+        "semantic_representation#/paper_story/key_insight/items/0",
+        "semantic_representation#/content_elements/7"
+      ],
+      "grounding_unchanged": true
+    },
+    {
+      "atomic_unit_id": "primitive-0007:payload/title",
+      "primitive_id": "primitive-0007",
+      "source_ids": [
+        "sec-0002-p0007",
+        "fig-0001"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0001"
+      ],
+      "semantic_field_lineage": [
+        "semantic_representation#/paper_story/key_insight/items/0",
+        "semantic_representation#/content_elements/7"
+      ],
+      "grounding_unchanged": true
+    },
+    {
+      "atomic_unit_id": "primitive-0007:payload/setup/text",
+      "primitive_id": "primitive-0007",
+      "source_ids": [
+        "sec-0002-p0007",
+        "fig-0001"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0001"
+      ],
+      "semantic_field_lineage": [
+        "semantic_representation#/paper_story/key_insight/items/0",
+        "semantic_representation#/content_elements/7"
+      ],
+      "grounding_unchanged": true
+    },
+    {
+      "atomic_unit_id": "primitive-0007:payload/observation/text",
+      "primitive_id": "primitive-0007",
+      "source_ids": [
+        "sec-0002-p0007",
+        "fig-0001"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [],
+      "contribution_ids": [
+        "con-0001"
+      ],
+      "semantic_field_lineage": [
+        "semantic_representation#/paper_story/solution/items/0",
+        "semantic_representation#/content_elements/7"
+      ],
+      "grounding_unchanged": true
+    },
+    {
+      "atomic_unit_id": "primitive-0016:payload/text",
+      "primitive_id": "primitive-0016",
+      "source_ids": [
+        "sec-0002-p0007",
+        "fig-0001"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0001"
+      ],
+      "semantic_field_lineage": [
+        "semantic_representation#/paper_story/key_insight/items/0",
+        "semantic_representation#/content_elements/7"
+      ],
+      "grounding_unchanged": true
+    },
+    {
+      "atomic_unit_id": "primitive-0017:payload/annotations/0/target_label",
+      "primitive_id": "primitive-0017",
+      "source_ids": [
+        "sec-0002-p0007",
+        "fig-0001"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0001"
+      ],
+      "semantic_field_lineage": [
+        "semantic_representation#/paper_story/key_insight/items/0",
+        "semantic_representation#/content_elements/7"
+      ],
+      "grounding_unchanged": true
+    },
+    {
+      "atomic_unit_id": "primitive-0017:payload/annotations/0/text",
+      "primitive_id": "primitive-0017",
+      "source_ids": [
+        "sec-0002-p0007",
+        "fig-0001"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0001"
+      ],
+      "semantic_field_lineage": [
+        "semantic_representation#/paper_story/key_insight/items/0",
+        "semantic_representation#/content_elements/7"
+      ],
+      "grounding_unchanged": true
+    },
+    {
+      "atomic_unit_id": "primitive-0018:payload/text",
+      "primitive_id": "primitive-0018",
+      "source_ids": [
+        "sec-0002-p0008",
+        "tbl-0001"
+      ],
+      "claim_ids": [
+        "clm-0002"
+      ],
+      "evidence_ids": [
+        "evd-0001"
+      ],
+      "contribution_ids": [
+        "con-0002"
+      ],
+      "semantic_field_lineage": [
+        "semantic_representation#/paper_story/evidence/items/0",
+        "semantic_representation#/content_elements/12",
+        "semantic_representation#/evidence_map/evidence/0"
+      ],
+      "grounding_unchanged": true
+    },
+    {
+      "atomic_unit_id": "primitive-0009:payload/items/0/label",
+      "primitive_id": "primitive-0009",
+      "source_ids": [
+        "sec-0002-p0008",
+        "tbl-0001"
+      ],
+      "claim_ids": [
+        "clm-0002"
+      ],
+      "evidence_ids": [
+        "evd-0001"
+      ],
+      "contribution_ids": [
+        "con-0002"
+      ],
+      "semantic_field_lineage": [
+        "semantic_representation#/paper_story/evidence/items/0",
+        "semantic_representation#/content_elements/12",
+        "semantic_representation#/evidence_map/evidence/0"
+      ],
+      "grounding_unchanged": true
+    },
+    {
+      "atomic_unit_id": "primitive-0009:payload/items/0/statement",
+      "primitive_id": "primitive-0009",
+      "source_ids": [
+        "sec-0002-p0008",
+        "tbl-0001"
+      ],
+      "claim_ids": [
+        "clm-0002"
+      ],
+      "evidence_ids": [
+        "evd-0001"
+      ],
+      "contribution_ids": [
+        "con-0002"
+      ],
+      "semantic_field_lineage": [
+        "semantic_representation#/paper_story/evidence/items/0",
+        "semantic_representation#/content_elements/12",
+        "semantic_representation#/evidence_map/evidence/0"
+      ],
+      "grounding_unchanged": true
+    },
+    {
+      "atomic_unit_id": "primitive-0009:payload/items/1/label",
+      "primitive_id": "primitive-0009",
+      "source_ids": [
+        "sec-0002-p0008",
+        "tbl-0001"
+      ],
+      "claim_ids": [
+        "clm-0002"
+      ],
+      "evidence_ids": [
+        "evd-0001"
+      ],
+      "contribution_ids": [
+        "con-0002"
+      ],
+      "semantic_field_lineage": [
+        "semantic_representation#/paper_story/evidence/items/0",
+        "semantic_representation#/content_elements/12",
+        "semantic_representation#/evidence_map/evidence/0"
+      ],
+      "grounding_unchanged": true
+    },
+    {
+      "atomic_unit_id": "primitive-0009:payload/items/1/statement",
+      "primitive_id": "primitive-0009",
+      "source_ids": [
+        "sec-0002-p0008",
+        "tbl-0001"
+      ],
+      "claim_ids": [
+        "clm-0002"
+      ],
+      "evidence_ids": [
+        "evd-0001"
+      ],
+      "contribution_ids": [
+        "con-0002"
+      ],
+      "semantic_field_lineage": [
+        "semantic_representation#/paper_story/evidence/items/0",
+        "semantic_representation#/content_elements/12",
+        "semantic_representation#/evidence_map/evidence/0"
+      ],
+      "grounding_unchanged": true
+    },
+    {
+      "atomic_unit_id": "primitive-0010:payload/statement",
+      "primitive_id": "primitive-0010",
+      "source_ids": [
+        "sec-0002-p0008",
+        "sec-0007-p0013",
+        "tbl-0001"
+      ],
+      "claim_ids": [
+        "clm-0002"
+      ],
+      "evidence_ids": [
+        "evd-0001",
+        "evd-0002"
+      ],
+      "contribution_ids": [
+        "con-0002"
+      ],
+      "semantic_field_lineage": [
+        "semantic_representation#/paper_story/evidence/items/0",
+        "semantic_representation#/evidence_map/claims/1",
+        "semantic_representation#/content_elements/12"
+      ],
+      "grounding_unchanged": true
+    },
+    {
+      "atomic_unit_id": "primitive-0010:payload/conditions/0",
+      "primitive_id": "primitive-0010",
+      "source_ids": [
+        "sec-0002-p0008",
+        "sec-0007-p0013",
+        "tbl-0001"
+      ],
+      "claim_ids": [
+        "clm-0002"
+      ],
+      "evidence_ids": [
+        "evd-0001",
+        "evd-0002"
+      ],
+      "contribution_ids": [
+        "con-0002"
+      ],
+      "semantic_field_lineage": [
+        "semantic_representation#/paper_story/evidence/items/0",
+        "semantic_representation#/evidence_map/claims/1",
+        "semantic_representation#/content_elements/12"
+      ],
+      "grounding_unchanged": true
+    },
+    {
+      "atomic_unit_id": "primitive-0010:payload/conditions/1",
+      "primitive_id": "primitive-0010",
+      "source_ids": [
+        "sec-0002-p0008",
+        "sec-0007-p0013",
+        "tbl-0001"
+      ],
+      "claim_ids": [
+        "clm-0002"
+      ],
+      "evidence_ids": [
+        "evd-0001",
+        "evd-0002"
+      ],
+      "contribution_ids": [
+        "con-0002"
+      ],
+      "semantic_field_lineage": [
+        "semantic_representation#/paper_story/evidence/items/0",
+        "semantic_representation#/evidence_map/claims/1",
+        "semantic_representation#/content_elements/12"
+      ],
+      "grounding_unchanged": true
+    },
+    {
+      "atomic_unit_id": "primitive-0019:payload/text",
+      "primitive_id": "primitive-0019",
+      "source_ids": [
+        "sec-0010-p0001",
+        "tbl-0002"
+      ],
+      "claim_ids": [
+        "clm-0003"
+      ],
+      "evidence_ids": [
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0002"
+      ],
+      "semantic_field_lineage": [
+        "semantic_representation#/paper_story/impact/items/0",
+        "semantic_representation#/content_elements/13",
+        "semantic_representation#/evidence_map/evidence/2"
+      ],
+      "grounding_unchanged": true
+    },
+    {
+      "atomic_unit_id": "primitive-0020:payload/annotations/0/target_label",
+      "primitive_id": "primitive-0020",
+      "source_ids": [
+        "sec-0010-p0001",
+        "tbl-0002"
+      ],
+      "claim_ids": [
+        "clm-0003"
+      ],
+      "evidence_ids": [
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0002"
+      ],
+      "semantic_field_lineage": [
+        "semantic_representation#/paper_story/impact/items/0",
+        "semantic_representation#/content_elements/13",
+        "semantic_representation#/evidence_map/evidence/2"
+      ],
+      "grounding_unchanged": true
+    },
+    {
+      "atomic_unit_id": "primitive-0020:payload/annotations/0/text",
+      "primitive_id": "primitive-0020",
+      "source_ids": [
+        "sec-0010-p0001",
+        "tbl-0002"
+      ],
+      "claim_ids": [
+        "clm-0003"
+      ],
+      "evidence_ids": [
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0002"
+      ],
+      "semantic_field_lineage": [
+        "semantic_representation#/paper_story/impact/items/0",
+        "semantic_representation#/content_elements/13",
+        "semantic_representation#/evidence_map/evidence/2"
+      ],
+      "grounding_unchanged": true
+    },
+    {
+      "atomic_unit_id": "primitive-0012:payload/items/0/text",
+      "primitive_id": "primitive-0012",
+      "source_ids": [
+        "sec-0010-p0001"
+      ],
+      "claim_ids": [
+        "clm-0003"
+      ],
+      "evidence_ids": [],
+      "contribution_ids": [],
+      "semantic_field_lineage": [
+        "semantic_representation#/paper_story/impact/items/0"
+      ],
+      "grounding_unchanged": true
+    },
+    {
+      "atomic_unit_id": "primitive-0012:payload/items/1/text",
+      "primitive_id": "primitive-0012",
+      "source_ids": [
+        "sec-0010-p0001"
+      ],
+      "claim_ids": [
+        "clm-0003"
+      ],
+      "evidence_ids": [],
+      "contribution_ids": [],
+      "semantic_field_lineage": [
+        "semantic_representation#/paper_story/impact/items/0"
+      ],
+      "grounding_unchanged": true
+    },
+    {
+      "atomic_unit_id": "primitive-0013:payload/statement",
+      "primitive_id": "primitive-0013",
+      "source_ids": [
+        "sec-0010-p0001",
+        "tbl-0002"
+      ],
+      "claim_ids": [
+        "clm-0003"
+      ],
+      "evidence_ids": [
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0002"
+      ],
+      "semantic_field_lineage": [
+        "semantic_representation#/paper_story/impact/items/0",
+        "semantic_representation#/content_elements/13",
+        "semantic_representation#/evidence_map/evidence/2"
+      ],
+      "grounding_unchanged": true
+    },
+    {
+      "atomic_unit_id": "primitive-0013:payload/scope",
+      "primitive_id": "primitive-0013",
+      "source_ids": [
+        "sec-0010-p0001",
+        "tbl-0002"
+      ],
+      "claim_ids": [
+        "clm-0003"
+      ],
+      "evidence_ids": [
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0002"
+      ],
+      "semantic_field_lineage": [
+        "semantic_representation#/paper_story/impact/items/0",
+        "semantic_representation#/content_elements/13",
+        "semantic_representation#/evidence_map/evidence/2"
+      ],
+      "grounding_unchanged": true
+    },
+    {
+      "atomic_unit_id": "primitive-0014:payload/text",
+      "primitive_id": "primitive-0014",
+      "source_ids": [
+        "sec-0002-p0007",
+        "sec-0010-p0001",
+        "tbl-0002"
+      ],
+      "claim_ids": [
+        "clm-0001",
+        "clm-0003"
+      ],
+      "evidence_ids": [
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0001"
+      ],
+      "semantic_field_lineage": [
+        "semantic_representation#/paper_story/key_insight/items/0",
+        "semantic_representation#/paper_story/impact/items/0",
+        "semantic_representation#/content_elements/13"
+      ],
+      "grounding_unchanged": true
+    }
+  ],
+  "errors": [],
+  "valid": true
+}

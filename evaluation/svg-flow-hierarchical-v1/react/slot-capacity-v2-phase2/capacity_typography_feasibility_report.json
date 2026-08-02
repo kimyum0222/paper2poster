@@ -1,0 +1,226 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.capacity_typography_feasibility_report",
+  "schema_version": "1.0.0",
+  "profile": "svg_flow_hierarchical",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "scope": {
+    "paper": "react",
+    "phase": 2,
+    "template_id": "central_hero_v2",
+    "terminal_artifact": "flow_text_layout.json",
+    "runtime_template_compiler_invoked": false,
+    "renderer_invoked": false,
+    "preview_invoked": false,
+    "module5_invoked": false,
+    "external_api_or_network_invoked": false
+  },
+  "artifact_chain": {
+    "template_selection": {
+      "path": "template_selection.flow.json",
+      "sha256": "fe25a653ddf51256153c3236501706b47c5f006b8160599208f882a04f41f6da",
+      "artifact_type": "paper2poster.experimental.svg_flow.pinned_template_selection",
+      "schema_version": "2.0.0"
+    },
+    "home_slot_assignment": {
+      "path": "home_slot_assignment.flow.json",
+      "sha256": "1e2a27070765f465d41f403745967014f6e967c79223aa58b7f9d1d117fa6548",
+      "artifact_type": "paper2poster.experimental.svg_flow.hierarchical_slot_assignment",
+      "schema_version": "4.0.0"
+    },
+    "home_fitted_content": {
+      "path": "home_fitted_poster_content.flow.json",
+      "sha256": "736a3e719da9c32ce05185f838cee77c99d6fd3b2c86dbb696a696732b24455c",
+      "artifact_type": "paper2poster.experimental.svg_flow.fitted_hierarchical_content",
+      "schema_version": "3.0.0"
+    },
+    "resolved_design_tokens": {
+      "path": "resolved_design_tokens.json",
+      "sha256": "6635736fea39e359dcd45836787582c4dfa2c96d54ef9fdfbd28e5ac2cd8056d",
+      "artifact_type": "paper2poster.experimental.svg_flow.resolved_design_tokens",
+      "schema_version": "2.0.0"
+    },
+    "candidate_typography_measurement": {
+      "path": "candidate_typography_measurement.json",
+      "sha256": "a3dca2c250d20f05ce399033996f6cfcd007e905e8805809e0776ae5bcb2f626",
+      "artifact_type": "paper2poster.experimental.svg_flow.candidate_typography_measurement",
+      "schema_version": "2.0.0"
+    },
+    "slot_capacity_policy": {
+      "path": "slot_capacity_policy.json",
+      "sha256": "a2badbc0204b308caa9f3d4f1f6a0b0461ea795b90e39da8d8bbd4899bb2fce9",
+      "artifact_type": "paper2poster.experimental.svg_flow.slot_capacity_policy",
+      "schema_version": "2.0.0"
+    },
+    "slot_capacity_plan": {
+      "path": "slot_capacity_plan.json",
+      "sha256": "c7f17a11e21c0c637c217b734c25d6940be6612b065e1a38a20b47f082aa6242",
+      "artifact_type": "paper2poster.experimental.svg_flow.slot_capacity_plan",
+      "schema_version": "2.0.0"
+    },
+    "resolved_fragment_assignment": {
+      "path": "resolved_fragment_assignment.json",
+      "sha256": "8b85f764c8760e29b76d500df65f2be92d4946ab08ee187d1a037cbdb7952ebe",
+      "artifact_type": "paper2poster.experimental.svg_flow.resolved_fragment_assignment",
+      "schema_version": "3.0.0"
+    },
+    "fitted_fragment_projection": {
+      "path": "fitted_fragment_projection.json",
+      "sha256": "bc833d3f73809375957094b461b4dc5f29a2042c93318f482a70e24b7e4737e8",
+      "artifact_type": "paper2poster.experimental.svg_flow.fitted_fragment_projection",
+      "schema_version": "4.0.0"
+    },
+    "typography_measurement": {
+      "path": "flow_typography_measurement.json",
+      "sha256": "3f0038cebbf66e859d79ef9fbb4b114f08b8a2c34cc5b8b5b5f3937daef6f537",
+      "artifact_type": "paper2poster.experimental.svg_flow.typography_measurement",
+      "schema_version": "3.0.0"
+    },
+    "flow_layout": {
+      "path": "flow_layout.json",
+      "sha256": "f3411c395f2ac2adf439098b6cf6b3305d03502ecd14d924520f22c3c7b0180d",
+      "artifact_type": "paper2poster.experimental.svg_flow.hierarchical_layout",
+      "schema_version": "4.0.0"
+    },
+    "flow_text_layout": {
+      "path": "flow_text_layout.json",
+      "sha256": "00daf69a135dd01cadf50c82f8fe0da4ed4aaa9a4f01bc588578cf3690018b5f",
+      "artifact_type": "paper2poster.experimental.svg_flow.hierarchical_text_layout",
+      "schema_version": "4.0.0"
+    }
+  },
+  "checks": {
+    "immutable_inputs": {
+      "compact_inputs": {
+        "poster_content": {
+          "path": "evaluation/svg-flow-hierarchical-v1/react/blue-contract-v2-copy-compact/poster_content.flow.json",
+          "expected_sha256": "964b2eb5c496a2e175cad11b20efa8842717a7c3cb67ec235ab21dc2f2a0824c",
+          "actual_sha256": "964b2eb5c496a2e175cad11b20efa8842717a7c3cb67ec235ab21dc2f2a0824c",
+          "unchanged": true
+        },
+        "poster_spec": {
+          "path": "evaluation/svg-flow-hierarchical-v1/react/blue-contract-v2-copy-compact/poster_spec.flow.json",
+          "expected_sha256": "30c75835f43f7131e3e8bf4b89de2a032ccab08ddf1a652e69fbc156f8c71241",
+          "actual_sha256": "30c75835f43f7131e3e8bf4b89de2a032ccab08ddf1a652e69fbc156f8c71241",
+          "unchanged": true
+        },
+        "poster_assets": {
+          "path": "evaluation/svg-flow-hierarchical-v1/react/blue-contract-v2-copy-compact/poster_assets.flow.json",
+          "expected_sha256": "1f0a0fff7d7a41cbe31aaaed1bf0833eec161171e4491d42cdb03768dd3a3711",
+          "actual_sha256": "1f0a0fff7d7a41cbe31aaaed1bf0833eec161171e4491d42cdb03768dd3a3711",
+          "unchanged": true
+        }
+      },
+      "all_compact_inputs_unchanged": true,
+      "source_templates": {
+        "central_hero_v2": {
+          "path": "module4/experimental/svg_flow_backend/templates/central_hero_v2/template.svg",
+          "expected_sha256": "b2210d428646991700446e29edc85072641024544e4951876ca6e68b96cfc63e",
+          "actual_sha256": "b2210d428646991700446e29edc85072641024544e4951876ca6e68b96cfc63e",
+          "unchanged": true
+        },
+        "method_heavy_v2": {
+          "path": "module4/experimental/svg_flow_backend/templates/method_heavy_v2/template.svg",
+          "expected_sha256": "186ac28b731fd13b70c6a1cac928a91a93c37476a6b83710d5a0d63f91e59b8a",
+          "actual_sha256": "186ac28b731fd13b70c6a1cac928a91a93c37476a6b83710d5a0d63f91e59b8a",
+          "unchanged": true
+        },
+        "result_heavy_v2": {
+          "path": "module4/experimental/svg_flow_backend/templates/result_heavy_v2/template.svg",
+          "expected_sha256": "0d8ba2d39cbd0985295242b60fe9ba7e841929e546b7bd862159a8cafed1d108",
+          "actual_sha256": "0d8ba2d39cbd0985295242b60fe9ba7e841929e546b7bd862159a8cafed1d108",
+          "unchanged": true
+        }
+      },
+      "all_source_templates_unchanged": true,
+      "blue_design_contract": {
+        "path": "module4/experimental/svg_flow_backend/templates/blue_v2_hierarchical_design_contract.json",
+        "expected_sha256": "4fa2313bf7f18edb967b29411aa974c1c600c2c3a67cf3fced6f60db568751e4",
+        "actual_sha256": "4fa2313bf7f18edb967b29411aa974c1c600c2c3a67cf3fced6f60db568751e4",
+        "unchanged": true
+      }
+    },
+    "template_selection_pinned": true,
+    "validation_reports_valid": {
+      "home_assignment": true,
+      "home_fitted_projection": true,
+      "home_typography": true,
+      "candidate_typography": true,
+      "slot_capacity": true,
+      "resolved_fragment_assignment": true,
+      "fitted_fragment_projection": true,
+      "typography_measurement": true,
+      "flow_layout": true,
+      "flow_text_layout": true
+    },
+    "validation_reports_feasible": {
+      "home_assignment": true,
+      "home_fitted_projection": true,
+      "home_typography": true,
+      "candidate_typography": true,
+      "slot_capacity": true,
+      "resolved_fragment_assignment": true,
+      "fitted_fragment_projection": true,
+      "typography_measurement": true,
+      "flow_layout": true,
+      "flow_text_layout": true
+    },
+    "hash_chain": {
+      "template_selection": {
+        "valid": true,
+        "issues": []
+      },
+      "home_slot_assignment": {
+        "valid": true,
+        "issues": []
+      },
+      "home_fitted_content": {
+        "valid": true,
+        "issues": []
+      },
+      "resolved_design_tokens": {
+        "valid": true,
+        "issues": []
+      },
+      "candidate_typography_measurement": {
+        "valid": true,
+        "issues": []
+      },
+      "slot_capacity_policy": {
+        "valid": true,
+        "issues": []
+      },
+      "slot_capacity_plan": {
+        "valid": true,
+        "issues": []
+      },
+      "resolved_fragment_assignment": {
+        "valid": true,
+        "issues": []
+      },
+      "fitted_fragment_projection": {
+        "valid": true,
+        "issues": []
+      },
+      "typography_measurement": {
+        "valid": true,
+        "issues": []
+      },
+      "flow_layout": {
+        "valid": true,
+        "issues": []
+      },
+      "flow_text_layout": {
+        "valid": true,
+        "issues": []
+      }
+    },
+    "flow_layout_final_geometry_truth": true,
+    "forbidden_outputs_absent": true,
+    "forbidden_outputs_present": [],
+    "phase_boundary_respected": true
+  },
+  "status": "passed",
+  "runtime_allowed": true,
+  "exit_code": 0,
+  "errors": []
+}

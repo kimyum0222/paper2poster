@@ -1,0 +1,25 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.hierarchical_layout_validation_report",
+  "schema_version": "1.0.0",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "valid": true,
+  "feasible": true,
+  "checks": {
+    "schema": true,
+    "hierarchy": true,
+    "macro_subsection_primitive_coverage": true,
+    "visual_coverage": true,
+    "visual_semantics": true,
+    "flow_order": true,
+    "bounds": true,
+    "overlap": true,
+    "header_heights": true,
+    "figure_bundles": true,
+    "figure_readability": true,
+    "optional_collapse": true,
+    "font_sizes_unchanged": true,
+    "content_unchanged": true
+  },
+  "errors": [],
+  "warnings": []
+}

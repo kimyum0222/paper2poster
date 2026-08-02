@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://paper2poster.local/schemas/experimental/svg-flow/slot-capacity-policy.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "artifact_type", "schema_version", "policy_id", "policy_version",
+    "template_family", "geometry_unit", "safety_reserve", "gap_compression",
+    "height_semantics", "allocator_stages", "support_routing", "visual_shrink_policy",
+    "deterministic_objective", "warnings", "replanning_statuses", "failures",
+    "runtime_gate"
+  ],
+  "properties": {
+    "artifact_type": {"const": "paper2poster.experimental.svg_flow.slot_capacity_policy"},
+    "schema_version": {"const": "2.0.0"},
+    "policy_id": {"const": "blue_v2_slot_capacity_v2"},
+    "policy_version": {"const": "2.1.0"},
+    "template_family": {"const": "blue_v2"},
+    "geometry_unit": {"const": "mm"},
+    "safety_reserve": {
+      "type": "object", "additionalProperties": false,
+      "required": ["absolute_minimum", "flow_group_fraction", "resolution"],
+      "properties": {
+        "absolute_minimum": {"type": "number", "exclusiveMinimum": 0},
+        "flow_group_fraction": {"type": "number", "exclusiveMinimum": 0, "maximum": 0.1},
+        "resolution": {"const": "max_absolute_or_fraction"}
+      }
+    },
+    "gap_compression": {"type": "object"},
+    "height_semantics": {"type": "object"},
+    "allocator_stages": {"type": "array", "minItems": 5, "uniqueItems": true, "items": {"type": "string"}},
+    "support_routing": {
+      "type": "object", "additionalProperties": false,
+      "required": [
+        "migration_unit", "macro_header_policy", "primitive_reuse",
+        "visual_bundle_atomic", "hero_anchor_movable",
+        "destination_measurement_required", "destination_placement_role_source",
+        "allowed_destination_placement_roles", "slot_capacity_role_is_placement_role",
+        "missing_destination_role_policy"
+      ],
+      "properties": {
+        "migration_unit": {"const": "whole_subsection"},
+        "macro_header_policy": {"const": "home_fragment_only"},
+        "primitive_reuse": {"const": false},
+        "visual_bundle_atomic": {"const": true},
+        "hero_anchor_movable": {"const": false},
+        "destination_measurement_required": {"const": true},
+        "destination_placement_role_source": {"const": "manifest_route_contract"},
+        "allowed_destination_placement_roles": {
+          "type": "array", "uniqueItems": true,
+          "items": {"enum": ["supporting", "evidence", "closing"]},
+          "allOf": [
+            {"contains": {"const": "supporting"}},
+            {"contains": {"const": "evidence"}},
+            {"contains": {"const": "closing"}}
+          ]
+        },
+        "slot_capacity_role_is_placement_role": {"const": false},
+        "missing_destination_role_policy": {"const": "fail_without_default"}
+      }
+    },
+    "visual_shrink_policy": {
+      "type": "object", "additionalProperties": false,
+      "required": ["ordering", "hero", "supporting"],
+      "properties": {
+        "ordering": {"const": "after_gap_compression_unused_space_release_and_text_support_reallocation"},
+        "hero": {"type": "object"},
+        "supporting": {"type": "object"}
+      }
+    },
+    "deterministic_objective": {"type": "array", "minItems": 10, "items": {"type": "string"}},
+    "warnings": {"type": "array", "uniqueItems": true, "items": {"type": "string"}},
+    "replanning_statuses": {"type": "array", "uniqueItems": true, "items": {"type": "string"}},
+    "failures": {"type": "array", "uniqueItems": true, "items": {"type": "string"}},
+    "runtime_gate": {"const": "capacity_and_typography_feasibility_passed_only"}
+  }
+}

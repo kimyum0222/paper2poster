@@ -1,0 +1,178 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.hierarchical_preview_manifest",
+  "schema_version": "1.0.0",
+  "profile": "svg_flow_hierarchical",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "status": "rendered",
+  "build": {
+    "build_timestamp": "2026-08-01T10:47:43.472391Z",
+    "timestamp_affects_png_bytes": false
+  },
+  "phase": {
+    "id": "4B-1",
+    "paper": "react",
+    "phase4b2_started": false,
+    "visual_critic_invoked": false,
+    "module5_invoked": false
+  },
+  "direct_inputs": [
+    {
+      "role": "poster_flow.svg",
+      "path": "evaluation/svg-flow-hierarchical-v1/react/module4-phase4a/poster_flow.svg",
+      "sha256": "28bd1b915cbd446a432ddd2763fd3515e0ace9cb2852f001e6dbee81062781eb",
+      "unchanged": true
+    },
+    {
+      "role": "flow_render_manifest.json",
+      "path": "evaluation/svg-flow-hierarchical-v1/react/module4-phase4a/flow_render_manifest.json",
+      "sha256": "0ba1433b30a7f46b3fdd1a0e25784f9dd047fafce33f9e7b14a3aeb4611a5f9d",
+      "unchanged": true
+    },
+    {
+      "role": "flow_render_report.json",
+      "path": "evaluation/svg-flow-hierarchical-v1/react/module4-phase4a/flow_render_report.json",
+      "sha256": "234a67bc95608b365438c0a873fe2b616102aa477d0300e9037382918056a62d",
+      "unchanged": true
+    },
+    {
+      "role": "phase4a_summary.md",
+      "path": "evaluation/svg-flow-hierarchical-v1/react/module4-phase4a/phase4a_summary.md",
+      "sha256": "f365a3617ea5e1b9cfe22cc3c26f60c135ff02336973bec49dbc87f87045111c",
+      "unchanged": true
+    }
+  ],
+  "source_svg": {
+    "path": "evaluation/svg-flow-hierarchical-v1/react/module4-phase4a/poster_flow.svg",
+    "sha256": "28bd1b915cbd446a432ddd2763fd3515e0ace9cb2852f001e6dbee81062781eb",
+    "phase4a_manifest_sha256": "0ba1433b30a7f46b3fdd1a0e25784f9dd047fafce33f9e7b14a3aeb4611a5f9d",
+    "phase4a_report_sha256": "234a67bc95608b365438c0a873fe2b616102aa477d0300e9037382918056a62d"
+  },
+  "backend": {
+    "id": "cairosvg",
+    "cairosvg_version": "2.9.0",
+    "cairocffi_version": "1.7.1",
+    "cairo_version": "1.18.4",
+    "cairo_dynamic_library": "/opt/homebrew/opt/cairo/lib/libcairo.dylib"
+  },
+  "outputs": {
+    "normal": {
+      "path": "evaluation/svg-flow-hierarchical-v1/react/module4-phase4b/poster_flow_preview.png",
+      "sha256": "fb14e4b1eb735d9376c539748c591e1812d78f1004f8ba1dbef51557dd352697",
+      "format": "PNG",
+      "png_signature_valid": true,
+      "width_px": 4494,
+      "height_px": 3179,
+      "dpi_requested": 96.0,
+      "aspect_ratio": 1.4136520919,
+      "color_mode": "RGBA",
+      "channel_extrema": [
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          255
+        ],
+        [
+          216,
+          255
+        ]
+      ],
+      "non_blank": true
+    },
+    "high_resolution": {
+      "path": "evaluation/svg-flow-hierarchical-v1/react/module4-phase4b/poster_flow_preview_highres.png",
+      "sha256": "3055d18c37e116758c3e98eb152e349a8d50cc5d4d7f0abbc8ebd394bc84dd83",
+      "format": "PNG",
+      "png_signature_valid": true,
+      "width_px": 7022,
+      "height_px": 4967,
+      "dpi_requested": 150.0,
+      "aspect_ratio": 1.4137306221,
+      "color_mode": "RGBA",
+      "channel_extrema": [
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          255
+        ],
+        [
+          228,
+          255
+        ]
+      ],
+      "non_blank": true
+    }
+  },
+  "font_environment_summary": {
+    "svg_font_families": [
+      "Arial Unicode MS"
+    ],
+    "fc_match": "Arial Unicode.ttf: \"Arial Unicode MS\" \"Regular\"",
+    "match_available": true
+  },
+  "runtime_environment_summary": {
+    "operating_system": "Darwin 24.2.0",
+    "architecture": "arm64",
+    "python_version": "3.11.7",
+    "host_paths_embedded_in_png": false
+  },
+  "determinism": {
+    "same_environment_byte_deterministic": true,
+    "normal_repeat_sha256": "fb14e4b1eb735d9376c539748c591e1812d78f1004f8ba1dbef51557dd352697",
+    "highres_repeat_sha256": "3055d18c37e116758c3e98eb152e349a8d50cc5d4d7f0abbc8ebd394bc84dd83",
+    "cross_environment_byte_determinism": "not_asserted",
+    "cross_environment_reason": "Cairo, fontconfig, FreeType, installed font files, and platform rasterization may affect PNG bytes."
+  },
+  "warnings": [
+    {
+      "code": "SOURCE_OWNED_STROKE_PAINTED_BOUNDS",
+      "severity": "warning",
+      "message": "Immutable blue-v2 column strokes extend 0.75 unit past the A0 bottom edge; Phase 4A preserved the validated runtime skeleton and added no strokes.",
+      "elements": [
+        {
+          "element_id": null,
+          "column_id": "column-left",
+          "painted_bbox": {
+            "x": 19.25,
+            "y": 144.25,
+            "width": 301.5,
+            "height": 697.5
+          }
+        },
+        {
+          "element_id": null,
+          "column_id": "column-center",
+          "painted_bbox": {
+            "x": 329.25,
+            "y": 144.25,
+            "width": 521.5,
+            "height": 697.5
+          }
+        },
+        {
+          "element_id": null,
+          "column_id": "column-right",
+          "painted_bbox": {
+            "x": 859.25,
+            "y": 144.25,
+            "width": 310.5,
+            "height": 697.5
+          }
+        }
+      ]
+    }
+  ]
+}

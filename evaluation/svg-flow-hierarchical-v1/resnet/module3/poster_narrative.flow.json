@@ -1,0 +1,1248 @@
+{
+  "artifact_type": "paper2poster.poster_narrative",
+  "schema_version": "4.0.0",
+  "profile": "svg_flow_hierarchical",
+  "document_id": "sha256:1e0651b6810ecba34a3dbc5b5b0209226f889004607c1f203540a48d64e5a93a",
+  "source": {
+    "semantic_representation_path": "../../../svg-flow-content-rich/resnet/semantic_representation.eval.json",
+    "semantic_representation_sha256": "5ee55fe8894a39c6645ea6bf13ca043cccf03c1277998f4eb3444bbf5bab15a7",
+    "semantic_schema_version": "4.0.0",
+    "document_id": "sha256:1e0651b6810ecba34a3dbc5b5b0209226f889004607c1f203540a48d64e5a93a"
+  },
+  "provenance": {
+    "method": "agent_reasoning",
+    "module": "poster_narrative_flow_hierarchical",
+    "skill": "paper2poster",
+    "skill_version": "1.0.0",
+    "generated_at": "2026-07-31T17:09:26.867208Z"
+  },
+  "story_archetype": "problem_solution",
+  "main_message": "Residual parameterization with identity shortcuts makes substantially deeper networks easier to optimize, and controlled results connect that optimization benefit to recognition accuracy and transfer.",
+  "selected_visual_source_ids": [
+    "fig-0001",
+    "fig-0002",
+    "fig-0004",
+    "tbl-0003"
+  ],
+  "macro_sections": [
+    {
+      "section_id": "poster-sec-001",
+      "macro_type": "background",
+      "merged_types": [],
+      "title_intent": "Background",
+      "purpose": "Frame the optimization barrier that motivates residual learning.",
+      "hierarchy_level": 1,
+      "reading_order": 1,
+      "importance": "essential",
+      "narrative_beat_ids": [
+        "problem",
+        "gap"
+      ],
+      "source_ids": [
+        "sec-0001-p0001",
+        "sec-0002-p0020",
+        "fig-0001"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0001"
+      ],
+      "contribution_ids": [],
+      "subsection_ids": [
+        "poster-subsec-001",
+        "poster-subsec-002"
+      ],
+      "visual_requirement": {
+        "requirement": "required",
+        "communication_need": "Show that degradation appears in training error, not only test error.",
+        "allowed_scientific_roles": [
+          "problem"
+        ],
+        "allowed_communication_roles": [
+          "explain_problem"
+        ],
+        "preferred_source_ids": [
+          "fig-0001"
+        ],
+        "selected_source_ids": [
+          "fig-0001"
+        ],
+        "max_visuals": 1,
+        "no_visual_reason": null
+      }
+    },
+    {
+      "section_id": "poster-sec-002",
+      "macro_type": "method",
+      "merged_types": [],
+      "title_intent": "Method",
+      "purpose": "Explain the residual parameterization and identity shortcut design.",
+      "hierarchy_level": 1,
+      "reading_order": 2,
+      "importance": "essential",
+      "narrative_beat_ids": [
+        "insight",
+        "solution"
+      ],
+      "source_ids": [
+        "sec-0002-p0030",
+        "fig-0002"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0001"
+      ],
+      "contribution_ids": [
+        "con-0001"
+      ],
+      "subsection_ids": [
+        "poster-subsec-003",
+        "poster-subsec-004",
+        "poster-subsec-005",
+        "poster-subsec-006"
+      ],
+      "visual_requirement": {
+        "requirement": "required",
+        "communication_need": "Explain the residual block topology.",
+        "allowed_scientific_roles": [
+          "key_insight"
+        ],
+        "allowed_communication_roles": [
+          "explain_method"
+        ],
+        "preferred_source_ids": [
+          "fig-0002"
+        ],
+        "selected_source_ids": [
+          "fig-0002"
+        ],
+        "max_visuals": 1,
+        "no_visual_reason": null
+      }
+    },
+    {
+      "section_id": "poster-sec-003",
+      "macro_type": "experiments",
+      "merged_types": [
+        "results"
+      ],
+      "title_intent": "Experiments & Results",
+      "purpose": "Connect controlled optimization evidence to benchmarks and transfer.",
+      "hierarchy_level": 1,
+      "reading_order": 3,
+      "importance": "essential",
+      "narrative_beat_ids": [
+        "evidence",
+        "impact"
+      ],
+      "source_ids": [
+        "sec-0002-p0032",
+        "fig-0004",
+        "tbl-0003",
+        "sec-0001-p0002"
+      ],
+      "claim_ids": [
+        "clm-0001",
+        "clm-0002",
+        "clm-0003"
+      ],
+      "evidence_ids": [
+        "evd-0001",
+        "evd-0002",
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0002"
+      ],
+      "subsection_ids": [
+        "poster-subsec-007",
+        "poster-subsec-008",
+        "poster-subsec-009",
+        "poster-subsec-010"
+      ],
+      "visual_requirement": {
+        "requirement": "required",
+        "communication_need": "Show matched optimization curves and the selected ImageNet benchmark.",
+        "allowed_scientific_roles": [
+          "evidence"
+        ],
+        "allowed_communication_roles": [
+          "compare_baseline",
+          "show_evidence"
+        ],
+        "preferred_source_ids": [
+          "fig-0004",
+          "tbl-0003"
+        ],
+        "selected_source_ids": [
+          "fig-0004",
+          "tbl-0003"
+        ],
+        "max_visuals": 2,
+        "no_visual_reason": null
+      }
+    },
+    {
+      "section_id": "poster-sec-004",
+      "macro_type": "discussion",
+      "merged_types": [],
+      "title_intent": "Discussion",
+      "purpose": "State the supported scope and the paper-level takeaway without inventing a conclusion.",
+      "hierarchy_level": 1,
+      "reading_order": 4,
+      "importance": "high",
+      "narrative_beat_ids": [
+        "impact"
+      ],
+      "source_ids": [
+        "sec-0002-p0032",
+        "sec-0001-p0002"
+      ],
+      "claim_ids": [
+        "clm-0002",
+        "clm-0003"
+      ],
+      "evidence_ids": [
+        "evd-0002",
+        "evd-0003"
+      ],
+      "contribution_ids": [],
+      "subsection_ids": [
+        "poster-subsec-011",
+        "poster-subsec-012"
+      ],
+      "visual_requirement": {
+        "requirement": "none",
+        "communication_need": "Interpret existing evidence without adding a decorative visual.",
+        "allowed_scientific_roles": [],
+        "allowed_communication_roles": [],
+        "preferred_source_ids": [],
+        "selected_source_ids": [],
+        "max_visuals": 0,
+        "no_visual_reason": "No selected visual is semantically necessary for this subsection."
+      }
+    }
+  ],
+  "subsections": [
+    {
+      "subsection_id": "poster-subsec-001",
+      "parent_section_id": "poster-sec-001",
+      "semantic_role": "paper_overview",
+      "title_intent": "At a Glance",
+      "purpose": "Summarize challenge, core idea, and evidence as independently grounded bullets.",
+      "hierarchy_level": 2,
+      "emphasis": "essential",
+      "narrative_beat_ids": [
+        "problem",
+        "insight",
+        "evidence"
+      ],
+      "source_ids": [
+        "sec-0001-p0001",
+        "sec-0002-p0020",
+        "fig-0001"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0001"
+      ],
+      "contribution_ids": [],
+      "primitive_intents": [
+        {
+          "intent_id": "primitive-intent-001",
+          "primitive_type": "bullet_list",
+          "semantic_role": "paper_overview",
+          "required": true,
+          "purpose": "Summarize challenge, core idea, and evidence as independently grounded bullets.",
+          "grounding_mode": "claim_evidence_synthesis",
+          "source_ids": [
+            "sec-0001-p0001",
+            "sec-0002-p0020",
+            "fig-0001"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "evidence_ids": [
+            "evd-0001"
+          ],
+          "contribution_ids": []
+        }
+      ],
+      "visual_requirements": {
+        "requirement": "none",
+        "communication_need": "Summarize challenge, core idea, and evidence as independently grounded bullets.",
+        "allowed_scientific_roles": [],
+        "allowed_communication_roles": [],
+        "preferred_source_ids": [],
+        "selected_source_ids": [],
+        "max_visuals": 0,
+        "no_visual_reason": "No selected visual is semantically necessary for this subsection."
+      }
+    },
+    {
+      "subsection_id": "poster-subsec-002",
+      "parent_section_id": "poster-sec-001",
+      "semantic_role": "problem",
+      "title_intent": "The Degradation Problem",
+      "purpose": "Distinguish optimization degradation from overfitting.",
+      "hierarchy_level": 2,
+      "emphasis": "essential",
+      "narrative_beat_ids": [
+        "problem",
+        "gap"
+      ],
+      "source_ids": [
+        "sec-0001-p0001",
+        "sec-0002-p0020",
+        "fig-0001"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0001"
+      ],
+      "contribution_ids": [],
+      "primitive_intents": [
+        {
+          "intent_id": "primitive-intent-002",
+          "primitive_type": "short_lede",
+          "semantic_role": "problem",
+          "required": true,
+          "purpose": "Distinguish optimization degradation from overfitting.",
+          "grounding_mode": "claim_evidence_synthesis",
+          "source_ids": [
+            "sec-0001-p0001",
+            "sec-0002-p0020",
+            "fig-0001"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "evidence_ids": [
+            "evd-0001"
+          ],
+          "contribution_ids": []
+        }
+      ],
+      "visual_requirements": {
+        "requirement": "required",
+        "communication_need": "Distinguish optimization degradation from overfitting.",
+        "allowed_scientific_roles": [
+          "problem"
+        ],
+        "allowed_communication_roles": [
+          "explain_problem"
+        ],
+        "preferred_source_ids": [
+          "fig-0001"
+        ],
+        "selected_source_ids": [
+          "fig-0001"
+        ],
+        "max_visuals": 1,
+        "no_visual_reason": null
+      }
+    },
+    {
+      "subsection_id": "poster-subsec-003",
+      "parent_section_id": "poster-sec-002",
+      "semantic_role": "core_contribution",
+      "title_intent": "Residual Formulation",
+      "purpose": "Introduce residual learning using only the grounded semantic formulation.",
+      "hierarchy_level": 2,
+      "emphasis": "essential",
+      "narrative_beat_ids": [
+        "insight",
+        "solution"
+      ],
+      "source_ids": [
+        "sec-0002-p0030",
+        "fig-0002"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0001"
+      ],
+      "contribution_ids": [
+        "con-0001"
+      ],
+      "primitive_intents": [
+        {
+          "intent_id": "primitive-intent-003",
+          "primitive_type": "short_lede",
+          "semantic_role": "core_contribution",
+          "required": true,
+          "purpose": "Introduce residual learning using only the grounded semantic formulation.",
+          "grounding_mode": "claim_evidence_synthesis",
+          "source_ids": [
+            "sec-0002-p0030",
+            "fig-0002"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "evidence_ids": [
+            "evd-0001"
+          ],
+          "contribution_ids": [
+            "con-0001"
+          ]
+        }
+      ],
+      "visual_requirements": {
+        "requirement": "none",
+        "communication_need": "Introduce residual learning using only the grounded semantic formulation.",
+        "allowed_scientific_roles": [],
+        "allowed_communication_roles": [],
+        "preferred_source_ids": [],
+        "selected_source_ids": [],
+        "max_visuals": 0,
+        "no_visual_reason": "No selected visual is semantically necessary for this subsection."
+      }
+    },
+    {
+      "subsection_id": "poster-subsec-004",
+      "parent_section_id": "poster-sec-002",
+      "semantic_role": "why_it_works",
+      "title_intent": "Why It Works",
+      "purpose": "Explain why the parameterization eases optimization without turning a hypothesis into fact.",
+      "hierarchy_level": 2,
+      "emphasis": "essential",
+      "narrative_beat_ids": [
+        "insight"
+      ],
+      "source_ids": [
+        "sec-0002-p0030",
+        "fig-0002"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0001"
+      ],
+      "contribution_ids": [
+        "con-0001"
+      ],
+      "primitive_intents": [
+        {
+          "intent_id": "primitive-intent-004",
+          "primitive_type": "bullet_list",
+          "semantic_role": "why_it_works",
+          "required": true,
+          "purpose": "Explain why the parameterization eases optimization without turning a hypothesis into fact.",
+          "grounding_mode": "claim_evidence_synthesis",
+          "source_ids": [
+            "sec-0002-p0030",
+            "fig-0002"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "evidence_ids": [
+            "evd-0001"
+          ],
+          "contribution_ids": [
+            "con-0001"
+          ]
+        }
+      ],
+      "visual_requirements": {
+        "requirement": "none",
+        "communication_need": "Explain why the parameterization eases optimization without turning a hypothesis into fact.",
+        "allowed_scientific_roles": [],
+        "allowed_communication_roles": [],
+        "preferred_source_ids": [],
+        "selected_source_ids": [],
+        "max_visuals": 0,
+        "no_visual_reason": "No selected visual is semantically necessary for this subsection."
+      }
+    },
+    {
+      "subsection_id": "poster-subsec-005",
+      "parent_section_id": "poster-sec-002",
+      "semantic_role": "design_rationale",
+      "title_intent": "Shortcut Design",
+      "purpose": "Present the grounded shortcut construction as ordered design steps.",
+      "hierarchy_level": 2,
+      "emphasis": "essential",
+      "narrative_beat_ids": [
+        "solution"
+      ],
+      "source_ids": [
+        "sec-0002-p0030",
+        "fig-0002"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0001"
+      ],
+      "contribution_ids": [
+        "con-0001"
+      ],
+      "primitive_intents": [
+        {
+          "intent_id": "primitive-intent-005",
+          "primitive_type": "numbered_steps",
+          "semantic_role": "design_rationale",
+          "required": true,
+          "purpose": "Present the grounded shortcut construction as ordered design steps.",
+          "grounding_mode": "claim_evidence_synthesis",
+          "source_ids": [
+            "sec-0002-p0030",
+            "fig-0002"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "evidence_ids": [
+            "evd-0001"
+          ],
+          "contribution_ids": [
+            "con-0001"
+          ]
+        }
+      ],
+      "visual_requirements": {
+        "requirement": "none",
+        "communication_need": "Present the grounded shortcut construction as ordered design steps.",
+        "allowed_scientific_roles": [],
+        "allowed_communication_roles": [],
+        "preferred_source_ids": [],
+        "selected_source_ids": [],
+        "max_visuals": 0,
+        "no_visual_reason": "No selected visual is semantically necessary for this subsection."
+      }
+    },
+    {
+      "subsection_id": "poster-subsec-006",
+      "parent_section_id": "poster-sec-002",
+      "semantic_role": "method_component",
+      "title_intent": "Residual Block",
+      "purpose": "Tie the method copy to the selected residual-block figure.",
+      "hierarchy_level": 2,
+      "emphasis": "essential",
+      "narrative_beat_ids": [
+        "solution"
+      ],
+      "source_ids": [
+        "sec-0002-p0030",
+        "fig-0002"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0001"
+      ],
+      "contribution_ids": [
+        "con-0001"
+      ],
+      "primitive_intents": [
+        {
+          "intent_id": "primitive-intent-006",
+          "primitive_type": "short_lede",
+          "semantic_role": "method_component",
+          "required": true,
+          "purpose": "Tie the method copy to the selected residual-block figure.",
+          "grounding_mode": "claim_evidence_synthesis",
+          "source_ids": [
+            "sec-0002-p0030",
+            "fig-0002"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "evidence_ids": [
+            "evd-0001"
+          ],
+          "contribution_ids": [
+            "con-0001"
+          ]
+        }
+      ],
+      "visual_requirements": {
+        "requirement": "required",
+        "communication_need": "Tie the method copy to the selected residual-block figure.",
+        "allowed_scientific_roles": [
+          "key_insight"
+        ],
+        "allowed_communication_roles": [
+          "explain_method"
+        ],
+        "preferred_source_ids": [
+          "fig-0002"
+        ],
+        "selected_source_ids": [
+          "fig-0002"
+        ],
+        "max_visuals": 1,
+        "no_visual_reason": null
+      }
+    },
+    {
+      "subsection_id": "poster-subsec-007",
+      "parent_section_id": "poster-sec-003",
+      "semantic_role": "result",
+      "title_intent": "Optimization",
+      "purpose": "Compare matched plain and residual optimization behavior.",
+      "hierarchy_level": 2,
+      "emphasis": "essential",
+      "narrative_beat_ids": [
+        "evidence"
+      ],
+      "source_ids": [
+        "fig-0004",
+        "sec-0002-p0032"
+      ],
+      "claim_ids": [
+        "clm-0001",
+        "clm-0002"
+      ],
+      "evidence_ids": [
+        "evd-0001"
+      ],
+      "contribution_ids": [
+        "con-0002"
+      ],
+      "primitive_intents": [
+        {
+          "intent_id": "primitive-intent-007",
+          "primitive_type": "comparison",
+          "semantic_role": "result",
+          "required": true,
+          "purpose": "Compare matched plain and residual optimization behavior.",
+          "grounding_mode": "claim_evidence_synthesis",
+          "source_ids": [
+            "fig-0004",
+            "sec-0002-p0032"
+          ],
+          "claim_ids": [
+            "clm-0001",
+            "clm-0002"
+          ],
+          "evidence_ids": [
+            "evd-0001"
+          ],
+          "contribution_ids": [
+            "con-0002"
+          ]
+        }
+      ],
+      "visual_requirements": {
+        "requirement": "required",
+        "communication_need": "Compare matched plain and residual optimization behavior.",
+        "allowed_scientific_roles": [
+          "evidence"
+        ],
+        "allowed_communication_roles": [
+          "compare_baseline"
+        ],
+        "preferred_source_ids": [
+          "fig-0004"
+        ],
+        "selected_source_ids": [
+          "fig-0004"
+        ],
+        "max_visuals": 1,
+        "no_visual_reason": null
+      }
+    },
+    {
+      "subsection_id": "poster-subsec-008",
+      "parent_section_id": "poster-sec-003",
+      "semantic_role": "benchmark",
+      "title_intent": "ImageNet Benchmarks",
+      "purpose": "Present the selected benchmark table as a visual without reconstructing cells.",
+      "hierarchy_level": 2,
+      "emphasis": "essential",
+      "narrative_beat_ids": [
+        "evidence"
+      ],
+      "source_ids": [
+        "tbl-0003",
+        "sec-0002-p0032"
+      ],
+      "claim_ids": [
+        "clm-0002"
+      ],
+      "evidence_ids": [
+        "evd-0002"
+      ],
+      "contribution_ids": [],
+      "primitive_intents": [
+        {
+          "intent_id": "primitive-intent-008",
+          "primitive_type": "short_lede",
+          "semantic_role": "benchmark",
+          "required": true,
+          "purpose": "Present the selected benchmark table as a visual without reconstructing cells.",
+          "grounding_mode": "claim_evidence_synthesis",
+          "source_ids": [
+            "tbl-0003",
+            "sec-0002-p0032"
+          ],
+          "claim_ids": [
+            "clm-0002"
+          ],
+          "evidence_ids": [
+            "evd-0002"
+          ],
+          "contribution_ids": []
+        }
+      ],
+      "visual_requirements": {
+        "requirement": "required",
+        "communication_need": "Present the selected benchmark table as a visual without reconstructing cells.",
+        "allowed_scientific_roles": [
+          "evidence"
+        ],
+        "allowed_communication_roles": [
+          "show_evidence"
+        ],
+        "preferred_source_ids": [
+          "tbl-0003"
+        ],
+        "selected_source_ids": [
+          "tbl-0003"
+        ],
+        "max_visuals": 1,
+        "no_visual_reason": null
+      }
+    },
+    {
+      "subsection_id": "poster-subsec-009",
+      "parent_section_id": "poster-sec-003",
+      "semantic_role": "evidence_interpretation",
+      "title_intent": "Result Interpretation",
+      "purpose": "State what the matched comparisons support and under which conditions.",
+      "hierarchy_level": 2,
+      "emphasis": "essential",
+      "narrative_beat_ids": [
+        "evidence"
+      ],
+      "source_ids": [
+        "fig-0004",
+        "tbl-0003",
+        "sec-0002-p0032"
+      ],
+      "claim_ids": [
+        "clm-0001",
+        "clm-0002"
+      ],
+      "evidence_ids": [
+        "evd-0001",
+        "evd-0002"
+      ],
+      "contribution_ids": [],
+      "primitive_intents": [
+        {
+          "intent_id": "primitive-intent-009",
+          "primitive_type": "evidence_interpretation",
+          "semantic_role": "evidence_interpretation",
+          "required": true,
+          "purpose": "State what the matched comparisons support and under which conditions.",
+          "grounding_mode": "claim_evidence_synthesis",
+          "source_ids": [
+            "fig-0004",
+            "tbl-0003",
+            "sec-0002-p0032"
+          ],
+          "claim_ids": [
+            "clm-0001",
+            "clm-0002"
+          ],
+          "evidence_ids": [
+            "evd-0001",
+            "evd-0002"
+          ],
+          "contribution_ids": []
+        }
+      ],
+      "visual_requirements": {
+        "requirement": "none",
+        "communication_need": "State what the matched comparisons support and under which conditions.",
+        "allowed_scientific_roles": [],
+        "allowed_communication_roles": [],
+        "preferred_source_ids": [],
+        "selected_source_ids": [],
+        "max_visuals": 0,
+        "no_visual_reason": "No selected visual is semantically necessary for this subsection."
+      }
+    },
+    {
+      "subsection_id": "poster-subsec-010",
+      "parent_section_id": "poster-sec-003",
+      "semantic_role": "practical_implication",
+      "title_intent": "Transferability",
+      "purpose": "Summarize the downstream transfer evidence.",
+      "hierarchy_level": 2,
+      "emphasis": "high",
+      "narrative_beat_ids": [
+        "impact"
+      ],
+      "source_ids": [
+        "sec-0001-p0002"
+      ],
+      "claim_ids": [
+        "clm-0003"
+      ],
+      "evidence_ids": [
+        "evd-0003"
+      ],
+      "contribution_ids": [],
+      "primitive_intents": [
+        {
+          "intent_id": "primitive-intent-010",
+          "primitive_type": "bullet_list",
+          "semantic_role": "practical_implication",
+          "required": true,
+          "purpose": "Summarize the downstream transfer evidence.",
+          "grounding_mode": "claim_evidence_synthesis",
+          "source_ids": [
+            "sec-0001-p0002"
+          ],
+          "claim_ids": [
+            "clm-0003"
+          ],
+          "evidence_ids": [
+            "evd-0003"
+          ],
+          "contribution_ids": []
+        }
+      ],
+      "visual_requirements": {
+        "requirement": "none",
+        "communication_need": "Summarize the downstream transfer evidence.",
+        "allowed_scientific_roles": [],
+        "allowed_communication_roles": [],
+        "preferred_source_ids": [],
+        "selected_source_ids": [],
+        "max_visuals": 0,
+        "no_visual_reason": "No selected visual is semantically necessary for this subsection."
+      }
+    },
+    {
+      "subsection_id": "poster-subsec-011",
+      "parent_section_id": "poster-sec-004",
+      "semantic_role": "analysis",
+      "title_intent": "Scope & Limitation",
+      "purpose": "Bound interpretation to evaluated tasks without fabricating an unsupported limitation.",
+      "hierarchy_level": 2,
+      "emphasis": "high",
+      "narrative_beat_ids": [
+        "evidence",
+        "impact"
+      ],
+      "source_ids": [
+        "sec-0002-p0032",
+        "sec-0001-p0002"
+      ],
+      "claim_ids": [
+        "clm-0002",
+        "clm-0003"
+      ],
+      "evidence_ids": [
+        "evd-0002",
+        "evd-0003"
+      ],
+      "contribution_ids": [],
+      "primitive_intents": [
+        {
+          "intent_id": "primitive-intent-011",
+          "primitive_type": "evidence_interpretation",
+          "semantic_role": "analysis",
+          "required": true,
+          "purpose": "Bound interpretation to evaluated tasks without fabricating an unsupported limitation.",
+          "grounding_mode": "claim_evidence_synthesis",
+          "source_ids": [
+            "sec-0002-p0032",
+            "sec-0001-p0002"
+          ],
+          "claim_ids": [
+            "clm-0002",
+            "clm-0003"
+          ],
+          "evidence_ids": [
+            "evd-0002",
+            "evd-0003"
+          ],
+          "contribution_ids": []
+        }
+      ],
+      "visual_requirements": {
+        "requirement": "none",
+        "communication_need": "Bound interpretation to evaluated tasks without fabricating an unsupported limitation.",
+        "allowed_scientific_roles": [],
+        "allowed_communication_roles": [],
+        "preferred_source_ids": [],
+        "selected_source_ids": [],
+        "max_visuals": 0,
+        "no_visual_reason": "No selected visual is semantically necessary for this subsection."
+      }
+    },
+    {
+      "subsection_id": "poster-subsec-012",
+      "parent_section_id": "poster-sec-004",
+      "semantic_role": "takeaway",
+      "title_intent": "Takeaway",
+      "purpose": "Close with the grounded impact of residual learning.",
+      "hierarchy_level": 2,
+      "emphasis": "high",
+      "narrative_beat_ids": [
+        "impact"
+      ],
+      "source_ids": [
+        "sec-0002-p0032",
+        "sec-0001-p0002"
+      ],
+      "claim_ids": [
+        "clm-0002",
+        "clm-0003"
+      ],
+      "evidence_ids": [
+        "evd-0002",
+        "evd-0003"
+      ],
+      "contribution_ids": [],
+      "primitive_intents": [
+        {
+          "intent_id": "primitive-intent-012",
+          "primitive_type": "takeaway",
+          "semantic_role": "takeaway",
+          "required": true,
+          "purpose": "Close with the grounded impact of residual learning.",
+          "grounding_mode": "claim_evidence_synthesis",
+          "source_ids": [
+            "sec-0002-p0032",
+            "sec-0001-p0002"
+          ],
+          "claim_ids": [
+            "clm-0002",
+            "clm-0003"
+          ],
+          "evidence_ids": [
+            "evd-0002",
+            "evd-0003"
+          ],
+          "contribution_ids": []
+        }
+      ],
+      "visual_requirements": {
+        "requirement": "none",
+        "communication_need": "Close with the grounded impact of residual learning.",
+        "allowed_scientific_roles": [],
+        "allowed_communication_roles": [],
+        "preferred_source_ids": [],
+        "selected_source_ids": [],
+        "max_visuals": 0,
+        "no_visual_reason": "No selected visual is semantically necessary for this subsection."
+      }
+    }
+  ],
+  "narrative_mappings": [
+    {
+      "beat_role": "problem",
+      "primary_subsection_id": "poster-subsec-002",
+      "supporting_subsection_ids": [
+        "poster-subsec-001"
+      ],
+      "primitive_intent_ids": [
+        "primitive-intent-002",
+        "primitive-intent-001"
+      ],
+      "visual_source_ids": [
+        "fig-0001"
+      ],
+      "source_ids": [
+        "sec-0001-p0001",
+        "sec-0002-p0020",
+        "fig-0001"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0001"
+      ],
+      "contribution_ids": []
+    },
+    {
+      "beat_role": "gap",
+      "primary_subsection_id": "poster-subsec-002",
+      "supporting_subsection_ids": [
+        "poster-subsec-001"
+      ],
+      "primitive_intent_ids": [
+        "primitive-intent-002"
+      ],
+      "visual_source_ids": [
+        "fig-0001"
+      ],
+      "source_ids": [
+        "sec-0001-p0001",
+        "sec-0002-p0020",
+        "fig-0001"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0001"
+      ],
+      "contribution_ids": []
+    },
+    {
+      "beat_role": "insight",
+      "primary_subsection_id": "poster-subsec-003",
+      "supporting_subsection_ids": [
+        "poster-subsec-004"
+      ],
+      "primitive_intent_ids": [
+        "primitive-intent-003",
+        "primitive-intent-004"
+      ],
+      "visual_source_ids": [
+        "fig-0002"
+      ],
+      "source_ids": [
+        "sec-0002-p0030",
+        "fig-0002"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0001"
+      ],
+      "contribution_ids": [
+        "con-0001"
+      ]
+    },
+    {
+      "beat_role": "solution",
+      "primary_subsection_id": "poster-subsec-005",
+      "supporting_subsection_ids": [
+        "poster-subsec-003",
+        "poster-subsec-006"
+      ],
+      "primitive_intent_ids": [
+        "primitive-intent-005",
+        "primitive-intent-003",
+        "primitive-intent-006"
+      ],
+      "visual_source_ids": [
+        "fig-0002"
+      ],
+      "source_ids": [
+        "sec-0002-p0030",
+        "fig-0002"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0001"
+      ],
+      "contribution_ids": [
+        "con-0001"
+      ]
+    },
+    {
+      "beat_role": "evidence",
+      "primary_subsection_id": "poster-subsec-007",
+      "supporting_subsection_ids": [
+        "poster-subsec-008",
+        "poster-subsec-009",
+        "poster-subsec-011"
+      ],
+      "primitive_intent_ids": [
+        "primitive-intent-007",
+        "primitive-intent-008",
+        "primitive-intent-009",
+        "primitive-intent-011"
+      ],
+      "visual_source_ids": [
+        "fig-0004",
+        "tbl-0003"
+      ],
+      "source_ids": [
+        "sec-0002-p0032",
+        "fig-0004",
+        "tbl-0003",
+        "sec-0001-p0002"
+      ],
+      "claim_ids": [
+        "clm-0001",
+        "clm-0002",
+        "clm-0003"
+      ],
+      "evidence_ids": [
+        "evd-0001",
+        "evd-0002",
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0002"
+      ]
+    },
+    {
+      "beat_role": "impact",
+      "primary_subsection_id": "poster-subsec-010",
+      "supporting_subsection_ids": [
+        "poster-subsec-012"
+      ],
+      "primitive_intent_ids": [
+        "primitive-intent-010",
+        "primitive-intent-012"
+      ],
+      "visual_source_ids": [],
+      "source_ids": [
+        "sec-0002-p0032",
+        "sec-0001-p0002"
+      ],
+      "claim_ids": [
+        "clm-0002",
+        "clm-0003"
+      ],
+      "evidence_ids": [
+        "evd-0002",
+        "evd-0003"
+      ],
+      "contribution_ids": []
+    }
+  ],
+  "visual_assignments": [
+    {
+      "source_id": "fig-0001",
+      "section_id": "poster-sec-001",
+      "subsection_id": "poster-subsec-002",
+      "scientific_role": "problem",
+      "communication_role": "explain_problem",
+      "content_intent": "Distinguish optimization degradation from overfitting.",
+      "reason": "Show the deeper plain network's higher training error.",
+      "primary": true,
+      "source_ids": [
+        "sec-0001-p0001",
+        "sec-0002-p0020",
+        "fig-0001"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0001"
+      ],
+      "contribution_ids": [],
+      "semantic_field_lineage": [
+        "semantic_representation#/content_elements/6"
+      ]
+    },
+    {
+      "source_id": "fig-0002",
+      "section_id": "poster-sec-002",
+      "subsection_id": "poster-subsec-006",
+      "scientific_role": "key_insight",
+      "communication_role": "explain_method",
+      "content_intent": "Tie the method copy to the selected residual-block figure.",
+      "reason": "Explain the residual block and identity shortcut.",
+      "primary": true,
+      "source_ids": [
+        "sec-0002-p0030",
+        "fig-0002"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0001"
+      ],
+      "contribution_ids": [
+        "con-0001"
+      ],
+      "semantic_field_lineage": [
+        "semantic_representation#/content_elements/7"
+      ]
+    },
+    {
+      "source_id": "fig-0004",
+      "section_id": "poster-sec-003",
+      "subsection_id": "poster-subsec-007",
+      "scientific_role": "evidence",
+      "communication_role": "compare_baseline",
+      "content_intent": "Compare matched plain and residual optimization behavior.",
+      "reason": "Compare matched plain and residual optimization curves.",
+      "primary": true,
+      "source_ids": [
+        "fig-0004",
+        "sec-0002-p0032"
+      ],
+      "claim_ids": [
+        "clm-0001",
+        "clm-0002"
+      ],
+      "evidence_ids": [
+        "evd-0001"
+      ],
+      "contribution_ids": [
+        "con-0002"
+      ],
+      "semantic_field_lineage": [
+        "semantic_representation#/content_elements/9"
+      ]
+    },
+    {
+      "source_id": "tbl-0003",
+      "section_id": "poster-sec-003",
+      "subsection_id": "poster-subsec-008",
+      "scientific_role": "evidence",
+      "communication_role": "show_evidence",
+      "content_intent": "Present the selected benchmark table as a visual without reconstructing cells.",
+      "reason": "Show the selected ImageNet validation benchmark.",
+      "primary": true,
+      "source_ids": [
+        "tbl-0003",
+        "sec-0002-p0032"
+      ],
+      "claim_ids": [
+        "clm-0002"
+      ],
+      "evidence_ids": [
+        "evd-0002"
+      ],
+      "contribution_ids": [],
+      "semantic_field_lineage": [
+        "semantic_representation#/content_elements/15"
+      ]
+    }
+  ],
+  "quality": {
+    "status": "complete",
+    "input_validation": {
+      "semantic_schema_valid": true,
+      "semantic_graph_valid": true,
+      "source_checked": true,
+      "assets_checked": false,
+      "hierarchical_profile_valid": true
+    },
+    "coverage": {
+      "macro_sections": 4,
+      "subsections": 12,
+      "primitive_intents": 12,
+      "visual_assignments": 4
+    },
+    "warnings": []
+  }
+}

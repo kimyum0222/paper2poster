@@ -1,0 +1,71 @@
+{
+  "artifact_type": "paper2poster.poster_assets",
+  "schema_version": "1.1.0",
+  "profile": "svg_flow_hierarchical",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "source": {
+    "poster_spec_path": "poster_spec.compact.flow.json",
+    "poster_spec_sha256": "30c75835f43f7131e3e8bf4b89de2a032ccab08ddf1a652e69fbc156f8c71241",
+    "poster_spec_schema_version": "3.0.0",
+    "poster_content_path": "poster_content.compact.flow.json",
+    "poster_content_sha256": "964b2eb5c496a2e175cad11b20efa8842717a7c3cb67ec235ab21dc2f2a0824c",
+    "poster_content_schema_version": "5.0.0",
+    "semantic_representation_path": "../../../baselines/svg-flow-content-rich-blue-v2-20260731T163904Z/react/semantic_representation.eval.json",
+    "semantic_representation_sha256": "de66a5b8f50645cfe7093cfe1a093ceba94da11bee21feef48cc906d80726ced",
+    "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69"
+  },
+  "provenance": {
+    "method": "agent_reasoning",
+    "module": "poster_assets_flow_hierarchical",
+    "skill": "paper2poster",
+    "skill_version": "1.1.0",
+    "generated_at": "2026-08-01T14:30:10.440065Z"
+  },
+  "assets": [
+    {
+      "source_id": "fig-0001",
+      "asset_type": "figure",
+      "asset_path": "../../../baselines/svg-flow-content-rich-blue-v2-20260731T163904Z/react/figures/figure-1-p0002-001.png",
+      "asset_sha256": "9abdb52b02469e45361d55688aca78b629c1b41ffeaad9a01a54b13b54c3ff37",
+      "section_id": "poster-sec-002",
+      "subsection_id": "poster-subsec-007",
+      "scientific_role": "key_insight",
+      "communication_role": "illustrate_example",
+      "semantic_field_lineage": [
+        "semantic_representation#/content_elements/7"
+      ]
+    },
+    {
+      "source_id": "tbl-0001",
+      "asset_type": "table",
+      "asset_path": "../../../baselines/svg-flow-content-rich-blue-v2-20260731T163904Z/react/tables/table-1-p0005-001.png",
+      "asset_sha256": "b5abf8cb44fbc1c37eaf6916cce692b36749d3a7a535f7607b44d2d71e970a81",
+      "section_id": "poster-sec-003",
+      "subsection_id": "poster-subsec-008",
+      "scientific_role": "evidence",
+      "communication_role": "show_evidence",
+      "semantic_field_lineage": [
+        "semantic_representation#/content_elements/12"
+      ]
+    },
+    {
+      "source_id": "tbl-0002",
+      "asset_type": "table",
+      "asset_path": "../../../baselines/svg-flow-content-rich-blue-v2-20260731T163904Z/react/tables/table-2-p0006-002.png",
+      "asset_sha256": "52c27077adbe0abcc1df4930d30ad3137a21be557c9027b2d970542682ca9f27",
+      "section_id": "poster-sec-004",
+      "subsection_id": "poster-subsec-011",
+      "scientific_role": "evidence",
+      "communication_role": "show_evidence",
+      "semantic_field_lineage": [
+        "semantic_representation#/content_elements/13"
+      ]
+    }
+  ],
+  "quality": {
+    "status": "complete",
+    "selected_visual_count": 3,
+    "asset_hashes_checked": true,
+    "selection_preserved": true
+  }
+}

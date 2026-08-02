@@ -1,0 +1,91 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.hierarchical_preview_environment_report",
+  "schema_version": "1.1.0",
+  "status": "available",
+  "checked_at": "2026-08-02T10:57:01.692132Z",
+  "operating_system": "Darwin 24.2.0",
+  "architecture": "arm64",
+  "python_version": "3.11.7",
+  "dynamic_library_search_environment": {
+    "DYLD_LIBRARY_PATH": null,
+    "DYLD_FALLBACK_LIBRARY_PATH": "/opt/homebrew/opt/cairo/lib"
+  },
+  "cairosvg_version": "2.9.0",
+  "cairocffi_version": "1.7.1",
+  "cairo_version": "1.18.4",
+  "cairo_dynamic_library": "/opt/homebrew/opt/cairo/lib/libcairo.dylib",
+  "loaded_cairo_libraries": [
+    "/opt/homebrew/Cellar/cairo/1.18.4/lib/libcairo.2.dylib"
+  ],
+  "font_environment": {
+    "font_family_role": "sans_primary",
+    "requested_candidates": [
+      "Arial Unicode MS",
+      "Noto Sans",
+      "Noto Sans CJK",
+      "DejaVu Sans",
+      "Arial",
+      "sans-serif"
+    ],
+    "resolved_primary": "Arial Unicode MS",
+    "primary_fallback_used": false,
+    "matches": [
+      {
+        "requested": "Arial Unicode MS",
+        "resolved_family": "Arial Unicode MS",
+        "resolved_style": "Regular,Normal,obyčejné,Standard,Κανονικά,Normaali,Normál,Normale,Standaard,Normalny,Обычный,Normálne,Navadno,Arrunta",
+        "resolved_file": "Arial Unicode.ttf",
+        "fallback_used": false,
+        "available": true
+      },
+      {
+        "requested": "Noto Sans",
+        "resolved_family": "Verdana",
+        "resolved_style": "Regular,Normal,obyčejné,Standard,Κανονικά,Normaali,Normál,Normale,Standaard,Normalny,Обычный,Normálne,Navadno,Arrunta",
+        "resolved_file": "Verdana.ttf",
+        "fallback_used": true,
+        "available": true
+      },
+      {
+        "requested": "Noto Sans CJK",
+        "resolved_family": "Verdana",
+        "resolved_style": "Regular,Normal,obyčejné,Standard,Κανονικά,Normaali,Normál,Normale,Standaard,Normalny,Обычный,Normálne,Navadno,Arrunta",
+        "resolved_file": "Verdana.ttf",
+        "fallback_used": true,
+        "available": true
+      },
+      {
+        "requested": "DejaVu Sans",
+        "resolved_family": "Verdana",
+        "resolved_style": "Regular,Normal,obyčejné,Standard,Κανονικά,Normaali,Normál,Normale,Standaard,Normalny,Обычный,Normálne,Navadno,Arrunta",
+        "resolved_file": "Verdana.ttf",
+        "fallback_used": true,
+        "available": true
+      },
+      {
+        "requested": "Arial",
+        "resolved_family": "Arial",
+        "resolved_style": "Regular,Normal,obyčejné,Standard,Κανονικά,Normaali,Normál,Normale,Standaard,Normalny,Обычный,Normálne,Navadno,thường,Arrunta",
+        "resolved_file": "Arial.ttf",
+        "fallback_used": false,
+        "available": true
+      },
+      {
+        "requested": "sans-serif",
+        "resolved_family": "Verdana",
+        "resolved_style": "Regular,Normal,obyčejné,Standard,Κανονικά,Normaali,Normál,Normale,Standaard,Normalny,Обычный,Normálne,Navadno,Arrunta",
+        "resolved_file": "Verdana.ttf",
+        "fallback_used": true,
+        "available": true
+      }
+    ],
+    "fontconfig_warnings": []
+  },
+  "output_directory_writable": true,
+  "warnings": [],
+  "errors": [],
+  "configuration_suggestions": [
+    "Install Cairo on macOS only if absent: brew install cairo",
+    "For Homebrew Cairo, scope DYLD_FALLBACK_LIBRARY_PATH=/opt/homebrew/opt/cairo/lib to the Preview command process."
+  ]
+}

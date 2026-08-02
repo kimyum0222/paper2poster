@@ -1,0 +1,36 @@
+{
+  "paper": "resnet",
+  "valid": true,
+  "checks": {
+    "near_zero_residual_is_qualified": {
+      "passed": true,
+      "evidence_text": "If the desired mapping is close to identity, the authors hypothesize that driving a residual toward zero may be easier than fitting the full mapping directly. The matched optimization evidence is consistent with this explanation, but it does not establish a universal causal mechanism for every deep architecture."
+    },
+    "bottleneck_rationale_not_overclaimed": {
+      "passed": true,
+      "evidence_text": "The identity shortcut preserves a direct signal path while the stacked layers focus on the residual. For deeper bottleneck designs, projection shortcuts are used only when dimensions change, keeping the central residual formulation practical at scale."
+    },
+    "1202_layer_claim_is_narrow_or_omitted": {
+      "passed": true,
+      "mention_count": 0,
+      "limitation_text": "The very-deep experiment is a narrow observation within the reported setting. It shows that the residual formulation can converge at extreme depth there; it should not be generalized into a universal depth limit or a guarantee for unrelated architectures."
+    },
+    "four_visuals_preserved": {
+      "passed": true,
+      "source_ids": [
+        "fig-0001",
+        "fig-0002",
+        "fig-0004",
+        "tbl-0003"
+      ]
+    },
+    "multi_visual_result_slot": {
+      "passed": true,
+      "slot_id": "evidence-interpretation-slot",
+      "source_ids": [
+        "fig-0004",
+        "tbl-0003"
+      ]
+    }
+  }
+}

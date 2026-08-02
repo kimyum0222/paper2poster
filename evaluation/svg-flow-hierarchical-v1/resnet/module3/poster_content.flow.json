@@ -1,0 +1,1806 @@
+{
+  "artifact_type": "paper2poster.poster_content",
+  "schema_version": "5.0.0",
+  "profile": "svg_flow_hierarchical",
+  "document_id": "sha256:1e0651b6810ecba34a3dbc5b5b0209226f889004607c1f203540a48d64e5a93a",
+  "source": {
+    "semantic_representation_path": "../../../svg-flow-content-rich/resnet/semantic_representation.eval.json",
+    "semantic_representation_sha256": "5ee55fe8894a39c6645ea6bf13ca043cccf03c1277998f4eb3444bbf5bab15a7",
+    "semantic_schema_version": "4.0.0",
+    "document_id": "sha256:1e0651b6810ecba34a3dbc5b5b0209226f889004607c1f203540a48d64e5a93a",
+    "poster_narrative_path": "poster_narrative.flow.json",
+    "poster_narrative_sha256": "58ac452fad402f2b2bbcdbbc8004b73b464cb7f6e4d2778ca844b96b8ce08473",
+    "poster_narrative_schema_version": "4.0.0"
+  },
+  "provenance": {
+    "method": "agent_reasoning",
+    "module": "poster_content_flow_hierarchical",
+    "skill": "paper2poster",
+    "skill_version": "1.0.0",
+    "generated_at": "2026-07-31T17:09:26.867208Z"
+  },
+  "poster_identity": {
+    "source_title": "Deep Residual Learning for Image Recognition",
+    "display_title": "Deep Residual Learning for Image Recognition",
+    "authors": [
+      {
+        "name": "Kaiming He Xiangyu Zhang Shaoqing Ren Jian Sun",
+        "affiliation_ids": []
+      }
+    ],
+    "affiliations": [],
+    "logos": [],
+    "source_refs": [
+      "semantic_representation#/metadata/title",
+      "semantic_representation#/metadata/authors"
+    ]
+  },
+  "language": "en",
+  "macro_sections": [
+    {
+      "section_id": "poster-sec-001",
+      "macro_type": "background",
+      "merged_types": [],
+      "display_title": "Background",
+      "hierarchy_level": 1,
+      "reading_order": 1,
+      "purpose": "Frame the optimization barrier that motivates residual learning.",
+      "source_ids": [
+        "sec-0001-p0001",
+        "sec-0002-p0020",
+        "fig-0001"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0001"
+      ],
+      "contribution_ids": [],
+      "subsections": [
+        {
+          "subsection_id": "poster-subsec-001",
+          "parent_section_id": "poster-sec-001",
+          "semantic_role": "paper_overview",
+          "display_title": "At a Glance",
+          "purpose": "Summarize challenge, core idea, and evidence as independently grounded bullets.",
+          "hierarchy_level": 2,
+          "emphasis": "essential",
+          "source_ids": [
+            "sec-0001-p0001",
+            "sec-0002-p0020",
+            "fig-0001"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "evidence_ids": [
+            "evd-0001"
+          ],
+          "contribution_ids": [],
+          "visual_requirements": {
+            "requirement": "none",
+            "communication_need": "Summarize challenge, core idea, and evidence as independently grounded bullets.",
+            "allowed_scientific_roles": [],
+            "allowed_communication_roles": [],
+            "preferred_source_ids": [],
+            "selected_source_ids": [],
+            "max_visuals": 0,
+            "no_visual_reason": "No selected visual is semantically necessary for this subsection."
+          },
+          "primitives": [
+            {
+              "primitive_id": "primitive-0001",
+              "primitive_type": "bullet_list",
+              "semantic_role": "paper_overview",
+              "presentation_type": "bullet_list",
+              "emphasis": "essential",
+              "intent_ids": [
+                "primitive-intent-001"
+              ],
+              "coverage_mode": "primary",
+              "grounding": {
+                "source_ids": [
+                  "sec-0002-p0020",
+                  "sec-0002-p0030",
+                  "fig-0004"
+                ],
+                "claim_ids": [
+                  "clm-0001",
+                  "clm-0002"
+                ],
+                "evidence_ids": [
+                  "evd-0001"
+                ],
+                "contribution_ids": [],
+                "semantic_field_lineage": [
+                  "semantic_representation#/paper_story/problem/items/0",
+                  "semantic_representation#/paper_story/key_insight/items/0",
+                  "semantic_representation#/content_elements/9"
+                ]
+              },
+              "payload": {
+                "items": [
+                  {
+                    "item_id": "bullet-item-0001",
+                    "label": "Challenge",
+                    "text": "Challenge: deeper plain networks can suffer higher training error as depth increases.",
+                    "grounding": {
+                      "source_ids": [
+                        "sec-0002-p0020",
+                        "fig-0001"
+                      ],
+                      "claim_ids": [
+                        "clm-0001"
+                      ],
+                      "evidence_ids": [
+                        "evd-0001"
+                      ],
+                      "contribution_ids": [],
+                      "semantic_field_lineage": [
+                        "semantic_representation#/paper_story/problem/items/0",
+                        "semantic_representation#/content_elements/6"
+                      ]
+                    }
+                  },
+                  {
+                    "item_id": "bullet-item-0002",
+                    "label": "Core Idea",
+                    "text": "Core Idea: learn a residual around an identity shortcut, then add the input back.",
+                    "grounding": {
+                      "source_ids": [
+                        "sec-0002-p0030",
+                        "fig-0002"
+                      ],
+                      "claim_ids": [
+                        "clm-0001"
+                      ],
+                      "evidence_ids": [
+                        "evd-0001"
+                      ],
+                      "contribution_ids": [
+                        "con-0001"
+                      ],
+                      "semantic_field_lineage": [
+                        "semantic_representation#/paper_story/key_insight/items/0",
+                        "semantic_representation#/content_elements/7"
+                      ]
+                    }
+                  },
+                  {
+                    "item_id": "bullet-item-0003",
+                    "label": "Evidence",
+                    "text": "Evidence: matched comparisons connect residual parameterization to easier optimization and improved accuracy.",
+                    "grounding": {
+                      "source_ids": [
+                        "fig-0004",
+                        "sec-0002-p0032"
+                      ],
+                      "claim_ids": [
+                        "clm-0001",
+                        "clm-0002"
+                      ],
+                      "evidence_ids": [
+                        "evd-0001"
+                      ],
+                      "contribution_ids": [
+                        "con-0002"
+                      ],
+                      "semantic_field_lineage": [
+                        "semantic_representation#/content_elements/9",
+                        "semantic_representation#/evidence_map/evidence/0"
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "subsection_id": "poster-subsec-002",
+          "parent_section_id": "poster-sec-001",
+          "semantic_role": "problem",
+          "display_title": "The Degradation Problem",
+          "purpose": "Distinguish optimization degradation from overfitting.",
+          "hierarchy_level": 2,
+          "emphasis": "essential",
+          "source_ids": [
+            "sec-0001-p0001",
+            "sec-0002-p0020",
+            "fig-0001"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "evidence_ids": [
+            "evd-0001"
+          ],
+          "contribution_ids": [],
+          "visual_requirements": {
+            "requirement": "required",
+            "communication_need": "Distinguish optimization degradation from overfitting.",
+            "allowed_scientific_roles": [
+              "problem"
+            ],
+            "allowed_communication_roles": [
+              "explain_problem"
+            ],
+            "preferred_source_ids": [
+              "fig-0001"
+            ],
+            "selected_source_ids": [
+              "fig-0001"
+            ],
+            "max_visuals": 1,
+            "no_visual_reason": null
+          },
+          "primitives": [
+            {
+              "primitive_id": "primitive-0002",
+              "primitive_type": "short_lede",
+              "semantic_role": "problem",
+              "presentation_type": "short_lede",
+              "emphasis": "essential",
+              "intent_ids": [
+                "primitive-intent-002"
+              ],
+              "coverage_mode": "primary",
+              "grounding": {
+                "source_ids": [
+                  "sec-0002-p0020",
+                  "fig-0001"
+                ],
+                "claim_ids": [
+                  "clm-0001"
+                ],
+                "evidence_ids": [
+                  "evd-0001"
+                ],
+                "contribution_ids": [],
+                "semantic_field_lineage": [
+                  "semantic_representation#/paper_story/problem/items/0",
+                  "semantic_representation#/content_elements/6"
+                ]
+              },
+              "payload": {
+                "text": "Plain networks expose an optimization degradation problem: adding layers raises training error, so the effect is not explained by overfitting alone."
+              }
+            },
+            {
+              "primitive_id": "primitive-0013",
+              "primitive_type": "figure",
+              "semantic_role": "problem",
+              "presentation_type": "figure",
+              "emphasis": "high",
+              "intent_ids": [
+                "primitive-intent-002"
+              ],
+              "coverage_mode": "visual_support",
+              "grounding": {
+                "source_ids": [
+                  "sec-0002-p0020",
+                  "fig-0001"
+                ],
+                "claim_ids": [
+                  "clm-0001"
+                ],
+                "evidence_ids": [
+                  "evd-0001"
+                ],
+                "contribution_ids": [],
+                "semantic_field_lineage": [
+                  "semantic_representation#/paper_story/problem/items/0",
+                  "semantic_representation#/content_elements/6"
+                ]
+              },
+              "payload": {
+                "source_id": "fig-0001",
+                "scientific_role": "problem",
+                "communication_role": "explain_problem"
+              }
+            },
+            {
+              "primitive_id": "primitive-0014",
+              "primitive_type": "figure_caption",
+              "semantic_role": "caption",
+              "presentation_type": "figure_caption",
+              "emphasis": "high",
+              "intent_ids": [
+                "primitive-intent-002"
+              ],
+              "coverage_mode": "caption_support",
+              "grounding": {
+                "source_ids": [
+                  "sec-0002-p0020",
+                  "fig-0001"
+                ],
+                "claim_ids": [
+                  "clm-0001"
+                ],
+                "evidence_ids": [
+                  "evd-0001"
+                ],
+                "contribution_ids": [],
+                "semantic_field_lineage": [
+                  "semantic_representation#/paper_story/problem/items/0",
+                  "semantic_representation#/content_elements/6"
+                ]
+              },
+              "payload": {
+                "visual_source_id": "fig-0001",
+                "text": "CIFAR-10 training and test error for 20-layer and 56-layer plain networks."
+              }
+            },
+            {
+              "primitive_id": "primitive-0015",
+              "primitive_type": "figure_annotation",
+              "semantic_role": "annotation",
+              "presentation_type": "figure_annotation",
+              "emphasis": "high",
+              "intent_ids": [
+                "primitive-intent-002"
+              ],
+              "coverage_mode": "annotation_support",
+              "grounding": {
+                "source_ids": [
+                  "sec-0002-p0020",
+                  "fig-0001"
+                ],
+                "claim_ids": [
+                  "clm-0001"
+                ],
+                "evidence_ids": [
+                  "evd-0001"
+                ],
+                "contribution_ids": [],
+                "semantic_field_lineage": [
+                  "semantic_representation#/paper_story/problem/items/0",
+                  "semantic_representation#/content_elements/6"
+                ]
+              },
+              "payload": {
+                "visual_source_id": "fig-0001",
+                "annotations": [
+                  {
+                    "target_label": "Training error",
+                    "text": "The 56-layer plain network finishes with higher training error than the 20-layer network.",
+                    "grounding": {
+                      "source_ids": [
+                        "sec-0002-p0020",
+                        "fig-0001"
+                      ],
+                      "claim_ids": [
+                        "clm-0001"
+                      ],
+                      "evidence_ids": [
+                        "evd-0001"
+                      ],
+                      "contribution_ids": [],
+                      "semantic_field_lineage": [
+                        "semantic_representation#/paper_story/problem/items/0",
+                        "semantic_representation#/content_elements/6"
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "poster-sec-002",
+      "macro_type": "method",
+      "merged_types": [],
+      "display_title": "Method",
+      "hierarchy_level": 1,
+      "reading_order": 2,
+      "purpose": "Explain the residual parameterization and identity shortcut design.",
+      "source_ids": [
+        "sec-0002-p0030",
+        "fig-0002"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0001"
+      ],
+      "contribution_ids": [
+        "con-0001"
+      ],
+      "subsections": [
+        {
+          "subsection_id": "poster-subsec-003",
+          "parent_section_id": "poster-sec-002",
+          "semantic_role": "core_contribution",
+          "display_title": "Residual Formulation",
+          "purpose": "Introduce residual learning using only the grounded semantic formulation.",
+          "hierarchy_level": 2,
+          "emphasis": "essential",
+          "source_ids": [
+            "sec-0002-p0030",
+            "fig-0002"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "evidence_ids": [
+            "evd-0001"
+          ],
+          "contribution_ids": [
+            "con-0001"
+          ],
+          "visual_requirements": {
+            "requirement": "none",
+            "communication_need": "Introduce residual learning using only the grounded semantic formulation.",
+            "allowed_scientific_roles": [],
+            "allowed_communication_roles": [],
+            "preferred_source_ids": [],
+            "selected_source_ids": [],
+            "max_visuals": 0,
+            "no_visual_reason": "No selected visual is semantically necessary for this subsection."
+          },
+          "primitives": [
+            {
+              "primitive_id": "primitive-0003",
+              "primitive_type": "short_lede",
+              "semantic_role": "core_contribution",
+              "presentation_type": "short_lede",
+              "emphasis": "essential",
+              "intent_ids": [
+                "primitive-intent-003"
+              ],
+              "coverage_mode": "primary",
+              "grounding": {
+                "source_ids": [
+                  "sec-0002-p0030",
+                  "fig-0002"
+                ],
+                "claim_ids": [
+                  "clm-0001"
+                ],
+                "evidence_ids": [
+                  "evd-0001"
+                ],
+                "contribution_ids": [
+                  "con-0001"
+                ],
+                "semantic_field_lineage": [
+                  "semantic_representation#/paper_story/key_insight/items/0",
+                  "semantic_representation#/content_elements/7"
+                ]
+              },
+              "payload": {
+                "text": "Stacked layers learn a residual around the input; the shortcut restores the input before the final activation."
+              }
+            },
+            {
+              "primitive_id": "primitive-0016",
+              "primitive_type": "example_box",
+              "semantic_role": "core_contribution",
+              "presentation_type": "example_box",
+              "emphasis": "high",
+              "intent_ids": [
+                "primitive-intent-003"
+              ],
+              "coverage_mode": "summary",
+              "grounding": {
+                "source_ids": [
+                  "sec-0002-p0030",
+                  "fig-0002"
+                ],
+                "claim_ids": [
+                  "clm-0001"
+                ],
+                "evidence_ids": [
+                  "evd-0001"
+                ],
+                "contribution_ids": [
+                  "con-0001"
+                ],
+                "semantic_field_lineage": [
+                  "semantic_representation#/paper_story/key_insight/items/0",
+                  "semantic_representation#/content_elements/7"
+                ]
+              },
+              "payload": {
+                "title": "Identity Case",
+                "setup": {
+                  "text": "A near-identity target corresponds to a near-zero residual.",
+                  "grounding": {
+                    "source_ids": [
+                      "sec-0002-p0030",
+                      "fig-0002"
+                    ],
+                    "claim_ids": [
+                      "clm-0001"
+                    ],
+                    "evidence_ids": [
+                      "evd-0001"
+                    ],
+                    "contribution_ids": [
+                      "con-0001"
+                    ],
+                    "semantic_field_lineage": [
+                      "semantic_representation#/paper_story/key_insight/items/0",
+                      "semantic_representation#/content_elements/7"
+                    ]
+                  }
+                },
+                "observation": {
+                  "text": "The parameterization makes the identity-like solution easier to represent.",
+                  "grounding": {
+                    "source_ids": [
+                      "sec-0002-p0020",
+                      "sec-0002-p0030"
+                    ],
+                    "claim_ids": [
+                      "clm-0001"
+                    ],
+                    "evidence_ids": [],
+                    "contribution_ids": [],
+                    "semantic_field_lineage": [
+                      "semantic_representation#/paper_story/research_gap/items/0"
+                    ]
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "subsection_id": "poster-subsec-004",
+          "parent_section_id": "poster-sec-002",
+          "semantic_role": "why_it_works",
+          "display_title": "Why It Works",
+          "purpose": "Explain why the parameterization eases optimization without turning a hypothesis into fact.",
+          "hierarchy_level": 2,
+          "emphasis": "essential",
+          "source_ids": [
+            "sec-0002-p0030",
+            "fig-0002"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "evidence_ids": [
+            "evd-0001"
+          ],
+          "contribution_ids": [
+            "con-0001"
+          ],
+          "visual_requirements": {
+            "requirement": "none",
+            "communication_need": "Explain why the parameterization eases optimization without turning a hypothesis into fact.",
+            "allowed_scientific_roles": [],
+            "allowed_communication_roles": [],
+            "preferred_source_ids": [],
+            "selected_source_ids": [],
+            "max_visuals": 0,
+            "no_visual_reason": "No selected visual is semantically necessary for this subsection."
+          },
+          "primitives": [
+            {
+              "primitive_id": "primitive-0004",
+              "primitive_type": "bullet_list",
+              "semantic_role": "why_it_works",
+              "presentation_type": "bullet_list",
+              "emphasis": "high",
+              "intent_ids": [
+                "primitive-intent-004"
+              ],
+              "coverage_mode": "primary",
+              "grounding": {
+                "source_ids": [
+                  "sec-0002-p0030",
+                  "fig-0002"
+                ],
+                "claim_ids": [
+                  "clm-0001"
+                ],
+                "evidence_ids": [
+                  "evd-0001"
+                ],
+                "contribution_ids": [
+                  "con-0001"
+                ],
+                "semantic_field_lineage": [
+                  "semantic_representation#/paper_story/key_insight/items/0",
+                  "semantic_representation#/content_elements/7"
+                ]
+              },
+              "payload": {
+                "items": [
+                  {
+                    "item_id": "bullet-item-0004",
+                    "label": null,
+                    "text": "A near-identity target becomes a near-zero residual for the stacked nonlinear layers.",
+                    "grounding": {
+                      "source_ids": [
+                        "sec-0002-p0030",
+                        "fig-0002"
+                      ],
+                      "claim_ids": [
+                        "clm-0001"
+                      ],
+                      "evidence_ids": [
+                        "evd-0001"
+                      ],
+                      "contribution_ids": [
+                        "con-0001"
+                      ],
+                      "semantic_field_lineage": [
+                        "semantic_representation#/paper_story/key_insight/items/0",
+                        "semantic_representation#/content_elements/7"
+                      ]
+                    }
+                  },
+                  {
+                    "item_id": "bullet-item-0005",
+                    "label": null,
+                    "text": "Identity shortcuts add neither extra parameters nor substantial computational complexity to the block.",
+                    "grounding": {
+                      "source_ids": [
+                        "sec-0002-p0030",
+                        "fig-0002"
+                      ],
+                      "claim_ids": [
+                        "clm-0001"
+                      ],
+                      "evidence_ids": [],
+                      "contribution_ids": [
+                        "con-0001"
+                      ],
+                      "semantic_field_lineage": [
+                        "semantic_representation#/paper_story/solution/items/0",
+                        "semantic_representation#/content_elements/7"
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "subsection_id": "poster-subsec-005",
+          "parent_section_id": "poster-sec-002",
+          "semantic_role": "design_rationale",
+          "display_title": "Shortcut Design",
+          "purpose": "Present the grounded shortcut construction as ordered design steps.",
+          "hierarchy_level": 2,
+          "emphasis": "essential",
+          "source_ids": [
+            "sec-0002-p0030",
+            "fig-0002"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "evidence_ids": [
+            "evd-0001"
+          ],
+          "contribution_ids": [
+            "con-0001"
+          ],
+          "visual_requirements": {
+            "requirement": "none",
+            "communication_need": "Present the grounded shortcut construction as ordered design steps.",
+            "allowed_scientific_roles": [],
+            "allowed_communication_roles": [],
+            "preferred_source_ids": [],
+            "selected_source_ids": [],
+            "max_visuals": 0,
+            "no_visual_reason": "No selected visual is semantically necessary for this subsection."
+          },
+          "primitives": [
+            {
+              "primitive_id": "primitive-0005",
+              "primitive_type": "numbered_steps",
+              "semantic_role": "design_rationale",
+              "presentation_type": "numbered_steps",
+              "emphasis": "high",
+              "intent_ids": [
+                "primitive-intent-005"
+              ],
+              "coverage_mode": "primary",
+              "grounding": {
+                "source_ids": [
+                  "sec-0002-p0030",
+                  "fig-0002"
+                ],
+                "claim_ids": [
+                  "clm-0001"
+                ],
+                "evidence_ids": [],
+                "contribution_ids": [
+                  "con-0001"
+                ],
+                "semantic_field_lineage": [
+                  "semantic_representation#/paper_story/solution/items/0",
+                  "semantic_representation#/content_elements/7"
+                ]
+              },
+              "payload": {
+                "steps": [
+                  {
+                    "step_id": "step-0001",
+                    "order": 1,
+                    "title": "Learn the Residual",
+                    "description": "Route the input through stacked nonlinear layers to learn the residual mapping.",
+                    "grounding": {
+                      "source_ids": [
+                        "sec-0002-p0030",
+                        "fig-0002"
+                      ],
+                      "claim_ids": [
+                        "clm-0001"
+                      ],
+                      "evidence_ids": [
+                        "evd-0001"
+                      ],
+                      "contribution_ids": [
+                        "con-0001"
+                      ],
+                      "semantic_field_lineage": [
+                        "semantic_representation#/paper_story/key_insight/items/0",
+                        "semantic_representation#/content_elements/7"
+                      ]
+                    }
+                  },
+                  {
+                    "step_id": "step-0002",
+                    "order": 2,
+                    "title": "Add the Shortcut",
+                    "description": "Carry the input through an identity shortcut and combine it by element-wise addition.",
+                    "grounding": {
+                      "source_ids": [
+                        "sec-0002-p0030",
+                        "fig-0002"
+                      ],
+                      "claim_ids": [
+                        "clm-0001"
+                      ],
+                      "evidence_ids": [],
+                      "contribution_ids": [
+                        "con-0001"
+                      ],
+                      "semantic_field_lineage": [
+                        "semantic_representation#/paper_story/solution/items/0",
+                        "semantic_representation#/content_elements/7"
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "subsection_id": "poster-subsec-006",
+          "parent_section_id": "poster-sec-002",
+          "semantic_role": "method_component",
+          "display_title": "Residual Block",
+          "purpose": "Tie the method copy to the selected residual-block figure.",
+          "hierarchy_level": 2,
+          "emphasis": "essential",
+          "source_ids": [
+            "sec-0002-p0030",
+            "fig-0002"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "evidence_ids": [
+            "evd-0001"
+          ],
+          "contribution_ids": [
+            "con-0001"
+          ],
+          "visual_requirements": {
+            "requirement": "required",
+            "communication_need": "Tie the method copy to the selected residual-block figure.",
+            "allowed_scientific_roles": [
+              "key_insight"
+            ],
+            "allowed_communication_roles": [
+              "explain_method"
+            ],
+            "preferred_source_ids": [
+              "fig-0002"
+            ],
+            "selected_source_ids": [
+              "fig-0002"
+            ],
+            "max_visuals": 1,
+            "no_visual_reason": null
+          },
+          "primitives": [
+            {
+              "primitive_id": "primitive-0006",
+              "primitive_type": "short_lede",
+              "semantic_role": "method_component",
+              "presentation_type": "short_lede",
+              "emphasis": "high",
+              "intent_ids": [
+                "primitive-intent-006"
+              ],
+              "coverage_mode": "primary",
+              "grounding": {
+                "source_ids": [
+                  "sec-0002-p0030",
+                  "fig-0002"
+                ],
+                "claim_ids": [
+                  "clm-0001"
+                ],
+                "evidence_ids": [],
+                "contribution_ids": [
+                  "con-0001"
+                ],
+                "semantic_field_lineage": [
+                  "semantic_representation#/paper_story/solution/items/0",
+                  "semantic_representation#/content_elements/7"
+                ]
+              },
+              "payload": {
+                "text": "The residual block routes the same input through stacked weight layers and an identity shortcut, then combines both paths."
+              }
+            },
+            {
+              "primitive_id": "primitive-0017",
+              "primitive_type": "figure",
+              "semantic_role": "method_component",
+              "presentation_type": "figure",
+              "emphasis": "high",
+              "intent_ids": [
+                "primitive-intent-006"
+              ],
+              "coverage_mode": "visual_support",
+              "grounding": {
+                "source_ids": [
+                  "sec-0002-p0030",
+                  "fig-0002"
+                ],
+                "claim_ids": [
+                  "clm-0001"
+                ],
+                "evidence_ids": [
+                  "evd-0001"
+                ],
+                "contribution_ids": [
+                  "con-0001"
+                ],
+                "semantic_field_lineage": [
+                  "semantic_representation#/paper_story/key_insight/items/0",
+                  "semantic_representation#/content_elements/7"
+                ]
+              },
+              "payload": {
+                "source_id": "fig-0002",
+                "scientific_role": "key_insight",
+                "communication_role": "explain_method"
+              }
+            },
+            {
+              "primitive_id": "primitive-0018",
+              "primitive_type": "figure_caption",
+              "semantic_role": "caption",
+              "presentation_type": "figure_caption",
+              "emphasis": "high",
+              "intent_ids": [
+                "primitive-intent-006"
+              ],
+              "coverage_mode": "caption_support",
+              "grounding": {
+                "source_ids": [
+                  "sec-0002-p0030",
+                  "fig-0002"
+                ],
+                "claim_ids": [
+                  "clm-0001"
+                ],
+                "evidence_ids": [
+                  "evd-0001"
+                ],
+                "contribution_ids": [
+                  "con-0001"
+                ],
+                "semantic_field_lineage": [
+                  "semantic_representation#/paper_story/key_insight/items/0",
+                  "semantic_representation#/content_elements/7"
+                ]
+              },
+              "payload": {
+                "visual_source_id": "fig-0002",
+                "text": "Residual learning building block with a stacked path and identity shortcut."
+              }
+            },
+            {
+              "primitive_id": "primitive-0019",
+              "primitive_type": "figure_annotation",
+              "semantic_role": "annotation",
+              "presentation_type": "figure_annotation",
+              "emphasis": "high",
+              "intent_ids": [
+                "primitive-intent-006"
+              ],
+              "coverage_mode": "annotation_support",
+              "grounding": {
+                "source_ids": [
+                  "sec-0002-p0030",
+                  "fig-0002"
+                ],
+                "claim_ids": [
+                  "clm-0001"
+                ],
+                "evidence_ids": [],
+                "contribution_ids": [
+                  "con-0001"
+                ],
+                "semantic_field_lineage": [
+                  "semantic_representation#/paper_story/solution/items/0",
+                  "semantic_representation#/content_elements/7"
+                ]
+              },
+              "payload": {
+                "visual_source_id": "fig-0002",
+                "annotations": [
+                  {
+                    "target_label": "Shortcut path",
+                    "text": "The identity path carries the input directly to element-wise addition.",
+                    "grounding": {
+                      "source_ids": [
+                        "sec-0002-p0030",
+                        "fig-0002"
+                      ],
+                      "claim_ids": [
+                        "clm-0001"
+                      ],
+                      "evidence_ids": [],
+                      "contribution_ids": [
+                        "con-0001"
+                      ],
+                      "semantic_field_lineage": [
+                        "semantic_representation#/paper_story/solution/items/0",
+                        "semantic_representation#/content_elements/7"
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "poster-sec-003",
+      "macro_type": "experiments",
+      "merged_types": [
+        "results"
+      ],
+      "display_title": "Experiments & Results",
+      "hierarchy_level": 1,
+      "reading_order": 3,
+      "purpose": "Connect controlled optimization evidence to benchmarks and transfer.",
+      "source_ids": [
+        "sec-0002-p0032",
+        "fig-0004",
+        "tbl-0003",
+        "sec-0001-p0002"
+      ],
+      "claim_ids": [
+        "clm-0001",
+        "clm-0002",
+        "clm-0003"
+      ],
+      "evidence_ids": [
+        "evd-0001",
+        "evd-0002",
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0002"
+      ],
+      "subsections": [
+        {
+          "subsection_id": "poster-subsec-007",
+          "parent_section_id": "poster-sec-003",
+          "semantic_role": "result",
+          "display_title": "Optimization",
+          "purpose": "Compare matched plain and residual optimization behavior.",
+          "hierarchy_level": 2,
+          "emphasis": "essential",
+          "source_ids": [
+            "fig-0004",
+            "sec-0002-p0032"
+          ],
+          "claim_ids": [
+            "clm-0001",
+            "clm-0002"
+          ],
+          "evidence_ids": [
+            "evd-0001"
+          ],
+          "contribution_ids": [
+            "con-0002"
+          ],
+          "visual_requirements": {
+            "requirement": "required",
+            "communication_need": "Compare matched plain and residual optimization behavior.",
+            "allowed_scientific_roles": [
+              "evidence"
+            ],
+            "allowed_communication_roles": [
+              "compare_baseline"
+            ],
+            "preferred_source_ids": [
+              "fig-0004"
+            ],
+            "selected_source_ids": [
+              "fig-0004"
+            ],
+            "max_visuals": 1,
+            "no_visual_reason": null
+          },
+          "primitives": [
+            {
+              "primitive_id": "primitive-0007",
+              "primitive_type": "comparison",
+              "semantic_role": "result",
+              "presentation_type": "comparison",
+              "emphasis": "essential",
+              "intent_ids": [
+                "primitive-intent-007"
+              ],
+              "coverage_mode": "primary",
+              "grounding": {
+                "source_ids": [
+                  "fig-0004",
+                  "sec-0002-p0032"
+                ],
+                "claim_ids": [
+                  "clm-0001",
+                  "clm-0002"
+                ],
+                "evidence_ids": [
+                  "evd-0001"
+                ],
+                "contribution_ids": [
+                  "con-0002"
+                ],
+                "semantic_field_lineage": [
+                  "semantic_representation#/content_elements/9",
+                  "semantic_representation#/evidence_map/evidence/0"
+                ]
+              },
+              "payload": {
+                "basis": "Matched plain versus residual architectures",
+                "items": [
+                  {
+                    "item_id": "comparison-item-0001",
+                    "label": "Plain",
+                    "statement": "Increasing depth from 18 to 34 layers worsens the matched plain network.",
+                    "grounding": {
+                      "source_ids": [
+                        "fig-0004",
+                        "sec-0002-p0032"
+                      ],
+                      "claim_ids": [
+                        "clm-0001",
+                        "clm-0002"
+                      ],
+                      "evidence_ids": [
+                        "evd-0001"
+                      ],
+                      "contribution_ids": [
+                        "con-0002"
+                      ],
+                      "semantic_field_lineage": [
+                        "semantic_representation#/content_elements/9",
+                        "semantic_representation#/evidence_map/evidence/0"
+                      ]
+                    }
+                  },
+                  {
+                    "item_id": "comparison-item-0002",
+                    "label": "Residual",
+                    "statement": "The 34-layer residual network optimizes better and improves over its 18-layer counterpart.",
+                    "grounding": {
+                      "source_ids": [
+                        "fig-0004",
+                        "sec-0002-p0032"
+                      ],
+                      "claim_ids": [
+                        "clm-0001",
+                        "clm-0002"
+                      ],
+                      "evidence_ids": [
+                        "evd-0001"
+                      ],
+                      "contribution_ids": [
+                        "con-0002"
+                      ],
+                      "semantic_field_lineage": [
+                        "semantic_representation#/content_elements/9",
+                        "semantic_representation#/evidence_map/evidence/0"
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "primitive_id": "primitive-0020",
+              "primitive_type": "figure",
+              "semantic_role": "result",
+              "presentation_type": "figure",
+              "emphasis": "high",
+              "intent_ids": [
+                "primitive-intent-007"
+              ],
+              "coverage_mode": "visual_support",
+              "grounding": {
+                "source_ids": [
+                  "fig-0004",
+                  "sec-0002-p0032"
+                ],
+                "claim_ids": [
+                  "clm-0001",
+                  "clm-0002"
+                ],
+                "evidence_ids": [
+                  "evd-0001"
+                ],
+                "contribution_ids": [
+                  "con-0002"
+                ],
+                "semantic_field_lineage": [
+                  "semantic_representation#/content_elements/9",
+                  "semantic_representation#/evidence_map/evidence/0"
+                ]
+              },
+              "payload": {
+                "source_id": "fig-0004",
+                "scientific_role": "evidence",
+                "communication_role": "compare_baseline"
+              }
+            },
+            {
+              "primitive_id": "primitive-0021",
+              "primitive_type": "figure_caption",
+              "semantic_role": "caption",
+              "presentation_type": "figure_caption",
+              "emphasis": "high",
+              "intent_ids": [
+                "primitive-intent-007"
+              ],
+              "coverage_mode": "caption_support",
+              "grounding": {
+                "source_ids": [
+                  "fig-0004",
+                  "sec-0002-p0032"
+                ],
+                "claim_ids": [
+                  "clm-0001",
+                  "clm-0002"
+                ],
+                "evidence_ids": [
+                  "evd-0001"
+                ],
+                "contribution_ids": [
+                  "con-0002"
+                ],
+                "semantic_field_lineage": [
+                  "semantic_representation#/content_elements/9",
+                  "semantic_representation#/evidence_map/evidence/0"
+                ]
+              },
+              "payload": {
+                "visual_source_id": "fig-0004",
+                "text": "ImageNet training and validation curves for matched 18-layer and 34-layer plain networks and ResNets."
+              }
+            },
+            {
+              "primitive_id": "primitive-0022",
+              "primitive_type": "figure_annotation",
+              "semantic_role": "annotation",
+              "presentation_type": "figure_annotation",
+              "emphasis": "high",
+              "intent_ids": [
+                "primitive-intent-007"
+              ],
+              "coverage_mode": "annotation_support",
+              "grounding": {
+                "source_ids": [
+                  "fig-0004",
+                  "sec-0002-p0032"
+                ],
+                "claim_ids": [
+                  "clm-0001",
+                  "clm-0002"
+                ],
+                "evidence_ids": [
+                  "evd-0001"
+                ],
+                "contribution_ids": [
+                  "con-0002"
+                ],
+                "semantic_field_lineage": [
+                  "semantic_representation#/content_elements/9",
+                  "semantic_representation#/evidence_map/evidence/0"
+                ]
+              },
+              "payload": {
+                "visual_source_id": "fig-0004",
+                "annotations": [
+                  {
+                    "target_label": "Right panel",
+                    "text": "Depth helps the residual counterpart under the matched training setup.",
+                    "grounding": {
+                      "source_ids": [
+                        "fig-0004",
+                        "sec-0002-p0032"
+                      ],
+                      "claim_ids": [
+                        "clm-0001",
+                        "clm-0002"
+                      ],
+                      "evidence_ids": [
+                        "evd-0001"
+                      ],
+                      "contribution_ids": [
+                        "con-0002"
+                      ],
+                      "semantic_field_lineage": [
+                        "semantic_representation#/content_elements/9",
+                        "semantic_representation#/evidence_map/evidence/0"
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "subsection_id": "poster-subsec-008",
+          "parent_section_id": "poster-sec-003",
+          "semantic_role": "benchmark",
+          "display_title": "ImageNet Benchmarks",
+          "purpose": "Present the selected benchmark table as a visual without reconstructing cells.",
+          "hierarchy_level": 2,
+          "emphasis": "essential",
+          "source_ids": [
+            "tbl-0003",
+            "sec-0002-p0032"
+          ],
+          "claim_ids": [
+            "clm-0002"
+          ],
+          "evidence_ids": [
+            "evd-0002"
+          ],
+          "contribution_ids": [],
+          "visual_requirements": {
+            "requirement": "required",
+            "communication_need": "Present the selected benchmark table as a visual without reconstructing cells.",
+            "allowed_scientific_roles": [
+              "evidence"
+            ],
+            "allowed_communication_roles": [
+              "show_evidence"
+            ],
+            "preferred_source_ids": [
+              "tbl-0003"
+            ],
+            "selected_source_ids": [
+              "tbl-0003"
+            ],
+            "max_visuals": 1,
+            "no_visual_reason": null
+          },
+          "primitives": [
+            {
+              "primitive_id": "primitive-0008",
+              "primitive_type": "short_lede",
+              "semantic_role": "benchmark",
+              "presentation_type": "short_lede",
+              "emphasis": "high",
+              "intent_ids": [
+                "primitive-intent-008"
+              ],
+              "coverage_mode": "primary",
+              "grounding": {
+                "source_ids": [
+                  "tbl-0003",
+                  "sec-0002-p0032"
+                ],
+                "claim_ids": [
+                  "clm-0002"
+                ],
+                "evidence_ids": [
+                  "evd-0002"
+                ],
+                "contribution_ids": [],
+                "semantic_field_lineage": [
+                  "semantic_representation#/content_elements/15",
+                  "semantic_representation#/evidence_map/evidence/1"
+                ]
+              },
+              "payload": {
+                "text": "The selected ImageNet validation table reports error rates for prior systems and deeper residual variants."
+              }
+            },
+            {
+              "primitive_id": "primitive-0023",
+              "primitive_type": "figure",
+              "semantic_role": "benchmark",
+              "presentation_type": "figure",
+              "emphasis": "high",
+              "intent_ids": [
+                "primitive-intent-008"
+              ],
+              "coverage_mode": "visual_support",
+              "grounding": {
+                "source_ids": [
+                  "tbl-0003",
+                  "sec-0002-p0032"
+                ],
+                "claim_ids": [
+                  "clm-0002"
+                ],
+                "evidence_ids": [
+                  "evd-0002"
+                ],
+                "contribution_ids": [],
+                "semantic_field_lineage": [
+                  "semantic_representation#/content_elements/15",
+                  "semantic_representation#/evidence_map/evidence/1"
+                ]
+              },
+              "payload": {
+                "source_id": "tbl-0003",
+                "scientific_role": "evidence",
+                "communication_role": "show_evidence"
+              }
+            },
+            {
+              "primitive_id": "primitive-0024",
+              "primitive_type": "figure_caption",
+              "semantic_role": "caption",
+              "presentation_type": "figure_caption",
+              "emphasis": "high",
+              "intent_ids": [
+                "primitive-intent-008"
+              ],
+              "coverage_mode": "caption_support",
+              "grounding": {
+                "source_ids": [
+                  "tbl-0003",
+                  "sec-0002-p0032"
+                ],
+                "claim_ids": [
+                  "clm-0002"
+                ],
+                "evidence_ids": [
+                  "evd-0002"
+                ],
+                "contribution_ids": [],
+                "semantic_field_lineage": [
+                  "semantic_representation#/content_elements/15",
+                  "semantic_representation#/evidence_map/evidence/1"
+                ]
+              },
+              "payload": {
+                "visual_source_id": "tbl-0003",
+                "text": "ImageNet validation error rates from the paper's Table 3."
+              }
+            }
+          ]
+        },
+        {
+          "subsection_id": "poster-subsec-009",
+          "parent_section_id": "poster-sec-003",
+          "semantic_role": "evidence_interpretation",
+          "display_title": "Result Interpretation",
+          "purpose": "State what the matched comparisons support and under which conditions.",
+          "hierarchy_level": 2,
+          "emphasis": "essential",
+          "source_ids": [
+            "fig-0004",
+            "tbl-0003",
+            "sec-0002-p0032"
+          ],
+          "claim_ids": [
+            "clm-0001",
+            "clm-0002"
+          ],
+          "evidence_ids": [
+            "evd-0001",
+            "evd-0002"
+          ],
+          "contribution_ids": [],
+          "visual_requirements": {
+            "requirement": "none",
+            "communication_need": "State what the matched comparisons support and under which conditions.",
+            "allowed_scientific_roles": [],
+            "allowed_communication_roles": [],
+            "preferred_source_ids": [],
+            "selected_source_ids": [],
+            "max_visuals": 0,
+            "no_visual_reason": "No selected visual is semantically necessary for this subsection."
+          },
+          "primitives": [
+            {
+              "primitive_id": "primitive-0009",
+              "primitive_type": "evidence_interpretation",
+              "semantic_role": "evidence_interpretation",
+              "presentation_type": "evidence_interpretation",
+              "emphasis": "high",
+              "intent_ids": [
+                "primitive-intent-009"
+              ],
+              "coverage_mode": "primary",
+              "grounding": {
+                "source_ids": [
+                  "fig-0004",
+                  "tbl-0003"
+                ],
+                "claim_ids": [
+                  "clm-0001",
+                  "clm-0002"
+                ],
+                "evidence_ids": [
+                  "evd-0001",
+                  "evd-0002"
+                ],
+                "contribution_ids": [],
+                "semantic_field_lineage": [
+                  "semantic_representation#/evidence_map/evidence/0",
+                  "semantic_representation#/evidence_map/evidence/1"
+                ]
+              },
+              "payload": {
+                "statement": "Together, the matched curves and reported benchmarks support easier optimization and accuracy gains from increased residual-network depth.",
+                "support_level": "supports",
+                "conditions": [
+                  "Matched plain-versus-residual comparisons",
+                  "Reported ImageNet validation settings"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "subsection_id": "poster-subsec-010",
+          "parent_section_id": "poster-sec-003",
+          "semantic_role": "practical_implication",
+          "display_title": "Transferability",
+          "purpose": "Summarize the downstream transfer evidence.",
+          "hierarchy_level": 2,
+          "emphasis": "high",
+          "source_ids": [
+            "sec-0001-p0002"
+          ],
+          "claim_ids": [
+            "clm-0003"
+          ],
+          "evidence_ids": [
+            "evd-0003"
+          ],
+          "contribution_ids": [],
+          "visual_requirements": {
+            "requirement": "none",
+            "communication_need": "Summarize the downstream transfer evidence.",
+            "allowed_scientific_roles": [],
+            "allowed_communication_roles": [],
+            "preferred_source_ids": [],
+            "selected_source_ids": [],
+            "max_visuals": 0,
+            "no_visual_reason": "No selected visual is semantically necessary for this subsection."
+          },
+          "primitives": [
+            {
+              "primitive_id": "primitive-0010",
+              "primitive_type": "bullet_list",
+              "semantic_role": "practical_implication",
+              "presentation_type": "bullet_list",
+              "emphasis": "high",
+              "intent_ids": [
+                "primitive-intent-010"
+              ],
+              "coverage_mode": "primary",
+              "grounding": {
+                "source_ids": [
+                  "sec-0001-p0002"
+                ],
+                "claim_ids": [
+                  "clm-0003"
+                ],
+                "evidence_ids": [
+                  "evd-0003"
+                ],
+                "contribution_ids": [],
+                "semantic_field_lineage": [
+                  "semantic_representation#/paper_story/impact/items/0",
+                  "semantic_representation#/evidence_map/evidence/2"
+                ]
+              },
+              "payload": {
+                "items": [
+                  {
+                    "item_id": "bullet-item-0006",
+                    "label": null,
+                    "text": "Residual representations improve downstream object detection over the compared VGG-based systems.",
+                    "grounding": {
+                      "source_ids": [
+                        "sec-0001-p0002"
+                      ],
+                      "claim_ids": [
+                        "clm-0003"
+                      ],
+                      "evidence_ids": [
+                        "evd-0003"
+                      ],
+                      "contribution_ids": [],
+                      "semantic_field_lineage": [
+                        "semantic_representation#/paper_story/impact/items/0",
+                        "semantic_representation#/evidence_map/evidence/2"
+                      ]
+                    }
+                  },
+                  {
+                    "item_id": "bullet-item-0007",
+                    "label": null,
+                    "text": "The paper reports gains across detection, localization, segmentation, and classification tasks.",
+                    "grounding": {
+                      "source_ids": [
+                        "sec-0001-p0002"
+                      ],
+                      "claim_ids": [
+                        "clm-0003"
+                      ],
+                      "evidence_ids": [
+                        "evd-0003"
+                      ],
+                      "contribution_ids": [],
+                      "semantic_field_lineage": [
+                        "semantic_representation#/paper_story/impact/items/0",
+                        "semantic_representation#/evidence_map/evidence/2"
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "poster-sec-004",
+      "macro_type": "discussion",
+      "merged_types": [],
+      "display_title": "Discussion",
+      "hierarchy_level": 1,
+      "reading_order": 4,
+      "purpose": "State the supported scope and the paper-level takeaway without inventing a conclusion.",
+      "source_ids": [
+        "sec-0002-p0032",
+        "sec-0001-p0002"
+      ],
+      "claim_ids": [
+        "clm-0002",
+        "clm-0003"
+      ],
+      "evidence_ids": [
+        "evd-0002",
+        "evd-0003"
+      ],
+      "contribution_ids": [],
+      "subsections": [
+        {
+          "subsection_id": "poster-subsec-011",
+          "parent_section_id": "poster-sec-004",
+          "semantic_role": "analysis",
+          "display_title": "Scope & Limitation",
+          "purpose": "Bound interpretation to evaluated tasks without fabricating an unsupported limitation.",
+          "hierarchy_level": 2,
+          "emphasis": "high",
+          "source_ids": [
+            "sec-0002-p0032",
+            "sec-0001-p0002"
+          ],
+          "claim_ids": [
+            "clm-0002",
+            "clm-0003"
+          ],
+          "evidence_ids": [
+            "evd-0002",
+            "evd-0003"
+          ],
+          "contribution_ids": [],
+          "visual_requirements": {
+            "requirement": "none",
+            "communication_need": "Bound interpretation to evaluated tasks without fabricating an unsupported limitation.",
+            "allowed_scientific_roles": [],
+            "allowed_communication_roles": [],
+            "preferred_source_ids": [],
+            "selected_source_ids": [],
+            "max_visuals": 0,
+            "no_visual_reason": "No selected visual is semantically necessary for this subsection."
+          },
+          "primitives": [
+            {
+              "primitive_id": "primitive-0011",
+              "primitive_type": "evidence_interpretation",
+              "semantic_role": "analysis",
+              "presentation_type": "evidence_interpretation",
+              "emphasis": "high",
+              "intent_ids": [
+                "primitive-intent-011"
+              ],
+              "coverage_mode": "primary",
+              "grounding": {
+                "source_ids": [
+                  "sec-0002-p0032",
+                  "sec-0001-p0002"
+                ],
+                "claim_ids": [
+                  "clm-0002",
+                  "clm-0003"
+                ],
+                "evidence_ids": [
+                  "evd-0002",
+                  "evd-0003"
+                ],
+                "contribution_ids": [],
+                "semantic_field_lineage": [
+                  "semantic_representation#/paper_story/evidence/items/0",
+                  "semantic_representation#/paper_story/impact/items/0"
+                ]
+              },
+              "payload": {
+                "statement": "The selected evidence supports optimization and accuracy claims within the paper's reported CIFAR-10, ImageNet, and downstream comparisons.",
+                "support_level": "qualifies",
+                "conditions": [
+                  "Only reported experiments are summarized",
+                  "No unsupported general limitation is inferred"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "subsection_id": "poster-subsec-012",
+          "parent_section_id": "poster-sec-004",
+          "semantic_role": "takeaway",
+          "display_title": "Takeaway",
+          "purpose": "Close with the grounded impact of residual learning.",
+          "hierarchy_level": 2,
+          "emphasis": "high",
+          "source_ids": [
+            "sec-0002-p0032",
+            "sec-0001-p0002"
+          ],
+          "claim_ids": [
+            "clm-0002",
+            "clm-0003"
+          ],
+          "evidence_ids": [
+            "evd-0002",
+            "evd-0003"
+          ],
+          "contribution_ids": [],
+          "visual_requirements": {
+            "requirement": "none",
+            "communication_need": "Close with the grounded impact of residual learning.",
+            "allowed_scientific_roles": [],
+            "allowed_communication_roles": [],
+            "preferred_source_ids": [],
+            "selected_source_ids": [],
+            "max_visuals": 0,
+            "no_visual_reason": "No selected visual is semantically necessary for this subsection."
+          },
+          "primitives": [
+            {
+              "primitive_id": "primitive-0012",
+              "primitive_type": "takeaway",
+              "semantic_role": "takeaway",
+              "presentation_type": "takeaway",
+              "emphasis": "essential",
+              "intent_ids": [
+                "primitive-intent-012"
+              ],
+              "coverage_mode": "primary",
+              "grounding": {
+                "source_ids": [
+                  "sec-0002-p0030",
+                  "sec-0001-p0002"
+                ],
+                "claim_ids": [
+                  "clm-0001",
+                  "clm-0003"
+                ],
+                "evidence_ids": [
+                  "evd-0001",
+                  "evd-0003"
+                ],
+                "contribution_ids": [
+                  "con-0001"
+                ],
+                "semantic_field_lineage": [
+                  "semantic_representation#/paper_story/key_insight/items/0",
+                  "semantic_representation#/paper_story/impact/items/0"
+                ]
+              },
+              "payload": {
+                "text": "Residual learning turns depth into a practical advantage by pairing identity shortcuts with evidence of easier optimization, accuracy gains, and transfer."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "omissions": [
+    {
+      "primitive_type": "equation_callout",
+      "reason": "The semantic representation has no independently addressable equation payload; no formula is reconstructed from model knowledge.",
+      "source_ids": []
+    },
+    {
+      "primitive_type": "key_number",
+      "reason": "The selected benchmark cells concatenate multiple values, so no exact independently grounded number is promoted.",
+      "source_ids": [
+        "tbl-0003"
+      ]
+    },
+    {
+      "primitive_type": "compact_table",
+      "reason": "Table 3 cells are concatenated strings rather than independently addressable model/metric cells; the source table visual is retained.",
+      "source_ids": [
+        "tbl-0003"
+      ]
+    },
+    {
+      "primitive_type": "limitation_callout",
+      "reason": "The selected semantic evidence does not state an explicit paper limitation; scope is qualified without inventing one.",
+      "source_ids": []
+    }
+  ],
+  "quality": {
+    "status": "complete",
+    "input_validation": {
+      "semantic_valid": true,
+      "narrative_valid": true,
+      "input_hashes_checked": true,
+      "hierarchical_profile_valid": true
+    },
+    "coverage": {
+      "macro_sections": 4,
+      "subsections": 12,
+      "primitives": 24,
+      "primitive_types": {
+        "bullet_list": 3,
+        "comparison": 1,
+        "evidence_interpretation": 2,
+        "example_box": 1,
+        "figure": 4,
+        "figure_annotation": 3,
+        "figure_caption": 4,
+        "numbered_steps": 1,
+        "short_lede": 4,
+        "takeaway": 1
+      },
+      "atomic_units": 27,
+      "grounded_atomic_units": 27
+    },
+    "warnings": []
+  }
+}

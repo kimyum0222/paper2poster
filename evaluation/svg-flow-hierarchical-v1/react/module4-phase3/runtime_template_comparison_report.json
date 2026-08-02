@@ -1,0 +1,324 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.runtime_template_comparison_report",
+  "schema_version": "1.0.0",
+  "profile": "svg_flow_hierarchical",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "comparison_mode": "shadow_read_only",
+  "old_runtime": {
+    "path": "../../../baselines/svg-flow-content-rich-blue-v2-20260731T163904Z/react/runtime_template/template.svg",
+    "record_path": "../../../baselines/svg-flow-content-rich-blue-v2-20260731T163904Z/react/runtime_template_record.json",
+    "record_sha256": "16c03c138848fac91adc4f1ddb48a8f22edafc754770b7aed76a28668cb4849f",
+    "record_schema_version": "1.0.0",
+    "sha256": "4fb1a27d1699e18b16235e469639dcfb409428e22e679a75ea0d32fb7ff37513",
+    "canvas": {
+      "width": "1189mm",
+      "height": "841mm",
+      "viewBox": "0 0 1189 841"
+    },
+    "palette": [
+      "#244f88",
+      "#eef3f9",
+      "#ffffff"
+    ],
+    "element_count": 29,
+    "runtime_title_bar_count": 4,
+    "placeholder_count": 0,
+    "placeholder_types": {},
+    "macro_header_count": 0,
+    "header_static_region": [
+      {
+        "x": "0",
+        "y": "0",
+        "width": "1189",
+        "height": "132",
+        "fill": "#244f88"
+      },
+      {
+        "x": "0",
+        "y": "0",
+        "width": "1189",
+        "height": "132",
+        "fill": "#244f88"
+      }
+    ],
+    "column_topology": [
+      {
+        "column_id": "column-left",
+        "x": "20.0",
+        "y": "145",
+        "width": "300.0",
+        "height": "696"
+      },
+      {
+        "column_id": "column-center",
+        "x": "330.0",
+        "y": "145",
+        "width": "520.0",
+        "height": "696"
+      },
+      {
+        "column_id": "column-right",
+        "x": "860.0",
+        "y": "145",
+        "width": "309.0",
+        "height": "696"
+      }
+    ],
+    "source_slot_styles": [
+      {
+        "fill": "#244f88",
+        "stroke": null,
+        "stroke-width": null,
+        "rx": null
+      },
+      {
+        "fill": "#ffffff",
+        "stroke": "#244f88",
+        "stroke-width": "1.2",
+        "rx": "3"
+      },
+      {
+        "fill": "#ffffff",
+        "stroke": "#244f88",
+        "stroke-width": "1.2",
+        "rx": "3"
+      },
+      {
+        "fill": "#ffffff",
+        "stroke": "#244f88",
+        "stroke-width": "1.2",
+        "rx": "3"
+      },
+      {
+        "fill": "#ffffff",
+        "stroke": "#244f88",
+        "stroke-width": "1.2",
+        "rx": "3"
+      },
+      {
+        "fill": "#ffffff",
+        "stroke": "#244f88",
+        "stroke-width": "1.2",
+        "rx": "3"
+      },
+      {
+        "fill": "#ffffff",
+        "stroke": "#244f88",
+        "stroke-width": "1.2",
+        "rx": "3"
+      },
+      {
+        "fill": "#ffffff",
+        "stroke": "#244f88",
+        "stroke-width": "1.2",
+        "rx": "3"
+      }
+    ],
+    "text_node_count": 0,
+    "image_count": 0
+  },
+  "new_runtime": {
+    "path": "runtime_template.svg",
+    "record_schema_version": "2.0.0",
+    "build_id": "sha256:c419adb1005508c7e9fc222ea1ef1488f58be1badc59f23dfefdb8011ef452a8",
+    "sha256": "0cec9fee7b4af82c9bd5c8f6d09918872e30c0147001462d1184aa6e4753b7c4",
+    "canvas": {
+      "width": "1189mm",
+      "height": "841mm",
+      "viewBox": "0 0 1189 841"
+    },
+    "palette": [
+      "#244f88",
+      "#eef3f9",
+      "#ffffff"
+    ],
+    "element_count": 245,
+    "runtime_title_bar_count": 0,
+    "placeholder_count": 128,
+    "placeholder_types": {
+      "annotation": 2,
+      "caption": 3,
+      "comparison_item": 4,
+      "example_box": 1,
+      "figure_bundle": 3,
+      "header": 1,
+      "header_authors": 1,
+      "header_title": 1,
+      "macro_body": 4,
+      "macro_header": 4,
+      "macro_section": 4,
+      "macro_title": 4,
+      "primitive": 20,
+      "subsection": 14,
+      "subsection_header": 14,
+      "subsection_title": 14,
+      "text": 31,
+      "visual": 3
+    },
+    "macro_header_count": 4,
+    "header_static_region": [
+      {
+        "x": "0",
+        "y": "0",
+        "width": "1189",
+        "height": "132",
+        "fill": "#244f88"
+      },
+      {
+        "x": "0",
+        "y": "0",
+        "width": "1189",
+        "height": "132",
+        "fill": "#244f88"
+      }
+    ],
+    "column_topology": [
+      {
+        "column_id": "column-left",
+        "x": "20.0",
+        "y": "145",
+        "width": "300.0",
+        "height": "696"
+      },
+      {
+        "column_id": "column-center",
+        "x": "330.0",
+        "y": "145",
+        "width": "520.0",
+        "height": "696"
+      },
+      {
+        "column_id": "column-right",
+        "x": "860.0",
+        "y": "145",
+        "width": "309.0",
+        "height": "696"
+      }
+    ],
+    "source_slot_styles": [
+      {
+        "fill": "#244f88",
+        "stroke": null,
+        "stroke-width": null,
+        "rx": null
+      },
+      {
+        "fill": "#ffffff",
+        "stroke": "#244f88",
+        "stroke-width": "1.2",
+        "rx": "3"
+      },
+      {
+        "fill": "#ffffff",
+        "stroke": "#244f88",
+        "stroke-width": "1.2",
+        "rx": "3"
+      },
+      {
+        "fill": "#ffffff",
+        "stroke": "#244f88",
+        "stroke-width": "1.2",
+        "rx": "3"
+      },
+      {
+        "fill": "#ffffff",
+        "stroke": "#244f88",
+        "stroke-width": "1.2",
+        "rx": "3"
+      },
+      {
+        "fill": "#ffffff",
+        "stroke": "#244f88",
+        "stroke-width": "1.2",
+        "rx": "3"
+      },
+      {
+        "fill": "#ffffff",
+        "stroke": "#244f88",
+        "stroke-width": "1.2",
+        "rx": "3"
+      },
+      {
+        "fill": "#ffffff",
+        "stroke": "#244f88",
+        "stroke-width": "1.2",
+        "rx": "3"
+      }
+    ],
+    "text_node_count": 0,
+    "image_count": 0
+  },
+  "invariants": {
+    "canvas_unchanged": true,
+    "blue_palette_unchanged": true,
+    "header_static_region_unchanged": true,
+    "three_column_topology_unchanged": true,
+    "static_slot_borders_and_rounding_unchanged": true,
+    "template_id_unchanged": true,
+    "source_template_svg_hash_unchanged": true,
+    "source_template_core_not_modified": true,
+    "source_invariant_fingerprint": "daf38accd13f9ebc1594ce1a79a1750514a41a9e74adcf86b2438ad1f8b6ebd4",
+    "source_style_fingerprint": "7d72d89c0af5ff7b29d33fb07139d3843688d160691a1864f0c47335730a19bd",
+    "new_geometry_truth": "flow_layout.json v2.0.0",
+    "template_selection_unchanged": true
+  },
+  "differences": [
+    {
+      "kind": "title_bar_derivation",
+      "old": "evaluation helper adds bars from assigned legacy Slots",
+      "new": "compiler instantiates four MacroHeader placeholders at exact Flow Layout bboxes",
+      "old_count": 4,
+      "new_count": 4
+    },
+    {
+      "kind": "hierarchy",
+      "old": "source Slots plus evaluation bars",
+      "new": "Macro Section -> Subsection -> Primitive/Visual metadata placeholders",
+      "new_placeholder_count": 128
+    },
+    {
+      "kind": "slot_geometry",
+      "old": "legacy content-rich Slot geometry",
+      "new": "verbatim hierarchical Vertical Reflow TemplateSlot geometry"
+    },
+    {
+      "kind": "typography_patch",
+      "old": "legacy evaluation-time typography adjustments, if present",
+      "new": "verbatim Phase 2 typography and alignment placement",
+      "removed_patches": [
+        "template.svg.assigned_flow_slot_title_bars"
+      ]
+    },
+    {
+      "kind": "wrapped_header",
+      "old": "evaluation helper resizes one title bar",
+      "new": "MacroHeader height is already finalized by Typography and Flow Layout"
+    },
+    {
+      "kind": "embedded_content",
+      "old": {
+        "text_nodes": 0,
+        "images": 0
+      },
+      "new": {
+        "text_nodes": 0,
+        "images": 0
+      }
+    }
+  ],
+  "renderer_review_pending": [
+    "Phase 4 must populate text from flow_text_layout without moving compiler placeholders.",
+    "Phase 4 must preserve figure/caption/annotation bundle ownership and asset hashes.",
+    "Phase 4 visual inspection must confirm blue-v2 appearance after actual content population.",
+    "Any column-capacity warning is preserved from Phase 2 and must not be repaired in Phase 3."
+  ],
+  "quality": {
+    "informational_only": true,
+    "promotion_decision": "not_evaluated",
+    "old_runtime_used_as_input": false,
+    "legacy_adjustments_observed": [
+      "template.svg.assigned_flow_slot_title_bars"
+    ],
+    "renderer_or_preview_invoked": false
+  }
+}

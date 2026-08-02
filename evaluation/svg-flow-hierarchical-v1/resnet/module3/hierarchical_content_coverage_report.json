@@ -1,0 +1,107 @@
+{
+  "artifact_type": "paper2poster.hierarchical_content_coverage_report",
+  "schema_version": "2.0.0",
+  "profile": "svg_flow_hierarchical",
+  "document_id": "sha256:1e0651b6810ecba34a3dbc5b5b0209226f889004607c1f203540a48d64e5a93a",
+  "source": {
+    "poster_content_path": "poster_content.flow.json",
+    "poster_content_sha256": "f23a2e5c66ece16938229955ec3b41ff4ddfa2f34f415852599d1f15dc4dd5fb",
+    "poster_content_schema_version": "5.0.0",
+    "poster_narrative_path": "poster_narrative.flow.json",
+    "poster_narrative_sha256": "58ac452fad402f2b2bbcdbbc8004b73b464cb7f6e4d2778ca844b96b8ce08473",
+    "poster_narrative_schema_version": "4.0.0"
+  },
+  "counts": {
+    "macro_sections": 4,
+    "subsections": 12,
+    "primitives": 24,
+    "primitive_types": {
+      "bullet_list": 3,
+      "comparison": 1,
+      "evidence_interpretation": 2,
+      "example_box": 1,
+      "figure": 4,
+      "figure_annotation": 3,
+      "figure_caption": 4,
+      "numbered_steps": 1,
+      "short_lede": 4,
+      "takeaway": 1
+    },
+    "atomic_units": 27,
+    "grounded_atomic_units": 27
+  },
+  "intent_coverage": {
+    "required": 12,
+    "unique_primary_owners": 12,
+    "primary_owners": {
+      "primitive-intent-001": [
+        "primitive-0001"
+      ],
+      "primitive-intent-002": [
+        "primitive-0002"
+      ],
+      "primitive-intent-003": [
+        "primitive-0003"
+      ],
+      "primitive-intent-004": [
+        "primitive-0004"
+      ],
+      "primitive-intent-005": [
+        "primitive-0005"
+      ],
+      "primitive-intent-006": [
+        "primitive-0006"
+      ],
+      "primitive-intent-007": [
+        "primitive-0007"
+      ],
+      "primitive-intent-008": [
+        "primitive-0008"
+      ],
+      "primitive-intent-009": [
+        "primitive-0009"
+      ],
+      "primitive-intent-010": [
+        "primitive-0010"
+      ],
+      "primitive-intent-011": [
+        "primitive-0011"
+      ],
+      "primitive-intent-012": [
+        "primitive-0012"
+      ]
+    }
+  },
+  "grounding": {
+    "atomic_units": 27,
+    "grounded_atomic_units": 27,
+    "ratio": 1.0
+  },
+  "omissions": [
+    {
+      "primitive_type": "equation_callout",
+      "reason": "The semantic representation has no independently addressable equation payload; no formula is reconstructed from model knowledge.",
+      "source_ids": []
+    },
+    {
+      "primitive_type": "key_number",
+      "reason": "The selected benchmark cells concatenate multiple values, so no exact independently grounded number is promoted.",
+      "source_ids": [
+        "tbl-0003"
+      ]
+    },
+    {
+      "primitive_type": "compact_table",
+      "reason": "Table 3 cells are concatenated strings rather than independently addressable model/metric cells; the source table visual is retained.",
+      "source_ids": [
+        "tbl-0003"
+      ]
+    },
+    {
+      "primitive_type": "limitation_callout",
+      "reason": "The selected semantic evidence does not state an explicit paper limitation; scope is qualified without inventing one.",
+      "source_ids": []
+    }
+  ],
+  "valid": true
+}

@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://paper2poster.local/schemas/module3/poster-copy-compression-profile.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["artifact_type", "schema_version", "profile_id", "scope", "budgets", "global_rules", "deduplication_categories"],
+  "properties": {
+    "artifact_type": {"const": "paper2poster.poster_copy_compression_profile"},
+    "schema_version": {"const": "1.0.0"},
+    "profile_id": {"const": "a0_concise_copy_v1"},
+    "scope": {"const": "paper_independent_hierarchical_poster_copy"},
+    "budgets": {"type": "object", "minProperties": 15, "additionalProperties": {"$ref": "#/$defs/budget"}},
+    "global_rules": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["target_total_reduction_min_ratio", "target_total_reduction_max_ratio", "maximum_consecutive_prose_sentences", "allow_primitive_deletion", "allow_mechanical_truncation", "allow_filler", "require_exact_grounding_identity", "require_exact_numeric_token_identity", "require_qualifier_preservation", "require_negation_preservation", "require_comparison_direction_preservation"],
+      "properties": {
+        "target_total_reduction_min_ratio": {"type": "number", "minimum": 0, "maximum": 1},
+        "target_total_reduction_max_ratio": {"type": "number", "minimum": 0, "maximum": 1},
+        "maximum_consecutive_prose_sentences": {"type": "integer", "minimum": 1, "maximum": 2},
+        "allow_primitive_deletion": {"const": false},
+        "allow_mechanical_truncation": {"const": false},
+        "allow_filler": {"const": false},
+        "require_exact_grounding_identity": {"const": true},
+        "require_exact_numeric_token_identity": {"const": true},
+        "require_qualifier_preservation": {"const": true},
+        "require_negation_preservation": {"const": true},
+        "require_comparison_direction_preservation": {"const": true}
+      }
+    },
+    "deduplication_categories": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string", "minLength": 1}}
+  },
+  "$defs": {
+    "budget": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["recommended_min_words", "recommended_max_words", "hard_max_words"],
+      "properties": {
+        "recommended_min_words": {"type": "integer", "minimum": 0},
+        "recommended_max_words": {"type": "integer", "minimum": 1},
+        "hard_max_words": {"type": "integer", "minimum": 1},
+        "maximum_sentences": {"type": "integer", "minimum": 1, "maximum": 2},
+        "minimum_items": {"type": "integer", "minimum": 1},
+        "maximum_items": {"type": "integer", "minimum": 1},
+        "primitive_total_hard_max_words": {"type": "integer", "minimum": 1}
+      }
+    }
+  }
+}

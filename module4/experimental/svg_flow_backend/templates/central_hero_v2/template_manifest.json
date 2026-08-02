@@ -1,6 +1,6 @@
 {
   "artifact_type": "paper2poster.experimental.svg_flow.template_manifest",
-  "schema_version": "1.5.0",
+  "schema_version": "3.0.0",
   "protocol_version": "1.0.0",
   "template_id": "central_hero_v2",
   "template_version": "2.0.0",
@@ -32,6 +32,146 @@
     "header_affiliation_size_pt": 30,
     "header_max_title_lines": 2,
     "header_vertical_fill_min_ratio": 0.6
+  },
+  "blue_family_design_contract": {
+    "path": "../blue_v2_hierarchical_design_contract.json",
+    "sha256": "4fa2313bf7f18edb967b29411aa974c1c600c2c3a67cf3fced6f60db568751e4",
+    "contract_version": "2.0.0",
+    "resolution_policy": "family_contract_overrides_inline_hierarchical_tokens"
+  },
+  "slot_capacity_policy": {
+    "path": "../blue_v2_slot_capacity_policy.json",
+    "sha256": "a2badbc0204b308caa9f3d4f1f6a0b0461ea795b90e39da8d8bbd4899bb2fce9",
+    "policy_id": "blue_v2_slot_capacity_v2",
+    "policy_version": "2.1.0",
+    "resolution_policy": "shared_policy_with_manifest_topology_overrides"
+  },
+  "hierarchical_capabilities": {
+    "allowed_macro_section_roles": [
+      "overview", "background", "related_work", "problem", "method",
+      "experiments", "benchmarks", "results", "analysis", "discussion",
+      "limitations", "conclusion", "references"
+    ],
+    "max_macro_sections": 7,
+    "allowed_subsection_roles": [
+      "paper_overview", "background_context", "related_work_contrast",
+      "problem", "gap", "core_contribution", "method_component",
+      "procedure", "why_it_works", "design_rationale", "experiment_setup",
+      "benchmark", "result", "evidence_interpretation", "analysis",
+      "practical_implication", "limitation", "takeaway", "references"
+    ],
+    "allowed_primitives": [
+      "short_lede", "bullet_list", "numbered_steps", "equation_callout",
+      "key_number", "comparison", "compact_table", "example_box", "figure",
+      "figure_caption", "figure_annotation", "evidence_interpretation",
+      "limitation_callout", "takeaway"
+    ],
+    "preferred_primitives": [
+      "short_lede", "bullet_list", "numbered_steps", "comparison",
+      "example_box", "figure", "figure_caption", "figure_annotation",
+      "evidence_interpretation", "takeaway"
+    ],
+    "unsupported_primitives": [],
+    "collapse_rules": {
+      "optional_only": true,
+      "forbid_required_intent": true,
+      "forbid_unique_grounding": true,
+      "forbid_visual": true,
+      "forbid_unique_number": true
+    },
+    "slot_capacity_v2": {
+      "fragment_boundary": "whole_subsection",
+      "macro_header_policy": "home_fragment_only",
+      "hero_policy": {
+        "home_capacity_role": "hero",
+        "visual_bundle_atomic": true,
+        "hero_anchor_movable": false,
+        "text_support_moves_before_visual_shrink": true,
+        "crop_allowed": false
+      },
+      "support_routes": [
+        {
+          "route_id": "method-text-to-right-support",
+          "from_capacity_role": "hero",
+          "from_slot_ids": ["method-hero-slot"],
+          "to_slot_ids": ["implication-slot", "takeaway-slot"],
+          "eligible_subsection_roles": ["procedure", "method_component", "why_it_works", "design_rationale"],
+          "allowed_primitives": ["short_lede", "bullet_list", "numbered_steps", "equation_callout", "comparison", "example_box", "evidence_interpretation", "takeaway"],
+          "visual_mobility": "forbidden",
+          "cross_flow_allowed": true,
+          "maximum_fragments": 1,
+          "move_cost": 20,
+          "reading_route": "preserve_logical_macro_order_metadata",
+          "destination_placement_role": "supporting"
+        },
+        {
+          "route_id": "closing-text-to-right-support",
+          "from_capacity_role": "home",
+          "from_slot_ids": ["limitation-slot"],
+          "to_slot_ids": ["implication-slot", "takeaway-slot"],
+          "eligible_subsection_roles": ["analysis", "practical_implication", "limitation", "takeaway"],
+          "allowed_primitives": ["short_lede", "bullet_list", "evidence_interpretation", "limitation_callout", "takeaway"],
+          "visual_mobility": "forbidden",
+          "cross_flow_allowed": true,
+          "maximum_fragments": 1,
+          "move_cost": 20,
+          "reading_route": "preserve_logical_macro_order_metadata",
+          "destination_placement_role": "closing"
+        }
+      ]
+    },
+    "slot_capabilities": [
+      {
+        "slot_id": "overview-slot",
+        "max_hierarchical_height": 280,
+        "allowed_macro_section_roles": ["overview", "background", "problem"],
+        "max_subsections_per_slot": 3,
+        "allowed_primitives": ["short_lede", "bullet_list", "comparison", "evidence_interpretation"],
+        "preferred_primitives": ["bullet_list", "comparison", "short_lede"],
+        "unsupported_primitives": ["numbered_steps", "equation_callout", "key_number", "compact_table", "example_box", "figure", "figure_caption", "figure_annotation", "limitation_callout", "takeaway"],
+        "max_visuals": 0
+      },
+      {
+        "slot_id": "method-hero-slot",
+        "max_hierarchical_height": 650,
+        "allowed_macro_section_roles": ["method"],
+        "max_subsections_per_slot": 5,
+        "allowed_primitives": ["short_lede", "bullet_list", "numbered_steps", "equation_callout", "comparison", "example_box", "figure", "figure_caption", "figure_annotation", "evidence_interpretation", "takeaway"],
+        "preferred_primitives": ["numbered_steps", "figure", "figure_annotation", "example_box"],
+        "unsupported_primitives": ["key_number", "compact_table", "limitation_callout"],
+        "max_visuals": 1
+      },
+      {
+        "slot_id": "evidence-interpretation-slot",
+        "max_hierarchical_height": 430,
+        "allowed_macro_section_roles": ["experiments", "benchmarks", "results", "analysis"],
+        "max_subsections_per_slot": 4,
+        "allowed_primitives": ["short_lede", "bullet_list", "numbered_steps", "key_number", "comparison", "compact_table", "figure", "figure_caption", "figure_annotation", "evidence_interpretation", "takeaway"],
+        "preferred_primitives": ["figure", "figure_caption", "comparison", "evidence_interpretation"],
+        "unsupported_primitives": ["equation_callout", "example_box", "limitation_callout"],
+        "max_visuals": 1
+      },
+      {
+        "slot_id": "limitation-slot",
+        "max_hierarchical_height": 470,
+        "allowed_macro_section_roles": ["discussion", "limitations"],
+        "max_subsections_per_slot": 4,
+        "allowed_primitives": ["short_lede", "bullet_list", "figure", "figure_caption", "figure_annotation", "evidence_interpretation", "limitation_callout", "takeaway"],
+        "preferred_primitives": ["figure", "figure_annotation", "limitation_callout", "takeaway"],
+        "unsupported_primitives": ["numbered_steps", "equation_callout", "key_number", "comparison", "compact_table", "example_box"],
+        "max_visuals": 1
+      },
+      {
+        "slot_id": "takeaway-slot",
+        "max_hierarchical_height": 230,
+        "allowed_macro_section_roles": ["conclusion", "references"],
+        "max_subsections_per_slot": 3,
+        "allowed_primitives": ["short_lede", "bullet_list", "evidence_interpretation", "takeaway"],
+        "preferred_primitives": ["takeaway"],
+        "unsupported_primitives": ["numbered_steps", "equation_callout", "key_number", "comparison", "compact_table", "example_box", "figure", "figure_caption", "figure_annotation", "limitation_callout"],
+        "max_visuals": 0
+      }
+    ]
   },
   "flow_groups": [
     {
@@ -112,6 +252,19 @@
         "grow_weight": 0,
         "shrink_weight": 0
       },
+      "height_v2": {
+        "min_height": 132,
+        "preferred_height": 132,
+        "soft_max_height": 132,
+        "declared_hard_max_height": 132,
+        "hard_max_mode": "fixed",
+        "grow_priority": 0,
+        "grow_weight": 0,
+        "shrink_priority": 0,
+        "can_absorb_flow_space": false,
+        "can_yield_flow_space": false,
+        "capacity_role": "anchored"
+      },
       "figure": {
         "min_readable_height": 24,
         "max_height": 60,
@@ -140,6 +293,19 @@
         "max_height": 280,
         "grow_weight": 0,
         "shrink_weight": 1
+      },
+      "height_v2": {
+        "min_height": 95,
+        "preferred_height": 230,
+        "soft_max_height": 280,
+        "declared_hard_max_height": null,
+        "hard_max_mode": "flow_group_derived",
+        "grow_priority": 30,
+        "grow_weight": 1,
+        "shrink_priority": 10,
+        "can_absorb_flow_space": true,
+        "can_yield_flow_space": true,
+        "capacity_role": "home"
       },
       "text_budget": {
         "min_words": 45,
@@ -190,6 +356,19 @@
         "grow_weight": 0,
         "shrink_weight": 1
       },
+      "height_v2": {
+        "min_height": 65,
+        "preferred_height": 125,
+        "soft_max_height": 470,
+        "declared_hard_max_height": null,
+        "hard_max_mode": "flow_group_derived",
+        "grow_priority": 20,
+        "grow_weight": 1,
+        "shrink_priority": 20,
+        "can_absorb_flow_space": true,
+        "can_yield_flow_space": true,
+        "capacity_role": "home"
+      },
       "text_budget": {
         "min_words": 15,
         "target_words": 65,
@@ -238,6 +417,19 @@
         "grow_weight": 0,
         "shrink_weight": 1
       },
+      "height_v2": {
+        "min_height": 170,
+        "preferred_height": 345,
+        "soft_max_height": 650,
+        "declared_hard_max_height": null,
+        "hard_max_mode": "flow_group_derived",
+        "grow_priority": 40,
+        "grow_weight": 2,
+        "shrink_priority": 0,
+        "can_absorb_flow_space": true,
+        "can_yield_flow_space": false,
+        "capacity_role": "hero"
+      },
       "text_budget": {
         "min_words": 35,
         "target_words": 95,
@@ -281,6 +473,19 @@
         "max_height": 235,
         "grow_weight": 0,
         "shrink_weight": 1
+      },
+      "height_v2": {
+        "min_height": 70,
+        "preferred_height": 165,
+        "soft_max_height": 235,
+        "declared_hard_max_height": null,
+        "hard_max_mode": "flow_group_derived",
+        "grow_priority": 10,
+        "grow_weight": 1,
+        "shrink_priority": 30,
+        "can_absorb_flow_space": true,
+        "can_yield_flow_space": true,
+        "capacity_role": "support"
       },
       "text_budget": {
         "min_words": 0,
@@ -328,6 +533,19 @@
         "grow_weight": 0,
         "shrink_weight": 1
       },
+      "height_v2": {
+        "min_height": 120,
+        "preferred_height": 280,
+        "soft_max_height": 430,
+        "declared_hard_max_height": null,
+        "hard_max_mode": "flow_group_derived",
+        "grow_priority": 30,
+        "grow_weight": 2,
+        "shrink_priority": 10,
+        "can_absorb_flow_space": true,
+        "can_yield_flow_space": true,
+        "capacity_role": "evidence"
+      },
       "text_budget": {
         "min_words": 25,
         "target_words": 75,
@@ -370,6 +588,19 @@
         "max_height": 175,
         "grow_weight": 0,
         "shrink_weight": 1
+      },
+      "height_v2": {
+        "min_height": 60,
+        "preferred_height": 120,
+        "soft_max_height": 175,
+        "declared_hard_max_height": null,
+        "hard_max_mode": "flow_group_derived",
+        "grow_priority": 10,
+        "grow_weight": 1,
+        "shrink_priority": 30,
+        "can_absorb_flow_space": true,
+        "can_yield_flow_space": true,
+        "capacity_role": "support"
       },
       "text_budget": {
         "min_words": 0,
@@ -418,6 +649,19 @@
         "max_height": 230,
         "grow_weight": 0,
         "shrink_weight": 1
+      },
+      "height_v2": {
+        "min_height": 65,
+        "preferred_height": 130,
+        "soft_max_height": 230,
+        "declared_hard_max_height": null,
+        "hard_max_mode": "flow_group_derived",
+        "grow_priority": 10,
+        "grow_weight": 1,
+        "shrink_priority": 30,
+        "can_absorb_flow_space": true,
+        "can_yield_flow_space": true,
+        "capacity_role": "support"
       },
       "text_budget": {
         "min_words": 15,

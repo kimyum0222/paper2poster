@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://paper2poster.local/schemas/experimental/svg-flow/fragment-runtime-template-comparison-report.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["artifact_type", "schema_version", "profile", "document_id", "comparison_mode", "old_runtime", "new_runtime", "invariants", "fragment_structure", "structural_differences", "renderer_review_pending", "quality"],
+  "properties": {
+    "artifact_type": {"const": "paper2poster.experimental.svg_flow.fragment_runtime_template_comparison_report"},
+    "schema_version": {"const": "3.0.0"},
+    "profile": {"const": "svg_flow_hierarchical"},
+    "document_id": {"type": "string"},
+    "comparison_mode": {"const": "shadow_read_only"},
+    "old_runtime": {"type": "object"},
+    "new_runtime": {"type": "object"},
+    "invariants": {"type": "object"},
+    "fragment_structure": {"type": "object"},
+    "structural_differences": {"type": "object"},
+    "renderer_review_pending": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+    "quality": {
+      "type": "object", "additionalProperties": false,
+      "required": ["informational_only", "aesthetic_judgment", "old_runtime_used_as_compiler_input", "renderer_invoked", "preview_generated"],
+      "properties": {
+        "informational_only": {"const": true}, "aesthetic_judgment": {"const": "not_performed"},
+        "old_runtime_used_as_compiler_input": {"const": false}, "renderer_invoked": {"const": false},
+        "preview_generated": {"const": false}
+      }
+    }
+  }
+}

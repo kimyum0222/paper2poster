@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://paper2poster.local/schemas/module3/hierarchical-content-coverage-report.schema.json",
+  "type": "object", "additionalProperties": false,
+  "required": ["artifact_type", "schema_version", "profile", "document_id", "source", "counts", "intent_coverage", "grounding", "omissions", "valid"],
+  "properties": {
+    "artifact_type": {"const": "paper2poster.hierarchical_content_coverage_report"}, "schema_version": {"const": "2.0.0"}, "profile": {"const": "svg_flow_hierarchical"},
+    "document_id": {"type": "string", "pattern": "^sha256:[0-9a-f]{64}$"}, "source": {"type": "object"}, "counts": {"type": "object"},
+    "intent_coverage": {"type": "object"}, "grounding": {"type": "object"}, "omissions": {"type": "array"}, "valid": {"type": "boolean"}
+  }
+}

@@ -1,0 +1,275 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.hierarchical_preview_manifest",
+  "schema_version": "1.0.0",
+  "profile": "svg_flow_hierarchical",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "status": "rendered",
+  "build": {
+    "build_timestamp": "2026-08-02T10:57:08.791536Z",
+    "timestamp_affects_png_bytes": false
+  },
+  "phase": {
+    "id": "4B-1",
+    "paper": "react",
+    "phase4b2_started": false,
+    "visual_critic_invoked": false,
+    "module5_invoked": false
+  },
+  "direct_inputs": [
+    {
+      "role": "poster_flow.svg",
+      "path": "evaluation/svg-flow-hierarchical-v1/react/slot-capacity-v2-phase4a/poster_flow.svg",
+      "sha256": "c4daabbbab68808b8a8eb511f43b5a2e7fad4d94de24405cd467b6547505b22d",
+      "unchanged": true
+    },
+    {
+      "role": "flow_render_manifest.json",
+      "path": "evaluation/svg-flow-hierarchical-v1/react/slot-capacity-v2-phase4a/flow_render_manifest.json",
+      "sha256": "5ee4deb939262f548327fc2823508d13398cc644f528738b6ccf3e40b6d265b0",
+      "unchanged": true
+    },
+    {
+      "role": "flow_render_report.json",
+      "path": "evaluation/svg-flow-hierarchical-v1/react/slot-capacity-v2-phase4a/flow_render_report.json",
+      "sha256": "abe3eb76ae80d3765a46da85a6859e2ad527c103c0c31d7e83da0a680d9f3f3f",
+      "unchanged": true
+    },
+    {
+      "role": "phase4a_v2_summary.md",
+      "path": "evaluation/svg-flow-hierarchical-v1/react/slot-capacity-v2-phase4a/phase4a_v2_summary.md",
+      "sha256": "1d38291ea4e79082873492375d24daa1e8a652488232241c62011619f15ab9c3",
+      "unchanged": true
+    }
+  ],
+  "source_svg": {
+    "path": "evaluation/svg-flow-hierarchical-v1/react/slot-capacity-v2-phase4a/poster_flow.svg",
+    "sha256": "c4daabbbab68808b8a8eb511f43b5a2e7fad4d94de24405cd467b6547505b22d",
+    "phase4a_manifest_sha256": "5ee4deb939262f548327fc2823508d13398cc644f528738b6ccf3e40b6d265b0",
+    "phase4a_report_sha256": "abe3eb76ae80d3765a46da85a6859e2ad527c103c0c31d7e83da0a680d9f3f3f"
+  },
+  "backend": {
+    "id": "cairosvg",
+    "cairosvg_version": "2.9.0",
+    "cairocffi_version": "1.7.1",
+    "cairo_version": "1.18.4",
+    "cairo_dynamic_library": "/opt/homebrew/opt/cairo/lib/libcairo.dylib",
+    "loaded_cairo_libraries": [
+      "/opt/homebrew/Cellar/cairo/1.18.4/lib/libcairo.2.dylib"
+    ]
+  },
+  "outputs": {
+    "normal": {
+      "path": "evaluation/svg-flow-hierarchical-v1/react/slot-capacity-v2-phase4b/poster_flow_preview.png",
+      "sha256": "09bfd1c71edf5b291934f05291b550cb212ba4c631d9cb513f7d9bcd76b6fb5c",
+      "format": "PNG",
+      "png_signature_valid": true,
+      "width_px": 4494,
+      "height_px": 3179,
+      "dpi_requested": 96.0,
+      "aspect_ratio": 1.4136520919,
+      "color_mode": "RGBA",
+      "channel_extrema": [
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          255
+        ],
+        [
+          216,
+          255
+        ]
+      ],
+      "non_blank": true
+    },
+    "high_resolution": {
+      "path": "evaluation/svg-flow-hierarchical-v1/react/slot-capacity-v2-phase4b/poster_flow_preview_highres.png",
+      "sha256": "b5fd41768508d7d085d8452c7e72793269599e872359f4ec1395d55a9d8d71d0",
+      "format": "PNG",
+      "png_signature_valid": true,
+      "width_px": 7022,
+      "height_px": 4967,
+      "dpi_requested": 150.0,
+      "aspect_ratio": 1.4137306221,
+      "color_mode": "RGBA",
+      "channel_extrema": [
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          255
+        ],
+        [
+          228,
+          255
+        ]
+      ],
+      "non_blank": true
+    }
+  },
+  "font_environment_summary": {
+    "font_family_role": "sans_primary",
+    "requested_candidates": [
+      "Arial Unicode MS",
+      "Noto Sans",
+      "Noto Sans CJK",
+      "DejaVu Sans",
+      "Arial",
+      "sans-serif"
+    ],
+    "resolved_primary": "Arial Unicode MS",
+    "primary_fallback_used": false,
+    "matches": [
+      {
+        "requested": "Arial Unicode MS",
+        "resolved_family": "Arial Unicode MS",
+        "resolved_style": "Regular,Normal,obyčejné,Standard,Κανονικά,Normaali,Normál,Normale,Standaard,Normalny,Обычный,Normálne,Navadno,Arrunta",
+        "resolved_file": "Arial Unicode.ttf",
+        "fallback_used": false,
+        "available": true
+      },
+      {
+        "requested": "Noto Sans",
+        "resolved_family": "Verdana",
+        "resolved_style": "Regular,Normal,obyčejné,Standard,Κανονικά,Normaali,Normál,Normale,Standaard,Normalny,Обычный,Normálne,Navadno,Arrunta",
+        "resolved_file": "Verdana.ttf",
+        "fallback_used": true,
+        "available": true
+      },
+      {
+        "requested": "Noto Sans CJK",
+        "resolved_family": "Verdana",
+        "resolved_style": "Regular,Normal,obyčejné,Standard,Κανονικά,Normaali,Normál,Normale,Standaard,Normalny,Обычный,Normálne,Navadno,Arrunta",
+        "resolved_file": "Verdana.ttf",
+        "fallback_used": true,
+        "available": true
+      },
+      {
+        "requested": "DejaVu Sans",
+        "resolved_family": "Verdana",
+        "resolved_style": "Regular,Normal,obyčejné,Standard,Κανονικά,Normaali,Normál,Normale,Standaard,Normalny,Обычный,Normálne,Navadno,Arrunta",
+        "resolved_file": "Verdana.ttf",
+        "fallback_used": true,
+        "available": true
+      },
+      {
+        "requested": "Arial",
+        "resolved_family": "Arial",
+        "resolved_style": "Regular,Normal,obyčejné,Standard,Κανονικά,Normaali,Normál,Normale,Standaard,Normalny,Обычный,Normálne,Navadno,thường,Arrunta",
+        "resolved_file": "Arial.ttf",
+        "fallback_used": false,
+        "available": true
+      },
+      {
+        "requested": "sans-serif",
+        "resolved_family": "Verdana",
+        "resolved_style": "Regular,Normal,obyčejné,Standard,Κανονικά,Normaali,Normál,Normale,Standaard,Normalny,Обычный,Normálne,Navadno,Arrunta",
+        "resolved_file": "Verdana.ttf",
+        "fallback_used": true,
+        "available": true
+      }
+    ],
+    "fontconfig_warnings": []
+  },
+  "runtime_environment_summary": {
+    "operating_system": "Darwin 24.2.0",
+    "architecture": "arm64",
+    "python_version": "3.11.7",
+    "host_paths_embedded_in_png": false
+  },
+  "determinism": {
+    "same_environment_byte_deterministic": true,
+    "normal_repeat_sha256": "09bfd1c71edf5b291934f05291b550cb212ba4c631d9cb513f7d9bcd76b6fb5c",
+    "highres_repeat_sha256": "b5fd41768508d7d085d8452c7e72793269599e872359f4ec1395d55a9d8d71d0",
+    "cross_environment_byte_determinism": "not_asserted",
+    "cross_environment_reason": "Cairo, fontconfig, FreeType, installed font files, and platform rasterization may affect PNG bytes."
+  },
+  "warnings": [
+    {
+      "code": "SLOT_SOFT_MAX_EXCEEDED",
+      "slot_id": "evidence-interpretation-slot",
+      "soft_overflow": 53.6149
+    },
+    {
+      "code": "SLOT_GROWTH_ALLOCATED",
+      "slot_id": "evidence-interpretation-slot",
+      "growth": 203.6149
+    },
+    {
+      "code": "SLOT_GROWTH_ALLOCATED",
+      "slot_id": "limitation-slot",
+      "growth": 218.1342
+    },
+    {
+      "code": "SLOT_SOFT_MAX_EXCEEDED",
+      "slot_id": "method-hero-slot",
+      "soft_overflow": 24.4249
+    },
+    {
+      "code": "SLOT_GROWTH_ALLOCATED",
+      "slot_id": "method-hero-slot",
+      "growth": 329.4249
+    },
+    {
+      "code": "SLOT_SOFT_MAX_EXCEEDED",
+      "slot_id": "overview-slot",
+      "soft_overflow": 36.6444
+    },
+    {
+      "code": "SLOT_GROWTH_ALLOCATED",
+      "slot_id": "overview-slot",
+      "growth": 86.6444
+    },
+    {
+      "code": "SUPPORT_FRAGMENT_ALLOCATED",
+      "subsection_id": "poster-subsec-005",
+      "slot_id": "implication-slot",
+      "route_id": "method-text-to-right-support",
+      "move_cost": 20,
+      "cross_flow": true,
+      "route_contract_sha256": "b8679a382cc56a32c2db03c320c8d9a9c7fd488006d68516c925c86524c8b8fe",
+      "destination_placement_role": "supporting",
+      "target_slot_capacity_role": "support",
+      "placement_role_derivation_source": "manifest_route.destination_placement_role"
+    },
+    {
+      "code": "SUPPORT_FRAGMENT_ALLOCATED",
+      "subsection_id": "poster-subsec-014",
+      "slot_id": "takeaway-slot",
+      "route_id": "closing-text-to-right-support",
+      "move_cost": 20,
+      "cross_flow": true,
+      "route_contract_sha256": "8abd33a0efca69c2af22204f9e45a589b1ff7a73841b0c1ab067457b8708f7ce",
+      "destination_placement_role": "closing",
+      "target_slot_capacity_role": "support",
+      "placement_role_derivation_source": "manifest_route.destination_placement_role"
+    },
+    {
+      "code": "FLOW_GROUP_NEAR_CAPACITY",
+      "flow_group_id": "left-flow",
+      "remaining_height": 10.2214
+    },
+    {
+      "code": "FLOW_GROUP_NEAR_CAPACITY",
+      "flow_group_id": "center-flow",
+      "remaining_height": 3.5751
+    },
+    {
+      "code": "FLOW_GROUP_NEAR_CAPACITY",
+      "flow_group_id": "right-flow",
+      "remaining_height": 9.0712
+    }
+  ]
+}

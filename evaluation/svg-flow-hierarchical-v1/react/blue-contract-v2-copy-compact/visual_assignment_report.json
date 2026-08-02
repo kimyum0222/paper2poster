@@ -1,0 +1,108 @@
+{
+  "artifact_type": "paper2poster.visual_assignment_report",
+  "schema_version": "1.0.0",
+  "profile": "svg_flow_hierarchical",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "source": {
+    "poster_content_path": "poster_content.compact.flow.json",
+    "poster_content_sha256": "964b2eb5c496a2e175cad11b20efa8842717a7c3cb67ec235ab21dc2f2a0824c",
+    "poster_content_schema_version": "5.0.0",
+    "poster_narrative_path": "poster_narrative.flow.json",
+    "poster_narrative_sha256": "54a9b8d539bee889260b2007cb405124aa670bca14558297bea1a9025aa70269",
+    "poster_narrative_schema_version": "4.0.0"
+  },
+  "selected_source_ids": [
+    "fig-0001",
+    "tbl-0001",
+    "tbl-0002"
+  ],
+  "assignments": [
+    {
+      "source_id": "fig-0001",
+      "section_id": "poster-sec-002",
+      "subsection_id": "poster-subsec-007",
+      "scientific_role": "key_insight",
+      "communication_role": "illustrate_example",
+      "content_intent": "Tie the method to the selected cross-domain trajectory example.",
+      "reason": "Illustrate interleaved Thought, Act, and Observation trajectories across knowledge and interactive tasks.",
+      "primary": true,
+      "source_ids": [
+        "sec-0002-p0007",
+        "fig-0001"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0001"
+      ],
+      "semantic_field_lineage": [
+        "semantic_representation#/content_elements/7"
+      ]
+    },
+    {
+      "source_id": "tbl-0001",
+      "section_id": "poster-sec-003",
+      "subsection_id": "poster-subsec-008",
+      "scientific_role": "evidence",
+      "communication_role": "show_evidence",
+      "content_intent": "Show the selected HotpotQA and FEVER prompting comparison.",
+      "reason": "Show the selected HotpotQA and FEVER prompting comparison.",
+      "primary": true,
+      "source_ids": [
+        "sec-0002-p0008",
+        "sec-0007-p0013",
+        "tbl-0001"
+      ],
+      "claim_ids": [
+        "clm-0002"
+      ],
+      "evidence_ids": [
+        "evd-0001",
+        "evd-0002"
+      ],
+      "contribution_ids": [
+        "con-0002"
+      ],
+      "semantic_field_lineage": [
+        "semantic_representation#/content_elements/12"
+      ]
+    },
+    {
+      "source_id": "tbl-0002",
+      "section_id": "poster-sec-004",
+      "subsection_id": "poster-subsec-011",
+      "scientific_role": "evidence",
+      "communication_role": "show_evidence",
+      "content_intent": "Show the selected human-coded reasoning, search, hallucination, and label-error categories.",
+      "reason": "Show the human-coded success and failure categories without reconstructing table cells.",
+      "primary": true,
+      "source_ids": [
+        "sec-0010-p0001",
+        "tbl-0002"
+      ],
+      "claim_ids": [
+        "clm-0003"
+      ],
+      "evidence_ids": [
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0002"
+      ],
+      "semantic_field_lineage": [
+        "semantic_representation#/content_elements/13"
+      ]
+    }
+  ],
+  "checks": {
+    "selection_set_preserved": true,
+    "unique_primary_assignment": true,
+    "figure_caption_pairs_complete": true,
+    "asset_content_unchanged": true
+  },
+  "valid": true
+}

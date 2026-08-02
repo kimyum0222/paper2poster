@@ -1,0 +1,16 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.scaffold_validation_report",
+  "schema_version": "1.0.0",
+  "document_id": "sha256:1e0651b6810ecba34a3dbc5b5b0209226f889004607c1f203540a48d64e5a93a",
+  "target": "scaffold_instance.svg",
+  "valid": true,
+  "checks": {
+    "safe_svg": true,
+    "no_content_images": true,
+    "slot_coverage": true,
+    "geometry_matches_layout": true,
+    "white_content_surfaces": true
+  },
+  "errors": [],
+  "warnings": []
+}

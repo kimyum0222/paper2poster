@@ -1,0 +1,80 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.hierarchical_preview_validation_report",
+  "schema_version": "1.0.0",
+  "status": "passed",
+  "valid": true,
+  "validated_at": "2026-08-01T08:56:29.773919Z",
+  "source_svg_sha256": "abbb5e60d1caf4f6c2983c736fe72733e208a7e8c61f59da93747e11924a6d19",
+  "preview_manifest_sha256": "0995da384e3830b5ae57edb78fa5c7f9c02a8cb89b02f0a3ed3fe291101ee07c",
+  "checks": {
+    "phase4a_passed": true,
+    "source_hash_matches_manifest": true,
+    "source_unchanged": true,
+    "normal_png_signature": true,
+    "highres_png_signature": true,
+    "normal_dimensions": true,
+    "highres_dimensions": true,
+    "aspect_ratio_preserved": true,
+    "canvas_not_cropped": true,
+    "images_non_blank": true,
+    "same_environment_determinism": true,
+    "warnings_transmitted": true,
+    "phase_boundary_respected": true
+  },
+  "determinism_scope": "same_environment_byte_deterministic; cross_environment_not_asserted",
+  "warnings": [
+    {
+      "code": "SOURCE_OWNED_STROKE_PAINTED_BOUNDS",
+      "severity": "warning",
+      "message": "Immutable blue-v2 column strokes extend 0.75 unit past the A0 bottom edge; Phase 4A preserved the validated runtime skeleton and added no strokes.",
+      "elements": [
+        {
+          "element_id": null,
+          "column_id": "column-left",
+          "painted_bbox": {
+            "x": 19.25,
+            "y": 144.25,
+            "width": 331.5,
+            "height": 697.5
+          }
+        },
+        {
+          "element_id": null,
+          "column_id": "column-center",
+          "painted_bbox": {
+            "x": 359.25,
+            "y": 144.25,
+            "width": 491.5,
+            "height": 697.5
+          }
+        },
+        {
+          "element_id": null,
+          "column_id": "column-right",
+          "painted_bbox": {
+            "x": 859.25,
+            "y": 144.25,
+            "width": 310.5,
+            "height": 697.5
+          }
+        }
+      ]
+    },
+    {
+      "code": "COLUMN_NEAR_CAPACITY",
+      "column_id": "column-right",
+      "flow_group_id": "right-flow",
+      "used_height": 689.568,
+      "available_height": 690.0,
+      "remaining_height": 0.432,
+      "severity": "warning"
+    }
+  ],
+  "errors": [],
+  "phase_boundary": {
+    "phase4b2_started": false,
+    "visual_critic_invoked": false,
+    "module5_invoked": false,
+    "source_artifacts_modified": false
+  }
+}

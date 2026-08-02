@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1189mm" height="841mm" viewBox="0 0 1189 841" role="img" aria-label="method-heavy Flow-rich A0 template" data-p2p-template-id="method_heavy_v2" data-p2p-template-version="2.0.0" data-p2p-protocol-version="1.0.0">
+  <rect x="0" y="0" width="1189" height="841" fill="#eef3f9" />
+  <rect x="0" y="0" width="1189" height="132" fill="#244f88" />
+  <g id="header-slot-marker" data-p2p-slot="true" data-p2p-slot-id="header-slot" data-p2p-placement="anchored">
+    <rect data-p2p-slot-box="true" x="0" y="0" width="1189" height="132" fill="#244f88" />
+  </g>
+  <rect data-p2p-column-id="column-left" data-p2p-column-box="true" x="20.0" y="145" width="330.0" height="696" fill="#ffffff" stroke="#244f88" stroke-width="1.5" />
+  <rect data-p2p-flow-group-id="left-flow" data-p2p-flow-group-box="true" x="20.0" y="150" width="330.0" height="690" fill="none" stroke="none" />
+  <rect data-p2p-column-id="column-center" data-p2p-column-box="true" x="360.0" y="145" width="490.0" height="696" fill="#ffffff" stroke="#244f88" stroke-width="1.5" />
+  <rect data-p2p-flow-group-id="center-flow" data-p2p-flow-group-box="true" x="360.0" y="150" width="490.0" height="690" fill="none" stroke="none" />
+  <rect data-p2p-column-id="column-right" data-p2p-column-box="true" x="860.0" y="145" width="309.0" height="696" fill="#ffffff" stroke="#244f88" stroke-width="1.5" />
+  <rect data-p2p-flow-group-id="right-flow" data-p2p-flow-group-box="true" x="860.0" y="150" width="309.0" height="690" fill="none" stroke="none" />
+  <g id="overview-slot-marker" data-p2p-slot="true" data-p2p-slot-id="overview-slot" data-p2p-placement="flow">
+    <rect data-p2p-slot-box="true" x="20.0" y="150.0" width="330.0" height="225" fill="#ffffff" stroke="#244f88" stroke-width="1.2" rx="3" />
+    <rect data-p2p-slot-decoration="top-bar" x="20.0" y="150.0" width="330.0" height="24" fill="#244f88" rx="3" />
+  </g>
+  <g id="problem-slot-marker" data-p2p-slot="true" data-p2p-slot-id="problem-slot" data-p2p-placement="flow">
+    <rect data-p2p-slot-box="true" x="20.0" y="383.0" width="330.0" height="190" fill="#ffffff" stroke="#244f88" stroke-width="1.2" rx="3" />
+  </g>
+  <g id="limitation-slot-marker" data-p2p-slot="true" data-p2p-slot-id="limitation-slot" data-p2p-placement="flow">
+    <rect data-p2p-slot-box="true" x="20.0" y="581.0" width="330.0" height="105" fill="#ffffff" stroke="#244f88" stroke-width="1.2" rx="3" />
+    <rect data-p2p-slot-decoration="top-bar" x="20.0" y="581.0" width="330.0" height="24" fill="#244f88" rx="3" />
+  </g>
+  <g id="method-hero-slot-marker" data-p2p-slot="true" data-p2p-slot-id="method-hero-slot" data-p2p-placement="flow">
+    <rect data-p2p-slot-box="true" x="360.0" y="150.0" width="490.0" height="360" fill="#ffffff" stroke="#244f88" stroke-width="1.2" rx="3" />
+    <rect data-p2p-slot-decoration="top-bar" x="360.0" y="150.0" width="490.0" height="27" fill="#244f88" rx="3" />
+  </g>
+  <g id="analysis-slot-marker" data-p2p-slot="true" data-p2p-slot-id="analysis-slot" data-p2p-placement="flow">
+    <rect data-p2p-slot-box="true" x="360.0" y="518.0" width="490.0" height="165" fill="#ffffff" stroke="#244f88" stroke-width="1.2" rx="3" />
+  </g>
+  <g id="evidence-interpretation-slot-marker" data-p2p-slot="true" data-p2p-slot-id="evidence-interpretation-slot" data-p2p-placement="flow">
+    <rect data-p2p-slot-box="true" x="860.0" y="150.0" width="309.0" height="315" fill="#ffffff" stroke="#244f88" stroke-width="1.2" rx="3" />
+    <rect data-p2p-slot-decoration="top-bar" x="860.0" y="150.0" width="309.0" height="43.9627" fill="#244f88" rx="3" />
+  </g>
+  <g id="implication-slot-marker" data-p2p-slot="true" data-p2p-slot-id="implication-slot" data-p2p-placement="flow">
+    <rect data-p2p-slot-box="true" x="860.0" y="473.0" width="309.0" height="105" fill="#ffffff" stroke="#244f88" stroke-width="1.2" rx="3" />
+  </g>
+  <g id="takeaway-slot-marker" data-p2p-slot="true" data-p2p-slot-id="takeaway-slot" data-p2p-placement="flow">
+    <rect data-p2p-slot-box="true" x="860.0" y="586.0" width="309.0" height="110" fill="#ffffff" stroke="#244f88" stroke-width="1.2" rx="3" />
+  </g>
+</svg>

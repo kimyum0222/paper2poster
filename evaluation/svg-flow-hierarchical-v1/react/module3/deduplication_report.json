@@ -1,0 +1,63 @@
+{
+  "artifact_type": "paper2poster.hierarchical_deduplication_report",
+  "schema_version": "1.0.0",
+  "profile": "svg_flow_hierarchical",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "source": {
+    "poster_content_path": "poster_content.flow.json",
+    "poster_content_sha256": "84daf357d2b656dbe791d8c58315e34f7cb78af636e339a9aae17a152b257524",
+    "poster_content_schema_version": "5.0.0",
+    "poster_narrative_path": "poster_narrative.flow.json",
+    "poster_narrative_sha256": "54a9b8d539bee889260b2007cb405124aa670bca14558297bea1a9025aa70269",
+    "poster_narrative_schema_version": "4.0.0"
+  },
+  "primitive_count": 20,
+  "primary_intent_owners": {
+    "primitive-intent-001": [
+      "primitive-0001"
+    ],
+    "primitive-intent-002": [
+      "primitive-0002"
+    ],
+    "primitive-intent-003": [
+      "primitive-0003"
+    ],
+    "primitive-intent-004": [
+      "primitive-0004"
+    ],
+    "primitive-intent-005": [
+      "primitive-0005"
+    ],
+    "primitive-intent-006": [
+      "primitive-0006"
+    ],
+    "primitive-intent-007": [
+      "primitive-0007"
+    ],
+    "primitive-intent-008": [
+      "primitive-0008"
+    ],
+    "primitive-intent-009": [
+      "primitive-0009"
+    ],
+    "primitive-intent-010": [
+      "primitive-0010"
+    ],
+    "primitive-intent-011": [
+      "primitive-0011"
+    ],
+    "primitive-intent-012": [
+      "primitive-0012"
+    ],
+    "primitive-intent-013": [
+      "primitive-0013"
+    ],
+    "primitive-intent-014": [
+      "primitive-0014"
+    ]
+  },
+  "duplicate_primary_intents": [],
+  "duplicate_text": [],
+  "high_similarity_warnings": [],
+  "valid": true
+}

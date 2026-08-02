@@ -1,0 +1,12 @@
+{
+  "artifact_type": "paper2poster.evaluation.deduplication_report",
+  "schema_version": "1.0.0",
+  "document_id": "sha256:1e0651b6810ecba34a3dbc5b5b0209226f889004607c1f203540a48d64e5a93a",
+  "valid": true,
+  "primary_intent_metadata_available": true,
+  "duplicate_primary_intent": {},
+  "exact_duplicate_text": [],
+  "high_similarity_threshold": 0.72,
+  "high_similarity_warnings": [],
+  "content_validator_high_similarity_warnings": []
+}

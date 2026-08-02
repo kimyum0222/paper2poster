@@ -1,0 +1,152 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.blue_family_design_contract",
+  "schema_version": "1.0.0",
+  "contract_version": "2.0.0",
+  "template_family": "blue_content_rich_v2",
+  "resolution_policy": "family_contract_overrides_inline_hierarchical_tokens",
+  "hierarchical_geometry": {
+    "subsection_gap": 6,
+    "minimum_subsection_gap": 4,
+    "primitive_gap": 4,
+    "minimum_primitive_gap": 3,
+    "primitive_padding": 2.5,
+    "minimum_primitive_height": 6,
+    "maximum_text_measure_width": 474,
+    "figure_bundle": {
+      "caption_gap": 2,
+      "annotation_gap": 2,
+      "minimum_readable_figure_height": 40,
+      "fit": "contain",
+      "crop": false
+    },
+    "optional_primitive_collapse": {
+      "enabled": true,
+      "silent_collapse": false
+    },
+    "macro_header_policy": {
+      "horizontal_padding": 8,
+      "vertical_padding": 4,
+      "compact_vertical_padding": 2,
+      "minimum_height": 20,
+      "maximum_lines": 2
+    },
+    "subsection_header_policy": {
+      "horizontal_padding": 4,
+      "vertical_padding": 3,
+      "compact_vertical_padding": 3,
+      "header_to_first_primitive_gap": 2.5,
+      "minimum_height": 14,
+      "maximum_lines": 2
+    },
+    "primitive_insets": {
+      "contract_version": "2.0.0",
+      "unit": "mm",
+      "fixed_in_compact_mode": true,
+      "painted_border_formula": {
+        "text_x": "bbox.x + stroke_width / 2 + padding_left",
+        "text_y": "bbox.y + stroke_width / 2 + padding_top",
+        "text_width": "bbox.width - stroke_width - padding_left - padding_right",
+        "text_height": "bbox.height - stroke_width - padding_top - padding_bottom"
+      },
+      "default": {"padding_top": 2.5, "padding_right": 2.5, "padding_bottom": 2.5, "padding_left": 2.5, "item_gap": 0, "label_body_gap": 0, "column_gap": 0, "border_inset_policy": "inside_painted_border", "stroke_width": 0},
+      "by_primitive": {
+        "comparison": {"padding_top": 2.5, "padding_right": 2.5, "padding_bottom": 2.5, "padding_left": 2.5, "item_gap": 2, "label_body_gap": 2, "column_gap": 4, "border_inset_policy": "inside_painted_border", "stroke_width": 0},
+        "example_box": {"padding_top": 4, "padding_right": 4, "padding_bottom": 4, "padding_left": 4, "item_gap": 2, "label_body_gap": 2.5, "column_gap": 0, "border_inset_policy": "inside_painted_border", "stroke_width": 0.8},
+        "evidence_interpretation": {"padding_top": 4, "padding_right": 4, "padding_bottom": 4, "padding_left": 4, "item_gap": 2, "label_body_gap": 2, "column_gap": 0, "border_inset_policy": "inside_painted_border", "stroke_width": 0.8},
+        "figure_caption": {"padding_top": 2, "padding_right": 4, "padding_bottom": 2, "padding_left": 4, "item_gap": 0, "label_body_gap": 0, "column_gap": 0, "border_inset_policy": "inside_painted_border", "stroke_width": 0},
+        "figure_annotation": {"padding_top": 3, "padding_right": 4, "padding_bottom": 3, "padding_left": 4, "item_gap": 1.5, "label_body_gap": 0, "column_gap": 0, "border_inset_policy": "inside_painted_border", "stroke_width": 0.8},
+        "compact_table": {"padding_top": 3, "padding_right": 4, "padding_bottom": 3, "padding_left": 4, "item_gap": 0, "label_body_gap": 0, "column_gap": 0, "border_inset_policy": "inside_painted_border", "stroke_width": 0.8},
+        "takeaway": {"padding_top": 4, "padding_right": 4, "padding_bottom": 4, "padding_left": 4, "item_gap": 0, "label_body_gap": 0, "column_gap": 0, "border_inset_policy": "inside_painted_border", "stroke_width": 0.8},
+        "limitation_callout": {"padding_top": 4, "padding_right": 4, "padding_bottom": 4, "padding_left": 4, "item_gap": 2, "label_body_gap": 2, "column_gap": 0, "border_inset_policy": "inside_painted_border", "stroke_width": 0.8}
+      },
+      "comparison_cell": {"padding_top": 3, "padding_right": 3.5, "padding_bottom": 3, "padding_left": 3.5, "item_gap": 2, "label_body_gap": 2, "column_gap": 0, "border_inset_policy": "inside_painted_border", "stroke_width": 0.8},
+      "table_cell": {"padding_top": 2.5, "padding_right": 3.5, "padding_bottom": 2.5, "padding_left": 3.5, "item_gap": 0, "label_body_gap": 0, "column_gap": 0, "border_inset_policy": "inside_painted_border", "stroke_width": 0.8},
+      "table_adjacent_text": {"padding_top": 2, "padding_right": 4, "padding_bottom": 2, "padding_left": 4, "item_gap": 1.5, "label_body_gap": 0, "column_gap": 0, "border_inset_policy": "inside_painted_border", "stroke_width": 0}
+    }
+  },
+  "design_tokens": {
+    "contract_version": "2.0.0",
+    "theme_id": "blue_content_rich_v2",
+    "font_family_roles": {
+      "sans_primary": {
+        "requested_family": "Arial Unicode MS",
+        "candidates": ["Arial Unicode MS", "Noto Sans", "Noto Sans CJK", "DejaVu Sans", "Arial", "sans-serif"]
+      }
+    },
+    "color_roles": {
+      "brand_blue": "#244f88",
+      "on_blue": "#ffffff",
+      "subsection_accent": "#244f88",
+      "body_ink": "#1f2933",
+      "secondary_ink": "#364152",
+      "light_blue_surface": "#eef3f9"
+    },
+    "text_color_roles": {
+      "poster_title": "on_blue",
+      "authors": "on_blue",
+      "macro_section_title": "on_blue",
+      "subsection_title": "subsection_accent",
+      "inline_label": "subsection_accent",
+      "short_lede": "body_ink",
+      "body": "body_ink",
+      "bullet": "body_ink",
+      "numbered_step": "body_ink",
+      "comparison_label": "subsection_accent",
+      "comparison_body": "body_ink",
+      "example_box_body": "body_ink",
+      "evidence_interpretation": "body_ink",
+      "caption": "secondary_ink",
+      "annotation": "secondary_ink",
+      "takeaway": "body_ink"
+    },
+    "text_roles": {
+      "poster_title": {"font_family_role": "sans_primary", "font_size_pt": 96, "minimum_font_size_pt": 80, "font_weight_role": "extra_bold", "line_height_ratio": 1.08, "paragraph_spacing": 0, "item_spacing": 0, "padding": 0, "surface_role_id": "blue_header", "border_role_id": "none"},
+      "authors": {"font_family_role": "sans_primary", "font_size_pt": 72, "minimum_font_size_pt": 44, "font_weight_role": "semibold", "line_height_ratio": 1.2, "paragraph_spacing": 0, "item_spacing": 0, "padding": 0, "surface_role_id": "blue_header", "border_role_id": "none"},
+      "macro_section_title": {"font_family_role": "sans_primary", "font_size_pt": 48, "minimum_font_size_pt": 48, "font_weight_role": "extra_bold", "line_height_ratio": 1.18, "paragraph_spacing": 0, "item_spacing": 0, "padding": 4, "surface_role_id": "blue_macro_header", "border_role_id": "blue_macro_border"},
+      "subsection_title": {"font_family_role": "sans_primary", "font_size_pt": 34, "minimum_font_size_pt": 32, "font_weight_role": "bold", "line_height_ratio": 1.18, "paragraph_spacing": 0, "item_spacing": 0, "padding": 0, "surface_role_id": "white_body", "border_role_id": "blue_left_rule"},
+      "inline_label": {"font_family_role": "sans_primary", "font_size_pt": 26, "minimum_font_size_pt": 24, "font_weight_role": "bold", "line_height_ratio": 1.18, "paragraph_spacing": 0, "item_spacing": 1.5, "padding": 0, "surface_role_id": "light_blue_label", "border_role_id": "none"},
+      "short_lede": {"font_family_role": "sans_primary", "font_size_pt": 27, "minimum_font_size_pt": 26, "font_weight_role": "regular", "line_height_ratio": 1.3, "paragraph_spacing": 3, "item_spacing": 0, "padding": 0, "surface_role_id": "white_body", "border_role_id": "none"},
+      "body": {"font_family_role": "sans_primary", "font_size_pt": 26, "minimum_font_size_pt": 25, "font_weight_role": "regular", "line_height_ratio": 1.3, "paragraph_spacing": 3, "item_spacing": 0, "padding": 0, "surface_role_id": "white_body", "border_role_id": "none"},
+      "bullet": {"font_family_role": "sans_primary", "font_size_pt": 26, "minimum_font_size_pt": 25, "font_weight_role": "regular", "line_height_ratio": 1.28, "paragraph_spacing": 0, "item_spacing": 2.5, "padding": 0, "surface_role_id": "white_body", "border_role_id": "none"},
+      "numbered_step": {"font_family_role": "sans_primary", "font_size_pt": 26, "minimum_font_size_pt": 25, "font_weight_role": "regular", "line_height_ratio": 1.28, "paragraph_spacing": 0, "item_spacing": 2.5, "padding": 0, "surface_role_id": "white_body", "border_role_id": "blue_step_rule"},
+      "comparison_label": {"font_family_role": "sans_primary", "font_size_pt": 25, "minimum_font_size_pt": 24, "font_weight_role": "bold", "line_height_ratio": 1.2, "paragraph_spacing": 0, "item_spacing": 2, "padding": 0, "surface_role_id": "light_blue_label", "border_role_id": "none"},
+      "comparison_body": {"font_family_role": "sans_primary", "font_size_pt": 25, "minimum_font_size_pt": 24, "font_weight_role": "regular", "line_height_ratio": 1.28, "paragraph_spacing": 0, "item_spacing": 2, "padding": 0, "surface_role_id": "white_body", "border_role_id": "blue_comparison_rule"},
+      "example_box_body": {"font_family_role": "sans_primary", "font_size_pt": 25, "minimum_font_size_pt": 24, "font_weight_role": "regular", "line_height_ratio": 1.28, "paragraph_spacing": 2, "item_spacing": 2, "padding": 0, "surface_role_id": "light_blue_surface", "border_role_id": "blue_thin_border"},
+      "evidence_interpretation": {"font_family_role": "sans_primary", "font_size_pt": 26, "minimum_font_size_pt": 25, "font_weight_role": "regular", "line_height_ratio": 1.3, "paragraph_spacing": 2, "item_spacing": 2, "padding": 0, "surface_role_id": "light_blue_surface", "border_role_id": "blue_left_rule"},
+      "caption": {"font_family_role": "sans_primary", "font_size_pt": 23, "minimum_font_size_pt": 20, "font_weight_role": "regular", "line_height_ratio": 1.24, "paragraph_spacing": 0, "item_spacing": 0, "padding": 0, "surface_role_id": "white_body", "border_role_id": "none"},
+      "annotation": {"font_family_role": "sans_primary", "font_size_pt": 22, "minimum_font_size_pt": 20, "font_weight_role": "regular", "line_height_ratio": 1.24, "paragraph_spacing": 0, "item_spacing": 1.5, "padding": 0, "surface_role_id": "light_blue_label", "border_role_id": "blue_annotation_rule"},
+      "takeaway": {"font_family_role": "sans_primary", "font_size_pt": 28, "minimum_font_size_pt": 26, "font_weight_role": "bold", "line_height_ratio": 1.24, "paragraph_spacing": 0, "item_spacing": 0, "padding": 0, "surface_role_id": "light_blue_surface", "border_role_id": "blue_thin_border"}
+    },
+    "alignment_roles": {
+      "poster_title": {"alignment": "center", "text_anchor": "middle", "padding_policy": "layout_text_region", "padding_left": 0, "padding_right": 0},
+      "authors": {"alignment": "center", "text_anchor": "middle", "padding_policy": "layout_text_region", "padding_left": 0, "padding_right": 0},
+      "macro_section_title": {"alignment": "center", "text_anchor": "middle", "padding_policy": "layout_text_region", "padding_left": 0, "padding_right": 0},
+      "subsection_title": {"alignment": "left", "text_anchor": "start", "padding_policy": "layout_text_region_already_inset", "padding_left": 0, "padding_right": 0},
+      "inline_label": {"alignment": "left", "text_anchor": "start", "padding_policy": "layout_text_region_already_inset", "padding_left": 0, "padding_right": 0},
+      "short_lede": {"alignment": "left", "text_anchor": "start", "padding_policy": "layout_text_region_already_inset", "padding_left": 0, "padding_right": 0},
+      "body": {"alignment": "left", "text_anchor": "start", "padding_policy": "layout_text_region_already_inset", "padding_left": 0, "padding_right": 0},
+      "bullet": {"alignment": "left", "text_anchor": "start", "padding_policy": "layout_text_region_already_inset", "padding_left": 0, "padding_right": 0},
+      "numbered_step": {"alignment": "left", "text_anchor": "start", "padding_policy": "layout_text_region_already_inset", "padding_left": 0, "padding_right": 0},
+      "comparison_label": {"alignment": "center", "text_anchor": "middle", "padding_policy": "layout_text_region_already_inset", "padding_left": 0, "padding_right": 0},
+      "comparison_body": {"alignment": "left", "text_anchor": "start", "padding_policy": "layout_text_region_already_inset", "padding_left": 0, "padding_right": 0},
+      "example_box_body": {"alignment": "left", "text_anchor": "start", "padding_policy": "layout_text_region_already_inset", "padding_left": 0, "padding_right": 0},
+      "evidence_interpretation": {"alignment": "left", "text_anchor": "start", "padding_policy": "layout_text_region_already_inset", "padding_left": 0, "padding_right": 0},
+      "caption": {"alignment": "center", "text_anchor": "middle", "padding_policy": "layout_text_region_already_inset", "padding_left": 0, "padding_right": 0},
+      "annotation": {"alignment": "left", "text_anchor": "start", "padding_policy": "layout_text_region_already_inset", "padding_left": 0, "padding_right": 0},
+      "takeaway": {"alignment": "left", "text_anchor": "start", "padding_policy": "layout_text_region_already_inset", "padding_left": 0, "padding_right": 0},
+      "equation": {"alignment": "center", "text_anchor": "middle", "padding_policy": "layout_text_region_already_inset", "padding_left": 0, "padding_right": 0},
+      "equation_interpretation": {"alignment": "left", "text_anchor": "start", "padding_policy": "layout_text_region_already_inset", "padding_left": 0, "padding_right": 0},
+      "key_number_value": {"alignment": "center", "text_anchor": "middle", "padding_policy": "layout_text_region_already_inset", "padding_left": 0, "padding_right": 0},
+      "key_number_context": {"alignment": "center", "text_anchor": "middle", "padding_policy": "layout_text_region_already_inset", "padding_left": 0, "padding_right": 0},
+      "table_header": {"alignment": "center", "text_anchor": "middle", "padding_policy": "component_cell_inset", "padding_left": 3.5, "padding_right": 3.5},
+      "table_label_column": {"alignment": "left", "text_anchor": "start", "padding_policy": "component_cell_inset", "padding_left": 3.5, "padding_right": 3.5},
+      "table_numeric_cell": {"alignment": "center", "text_anchor": "middle", "padding_policy": "component_cell_inset", "padding_left": 3.5, "padding_right": 3.5}
+    },
+    "font_weight_roles": {
+      "regular": 400,
+      "semibold": 600,
+      "bold": 700,
+      "extra_bold": 800
+    }
+  }
+}

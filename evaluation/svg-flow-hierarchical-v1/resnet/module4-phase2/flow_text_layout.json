@@ -1,0 +1,3335 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.hierarchical_text_layout",
+  "schema_version": "2.0.0",
+  "profile": "svg_flow_hierarchical",
+  "document_id": "sha256:1e0651b6810ecba34a3dbc5b5b0209226f889004607c1f203540a48d64e5a93a",
+  "source": {
+    "flow_layout": {
+      "path": "flow_layout.json",
+      "sha256": "8b6199438900d21a9121d4949aa47fd124b3f5d580e606a6fd794035c90f9868",
+      "schema_version": "2.0.0",
+      "document_id": "sha256:1e0651b6810ecba34a3dbc5b5b0209226f889004607c1f203540a48d64e5a93a",
+      "artifact_type": "paper2poster.experimental.svg_flow.hierarchical_layout"
+    },
+    "typography_measurement": {
+      "path": "flow_typography_measurement.json",
+      "sha256": "02d824a445ea197c929c924cb83c7e21da5fc8a2eaf004dae6b7d70a28a33b8e",
+      "schema_version": "1.0.0",
+      "document_id": "sha256:1e0651b6810ecba34a3dbc5b5b0209226f889004607c1f203540a48d64e5a93a",
+      "artifact_type": "paper2poster.experimental.svg_flow.typography_measurement"
+    }
+  },
+  "geometry_unit": "mm",
+  "text_blocks": [
+    {
+      "id": "text-measure-header-title",
+      "measurement_id": "measure-header-title",
+      "layout_object_id": "text-region-measure-header-title",
+      "parent_id": "header-slot",
+      "text_role": "poster_title",
+      "alignment_role": "poster_title",
+      "text": "Deep Residual Learning for Image Recognition",
+      "bbox": {
+        "x": 40.0,
+        "y": 10.0,
+        "width": 1109.0,
+        "height": 36.576
+      },
+      "container_bbox": {
+        "x": 40.0,
+        "y": 10.0,
+        "width": 1109.0,
+        "height": 36.576
+      },
+      "alignment": "center",
+      "text_anchor": "middle",
+      "anchor_x": 594.5,
+      "anchor_y": 39.2608,
+      "padding_policy": "layout_text_region",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "poster_title",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 96.0,
+        "minimum_font_size_pt": 80,
+        "font_weight": 800,
+        "line_height_pt": 103.68,
+        "measurement_source": "measure-header-title"
+      },
+      "lines": [
+        "Deep Residual Learning for Image Recognition"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Deep Residual Learning for Image Recognition",
+          "bbox": {
+            "x": 185.969,
+            "y": 10.0,
+            "width": 817.0621,
+            "height": 36.576
+          },
+          "anchor_x": 594.5,
+          "baseline_y": 39.2608,
+          "text_anchor": "middle"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-header-authors",
+      "measurement_id": "measure-header-authors",
+      "layout_object_id": "text-region-measure-header-authors",
+      "parent_id": "header-slot",
+      "text_role": "authors",
+      "alignment_role": "authors",
+      "text": "Kaiming He Xiangyu Zhang Shaoqing Ren Jian Sun",
+      "bbox": {
+        "x": 40.0,
+        "y": 51.576,
+        "width": 1109.0,
+        "height": 30.48
+      },
+      "container_bbox": {
+        "x": 40.0,
+        "y": 51.576,
+        "width": 1109.0,
+        "height": 30.48
+      },
+      "alignment": "center",
+      "text_anchor": "middle",
+      "anchor_x": 594.5,
+      "anchor_y": 75.96,
+      "padding_policy": "layout_text_region",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "authors",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 72.0,
+        "minimum_font_size_pt": 44,
+        "font_weight": 600,
+        "line_height_pt": 86.4,
+        "measurement_source": "measure-header-authors"
+      },
+      "lines": [
+        "Kaiming He Xiangyu Zhang Shaoqing Ren Jian Sun"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Kaiming He Xiangyu Zhang Shaoqing Ren Jian Sun",
+          "bbox": {
+            "x": 279.3292,
+            "y": 51.576,
+            "width": 630.3416,
+            "height": 30.48
+          },
+          "anchor_x": 594.5,
+          "baseline_y": 75.96,
+          "text_anchor": "middle"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-macro-poster-sec-001",
+      "measurement_id": "measure-macro-poster-sec-001",
+      "layout_object_id": "text-region-measure-macro-poster-sec-001",
+      "parent_id": "poster-sec-001",
+      "text_role": "macro_section_title",
+      "alignment_role": "macro_section_title",
+      "text": "Background",
+      "bbox": {
+        "x": 36.0,
+        "y": 162.0,
+        "width": 298.0,
+        "height": 19.9813
+      },
+      "container_bbox": {
+        "x": 36.0,
+        "y": 162.0,
+        "width": 298.0,
+        "height": 19.9813
+      },
+      "alignment": "center",
+      "text_anchor": "middle",
+      "anchor_x": 185.0,
+      "anchor_y": 177.9851,
+      "padding_policy": "layout_text_region",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "macro_section_title",
+      "alignment_source": "template_manifest",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 48,
+        "minimum_font_size_pt": 48,
+        "font_weight": 800,
+        "line_height_pt": 56.64,
+        "measurement_source": "measure-macro-poster-sec-001"
+      },
+      "lines": [
+        "Background"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Background",
+          "bbox": {
+            "x": 136.6283,
+            "y": 162.0,
+            "width": 96.7435,
+            "height": 19.9813
+          },
+          "anchor_x": 185.0,
+          "baseline_y": 177.9851,
+          "text_anchor": "middle"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-subsection-poster-subsec-001",
+      "measurement_id": "measure-subsection-poster-subsec-001",
+      "layout_object_id": "text-region-measure-subsection-poster-subsec-001",
+      "parent_id": "poster-subsec-001",
+      "text_role": "subsection_title",
+      "alignment_role": "subsection_title",
+      "text": "At a Glance",
+      "bbox": {
+        "x": 30.0,
+        "y": 187.9813,
+        "width": 310.0,
+        "height": 12.4883
+      },
+      "container_bbox": {
+        "x": 30.0,
+        "y": 187.9813,
+        "width": 310.0,
+        "height": 12.4883
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 30.0,
+      "anchor_y": 197.972,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "subsection_title",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 30,
+        "minimum_font_size_pt": 28,
+        "font_weight": 600,
+        "line_height_pt": 35.4,
+        "measurement_source": "measure-subsection-poster-subsec-001"
+      },
+      "lines": [
+        "At a Glance"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "At a Glance",
+          "bbox": {
+            "x": 30.0,
+            "y": 187.9813,
+            "width": 62.1792,
+            "height": 12.4883
+          },
+          "anchor_x": 30.0,
+          "baseline_y": 197.972,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0001-01",
+      "measurement_id": "measure-primitive-0001-01",
+      "layout_object_id": "text-region-measure-primitive-0001-01",
+      "parent_id": "primitive-0001",
+      "text_role": "bullet",
+      "alignment_role": "bullet",
+      "text": "Challenge: deeper plain networks can suffer higher training error as depth increases.",
+      "bbox": {
+        "x": 30.0,
+        "y": 204.4696,
+        "width": 310.0,
+        "height": 21.8722
+      },
+      "container_bbox": {
+        "x": 30.0,
+        "y": 204.4696,
+        "width": 310.0,
+        "height": 21.8722
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 30.0,
+      "anchor_y": 213.2185,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "bullet",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 25,
+        "minimum_font_size_pt": 24,
+        "font_weight": 400,
+        "line_height_pt": 31.0,
+        "measurement_source": "measure-primitive-0001-01"
+      },
+      "lines": [
+        "Challenge: deeper plain networks can suffer higher training error as",
+        "depth increases."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Challenge: deeper plain networks can suffer higher training error as",
+          "bbox": {
+            "x": 30.0,
+            "y": 204.4696,
+            "width": 306.5639,
+            "height": 10.9361
+          },
+          "anchor_x": 30.0,
+          "baseline_y": 213.2185,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 2,
+          "text": "depth increases.",
+          "bbox": {
+            "x": 30.0,
+            "y": 215.4057,
+            "width": 72.6722,
+            "height": 10.9361
+          },
+          "anchor_x": 30.0,
+          "baseline_y": 224.1546,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0001-02",
+      "measurement_id": "measure-primitive-0001-02",
+      "layout_object_id": "text-region-measure-primitive-0001-02",
+      "parent_id": "primitive-0001",
+      "text_role": "bullet",
+      "alignment_role": "bullet",
+      "text": "Core Idea: learn a residual around an identity shortcut, then add the input back.",
+      "bbox": {
+        "x": 30.0,
+        "y": 226.3418,
+        "width": 310.0,
+        "height": 21.8722
+      },
+      "container_bbox": {
+        "x": 30.0,
+        "y": 226.3418,
+        "width": 310.0,
+        "height": 21.8722
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 30.0,
+      "anchor_y": 235.0907,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "bullet",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 25,
+        "minimum_font_size_pt": 24,
+        "font_weight": 400,
+        "line_height_pt": 31.0,
+        "measurement_source": "measure-primitive-0001-02"
+      },
+      "lines": [
+        "Core Idea: learn a residual around an identity shortcut, then add the",
+        "input back."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Core Idea: learn a residual around an identity shortcut, then add the",
+          "bbox": {
+            "x": 30.0,
+            "y": 226.3418,
+            "width": 307.0049,
+            "height": 10.9361
+          },
+          "anchor_x": 30.0,
+          "baseline_y": 235.0907,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 2,
+          "text": "input back.",
+          "bbox": {
+            "x": 30.0,
+            "y": 237.2779,
+            "width": 48.8597,
+            "height": 10.9361
+          },
+          "anchor_x": 30.0,
+          "baseline_y": 246.0268,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0001-03",
+      "measurement_id": "measure-primitive-0001-03",
+      "layout_object_id": "text-region-measure-primitive-0001-03",
+      "parent_id": "primitive-0001",
+      "text_role": "bullet",
+      "alignment_role": "bullet",
+      "text": "Evidence: matched comparisons connect residual parameterization to easier optimization and improved accuracy.",
+      "bbox": {
+        "x": 30.0,
+        "y": 248.214,
+        "width": 310.0,
+        "height": 21.8722
+      },
+      "container_bbox": {
+        "x": 30.0,
+        "y": 248.214,
+        "width": 310.0,
+        "height": 21.8722
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 30.0,
+      "anchor_y": 256.9629,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "bullet",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 25,
+        "minimum_font_size_pt": 24,
+        "font_weight": 400,
+        "line_height_pt": 31.0,
+        "measurement_source": "measure-primitive-0001-03"
+      },
+      "lines": [
+        "Evidence: matched comparisons connect residual parameterization to",
+        "easier optimization and improved accuracy."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Evidence: matched comparisons connect residual parameterization to",
+          "bbox": {
+            "x": 30.0,
+            "y": 248.214,
+            "width": 302.5951,
+            "height": 10.9361
+          },
+          "anchor_x": 30.0,
+          "baseline_y": 256.9629,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 2,
+          "text": "easier optimization and improved accuracy.",
+          "bbox": {
+            "x": 30.0,
+            "y": 259.1501,
+            "width": 190.941,
+            "height": 10.9361
+          },
+          "anchor_x": 30.0,
+          "baseline_y": 267.899,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-subsection-poster-subsec-002",
+      "measurement_id": "measure-subsection-poster-subsec-002",
+      "layout_object_id": "text-region-measure-subsection-poster-subsec-002",
+      "parent_id": "poster-subsec-002",
+      "text_role": "subsection_title",
+      "alignment_role": "subsection_title",
+      "text": "The Degradation Problem",
+      "bbox": {
+        "x": 30.0,
+        "y": 282.0862,
+        "width": 310.0,
+        "height": 12.4883
+      },
+      "container_bbox": {
+        "x": 30.0,
+        "y": 282.0862,
+        "width": 310.0,
+        "height": 12.4883
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 30.0,
+      "anchor_y": 292.0769,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "subsection_title",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 30,
+        "minimum_font_size_pt": 28,
+        "font_weight": 600,
+        "line_height_pt": 35.4,
+        "measurement_source": "measure-subsection-poster-subsec-002"
+      },
+      "lines": [
+        "The Degradation Problem"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "The Degradation Problem",
+          "bbox": {
+            "x": 30.0,
+            "y": 282.0862,
+            "width": 133.4262,
+            "height": 12.4883
+          },
+          "anchor_x": 30.0,
+          "baseline_y": 292.0769,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0002-01",
+      "measurement_id": "measure-primitive-0002-01",
+      "layout_object_id": "text-region-measure-primitive-0002-01",
+      "parent_id": "primitive-0002",
+      "text_role": "short_lede",
+      "alignment_role": "short_lede",
+      "text": "Plain networks expose an optimization degradation problem: adding layers raises training error, so the effect is not explained by overfitting alone.",
+      "bbox": {
+        "x": 30.0,
+        "y": 298.5745,
+        "width": 310.0,
+        "height": 34.671
+      },
+      "container_bbox": {
+        "x": 30.0,
+        "y": 298.5745,
+        "width": 310.0,
+        "height": 34.671
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 30.0,
+      "anchor_y": 307.8201,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "short_lede",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 26,
+        "minimum_font_size_pt": 24,
+        "font_weight": 400,
+        "line_height_pt": 32.76,
+        "measurement_source": "measure-primitive-0002-01"
+      },
+      "lines": [
+        "Plain networks expose an optimization degradation problem: adding",
+        "layers raises training error, so the effect is not explained by",
+        "overfitting alone."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Plain networks expose an optimization degradation problem: adding",
+          "bbox": {
+            "x": 30.0,
+            "y": 298.5745,
+            "width": 307.8198,
+            "height": 11.557
+          },
+          "anchor_x": 30.0,
+          "baseline_y": 307.8201,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 2,
+          "text": "layers raises training error, so the effect is not explained by",
+          "bbox": {
+            "x": 30.0,
+            "y": 310.1315,
+            "width": 291.0346,
+            "height": 11.557
+          },
+          "anchor_x": 30.0,
+          "baseline_y": 319.3771,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 3,
+          "text": "overfitting alone.",
+          "bbox": {
+            "x": 30.0,
+            "y": 321.6885,
+            "width": 85.4851,
+            "height": 11.557
+          },
+          "anchor_x": 30.0,
+          "baseline_y": 330.9341,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0014-01",
+      "measurement_id": "measure-primitive-0014-01",
+      "layout_object_id": "text-region-measure-primitive-0014-01",
+      "parent_id": "primitive-0014",
+      "text_role": "caption",
+      "alignment_role": "caption",
+      "text": "CIFAR-10 training and test error for 20-layer and 56-layer plain networks.",
+      "bbox": {
+        "x": 29.0,
+        "y": 463.1523,
+        "width": 312.0,
+        "height": 9.3133
+      },
+      "container_bbox": {
+        "x": 29.0,
+        "y": 463.1523,
+        "width": 312.0,
+        "height": 9.3133
+      },
+      "alignment": "center",
+      "text_anchor": "middle",
+      "anchor_x": 185.0,
+      "anchor_y": 470.603,
+      "padding_policy": "layout_text_region",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "caption",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 22,
+        "minimum_font_size_pt": 18,
+        "font_weight": 400,
+        "line_height_pt": 26.4,
+        "measurement_source": "measure-primitive-0014-01"
+      },
+      "lines": [
+        "CIFAR-10 training and test error for 20-layer and 56-layer plain networks."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "CIFAR-10 training and test error for 20-layer and 56-layer plain networks.",
+          "bbox": {
+            "x": 36.4912,
+            "y": 463.1523,
+            "width": 297.0177,
+            "height": 9.3133
+          },
+          "anchor_x": 185.0,
+          "baseline_y": 470.603,
+          "text_anchor": "middle"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0015-01",
+      "measurement_id": "measure-primitive-0015-01",
+      "layout_object_id": "text-region-measure-primitive-0015-01",
+      "parent_id": "primitive-0015",
+      "text_role": "annotation",
+      "alignment_role": "annotation",
+      "text": "Training error: The 56-layer plain network finishes with higher training error than the 20-layer network.",
+      "bbox": {
+        "x": 29.0,
+        "y": 477.4656,
+        "width": 312.0,
+        "height": 16.9333
+      },
+      "container_bbox": {
+        "x": 29.0,
+        "y": 477.4656,
+        "width": 312.0,
+        "height": 16.9333
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 29.0,
+      "anchor_y": 484.2389,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "annotation",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 20,
+        "minimum_font_size_pt": 18,
+        "font_weight": 400,
+        "line_height_pt": 24.0,
+        "measurement_source": "measure-primitive-0015-01"
+      },
+      "lines": [
+        "Training error: The 56-layer plain network finishes with higher training error than",
+        "the 20-layer network."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Training error: The 56-layer plain network finishes with higher training error than",
+          "bbox": {
+            "x": 29.0,
+            "y": 477.4656,
+            "width": 300.2844,
+            "height": 8.4667
+          },
+          "anchor_x": 29.0,
+          "baseline_y": 484.2389,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 2,
+          "text": "the 20-layer network.",
+          "bbox": {
+            "x": 29.0,
+            "y": 485.9323,
+            "width": 75.7061,
+            "height": 8.4667
+          },
+          "anchor_x": 29.0,
+          "baseline_y": 492.7056,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-macro-poster-sec-002",
+      "measurement_id": "measure-macro-poster-sec-002",
+      "layout_object_id": "text-region-measure-macro-poster-sec-002",
+      "parent_id": "poster-sec-002",
+      "text_role": "macro_section_title",
+      "alignment_role": "macro_section_title",
+      "text": "Method",
+      "bbox": {
+        "x": 376.0,
+        "y": 162.0,
+        "width": 458.0,
+        "height": 19.9813
+      },
+      "container_bbox": {
+        "x": 376.0,
+        "y": 162.0,
+        "width": 458.0,
+        "height": 19.9813
+      },
+      "alignment": "center",
+      "text_anchor": "middle",
+      "anchor_x": 605.0,
+      "anchor_y": 177.9851,
+      "padding_policy": "layout_text_region",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "macro_section_title",
+      "alignment_source": "template_manifest",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 48,
+        "minimum_font_size_pt": 48,
+        "font_weight": 800,
+        "line_height_pt": 56.64,
+        "measurement_source": "measure-macro-poster-sec-002"
+      },
+      "lines": [
+        "Method"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Method",
+          "bbox": {
+            "x": 575.5563,
+            "y": 162.0,
+            "width": 58.8874,
+            "height": 19.9813
+          },
+          "anchor_x": 605.0,
+          "baseline_y": 177.9851,
+          "text_anchor": "middle"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-subsection-poster-subsec-003",
+      "measurement_id": "measure-subsection-poster-subsec-003",
+      "layout_object_id": "text-region-measure-subsection-poster-subsec-003",
+      "parent_id": "poster-subsec-003",
+      "text_role": "subsection_title",
+      "alignment_role": "subsection_title",
+      "text": "Residual Formulation",
+      "bbox": {
+        "x": 370.0,
+        "y": 187.9813,
+        "width": 470.0,
+        "height": 12.4883
+      },
+      "container_bbox": {
+        "x": 370.0,
+        "y": 187.9813,
+        "width": 470.0,
+        "height": 12.4883
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 370.0,
+      "anchor_y": 197.972,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "subsection_title",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 30,
+        "minimum_font_size_pt": 28,
+        "font_weight": 600,
+        "line_height_pt": 35.4,
+        "measurement_source": "measure-subsection-poster-subsec-003"
+      },
+      "lines": [
+        "Residual Formulation"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Residual Formulation",
+          "bbox": {
+            "x": 370.0,
+            "y": 187.9813,
+            "width": 116.9098,
+            "height": 12.4883
+          },
+          "anchor_x": 370.0,
+          "baseline_y": 197.972,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0003-01",
+      "measurement_id": "measure-primitive-0003-01",
+      "layout_object_id": "text-region-measure-primitive-0003-01",
+      "parent_id": "primitive-0003",
+      "text_role": "short_lede",
+      "alignment_role": "short_lede",
+      "text": "Stacked layers learn a residual around the input; the shortcut restores the input before the final activation.",
+      "bbox": {
+        "x": 370.0,
+        "y": 204.4696,
+        "width": 470.0,
+        "height": 23.114
+      },
+      "container_bbox": {
+        "x": 370.0,
+        "y": 204.4696,
+        "width": 470.0,
+        "height": 23.114
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 370.0,
+      "anchor_y": 213.7152,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "short_lede",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 26,
+        "minimum_font_size_pt": 24,
+        "font_weight": 400,
+        "line_height_pt": 32.76,
+        "measurement_source": "measure-primitive-0003-01"
+      },
+      "lines": [
+        "Stacked layers learn a residual around the input; the shortcut restores the input before the final",
+        "activation."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Stacked layers learn a residual around the input; the shortcut restores the input before the final",
+          "bbox": {
+            "x": 370.0,
+            "y": 204.4696,
+            "width": 455.8594,
+            "height": 11.557
+          },
+          "anchor_x": 370.0,
+          "baseline_y": 213.7152,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 2,
+          "text": "activation.",
+          "bbox": {
+            "x": 370.0,
+            "y": 216.0266,
+            "width": 52.7403,
+            "height": 11.557
+          },
+          "anchor_x": 370.0,
+          "baseline_y": 225.2722,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0016-01",
+      "measurement_id": "measure-primitive-0016-01",
+      "layout_object_id": "text-region-measure-primitive-0016-01",
+      "parent_id": "primitive-0016",
+      "text_role": "inline_label",
+      "alignment_role": "inline_label",
+      "text": "Identity Case",
+      "bbox": {
+        "x": 371.0,
+        "y": 235.5836,
+        "width": 468.0,
+        "height": 9.7367
+      },
+      "container_bbox": {
+        "x": 371.0,
+        "y": 235.5836,
+        "width": 468.0,
+        "height": 9.7367
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 371.0,
+      "anchor_y": 243.3729,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "inline_label",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 24,
+        "minimum_font_size_pt": 22,
+        "font_weight": 600,
+        "line_height_pt": 27.6,
+        "measurement_source": "measure-primitive-0016-01"
+      },
+      "lines": [
+        "Identity Case"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Identity Case",
+          "bbox": {
+            "x": 371.0,
+            "y": 235.5836,
+            "width": 60.8838,
+            "height": 9.7367
+          },
+          "anchor_x": 371.0,
+          "baseline_y": 243.3729,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0016-02",
+      "measurement_id": "measure-primitive-0016-02",
+      "layout_object_id": "text-region-measure-primitive-0016-02",
+      "parent_id": "primitive-0016",
+      "text_role": "example_box",
+      "alignment_role": "example_box",
+      "text": "A near-identity target corresponds to a near-zero residual.",
+      "bbox": {
+        "x": 371.0,
+        "y": 245.3203,
+        "width": 468.0,
+        "height": 10.4987
+      },
+      "container_bbox": {
+        "x": 371.0,
+        "y": 245.3203,
+        "width": 468.0,
+        "height": 10.4987
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 371.0,
+      "anchor_y": 253.7192,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "example_box",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 24,
+        "minimum_font_size_pt": 22,
+        "font_weight": 400,
+        "line_height_pt": 29.76,
+        "measurement_source": "measure-primitive-0016-02"
+      },
+      "lines": [
+        "A near-identity target corresponds to a near-zero residual."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "A near-identity target corresponds to a near-zero residual.",
+          "bbox": {
+            "x": 371.0,
+            "y": 245.3203,
+            "width": 256.032,
+            "height": 10.4987
+          },
+          "anchor_x": 371.0,
+          "baseline_y": 253.7192,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0016-03",
+      "measurement_id": "measure-primitive-0016-03",
+      "layout_object_id": "text-region-measure-primitive-0016-03",
+      "parent_id": "primitive-0016",
+      "text_role": "example_box",
+      "alignment_role": "example_box",
+      "text": "The parameterization makes the identity-like solution easier to represent.",
+      "bbox": {
+        "x": 371.0,
+        "y": 255.819,
+        "width": 468.0,
+        "height": 10.4987
+      },
+      "container_bbox": {
+        "x": 371.0,
+        "y": 255.819,
+        "width": 468.0,
+        "height": 10.4987
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 371.0,
+      "anchor_y": 264.2179,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "example_box",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 24,
+        "minimum_font_size_pt": 22,
+        "font_weight": 400,
+        "line_height_pt": 29.76,
+        "measurement_source": "measure-primitive-0016-03"
+      },
+      "lines": [
+        "The parameterization makes the identity-like solution easier to represent."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "The parameterization makes the identity-like solution easier to represent.",
+          "bbox": {
+            "x": 371.0,
+            "y": 255.819,
+            "width": 323.1727,
+            "height": 10.4987
+          },
+          "anchor_x": 371.0,
+          "baseline_y": 264.2179,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-subsection-poster-subsec-004",
+      "measurement_id": "measure-subsection-poster-subsec-004",
+      "layout_object_id": "text-region-measure-subsection-poster-subsec-004",
+      "parent_id": "poster-subsec-004",
+      "text_role": "subsection_title",
+      "alignment_role": "subsection_title",
+      "text": "Why It Works",
+      "bbox": {
+        "x": 370.0,
+        "y": 277.3177,
+        "width": 470.0,
+        "height": 12.4883
+      },
+      "container_bbox": {
+        "x": 370.0,
+        "y": 277.3177,
+        "width": 470.0,
+        "height": 12.4883
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 370.0,
+      "anchor_y": 287.3084,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "subsection_title",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 30,
+        "minimum_font_size_pt": 28,
+        "font_weight": 600,
+        "line_height_pt": 35.4,
+        "measurement_source": "measure-subsection-poster-subsec-004"
+      },
+      "lines": [
+        "Why It Works"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Why It Works",
+          "bbox": {
+            "x": 370.0,
+            "y": 277.3177,
+            "width": 69.3039,
+            "height": 12.4883
+          },
+          "anchor_x": 370.0,
+          "baseline_y": 287.3084,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0004-01",
+      "measurement_id": "measure-primitive-0004-01",
+      "layout_object_id": "text-region-measure-primitive-0004-01",
+      "parent_id": "primitive-0004",
+      "text_role": "bullet",
+      "alignment_role": "bullet",
+      "text": "A near-identity target becomes a near-zero residual for the stacked nonlinear layers.",
+      "bbox": {
+        "x": 370.0,
+        "y": 293.806,
+        "width": 470.0,
+        "height": 10.9361
+      },
+      "container_bbox": {
+        "x": 370.0,
+        "y": 293.806,
+        "width": 470.0,
+        "height": 10.9361
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 370.0,
+      "anchor_y": 302.5549,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "bullet",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 25,
+        "minimum_font_size_pt": 24,
+        "font_weight": 400,
+        "line_height_pt": 31.0,
+        "measurement_source": "measure-primitive-0004-01"
+      },
+      "lines": [
+        "A near-identity target becomes a near-zero residual for the stacked nonlinear layers."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "A near-identity target becomes a near-zero residual for the stacked nonlinear layers.",
+          "bbox": {
+            "x": 370.0,
+            "y": 293.806,
+            "width": 383.1167,
+            "height": 10.9361
+          },
+          "anchor_x": 370.0,
+          "baseline_y": 302.5549,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0004-02",
+      "measurement_id": "measure-primitive-0004-02",
+      "layout_object_id": "text-region-measure-primitive-0004-02",
+      "parent_id": "primitive-0004",
+      "text_role": "bullet",
+      "alignment_role": "bullet",
+      "text": "Identity shortcuts add neither extra parameters nor substantial computational complexity to the block.",
+      "bbox": {
+        "x": 370.0,
+        "y": 304.7421,
+        "width": 470.0,
+        "height": 10.9361
+      },
+      "container_bbox": {
+        "x": 370.0,
+        "y": 304.7421,
+        "width": 470.0,
+        "height": 10.9361
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 370.0,
+      "anchor_y": 313.491,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "bullet",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 25,
+        "minimum_font_size_pt": 24,
+        "font_weight": 400,
+        "line_height_pt": 31.0,
+        "measurement_source": "measure-primitive-0004-02"
+      },
+      "lines": [
+        "Identity shortcuts add neither extra parameters nor substantial computational complexity to the block."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Identity shortcuts add neither extra parameters nor substantial computational complexity to the block.",
+          "bbox": {
+            "x": 370.0,
+            "y": 304.7421,
+            "width": 462.9326,
+            "height": 10.9361
+          },
+          "anchor_x": 370.0,
+          "baseline_y": 313.491,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-subsection-poster-subsec-005",
+      "measurement_id": "measure-subsection-poster-subsec-005",
+      "layout_object_id": "text-region-measure-subsection-poster-subsec-005",
+      "parent_id": "poster-subsec-005",
+      "text_role": "subsection_title",
+      "alignment_role": "subsection_title",
+      "text": "Shortcut Design",
+      "bbox": {
+        "x": 370.0,
+        "y": 325.6782,
+        "width": 470.0,
+        "height": 12.4883
+      },
+      "container_bbox": {
+        "x": 370.0,
+        "y": 325.6782,
+        "width": 470.0,
+        "height": 12.4883
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 370.0,
+      "anchor_y": 335.6689,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "subsection_title",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 30,
+        "minimum_font_size_pt": 28,
+        "font_weight": 600,
+        "line_height_pt": 35.4,
+        "measurement_source": "measure-subsection-poster-subsec-005"
+      },
+      "lines": [
+        "Shortcut Design"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Shortcut Design",
+          "bbox": {
+            "x": 370.0,
+            "y": 325.6782,
+            "width": 87.7634,
+            "height": 12.4883
+          },
+          "anchor_x": 370.0,
+          "baseline_y": 335.6689,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0005-01",
+      "measurement_id": "measure-primitive-0005-01",
+      "layout_object_id": "text-region-measure-primitive-0005-01",
+      "parent_id": "primitive-0005",
+      "text_role": "numbered_step",
+      "alignment_role": "numbered_step",
+      "text": "1. Learn the Residual — Route the input through stacked nonlinear layers to learn the residual mapping.",
+      "bbox": {
+        "x": 370.0,
+        "y": 342.1665,
+        "width": 470.0,
+        "height": 10.9361
+      },
+      "container_bbox": {
+        "x": 370.0,
+        "y": 342.1665,
+        "width": 470.0,
+        "height": 10.9361
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 370.0,
+      "anchor_y": 350.9154,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "numbered_step",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 25,
+        "minimum_font_size_pt": 24,
+        "font_weight": 400,
+        "line_height_pt": 31.0,
+        "measurement_source": "measure-primitive-0005-01"
+      },
+      "lines": [
+        "1. Learn the Residual — Route the input through stacked nonlinear layers to learn the residual mapping."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "1. Learn the Residual — Route the input through stacked nonlinear layers to learn the residual mapping.",
+          "bbox": {
+            "x": 370.0,
+            "y": 342.1665,
+            "width": 460.5514,
+            "height": 10.9361
+          },
+          "anchor_x": 370.0,
+          "baseline_y": 350.9154,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0005-02",
+      "measurement_id": "measure-primitive-0005-02",
+      "layout_object_id": "text-region-measure-primitive-0005-02",
+      "parent_id": "primitive-0005",
+      "text_role": "numbered_step",
+      "alignment_role": "numbered_step",
+      "text": "2. Add the Shortcut — Carry the input through an identity shortcut and combine it by element-wise addition.",
+      "bbox": {
+        "x": 370.0,
+        "y": 353.1026,
+        "width": 470.0,
+        "height": 21.8722
+      },
+      "container_bbox": {
+        "x": 370.0,
+        "y": 353.1026,
+        "width": 470.0,
+        "height": 21.8722
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 370.0,
+      "anchor_y": 361.8515,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "numbered_step",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 25,
+        "minimum_font_size_pt": 24,
+        "font_weight": 400,
+        "line_height_pt": 31.0,
+        "measurement_source": "measure-primitive-0005-02"
+      },
+      "lines": [
+        "2. Add the Shortcut — Carry the input through an identity shortcut and combine it by element-wise",
+        "addition."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "2. Add the Shortcut — Carry the input through an identity shortcut and combine it by element-wise",
+          "bbox": {
+            "x": 370.0,
+            "y": 353.1026,
+            "width": 433.2993,
+            "height": 10.9361
+          },
+          "anchor_x": 370.0,
+          "baseline_y": 361.8515,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 2,
+          "text": "addition.",
+          "bbox": {
+            "x": 370.0,
+            "y": 364.0387,
+            "width": 41.1868,
+            "height": 10.9361
+          },
+          "anchor_x": 370.0,
+          "baseline_y": 372.7876,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-subsection-poster-subsec-006",
+      "measurement_id": "measure-subsection-poster-subsec-006",
+      "layout_object_id": "text-region-measure-subsection-poster-subsec-006",
+      "parent_id": "poster-subsec-006",
+      "text_role": "subsection_title",
+      "alignment_role": "subsection_title",
+      "text": "Residual Block",
+      "bbox": {
+        "x": 370.0,
+        "y": 384.9748,
+        "width": 470.0,
+        "height": 12.4883
+      },
+      "container_bbox": {
+        "x": 370.0,
+        "y": 384.9748,
+        "width": 470.0,
+        "height": 12.4883
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 370.0,
+      "anchor_y": 394.9655,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "subsection_title",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 30,
+        "minimum_font_size_pt": 28,
+        "font_weight": 600,
+        "line_height_pt": 35.4,
+        "measurement_source": "measure-subsection-poster-subsec-006"
+      },
+      "lines": [
+        "Residual Block"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Residual Block",
+          "bbox": {
+            "x": 370.0,
+            "y": 384.9748,
+            "width": 81.934,
+            "height": 12.4883
+          },
+          "anchor_x": 370.0,
+          "baseline_y": 394.9655,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0006-01",
+      "measurement_id": "measure-primitive-0006-01",
+      "layout_object_id": "text-region-measure-primitive-0006-01",
+      "parent_id": "primitive-0006",
+      "text_role": "short_lede",
+      "alignment_role": "short_lede",
+      "text": "The residual block routes the same input through stacked weight layers and an identity shortcut, then combines both paths.",
+      "bbox": {
+        "x": 370.0,
+        "y": 401.4631,
+        "width": 470.0,
+        "height": 23.114
+      },
+      "container_bbox": {
+        "x": 370.0,
+        "y": 401.4631,
+        "width": 470.0,
+        "height": 23.114
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 370.0,
+      "anchor_y": 410.7087,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "short_lede",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 26,
+        "minimum_font_size_pt": 24,
+        "font_weight": 400,
+        "line_height_pt": 32.76,
+        "measurement_source": "measure-primitive-0006-01"
+      },
+      "lines": [
+        "The residual block routes the same input through stacked weight layers and an identity shortcut,",
+        "then combines both paths."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "The residual block routes the same input through stacked weight layers and an identity shortcut,",
+          "bbox": {
+            "x": 370.0,
+            "y": 401.4631,
+            "width": 447.8796,
+            "height": 11.557
+          },
+          "anchor_x": 370.0,
+          "baseline_y": 410.7087,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 2,
+          "text": "then combines both paths.",
+          "bbox": {
+            "x": 370.0,
+            "y": 413.0201,
+            "width": 116.3038,
+            "height": 11.557
+          },
+          "anchor_x": 370.0,
+          "baseline_y": 422.2657,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0018-01",
+      "measurement_id": "measure-primitive-0018-01",
+      "layout_object_id": "text-region-measure-primitive-0018-01",
+      "parent_id": "primitive-0018",
+      "text_role": "caption",
+      "alignment_role": "caption",
+      "text": "Residual learning building block with a stacked path and identity shortcut.",
+      "bbox": {
+        "x": 369.0,
+        "y": 733.4147,
+        "width": 472.0,
+        "height": 9.3133
+      },
+      "container_bbox": {
+        "x": 369.0,
+        "y": 733.4147,
+        "width": 472.0,
+        "height": 9.3133
+      },
+      "alignment": "center",
+      "text_anchor": "middle",
+      "anchor_x": 605.0,
+      "anchor_y": 740.8654,
+      "padding_policy": "layout_text_region",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "caption",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 22,
+        "minimum_font_size_pt": 18,
+        "font_weight": 400,
+        "line_height_pt": 26.4,
+        "measurement_source": "measure-primitive-0018-01"
+      },
+      "lines": [
+        "Residual learning building block with a stacked path and identity shortcut."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Residual learning building block with a stacked path and identity shortcut.",
+          "bbox": {
+            "x": 456.2583,
+            "y": 733.4147,
+            "width": 297.4834,
+            "height": 9.3133
+          },
+          "anchor_x": 605.0,
+          "baseline_y": 740.8654,
+          "text_anchor": "middle"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0019-01",
+      "measurement_id": "measure-primitive-0019-01",
+      "layout_object_id": "text-region-measure-primitive-0019-01",
+      "parent_id": "primitive-0019",
+      "text_role": "annotation",
+      "alignment_role": "annotation",
+      "text": "Shortcut path: The identity path carries the input directly to element-wise addition.",
+      "bbox": {
+        "x": 369.0,
+        "y": 747.728,
+        "width": 472.0,
+        "height": 8.4667
+      },
+      "container_bbox": {
+        "x": 369.0,
+        "y": 747.728,
+        "width": 472.0,
+        "height": 8.4667
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 369.0,
+      "anchor_y": 754.5013,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "annotation",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 20,
+        "minimum_font_size_pt": 18,
+        "font_weight": 400,
+        "line_height_pt": 24.0,
+        "measurement_source": "measure-primitive-0019-01"
+      },
+      "lines": [
+        "Shortcut path: The identity path carries the input directly to element-wise addition."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Shortcut path: The identity path carries the input directly to element-wise addition.",
+          "bbox": {
+            "x": 369.0,
+            "y": 747.728,
+            "width": 306.2817,
+            "height": 8.4667
+          },
+          "anchor_x": 369.0,
+          "baseline_y": 754.5013,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-macro-poster-sec-003",
+      "measurement_id": "measure-macro-poster-sec-003",
+      "layout_object_id": "text-region-measure-macro-poster-sec-003",
+      "parent_id": "poster-sec-003",
+      "text_role": "macro_section_title",
+      "alignment_role": "macro_section_title",
+      "text": "Experiments & Results",
+      "bbox": {
+        "x": 876.0,
+        "y": 160.0,
+        "width": 277.0,
+        "height": 19.9813
+      },
+      "container_bbox": {
+        "x": 876.0,
+        "y": 160.0,
+        "width": 277.0,
+        "height": 19.9813
+      },
+      "alignment": "center",
+      "text_anchor": "middle",
+      "anchor_x": 1014.5,
+      "anchor_y": 175.9851,
+      "padding_policy": "layout_text_region",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "macro_section_title",
+      "alignment_source": "template_manifest",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 48,
+        "minimum_font_size_pt": 48,
+        "font_weight": 800,
+        "line_height_pt": 56.64,
+        "measurement_source": "measure-macro-poster-sec-003"
+      },
+      "lines": [
+        "Experiments & Results"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Experiments & Results",
+          "bbox": {
+            "x": 917.0554,
+            "y": 160.0,
+            "width": 194.8891,
+            "height": 19.9813
+          },
+          "anchor_x": 1014.5,
+          "baseline_y": 175.9851,
+          "text_anchor": "middle"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-subsection-poster-subsec-007",
+      "measurement_id": "measure-subsection-poster-subsec-007",
+      "layout_object_id": "text-region-measure-subsection-poster-subsec-007",
+      "parent_id": "poster-subsec-007",
+      "text_role": "subsection_title",
+      "alignment_role": "subsection_title",
+      "text": "Optimization",
+      "bbox": {
+        "x": 870.0,
+        "y": 182.9813,
+        "width": 289.0,
+        "height": 12.4883
+      },
+      "container_bbox": {
+        "x": 870.0,
+        "y": 182.9813,
+        "width": 289.0,
+        "height": 12.4883
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 870.0,
+      "anchor_y": 192.972,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "subsection_title",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 30,
+        "minimum_font_size_pt": 28,
+        "font_weight": 600,
+        "line_height_pt": 35.4,
+        "measurement_source": "measure-subsection-poster-subsec-007"
+      },
+      "lines": [
+        "Optimization"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Optimization",
+          "bbox": {
+            "x": 870.0,
+            "y": 182.9813,
+            "width": 71.247,
+            "height": 12.4883
+          },
+          "anchor_x": 870.0,
+          "baseline_y": 192.972,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0007-01",
+      "measurement_id": "measure-primitive-0007-01",
+      "layout_object_id": "text-region-measure-primitive-0007-01",
+      "parent_id": "primitive-0007",
+      "text_role": "comparison_label",
+      "alignment_role": "comparison_label",
+      "text": "Plain",
+      "bbox": {
+        "x": 868.0,
+        "y": 196.4696,
+        "width": 145.0,
+        "height": 9.9907
+      },
+      "container_bbox": {
+        "x": 868.0,
+        "y": 196.4696,
+        "width": 145.0,
+        "height": 9.9907
+      },
+      "alignment": "center",
+      "text_anchor": "middle",
+      "anchor_x": 940.5,
+      "anchor_y": 204.4621,
+      "padding_policy": "layout_text_region",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "comparison_label",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 24,
+        "minimum_font_size_pt": 22,
+        "font_weight": 600,
+        "line_height_pt": 28.32,
+        "measurement_source": "measure-primitive-0007-01"
+      },
+      "lines": [
+        "Plain"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Plain",
+          "bbox": {
+            "x": 928.3233,
+            "y": 196.4696,
+            "width": 24.3535,
+            "height": 9.9907
+          },
+          "anchor_x": 940.5,
+          "baseline_y": 204.4621,
+          "text_anchor": "middle"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0007-02",
+      "measurement_id": "measure-primitive-0007-02",
+      "layout_object_id": "text-region-measure-primitive-0007-02",
+      "parent_id": "primitive-0007",
+      "text_role": "comparison_body",
+      "alignment_role": "comparison_body",
+      "text": "Increasing depth from 18 to 34 layers worsens the matched plain network.",
+      "bbox": {
+        "x": 868.0,
+        "y": 207.9603,
+        "width": 145.0,
+        "height": 31.496
+      },
+      "container_bbox": {
+        "x": 868.0,
+        "y": 207.9603,
+        "width": 145.0,
+        "height": 31.496
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 868.0,
+      "anchor_y": 216.3592,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "comparison_body",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 24,
+        "minimum_font_size_pt": 22,
+        "font_weight": 400,
+        "line_height_pt": 29.76,
+        "measurement_source": "measure-primitive-0007-02"
+      },
+      "lines": [
+        "Increasing depth from 18 to 34",
+        "layers worsens the matched plain",
+        "network."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Increasing depth from 18 to 34",
+          "bbox": {
+            "x": 868.0,
+            "y": 207.9603,
+            "width": 129.9633,
+            "height": 10.4987
+          },
+          "anchor_x": 868.0,
+          "baseline_y": 216.3592,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 2,
+          "text": "layers worsens the matched plain",
+          "bbox": {
+            "x": 868.0,
+            "y": 218.459,
+            "width": 139.192,
+            "height": 10.4987
+          },
+          "anchor_x": 868.0,
+          "baseline_y": 226.8579,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 3,
+          "text": "network.",
+          "bbox": {
+            "x": 868.0,
+            "y": 228.9576,
+            "width": 34.9673,
+            "height": 10.4987
+          },
+          "anchor_x": 868.0,
+          "baseline_y": 237.3566,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0007-03",
+      "measurement_id": "measure-primitive-0007-03",
+      "layout_object_id": "text-region-measure-primitive-0007-03",
+      "parent_id": "primitive-0007",
+      "text_role": "comparison_label",
+      "alignment_role": "comparison_label",
+      "text": "Residual",
+      "bbox": {
+        "x": 1016.0,
+        "y": 196.4696,
+        "width": 145.0,
+        "height": 9.9907
+      },
+      "container_bbox": {
+        "x": 1016.0,
+        "y": 196.4696,
+        "width": 145.0,
+        "height": 9.9907
+      },
+      "alignment": "center",
+      "text_anchor": "middle",
+      "anchor_x": 1088.5,
+      "anchor_y": 204.4621,
+      "padding_policy": "layout_text_region",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "comparison_label",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 24,
+        "minimum_font_size_pt": 22,
+        "font_weight": 600,
+        "line_height_pt": 28.32,
+        "measurement_source": "measure-primitive-0007-03"
+      },
+      "lines": [
+        "Residual"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Residual",
+          "bbox": {
+            "x": 1069.3281,
+            "y": 196.4696,
+            "width": 38.3438,
+            "height": 9.9907
+          },
+          "anchor_x": 1088.5,
+          "baseline_y": 204.4621,
+          "text_anchor": "middle"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0007-04",
+      "measurement_id": "measure-primitive-0007-04",
+      "layout_object_id": "text-region-measure-primitive-0007-04",
+      "parent_id": "primitive-0007",
+      "text_role": "comparison_body",
+      "alignment_role": "comparison_body",
+      "text": "The 34-layer residual network optimizes better and improves over its 18-layer counterpart.",
+      "bbox": {
+        "x": 1016.0,
+        "y": 207.9603,
+        "width": 145.0,
+        "height": 31.496
+      },
+      "container_bbox": {
+        "x": 1016.0,
+        "y": 207.9603,
+        "width": 145.0,
+        "height": 31.496
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 1016.0,
+      "anchor_y": 216.3592,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "comparison_body",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 24,
+        "minimum_font_size_pt": 22,
+        "font_weight": 400,
+        "line_height_pt": 29.76,
+        "measurement_source": "measure-primitive-0007-04"
+      },
+      "lines": [
+        "The 34-layer residual network",
+        "optimizes better and improves",
+        "over its 18-layer counterpart."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "The 34-layer residual network",
+          "bbox": {
+            "x": 1016.0,
+            "y": 207.9603,
+            "width": 128.27,
+            "height": 10.4987
+          },
+          "anchor_x": 1016.0,
+          "baseline_y": 216.3592,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 2,
+          "text": "optimizes better and improves",
+          "bbox": {
+            "x": 1016.0,
+            "y": 218.459,
+            "width": 127.254,
+            "height": 10.4987
+          },
+          "anchor_x": 1016.0,
+          "baseline_y": 226.8579,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 3,
+          "text": "over its 18-layer counterpart.",
+          "bbox": {
+            "x": 1016.0,
+            "y": 228.9576,
+            "width": 130.2173,
+            "height": 10.4987
+          },
+          "anchor_x": 1016.0,
+          "baseline_y": 237.3566,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0021-01",
+      "measurement_id": "measure-primitive-0021-01",
+      "layout_object_id": "text-region-measure-primitive-0021-01",
+      "parent_id": "primitive-0021",
+      "text_role": "caption",
+      "alignment_role": "caption",
+      "text": "ImageNet training and validation curves for matched 18-layer and 34-layer plain networks and ResNets.",
+      "bbox": {
+        "x": 868.0,
+        "y": 349.4149,
+        "width": 293.0,
+        "height": 18.6267
+      },
+      "container_bbox": {
+        "x": 868.0,
+        "y": 349.4149,
+        "width": 293.0,
+        "height": 18.6267
+      },
+      "alignment": "center",
+      "text_anchor": "middle",
+      "anchor_x": 1014.5,
+      "anchor_y": 356.8656,
+      "padding_policy": "layout_text_region",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "caption",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 22,
+        "minimum_font_size_pt": 18,
+        "font_weight": 400,
+        "line_height_pt": 26.4,
+        "measurement_source": "measure-primitive-0021-01"
+      },
+      "lines": [
+        "ImageNet training and validation curves for matched 18-layer and",
+        "34-layer plain networks and ResNets."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "ImageNet training and validation curves for matched 18-layer and",
+          "bbox": {
+            "x": 885.976,
+            "y": 349.4149,
+            "width": 257.048,
+            "height": 9.3133
+          },
+          "anchor_x": 1014.5,
+          "baseline_y": 356.8656,
+          "text_anchor": "middle"
+        },
+        {
+          "line_index": 2,
+          "text": "34-layer plain networks and ResNets.",
+          "bbox": {
+            "x": 942.1277,
+            "y": 358.7282,
+            "width": 144.7447,
+            "height": 9.3133
+          },
+          "anchor_x": 1014.5,
+          "baseline_y": 366.1789,
+          "text_anchor": "middle"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0022-01",
+      "measurement_id": "measure-primitive-0022-01",
+      "layout_object_id": "text-region-measure-primitive-0022-01",
+      "parent_id": "primitive-0022",
+      "text_role": "annotation",
+      "alignment_role": "annotation",
+      "text": "Right panel: Depth helps the residual counterpart under the matched training setup.",
+      "bbox": {
+        "x": 868.0,
+        "y": 370.0416,
+        "width": 293.0,
+        "height": 16.9333
+      },
+      "container_bbox": {
+        "x": 868.0,
+        "y": 370.0416,
+        "width": 293.0,
+        "height": 16.9333
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 868.0,
+      "anchor_y": 376.8149,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "annotation",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 20,
+        "minimum_font_size_pt": 18,
+        "font_weight": 400,
+        "line_height_pt": 24.0,
+        "measurement_source": "measure-primitive-0022-01"
+      },
+      "lines": [
+        "Right panel: Depth helps the residual counterpart under the matched training",
+        "setup."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Right panel: Depth helps the residual counterpart under the matched training",
+          "bbox": {
+            "x": 868.0,
+            "y": 370.0416,
+            "width": 275.0961,
+            "height": 8.4667
+          },
+          "anchor_x": 868.0,
+          "baseline_y": 376.8149,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 2,
+          "text": "setup.",
+          "bbox": {
+            "x": 868.0,
+            "y": 378.5083,
+            "width": 21.5194,
+            "height": 8.4667
+          },
+          "anchor_x": 868.0,
+          "baseline_y": 385.2816,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-subsection-poster-subsec-008",
+      "measurement_id": "measure-subsection-poster-subsec-008",
+      "layout_object_id": "text-region-measure-subsection-poster-subsec-008",
+      "parent_id": "poster-subsec-008",
+      "text_role": "subsection_title",
+      "alignment_role": "subsection_title",
+      "text": "ImageNet Benchmarks",
+      "bbox": {
+        "x": 870.0,
+        "y": 390.4749,
+        "width": 289.0,
+        "height": 12.4883
+      },
+      "container_bbox": {
+        "x": 870.0,
+        "y": 390.4749,
+        "width": 289.0,
+        "height": 12.4883
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 870.0,
+      "anchor_y": 400.4656,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "subsection_title",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 30,
+        "minimum_font_size_pt": 28,
+        "font_weight": 600,
+        "line_height_pt": 35.4,
+        "measurement_source": "measure-subsection-poster-subsec-008"
+      },
+      "lines": [
+        "ImageNet Benchmarks"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "ImageNet Benchmarks",
+          "bbox": {
+            "x": 870.0,
+            "y": 390.4749,
+            "width": 112.3759,
+            "height": 12.4883
+          },
+          "anchor_x": 870.0,
+          "baseline_y": 400.4656,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0008-01",
+      "measurement_id": "measure-primitive-0008-01",
+      "layout_object_id": "text-region-measure-primitive-0008-01",
+      "parent_id": "primitive-0008",
+      "text_role": "short_lede",
+      "alignment_role": "short_lede",
+      "text": "The selected ImageNet validation table reports error rates for prior systems and deeper residual variants.",
+      "bbox": {
+        "x": 868.0,
+        "y": 403.9632,
+        "width": 293.0,
+        "height": 23.114
+      },
+      "container_bbox": {
+        "x": 868.0,
+        "y": 403.9632,
+        "width": 293.0,
+        "height": 23.114
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 868.0,
+      "anchor_y": 413.2088,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "short_lede",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 26,
+        "minimum_font_size_pt": 24,
+        "font_weight": 400,
+        "line_height_pt": 32.76,
+        "measurement_source": "measure-primitive-0008-01"
+      },
+      "lines": [
+        "The selected ImageNet validation table reports error rates",
+        "for prior systems and deeper residual variants."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "The selected ImageNet validation table reports error rates",
+          "bbox": {
+            "x": 868.0,
+            "y": 403.9632,
+            "width": 277.0928,
+            "height": 11.557
+          },
+          "anchor_x": 868.0,
+          "baseline_y": 413.2088,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 2,
+          "text": "for prior systems and deeper residual variants.",
+          "bbox": {
+            "x": 868.0,
+            "y": 415.5202,
+            "width": 219.4913,
+            "height": 11.557
+          },
+          "anchor_x": 868.0,
+          "baseline_y": 424.7658,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0024-01",
+      "measurement_id": "measure-primitive-0024-01",
+      "layout_object_id": "text-region-measure-primitive-0024-01",
+      "parent_id": "primitive-0024",
+      "text_role": "caption",
+      "alignment_role": "caption",
+      "text": "ImageNet validation error rates from the paper's Table 3.",
+      "bbox": {
+        "x": 868.0,
+        "y": 684.4712,
+        "width": 293.0,
+        "height": 9.3133
+      },
+      "container_bbox": {
+        "x": 868.0,
+        "y": 684.4712,
+        "width": 293.0,
+        "height": 9.3133
+      },
+      "alignment": "center",
+      "text_anchor": "middle",
+      "anchor_x": 1014.5,
+      "anchor_y": 691.9219,
+      "padding_policy": "layout_text_region",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "caption",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 22,
+        "minimum_font_size_pt": 18,
+        "font_weight": 400,
+        "line_height_pt": 26.4,
+        "measurement_source": "measure-primitive-0024-01"
+      },
+      "lines": [
+        "ImageNet validation error rates from the paper's Table 3."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "ImageNet validation error rates from the paper's Table 3.",
+          "bbox": {
+            "x": 901.5758,
+            "y": 684.4712,
+            "width": 225.8483,
+            "height": 9.3133
+          },
+          "anchor_x": 1014.5,
+          "baseline_y": 691.9219,
+          "text_anchor": "middle"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-subsection-poster-subsec-009",
+      "measurement_id": "measure-subsection-poster-subsec-009",
+      "layout_object_id": "text-region-measure-subsection-poster-subsec-009",
+      "parent_id": "poster-subsec-009",
+      "text_role": "subsection_title",
+      "alignment_role": "subsection_title",
+      "text": "Result Interpretation",
+      "bbox": {
+        "x": 870.0,
+        "y": 697.2845,
+        "width": 289.0,
+        "height": 12.4883
+      },
+      "container_bbox": {
+        "x": 870.0,
+        "y": 697.2845,
+        "width": 289.0,
+        "height": 12.4883
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 870.0,
+      "anchor_y": 707.2752,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "subsection_title",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 30,
+        "minimum_font_size_pt": 28,
+        "font_weight": 600,
+        "line_height_pt": 35.4,
+        "measurement_source": "measure-subsection-poster-subsec-009"
+      },
+      "lines": [
+        "Result Interpretation"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Result Interpretation",
+          "bbox": {
+            "x": 870.0,
+            "y": 697.2845,
+            "width": 122.7391,
+            "height": 12.4883
+          },
+          "anchor_x": 870.0,
+          "baseline_y": 707.2752,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0009-01",
+      "measurement_id": "measure-primitive-0009-01",
+      "layout_object_id": "text-region-measure-primitive-0009-01",
+      "parent_id": "primitive-0009",
+      "text_role": "evidence_interpretation",
+      "alignment_role": "evidence_interpretation",
+      "text": "Together, the matched curves and reported benchmarks support easier optimization and accuracy gains from increased residual-network depth.",
+      "bbox": {
+        "x": 869.0,
+        "y": 711.7728,
+        "width": 291.0,
+        "height": 33.3375
+      },
+      "container_bbox": {
+        "x": 869.0,
+        "y": 711.7728,
+        "width": 291.0,
+        "height": 33.3375
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 869.0,
+      "anchor_y": 720.6628,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "evidence_interpretation",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 25,
+        "minimum_font_size_pt": 24,
+        "font_weight": 400,
+        "line_height_pt": 31.5,
+        "measurement_source": "measure-primitive-0009-01"
+      },
+      "lines": [
+        "Together, the matched curves and reported benchmarks support",
+        "easier optimization and accuracy gains from increased",
+        "residual-network depth."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Together, the matched curves and reported benchmarks support",
+          "bbox": {
+            "x": 869.0,
+            "y": 711.7728,
+            "width": 272.1681,
+            "height": 11.1125
+          },
+          "anchor_x": 869.0,
+          "baseline_y": 720.6628,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 2,
+          "text": "easier optimization and accuracy gains from increased",
+          "bbox": {
+            "x": 869.0,
+            "y": 722.8853,
+            "width": 241.3,
+            "height": 11.1125
+          },
+          "anchor_x": 869.0,
+          "baseline_y": 731.7753,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 3,
+          "text": "residual-network depth.",
+          "bbox": {
+            "x": 869.0,
+            "y": 733.9978,
+            "width": 105.6569,
+            "height": 11.1125
+          },
+          "anchor_x": 869.0,
+          "baseline_y": 742.8878,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0009-02",
+      "measurement_id": "measure-primitive-0009-02",
+      "layout_object_id": "text-region-measure-primitive-0009-02",
+      "parent_id": "primitive-0009",
+      "text_role": "body",
+      "alignment_role": "body",
+      "text": "Matched plain-versus-residual comparisons",
+      "bbox": {
+        "x": 869.0,
+        "y": 745.1103,
+        "width": 291.0,
+        "height": 11.1125
+      },
+      "container_bbox": {
+        "x": 869.0,
+        "y": 745.1103,
+        "width": 291.0,
+        "height": 11.1125
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 869.0,
+      "anchor_y": 754.0003,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "body",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 25,
+        "minimum_font_size_pt": 24,
+        "font_weight": 400,
+        "line_height_pt": 31.5,
+        "measurement_source": "measure-primitive-0009-02"
+      },
+      "lines": [
+        "Matched plain-versus-residual comparisons"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Matched plain-versus-residual comparisons",
+          "bbox": {
+            "x": 869.0,
+            "y": 745.1103,
+            "width": 191.9111,
+            "height": 11.1125
+          },
+          "anchor_x": 869.0,
+          "baseline_y": 754.0003,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0009-03",
+      "measurement_id": "measure-primitive-0009-03",
+      "layout_object_id": "text-region-measure-primitive-0009-03",
+      "parent_id": "primitive-0009",
+      "text_role": "body",
+      "alignment_role": "body",
+      "text": "Reported ImageNet validation settings",
+      "bbox": {
+        "x": 869.0,
+        "y": 756.2228,
+        "width": 291.0,
+        "height": 11.1125
+      },
+      "container_bbox": {
+        "x": 869.0,
+        "y": 756.2228,
+        "width": 291.0,
+        "height": 11.1125
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 869.0,
+      "anchor_y": 765.1128,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "body",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 25,
+        "minimum_font_size_pt": 24,
+        "font_weight": 400,
+        "line_height_pt": 31.5,
+        "measurement_source": "measure-primitive-0009-03"
+      },
+      "lines": [
+        "Reported ImageNet validation settings"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Reported ImageNet validation settings",
+          "bbox": {
+            "x": 869.0,
+            "y": 756.2228,
+            "width": 173.8312,
+            "height": 11.1125
+          },
+          "anchor_x": 869.0,
+          "baseline_y": 765.1128,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-subsection-poster-subsec-010",
+      "measurement_id": "measure-subsection-poster-subsec-010",
+      "layout_object_id": "text-region-measure-subsection-poster-subsec-010",
+      "parent_id": "poster-subsec-010",
+      "text_role": "subsection_title",
+      "alignment_role": "subsection_title",
+      "text": "Transferability",
+      "bbox": {
+        "x": 870.0,
+        "y": 772.8353,
+        "width": 289.0,
+        "height": 12.4883
+      },
+      "container_bbox": {
+        "x": 870.0,
+        "y": 772.8353,
+        "width": 289.0,
+        "height": 12.4883
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 870.0,
+      "anchor_y": 782.826,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "subsection_title",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 30,
+        "minimum_font_size_pt": 28,
+        "font_weight": 600,
+        "line_height_pt": 35.4,
+        "measurement_source": "measure-subsection-poster-subsec-010"
+      },
+      "lines": [
+        "Transferability"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Transferability",
+          "bbox": {
+            "x": 870.0,
+            "y": 772.8353,
+            "width": 88.7349,
+            "height": 12.4883
+          },
+          "anchor_x": 870.0,
+          "baseline_y": 782.826,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0010-01",
+      "measurement_id": "measure-primitive-0010-01",
+      "layout_object_id": "text-region-measure-primitive-0010-01",
+      "parent_id": "primitive-0010",
+      "text_role": "bullet",
+      "alignment_role": "bullet",
+      "text": "Residual representations improve downstream object detection over the compared VGG-based systems.",
+      "bbox": {
+        "x": 868.0,
+        "y": 786.3236,
+        "width": 293.0,
+        "height": 21.8722
+      },
+      "container_bbox": {
+        "x": 868.0,
+        "y": 786.3236,
+        "width": 293.0,
+        "height": 21.8722
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 868.0,
+      "anchor_y": 795.0725,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "bullet",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 25,
+        "minimum_font_size_pt": 24,
+        "font_weight": 400,
+        "line_height_pt": 31.0,
+        "measurement_source": "measure-primitive-0010-01"
+      },
+      "lines": [
+        "Residual representations improve downstream object detection",
+        "over the compared VGG-based systems."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Residual representations improve downstream object detection",
+          "bbox": {
+            "x": 868.0,
+            "y": 786.3236,
+            "width": 277.5479,
+            "height": 10.9361
+          },
+          "anchor_x": 868.0,
+          "baseline_y": 795.0725,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 2,
+          "text": "over the compared VGG-based systems.",
+          "bbox": {
+            "x": 868.0,
+            "y": 797.2597,
+            "width": 165.1882,
+            "height": 10.9361
+          },
+          "anchor_x": 868.0,
+          "baseline_y": 806.0086,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0010-02",
+      "measurement_id": "measure-primitive-0010-02",
+      "layout_object_id": "text-region-measure-primitive-0010-02",
+      "parent_id": "primitive-0010",
+      "text_role": "bullet",
+      "alignment_role": "bullet",
+      "text": "The paper reports gains across detection, localization, segmentation, and classification tasks.",
+      "bbox": {
+        "x": 868.0,
+        "y": 808.1958,
+        "width": 293.0,
+        "height": 21.8722
+      },
+      "container_bbox": {
+        "x": 868.0,
+        "y": 808.1958,
+        "width": 293.0,
+        "height": 21.8722
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 868.0,
+      "anchor_y": 816.9447,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "bullet",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 25,
+        "minimum_font_size_pt": 24,
+        "font_weight": 400,
+        "line_height_pt": 31.0,
+        "measurement_source": "measure-primitive-0010-02"
+      },
+      "lines": [
+        "The paper reports gains across detection, localization,",
+        "segmentation, and classification tasks."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "The paper reports gains across detection, localization,",
+          "bbox": {
+            "x": 868.0,
+            "y": 808.1958,
+            "width": 248.5319,
+            "height": 10.9361
+          },
+          "anchor_x": 868.0,
+          "baseline_y": 816.9447,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 2,
+          "text": "segmentation, and classification tasks.",
+          "bbox": {
+            "x": 868.0,
+            "y": 819.1319,
+            "width": 176.8299,
+            "height": 10.9361
+          },
+          "anchor_x": 868.0,
+          "baseline_y": 827.8808,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-macro-poster-sec-004",
+      "measurement_id": "measure-macro-poster-sec-004",
+      "layout_object_id": "text-region-measure-macro-poster-sec-004",
+      "parent_id": "poster-sec-004",
+      "text_role": "macro_section_title",
+      "alignment_role": "macro_section_title",
+      "text": "Discussion",
+      "bbox": {
+        "x": 36.0,
+        "y": 523.3989,
+        "width": 298.0,
+        "height": 19.9813
+      },
+      "container_bbox": {
+        "x": 36.0,
+        "y": 523.3989,
+        "width": 298.0,
+        "height": 19.9813
+      },
+      "alignment": "center",
+      "text_anchor": "middle",
+      "anchor_x": 185.0,
+      "anchor_y": 539.384,
+      "padding_policy": "layout_text_region",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "macro_section_title",
+      "alignment_source": "template_manifest",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 48,
+        "minimum_font_size_pt": 48,
+        "font_weight": 800,
+        "line_height_pt": 56.64,
+        "measurement_source": "measure-macro-poster-sec-004"
+      },
+      "lines": [
+        "Discussion"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Discussion",
+          "bbox": {
+            "x": 136.6283,
+            "y": 523.3989,
+            "width": 96.7435,
+            "height": 19.9813
+          },
+          "anchor_x": 185.0,
+          "baseline_y": 539.384,
+          "text_anchor": "middle"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-subsection-poster-subsec-011",
+      "measurement_id": "measure-subsection-poster-subsec-011",
+      "layout_object_id": "text-region-measure-subsection-poster-subsec-011",
+      "parent_id": "poster-subsec-011",
+      "text_role": "subsection_title",
+      "alignment_role": "subsection_title",
+      "text": "Scope & Limitation",
+      "bbox": {
+        "x": 30.0,
+        "y": 549.3802,
+        "width": 310.0,
+        "height": 12.4883
+      },
+      "container_bbox": {
+        "x": 30.0,
+        "y": 549.3802,
+        "width": 310.0,
+        "height": 12.4883
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 30.0,
+      "anchor_y": 559.3709,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "subsection_title",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 30,
+        "minimum_font_size_pt": 28,
+        "font_weight": 600,
+        "line_height_pt": 35.4,
+        "measurement_source": "measure-subsection-poster-subsec-011"
+      },
+      "lines": [
+        "Scope & Limitation"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Scope & Limitation",
+          "bbox": {
+            "x": 30.0,
+            "y": 549.3802,
+            "width": 102.5525,
+            "height": 12.4883
+          },
+          "anchor_x": 30.0,
+          "baseline_y": 559.3709,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0011-01",
+      "measurement_id": "measure-primitive-0011-01",
+      "layout_object_id": "text-region-measure-primitive-0011-01",
+      "parent_id": "primitive-0011",
+      "text_role": "evidence_interpretation",
+      "alignment_role": "evidence_interpretation",
+      "text": "The selected evidence supports optimization and accuracy claims within the paper's reported CIFAR-10, ImageNet, and downstream comparisons.",
+      "bbox": {
+        "x": 31.0,
+        "y": 566.8685,
+        "width": 308.0,
+        "height": 33.3375
+      },
+      "container_bbox": {
+        "x": 31.0,
+        "y": 566.8685,
+        "width": 308.0,
+        "height": 33.3375
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 31.0,
+      "anchor_y": 575.7585,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "evidence_interpretation",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 25,
+        "minimum_font_size_pt": 24,
+        "font_weight": 400,
+        "line_height_pt": 31.5,
+        "measurement_source": "measure-primitive-0011-01"
+      },
+      "lines": [
+        "The selected evidence supports optimization and accuracy claims",
+        "within the paper's reported CIFAR-10, ImageNet, and downstream",
+        "comparisons."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "The selected evidence supports optimization and accuracy claims",
+          "bbox": {
+            "x": 31.0,
+            "y": 566.8685,
+            "width": 288.1312,
+            "height": 11.1125
+          },
+          "anchor_x": 31.0,
+          "baseline_y": 575.7585,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 2,
+          "text": "within the paper's reported CIFAR-10, ImageNet, and downstream",
+          "bbox": {
+            "x": 31.0,
+            "y": 577.981,
+            "width": 284.6917,
+            "height": 11.1125
+          },
+          "anchor_x": 31.0,
+          "baseline_y": 586.871,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 3,
+          "text": "comparisons.",
+          "bbox": {
+            "x": 31.0,
+            "y": 589.0935,
+            "width": 55.4743,
+            "height": 11.1125
+          },
+          "anchor_x": 31.0,
+          "baseline_y": 597.9835,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0011-02",
+      "measurement_id": "measure-primitive-0011-02",
+      "layout_object_id": "text-region-measure-primitive-0011-02",
+      "parent_id": "primitive-0011",
+      "text_role": "body",
+      "alignment_role": "body",
+      "text": "Only reported experiments are summarized",
+      "bbox": {
+        "x": 31.0,
+        "y": 600.206,
+        "width": 308.0,
+        "height": 11.1125
+      },
+      "container_bbox": {
+        "x": 31.0,
+        "y": 600.206,
+        "width": 308.0,
+        "height": 11.1125
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 31.0,
+      "anchor_y": 609.096,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "body",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 25,
+        "minimum_font_size_pt": 24,
+        "font_weight": 400,
+        "line_height_pt": 31.5,
+        "measurement_source": "measure-primitive-0011-02"
+      },
+      "lines": [
+        "Only reported experiments are summarized"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Only reported experiments are summarized",
+          "bbox": {
+            "x": 31.0,
+            "y": 600.206,
+            "width": 184.15,
+            "height": 11.1125
+          },
+          "anchor_x": 31.0,
+          "baseline_y": 609.096,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0011-03",
+      "measurement_id": "measure-primitive-0011-03",
+      "layout_object_id": "text-region-measure-primitive-0011-03",
+      "parent_id": "primitive-0011",
+      "text_role": "body",
+      "alignment_role": "body",
+      "text": "No unsupported general limitation is inferred",
+      "bbox": {
+        "x": 31.0,
+        "y": 611.3185,
+        "width": 308.0,
+        "height": 11.1125
+      },
+      "container_bbox": {
+        "x": 31.0,
+        "y": 611.3185,
+        "width": 308.0,
+        "height": 11.1125
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 31.0,
+      "anchor_y": 620.2085,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "body",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 25,
+        "minimum_font_size_pt": 24,
+        "font_weight": 400,
+        "line_height_pt": 31.5,
+        "measurement_source": "measure-primitive-0011-03"
+      },
+      "lines": [
+        "No unsupported general limitation is inferred"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "No unsupported general limitation is inferred",
+          "bbox": {
+            "x": 31.0,
+            "y": 611.3185,
+            "width": 206.1104,
+            "height": 11.1125
+          },
+          "anchor_x": 31.0,
+          "baseline_y": 620.2085,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-subsection-poster-subsec-012",
+      "measurement_id": "measure-subsection-poster-subsec-012",
+      "layout_object_id": "text-region-measure-subsection-poster-subsec-012",
+      "parent_id": "poster-subsec-012",
+      "text_role": "subsection_title",
+      "alignment_role": "subsection_title",
+      "text": "Takeaway",
+      "bbox": {
+        "x": 30.0,
+        "y": 633.431,
+        "width": 310.0,
+        "height": 12.4883
+      },
+      "container_bbox": {
+        "x": 30.0,
+        "y": 633.431,
+        "width": 310.0,
+        "height": 12.4883
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 30.0,
+      "anchor_y": 643.4217,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "subsection_title",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 30,
+        "minimum_font_size_pt": 28,
+        "font_weight": 600,
+        "line_height_pt": 35.4,
+        "measurement_source": "measure-subsection-poster-subsec-012"
+      },
+      "lines": [
+        "Takeaway"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Takeaway",
+          "bbox": {
+            "x": 30.0,
+            "y": 633.431,
+            "width": 47.9298,
+            "height": 12.4883
+          },
+          "anchor_x": 30.0,
+          "baseline_y": 643.4217,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "text-measure-primitive-0012-01",
+      "measurement_id": "measure-primitive-0012-01",
+      "layout_object_id": "text-region-measure-primitive-0012-01",
+      "parent_id": "primitive-0012",
+      "text_role": "takeaway",
+      "alignment_role": "takeaway",
+      "text": "Residual learning turns depth into a practical advantage by pairing identity shortcuts with evidence of easier optimization, accuracy gains, and transfer.",
+      "bbox": {
+        "x": 31.0,
+        "y": 650.9193,
+        "width": 308.0,
+        "height": 34.8615
+      },
+      "container_bbox": {
+        "x": 31.0,
+        "y": 650.9193,
+        "width": 308.0,
+        "height": 34.8615
+      },
+      "alignment": "left",
+      "text_anchor": "start",
+      "anchor_x": 31.0,
+      "anchor_y": 660.2157,
+      "padding_policy": "layout_text_region_already_inset",
+      "padding_left": 0.0,
+      "padding_right": 0.0,
+      "design_token_id": "takeaway",
+      "alignment_source": "resolved_design_token",
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_size_pt": 27,
+        "minimum_font_size_pt": 24,
+        "font_weight": 600,
+        "line_height_pt": 32.94,
+        "measurement_source": "measure-primitive-0012-01"
+      },
+      "lines": [
+        "Residual learning turns depth into a practical advantage by",
+        "pairing identity shortcuts with evidence of easier",
+        "optimization, accuracy gains, and transfer."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Residual learning turns depth into a practical advantage by",
+          "bbox": {
+            "x": 31.0,
+            "y": 650.9193,
+            "width": 294.3796,
+            "height": 11.6205
+          },
+          "anchor_x": 31.0,
+          "baseline_y": 660.2157,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 2,
+          "text": "pairing identity shortcuts with evidence of easier",
+          "bbox": {
+            "x": 31.0,
+            "y": 662.5398,
+            "width": 250.077,
+            "height": 11.6205
+          },
+          "anchor_x": 31.0,
+          "baseline_y": 671.8362,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 3,
+          "text": "optimization, accuracy gains, and transfer.",
+          "bbox": {
+            "x": 31.0,
+            "y": 674.1603,
+            "width": 211.8951,
+            "height": 11.6205
+          },
+          "anchor_x": 31.0,
+          "baseline_y": 683.4567,
+          "text_anchor": "start"
+        }
+      ],
+      "overflow": false
+    }
+  ],
+  "status": "placed",
+  "issues": [],
+  "quality": {
+    "status": "complete",
+    "measurement_line_breaks_preserved": true,
+    "font_sizes_preserved": true,
+    "layout_bbox_changed": false,
+    "text_block_count": 52,
+    "overflow_count": 0
+  }
+}

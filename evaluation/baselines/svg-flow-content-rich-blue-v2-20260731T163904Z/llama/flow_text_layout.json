@@ -1,0 +1,1683 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.flow_text_layout",
+  "schema_version": "1.0.0",
+  "document_id": "sha256:2e663675ae36ad12adb2f5a05281bac2747ecf8d23d92bedd9f937a89fee7136",
+  "source": {
+    "slot_assignment": {
+      "path": "slot_assignment.flow.json",
+      "sha256": "3062bee762ddf4b64eb9fc9a4c4fbe051de4456634753c16d3f04b49697aa6f7"
+    },
+    "flow_layout": {
+      "path": "flow_layout.json",
+      "sha256": "2ffb8eb5ee7c2c157b02130e81d0f35b0d0cf08393b5bce44eece7c8e7118a37"
+    },
+    "fitted_content": {
+      "path": "fitted_poster_content.flow.json",
+      "sha256": "0d6a82f40a6685e3410fdb189d2b1454f2d69e722dde7d5d05fb83bf812e62dc"
+    },
+    "poster_content_identity": {
+      "path": "poster_content.flow.json",
+      "sha256": "ec039107318240abcc52d33236d7999c0dc338a620bda8daa79c02721f646cc8"
+    }
+  },
+  "provenance": {
+    "method": "deterministic_flow_typography",
+    "module": "experimental_svg_flow_typography",
+    "skill": "paper2poster",
+    "skill_version": "1.0.0",
+    "generated_at": "2026-07-31T12:42:37.129702Z"
+  },
+  "template": {
+    "template_id": "result_heavy_v2",
+    "template_version": "2.0.0"
+  },
+  "coordinate_system": {
+    "origin": "top_left",
+    "geometry_unit": "mm",
+    "font_unit": "pt"
+  },
+  "measurement": {
+    "engine": "unicode_width_estimator",
+    "engine_version": "1.0.0",
+    "mode": "estimated",
+    "font_dependency": "none",
+    "design_system_id": "paper2poster.a0",
+    "design_system_version": "1.0.0",
+    "font_roles": {
+      "poster_title": {
+        "default_size_pt": 80.0,
+        "minimum_size_pt": 72.0
+      },
+      "section_header": {
+        "default_size_pt": 36.0,
+        "minimum_size_pt": 32.0
+      },
+      "body": {
+        "default_size_pt": 24.0,
+        "minimum_size_pt": 24.0
+      },
+      "bullet": {
+        "default_size_pt": 24.0,
+        "minimum_size_pt": 24.0
+      },
+      "caption": {
+        "default_size_pt": 18.0,
+        "minimum_size_pt": 18.0
+      }
+    },
+    "flow_typography_policy": {
+      "font_family": "Arial Unicode MS",
+      "section_title_size_pt": 48,
+      "section_title_font_weight": 800,
+      "section_title_alignment": "center",
+      "body_size_pt": 36,
+      "caption_size_pt": 28,
+      "header_title_size_pt": 96,
+      "header_title_font_weight": 800,
+      "header_author_min_size_pt": 52,
+      "header_author_max_size_pt": 72,
+      "header_affiliation_size_pt": 30,
+      "header_max_title_lines": 2,
+      "header_vertical_fill_min_ratio": 0.6
+    },
+    "font_size_reduction_used": false
+  },
+  "header": {
+    "slot_id": "header-slot",
+    "bbox": {
+      "x": 0.0,
+      "y": 0.0,
+      "width": 1189.0,
+      "height": 132.0
+    },
+    "identity_sha256": "6fb67f49d24cdcb96673e978e08011891efdc0e93cb106eae6ccb8afd7272e42",
+    "alignment": "center",
+    "vertical_fill_ratio": 0.8361,
+    "typography_policy": {
+      "font_family": "Arial Unicode MS",
+      "section_title_size_pt": 48,
+      "section_title_font_weight": 800,
+      "section_title_alignment": "center",
+      "body_size_pt": 36,
+      "caption_size_pt": 28,
+      "header_title_size_pt": 96,
+      "header_title_font_weight": 800,
+      "header_author_min_size_pt": 52,
+      "header_author_max_size_pt": 72,
+      "header_affiliation_size_pt": 30,
+      "header_max_title_lines": 2,
+      "header_vertical_fill_min_ratio": 0.6
+    },
+    "brand_slot_id": null,
+    "logos": [],
+    "blocks": [
+      {
+        "block_type": "TitleBlock",
+        "source_field": "display_title",
+        "values": [
+          "LLaMA: Open and Efﬁcient Foundation Language Models"
+        ],
+        "text_block_ids": [
+          "flow-header-title"
+        ],
+        "render_status": "laid_out"
+      },
+      {
+        "block_type": "AuthorBlock",
+        "source_field": "authors",
+        "values": [
+          "Hugo Touvron∗, Thibaut Lavril∗, Gautier Izacard∗, Xavier Martinet Marie-Anne Lachaux, Timothee Lacroix, Baptiste Rozière, Naman Goyal Eric Hambro, Faisal Azhar, Aurelien Rodriguez, Armand Joulin Edouard Grave∗, Guillaume Lample∗"
+        ],
+        "text_block_ids": [
+          "flow-header-authors"
+        ],
+        "render_status": "laid_out"
+      },
+      {
+        "block_type": "AffiliationBlock",
+        "source_field": "affiliations",
+        "values": [],
+        "text_block_ids": [],
+        "render_status": "omitted_missing"
+      },
+      {
+        "block_type": "LogoBlock",
+        "source_field": "logos",
+        "values": [],
+        "text_block_ids": [],
+        "render_status": "omitted_missing"
+      }
+    ]
+  },
+  "text_blocks": [
+    {
+      "id": "flow-header-title",
+      "slot_id": "header-slot",
+      "section_id": null,
+      "content_kind": "poster_title",
+      "text": "LLaMA: Open and Efﬁcient Foundation Language Models",
+      "source_ids": [
+        "semantic_representation#/metadata/title",
+        "semantic_representation#/metadata/authors"
+      ],
+      "claim_ids": [],
+      "evidence_ids": [],
+      "lineage": null,
+      "bbox": {
+        "x": 118.3186,
+        "y": 10.8161,
+        "width": 952.3628,
+        "height": 36.576
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_role": "poster_title",
+        "font_size_pt": 96,
+        "default_size_pt": 80.0,
+        "minimum_size_pt": 96,
+        "font_weight": 800,
+        "line_height_pt": 103.68,
+        "alignment": "center",
+        "size_source": "svg_flow_template_policy"
+      },
+      "lines": [
+        "LLaMA: Open and Efﬁcient Foundation Language Models"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "LLaMA: Open and Efﬁcient Foundation Language Models",
+          "x": 118.3186,
+          "y": 10.8161,
+          "width": 952.3628,
+          "height": 36.576
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "flow-header-authors",
+      "slot_id": "header-slot",
+      "section_id": null,
+      "content_kind": "authors",
+      "text": "Hugo Touvron∗, Thibaut Lavril∗, Gautier Izacard∗, Xavier Martinet Marie-Anne Lachaux, Timothee Lacroix, Baptiste Rozière, Naman Goyal Eric Hambro, Faisal Azhar, Aurelien Rodriguez, Armand Joulin Edouard Grave∗, Guillaume Lample∗",
+      "source_ids": [
+        "semantic_representation#/metadata/title",
+        "semantic_representation#/metadata/authors"
+      ],
+      "claim_ids": [],
+      "evidence_ids": [],
+      "lineage": null,
+      "bbox": {
+        "x": 42.7028,
+        "y": 52.3921,
+        "width": 1103.5944,
+        "height": 68.7917
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_role": "body",
+        "font_size_pt": 52.0,
+        "default_size_pt": 24.0,
+        "minimum_size_pt": 52,
+        "font_weight": 600,
+        "line_height_pt": 65.0,
+        "alignment": "center",
+        "size_source": "svg_flow_template_policy"
+      },
+      "lines": [
+        "Hugo Touvron∗, Thibaut Lavril∗, Gautier Izacard∗, Xavier Martinet Marie-Anne Lachaux, Timothee Lacroix, Baptiste",
+        "Rozière, Naman Goyal Eric Hambro, Faisal Azhar, Aurelien Rodriguez, Armand Joulin Edouard Grave∗, Guillaume",
+        "Lample∗"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Hugo Touvron∗, Thibaut Lavril∗, Gautier Izacard∗, Xavier Martinet Marie-Anne Lachaux, Timothee Lacroix, Baptiste",
+          "x": 42.7028,
+          "y": 52.3921,
+          "width": 1103.5944,
+          "height": 22.9306
+        },
+        {
+          "line_index": 2,
+          "text": "Rozière, Naman Goyal Eric Hambro, Faisal Azhar, Aurelien Rodriguez, Armand Joulin Edouard Grave∗, Guillaume",
+          "x": 71.6118,
+          "y": 75.3227,
+          "width": 1045.7764,
+          "height": 22.9306
+        },
+        {
+          "line_index": 3,
+          "text": "Lample∗",
+          "x": 556.9838,
+          "y": 98.2532,
+          "width": 75.0324,
+          "height": 22.9306
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "flow-text-0001",
+      "slot_id": "overview-slot",
+      "section_id": "poster-sec-001",
+      "content_kind": "section_title",
+      "text": "LLaMA at a Glance",
+      "source_ids": [
+        "sec-0002-p0002",
+        "sec-0002-p0007"
+      ],
+      "claim_ids": [],
+      "evidence_ids": [],
+      "lineage": null,
+      "bbox": {
+        "x": 107.3186,
+        "y": 152.0094,
+        "width": 160.3629,
+        "height": 19.9813
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_role": "section_header",
+        "font_size_pt": 48,
+        "default_size_pt": 36.0,
+        "minimum_size_pt": 48,
+        "font_weight": 800,
+        "line_height_pt": 56.64,
+        "alignment": "center",
+        "size_source": "svg_flow_template_policy"
+      },
+      "lines": [
+        "LLaMA at a Glance"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "LLaMA at a Glance",
+          "x": 107.3186,
+          "y": 152.0094,
+          "width": 160.3629,
+          "height": 19.9813
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "flow-text-0002",
+      "slot_id": "overview-slot",
+      "section_id": "poster-sec-001",
+      "content_kind": "section_lede",
+      "text": "Training-compute-optimal scale is not always the best choice when inference cost matters, and inaccessible corpora limit reproducibility. LLaMA develops a family of smaller models trained longer on documented public data. Reported training curves and broad benchmarks support competitive performance across model sizes, including comparisons with substantially larger systems, while keeping the inference-budget trade-off central.",
+      "source_ids": [
+        "sec-0001-p0001",
+        "sec-0002-p0002",
+        "sec-0002-p0006",
+        "sec-0002-p0007",
+        "sec-0025-p0001"
+      ],
+      "claim_ids": [
+        "clm-0001",
+        "clm-0002",
+        "clm-0003"
+      ],
+      "evidence_ids": [
+        "evd-0001",
+        "evd-0002",
+        "evd-0003"
+      ],
+      "lineage": {
+        "original_content_block_ids": [
+          "content-0001"
+        ],
+        "compressed": false,
+        "compression_summary": "",
+        "removed_low_priority_content": []
+      },
+      "bbox": {
+        "x": 28.0,
+        "y": 182.9813,
+        "width": 315.4299,
+        "height": 162.56
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_role": "body",
+        "font_size_pt": 36,
+        "default_size_pt": 24.0,
+        "minimum_size_pt": 36,
+        "font_weight": 600,
+        "line_height_pt": 46.08,
+        "alignment": "left",
+        "size_source": "svg_flow_template_policy"
+      },
+      "lines": [
+        "Training-compute-optimal scale is not always",
+        "the best choice when inference cost matters, and",
+        "inaccessible corpora limit reproducibility.",
+        "LLaMA develops a family of smaller models",
+        "trained longer on documented public data.",
+        "Reported training curves and broad benchmarks",
+        "support competitive performance across model",
+        "sizes, including comparisons with substantially",
+        "larger systems, while keeping the",
+        "inference-budget trade-off central."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Training-compute-optimal scale is not always",
+          "x": 28.0,
+          "y": 182.9813,
+          "width": 297.4238,
+          "height": 16.256
+        },
+        {
+          "line_index": 2,
+          "text": "the best choice when inference cost matters, and",
+          "x": 28.0,
+          "y": 199.2373,
+          "width": 314.264,
+          "height": 16.256
+        },
+        {
+          "line_index": 3,
+          "text": "inaccessible corpora limit reproducibility.",
+          "x": 28.0,
+          "y": 215.4933,
+          "width": 290.1696,
+          "height": 16.256
+        },
+        {
+          "line_index": 4,
+          "text": "LLaMA develops a family of smaller models",
+          "x": 28.0,
+          "y": 231.7493,
+          "width": 276.6974,
+          "height": 16.256
+        },
+        {
+          "line_index": 5,
+          "text": "trained longer on documented public data.",
+          "x": 28.0,
+          "y": 248.0053,
+          "width": 270.7386,
+          "height": 16.256
+        },
+        {
+          "line_index": 6,
+          "text": "Reported training curves and broad benchmarks",
+          "x": 28.0,
+          "y": 264.2613,
+          "width": 302.735,
+          "height": 16.256
+        },
+        {
+          "line_index": 7,
+          "text": "support competitive performance across model",
+          "x": 28.0,
+          "y": 280.5173,
+          "width": 296.9057,
+          "height": 16.256
+        },
+        {
+          "line_index": 8,
+          "text": "sizes, including comparisons with substantially",
+          "x": 28.0,
+          "y": 296.7733,
+          "width": 315.4299,
+          "height": 16.256
+        },
+        {
+          "line_index": 9,
+          "text": "larger systems, while keeping the",
+          "x": 28.0,
+          "y": 313.0293,
+          "width": 217.4977,
+          "height": 16.256
+        },
+        {
+          "line_index": 10,
+          "text": "inference-budget trade-off central.",
+          "x": 28.0,
+          "y": 329.2853,
+          "width": 235.8923,
+          "height": 16.256
+        }
+      ],
+      "overflow": false,
+      "content_block_id": "content-0001"
+    },
+    {
+      "id": "flow-text-0003",
+      "slot_id": "method-slot",
+      "section_id": "poster-sec-002",
+      "content_kind": "section_title",
+      "text": "Train Longer for Inference Budgets",
+      "source_ids": [
+        "sec-0002-p0002",
+        "sec-0002-p0006"
+      ],
+      "claim_ids": [],
+      "evidence_ids": [],
+      "lineage": null,
+      "bbox": {
+        "x": 29.766,
+        "y": 363.5506,
+        "width": 315.468,
+        "height": 19.9813
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_role": "section_header",
+        "font_size_pt": 48,
+        "default_size_pt": 36.0,
+        "minimum_size_pt": 48,
+        "font_weight": 800,
+        "line_height_pt": 56.64,
+        "alignment": "center",
+        "size_source": "svg_flow_template_policy"
+      },
+      "lines": [
+        "Train Longer for Inference Budgets"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Train Longer for Inference Budgets",
+          "x": 29.766,
+          "y": 363.5506,
+          "width": 315.468,
+          "height": 19.9813
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "flow-text-0004",
+      "slot_id": "method-slot",
+      "section_id": "poster-sec-002",
+      "content_kind": "bullet_list",
+      "text": "The contribution is a released family of foundation language models sized for different inference budgets and trained on documented public sources. The work pairs the model family with an empirical scaling analysis of how additional training changes the performance-efficiency trade-off.",
+      "source_ids": [
+        "sec-0002-p0002",
+        "sec-0002-p0006",
+        "sec-0002-p0007"
+      ],
+      "claim_ids": [
+        "clm-0001",
+        "clm-0003"
+      ],
+      "evidence_ids": [],
+      "lineage": {
+        "original_content_block_ids": [
+          "content-0002"
+        ],
+        "compressed": false,
+        "compression_summary": "",
+        "removed_low_priority_content": []
+      },
+      "bbox": {
+        "x": 28.0,
+        "y": 394.5226,
+        "width": 302.768,
+        "height": 113.792
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_role": "bullet",
+        "font_size_pt": 36,
+        "default_size_pt": 24.0,
+        "minimum_size_pt": 36,
+        "font_weight": 400,
+        "line_height_pt": 46.08,
+        "alignment": "left",
+        "size_source": "svg_flow_template_policy"
+      },
+      "lines": [
+        "The contribution is a released family of",
+        "foundation language models sized for different",
+        "inference budgets and trained on documented",
+        "public sources. The work pairs the model family",
+        "with an empirical scaling analysis of how",
+        "additional training changes the",
+        "performance-efficiency trade-off."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "The contribution is a released family of",
+          "x": 28.0,
+          "y": 394.5226,
+          "width": 259.842,
+          "height": 16.256
+        },
+        {
+          "line_index": 2,
+          "text": "foundation language models sized for different",
+          "x": 28.0,
+          "y": 410.7786,
+          "width": 302.133,
+          "height": 16.256
+        },
+        {
+          "line_index": 3,
+          "text": "inference budgets and trained on documented",
+          "x": 28.0,
+          "y": 427.0346,
+          "width": 281.559,
+          "height": 16.256
+        },
+        {
+          "line_index": 4,
+          "text": "public sources. The work pairs the model family",
+          "x": 28.0,
+          "y": 443.2906,
+          "width": 302.768,
+          "height": 16.256
+        },
+        {
+          "line_index": 5,
+          "text": "with an empirical scaling analysis of how",
+          "x": 28.0,
+          "y": 459.5466,
+          "width": 265.176,
+          "height": 16.256
+        },
+        {
+          "line_index": 6,
+          "text": "additional training changes the",
+          "x": 28.0,
+          "y": 475.8026,
+          "width": 204.597,
+          "height": 16.256
+        },
+        {
+          "line_index": 7,
+          "text": "performance-efficiency trade-off.",
+          "x": 28.0,
+          "y": 492.0586,
+          "width": 220.218,
+          "height": 16.256
+        }
+      ],
+      "overflow": false,
+      "content_block_id": "content-0002"
+    },
+    {
+      "id": "flow-text-0005",
+      "slot_id": "method-slot",
+      "section_id": "poster-sec-002",
+      "content_kind": "section_lede",
+      "text": "Training curves show that downstream quality continues improving late in pre-training, including for smaller models. This evidence supports longer training as an empirical explanation for the reported inference trade-off; it does not establish that RMSNorm, RoPE, SwiGLU, or another architectural choice caused the benchmark outcomes.",
+      "source_ids": [
+        "sec-0002-p0002",
+        "sec-0002-p0006",
+        "sec-0002-p0007"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0003"
+      ],
+      "lineage": {
+        "original_content_block_ids": [
+          "content-0003"
+        ],
+        "compressed": false,
+        "compression_summary": "",
+        "removed_low_priority_content": []
+      },
+      "bbox": {
+        "x": 28.0,
+        "y": 513.3146,
+        "width": 307.1393,
+        "height": 130.048
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_role": "body",
+        "font_size_pt": 36,
+        "default_size_pt": 24.0,
+        "minimum_size_pt": 36,
+        "font_weight": 600,
+        "line_height_pt": 46.08,
+        "alignment": "left",
+        "size_source": "svg_flow_template_policy"
+      },
+      "lines": [
+        "Training curves show that downstream quality",
+        "continues improving late in pre-training,",
+        "including for smaller models. This evidence",
+        "supports longer training as an empirical",
+        "explanation for the reported inference",
+        "trade-off; it does not establish that RMSNorm,",
+        "RoPE, SwiGLU, or another architectural choice",
+        "caused the benchmark outcomes."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Training curves show that downstream quality",
+          "x": 28.0,
+          "y": 513.3146,
+          "width": 295.7398,
+          "height": 16.256
+        },
+        {
+          "line_index": 2,
+          "text": "continues improving late in pre-training,",
+          "x": 28.0,
+          "y": 529.5706,
+          "width": 272.9408,
+          "height": 16.256
+        },
+        {
+          "line_index": 3,
+          "text": "including for smaller models. This evidence",
+          "x": 28.0,
+          "y": 545.8266,
+          "width": 286.2834,
+          "height": 16.256
+        },
+        {
+          "line_index": 4,
+          "text": "supports longer training as an empirical",
+          "x": 28.0,
+          "y": 562.0826,
+          "width": 266.2047,
+          "height": 16.256
+        },
+        {
+          "line_index": 5,
+          "text": "explanation for the reported inference",
+          "x": 28.0,
+          "y": 578.3386,
+          "width": 254.9347,
+          "height": 16.256
+        },
+        {
+          "line_index": 6,
+          "text": "trade-off; it does not establish that RMSNorm,",
+          "x": 28.0,
+          "y": 594.5946,
+          "width": 306.2326,
+          "height": 16.256
+        },
+        {
+          "line_index": 7,
+          "text": "RoPE, SwiGLU, or another architectural choice",
+          "x": 28.0,
+          "y": 610.8506,
+          "width": 307.1393,
+          "height": 16.256
+        },
+        {
+          "line_index": 8,
+          "text": "caused the benchmark outcomes.",
+          "x": 28.0,
+          "y": 627.1066,
+          "width": 199.2325,
+          "height": 16.256
+        }
+      ],
+      "overflow": false,
+      "content_block_id": "content-0003"
+    },
+    {
+      "id": "flow-text-0006",
+      "slot_id": "method-slot",
+      "section_id": "poster-sec-002",
+      "content_kind": "method_steps",
+      "text": "The high-level design objective is to spend more of the training budget on tokens while keeping several model sizes available for inference constraints. Building the corpus from documented public sources also makes the training basis more inspectable and reproducible than an inaccessible proprietary mixture.",
+      "source_ids": [
+        "sec-0002-p0002",
+        "sec-0002-p0006",
+        "sec-0002-p0007"
+      ],
+      "claim_ids": [
+        "clm-0003"
+      ],
+      "evidence_ids": [
+        "evd-0002"
+      ],
+      "lineage": {
+        "original_content_block_ids": [
+          "content-0004"
+        ],
+        "compressed": false,
+        "compression_summary": "",
+        "removed_low_priority_content": []
+      },
+      "bbox": {
+        "x": 28.0,
+        "y": 648.3626,
+        "width": 317.373,
+        "height": 113.792
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_role": "bullet",
+        "font_size_pt": 36,
+        "default_size_pt": 24.0,
+        "minimum_size_pt": 36,
+        "font_weight": 400,
+        "line_height_pt": 46.08,
+        "alignment": "left",
+        "size_source": "svg_flow_template_policy"
+      },
+      "lines": [
+        "The high-level design objective is to spend more",
+        "of the training budget on tokens while keeping",
+        "several model sizes available for inference",
+        "constraints. Building the corpus from documented",
+        "public sources also makes the training basis more",
+        "inspectable and reproducible than an",
+        "inaccessible proprietary mixture."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "The high-level design objective is to spend more",
+          "x": 28.0,
+          "y": 648.3626,
+          "width": 311.531,
+          "height": 16.256
+        },
+        {
+          "line_index": 2,
+          "text": "of the training budget on tokens while keeping",
+          "x": 28.0,
+          "y": 664.6186,
+          "width": 296.799,
+          "height": 16.256
+        },
+        {
+          "line_index": 3,
+          "text": "several model sizes available for inference",
+          "x": 28.0,
+          "y": 680.8746,
+          "width": 281.559,
+          "height": 16.256
+        },
+        {
+          "line_index": 4,
+          "text": "constraints. Building the corpus from documented",
+          "x": 28.0,
+          "y": 697.1306,
+          "width": 314.96,
+          "height": 16.256
+        },
+        {
+          "line_index": 5,
+          "text": "public sources also makes the training basis more",
+          "x": 28.0,
+          "y": 713.3866,
+          "width": 317.373,
+          "height": 16.256
+        },
+        {
+          "line_index": 6,
+          "text": "inspectable and reproducible than an",
+          "x": 28.0,
+          "y": 729.6426,
+          "width": 236.22,
+          "height": 16.256
+        },
+        {
+          "line_index": 7,
+          "text": "inaccessible proprietary mixture.",
+          "x": 28.0,
+          "y": 745.8986,
+          "width": 218.567,
+          "height": 16.256
+        }
+      ],
+      "overflow": false,
+      "content_block_id": "content-0004"
+    },
+    {
+      "id": "flow-text-0007",
+      "slot_id": "result-hero-slot",
+      "section_id": "poster-sec-003",
+      "content_kind": "section_title",
+      "text": "Read the Curves and Comparisons",
+      "source_ids": [
+        "fig-0002",
+        "tbl-0003"
+      ],
+      "claim_ids": [],
+      "evidence_ids": [],
+      "lineage": null,
+      "bbox": {
+        "x": 460.0136,
+        "y": 153.5094,
+        "width": 284.9728,
+        "height": 19.9813
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_role": "section_header",
+        "font_size_pt": 48,
+        "default_size_pt": 36.0,
+        "minimum_size_pt": 48,
+        "font_weight": 800,
+        "line_height_pt": 56.64,
+        "alignment": "center",
+        "size_source": "svg_flow_template_policy"
+      },
+      "lines": [
+        "Read the Curves and Comparisons"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Read the Curves and Comparisons",
+          "x": 460.0136,
+          "y": 153.5094,
+          "width": 284.9728,
+          "height": 19.9813
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "flow-text-0008",
+      "slot_id": "result-hero-slot",
+      "section_id": "poster-sec-003",
+      "content_kind": "comparison",
+      "text": "The training curve supports continued gains from additional tokens at fixed model size, while the benchmark table supports the paper's reported size-efficiency comparisons. Together they justify evaluating models at an inference budget, but they do not turn every architecture or dataset choice into a causal explanation of performance.",
+      "source_ids": [
+        "fig-0002",
+        "tbl-0003",
+        "sec-0002-p0006",
+        "sec-0025-p0001"
+      ],
+      "claim_ids": [
+        "clm-0001",
+        "clm-0002"
+      ],
+      "evidence_ids": [
+        "evd-0001",
+        "evd-0003"
+      ],
+      "lineage": {
+        "original_content_block_ids": [
+          "content-0005"
+        ],
+        "compressed": false,
+        "compression_summary": "",
+        "removed_low_priority_content": []
+      },
+      "bbox": {
+        "x": 373.0,
+        "y": 182.9813,
+        "width": 450.723,
+        "height": 97.536
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_role": "body",
+        "font_size_pt": 36,
+        "default_size_pt": 24.0,
+        "minimum_size_pt": 36,
+        "font_weight": 400,
+        "line_height_pt": 46.08,
+        "alignment": "left",
+        "size_source": "svg_flow_template_policy"
+      },
+      "lines": [
+        "The training curve supports continued gains from additional tokens at",
+        "fixed model size, while the benchmark table supports the paper's",
+        "reported size-efficiency comparisons. Together they justify",
+        "evaluating models at an inference budget, but they do not turn every",
+        "architecture or dataset choice into a causal explanation of",
+        "performance."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "The training curve supports continued gains from additional tokens at",
+          "x": 373.0,
+          "y": 182.9813,
+          "width": 450.723,
+          "height": 16.256
+        },
+        {
+          "line_index": 2,
+          "text": "fixed model size, while the benchmark table supports the paper's",
+          "x": 373.0,
+          "y": 199.2373,
+          "width": 410.083,
+          "height": 16.256
+        },
+        {
+          "line_index": 3,
+          "text": "reported size-efficiency comparisons. Together they justify",
+          "x": 373.0,
+          "y": 215.4933,
+          "width": 389.89,
+          "height": 16.256
+        },
+        {
+          "line_index": 4,
+          "text": "evaluating models at an inference budget, but they do not turn every",
+          "x": 373.0,
+          "y": 231.7493,
+          "width": 434.594,
+          "height": 16.256
+        },
+        {
+          "line_index": 5,
+          "text": "architecture or dataset choice into a causal explanation of",
+          "x": 373.0,
+          "y": 248.0053,
+          "width": 383.286,
+          "height": 16.256
+        },
+        {
+          "line_index": 6,
+          "text": "performance.",
+          "x": 373.0,
+          "y": 264.2613,
+          "width": 79.883,
+          "height": 16.256
+        }
+      ],
+      "overflow": false,
+      "content_block_id": "content-0005"
+    },
+    {
+      "id": "flow-text-0009",
+      "slot_id": "result-hero-slot",
+      "section_id": "poster-sec-003",
+      "content_kind": "figure_caption",
+      "text": "Downstream performance continues improving as training proceeds, supporting the longer-training observation.",
+      "source_ids": [
+        "fig-0002",
+        "sec-0002-p0006"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0003"
+      ],
+      "lineage": {
+        "original_content_block_ids": [
+          "content-0006"
+        ],
+        "compressed": false,
+        "compression_summary": "",
+        "removed_low_priority_content": []
+      },
+      "bbox": {
+        "x": 373.0,
+        "y": 577.2113,
+        "width": 404.0999,
+        "height": 24.1018
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_role": "caption",
+        "font_size_pt": 28,
+        "default_size_pt": 18.0,
+        "minimum_size_pt": 28,
+        "font_weight": 400,
+        "line_height_pt": 34.16,
+        "alignment": "left",
+        "size_source": "svg_flow_template_policy"
+      },
+      "lines": [
+        "Downstream performance continues improving as training proceeds, supporting the",
+        "longer-training observation."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Downstream performance continues improving as training proceeds, supporting the",
+          "x": 373.0,
+          "y": 577.2113,
+          "width": 404.0999,
+          "height": 12.0509
+        },
+        {
+          "line_index": 2,
+          "text": "longer-training observation.",
+          "x": 373.0,
+          "y": 589.2622,
+          "width": 145.0058,
+          "height": 12.0509
+        }
+      ],
+      "overflow": false,
+      "content_block_id": "content-0006"
+    },
+    {
+      "id": "flow-text-0010",
+      "slot_id": "result-hero-slot",
+      "section_id": "poster-sec-003",
+      "content_kind": "figure_caption",
+      "text": "Reported zero-shot common-sense results compare the model family with named baselines.",
+      "source_ids": [
+        "tbl-0003",
+        "sec-0025-p0001"
+      ],
+      "claim_ids": [
+        "clm-0002"
+      ],
+      "evidence_ids": [
+        "evd-0001"
+      ],
+      "lineage": {
+        "original_content_block_ids": [
+          "content-0007"
+        ],
+        "compressed": false,
+        "compression_summary": "",
+        "removed_low_priority_content": []
+      },
+      "bbox": {
+        "x": 373.0,
+        "y": 787.9993,
+        "width": 436.499,
+        "height": 12.0509
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_role": "caption",
+        "font_size_pt": 28,
+        "default_size_pt": 18.0,
+        "minimum_size_pt": 28,
+        "font_weight": 400,
+        "line_height_pt": 34.16,
+        "alignment": "left",
+        "size_source": "svg_flow_template_policy"
+      },
+      "lines": [
+        "Reported zero-shot common-sense results compare the model family with named baselines."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Reported zero-shot common-sense results compare the model family with named baselines.",
+          "x": 373.0,
+          "y": 787.9993,
+          "width": 436.499,
+          "height": 12.0509
+        }
+      ],
+      "overflow": false,
+      "content_block_id": "content-0007"
+    },
+    {
+      "id": "flow-text-0011",
+      "slot_id": "takeaway-slot",
+      "section_id": "poster-sec-004",
+      "content_kind": "section_title",
+      "text": "Access with Explicit Limits",
+      "source_ids": [
+        "sec-0002-p0007",
+        "sec-0025-p0001"
+      ],
+      "claim_ids": [],
+      "evidence_ids": [],
+      "lineage": null,
+      "bbox": {
+        "x": 884.1015,
+        "y": 152.0094,
+        "width": 250.7971,
+        "height": 19.9813
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_role": "section_header",
+        "font_size_pt": 48,
+        "default_size_pt": 36.0,
+        "minimum_size_pt": 48,
+        "font_weight": 800,
+        "line_height_pt": 56.64,
+        "alignment": "center",
+        "size_source": "svg_flow_template_policy"
+      },
+      "lines": [
+        "Access with Explicit Limits"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Access with Explicit Limits",
+          "x": 884.1015,
+          "y": 152.0094,
+          "width": 250.7971,
+          "height": 19.9813
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "id": "flow-text-0012",
+      "slot_id": "takeaway-slot",
+      "section_id": "poster-sec-004",
+      "content_kind": "bullet_list",
+      "text": "A released family trained on documented public data lowers the barrier to studying competitive foundation models across several inference budgets. Researchers can inspect the training mixture and choose a model size appropriate to available resources.",
+      "source_ids": [
+        "sec-0002-p0007",
+        "sec-0025-p0001"
+      ],
+      "claim_ids": [
+        "clm-0003"
+      ],
+      "evidence_ids": [],
+      "lineage": {
+        "original_content_block_ids": [
+          "content-0008"
+        ],
+        "compressed": false,
+        "compression_summary": "",
+        "removed_low_priority_content": []
+      },
+      "bbox": {
+        "x": 858.0,
+        "y": 182.9813,
+        "width": 301.244,
+        "height": 97.536
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_role": "bullet",
+        "font_size_pt": 36,
+        "default_size_pt": 24.0,
+        "minimum_size_pt": 36,
+        "font_weight": 400,
+        "line_height_pt": 46.08,
+        "alignment": "left",
+        "size_source": "svg_flow_template_policy"
+      },
+      "lines": [
+        "A released family trained on documented public",
+        "data lowers the barrier to studying",
+        "competitive foundation models across several",
+        "inference budgets. Researchers can inspect the",
+        "training mixture and choose a model size",
+        "appropriate to available resources."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "A released family trained on documented public",
+          "x": 858.0,
+          "y": 182.9813,
+          "width": 300.99,
+          "height": 16.256
+        },
+        {
+          "line_index": 2,
+          "text": "data lowers the barrier to studying",
+          "x": 858.0,
+          "y": 199.2373,
+          "width": 226.695,
+          "height": 16.256
+        },
+        {
+          "line_index": 3,
+          "text": "competitive foundation models across several",
+          "x": 858.0,
+          "y": 215.4933,
+          "width": 291.084,
+          "height": 16.256
+        },
+        {
+          "line_index": 4,
+          "text": "inference budgets. Researchers can inspect the",
+          "x": 858.0,
+          "y": 231.7493,
+          "width": 301.244,
+          "height": 16.256
+        },
+        {
+          "line_index": 5,
+          "text": "training mixture and choose a model size",
+          "x": 858.0,
+          "y": 248.0053,
+          "width": 258.318,
+          "height": 16.256
+        },
+        {
+          "line_index": 6,
+          "text": "appropriate to available resources.",
+          "x": 858.0,
+          "y": 264.2613,
+          "width": 229.616,
+          "height": 16.256
+        }
+      ],
+      "overflow": false,
+      "content_block_id": "content-0008"
+    },
+    {
+      "id": "flow-text-0013",
+      "slot_id": "takeaway-slot",
+      "section_id": "poster-sec-004",
+      "content_kind": "bullet_list",
+      "text": "The paper reports toxicity and bias risks and does not provide a complete deployment or social-impact evaluation. Public training data and research release do not by themselves establish safe behavior, fairness, or suitability for downstream deployment.",
+      "source_ids": [
+        "sec-0002-p0007",
+        "sec-0025-p0001"
+      ],
+      "claim_ids": [],
+      "evidence_ids": [],
+      "lineage": {
+        "original_content_block_ids": [
+          "content-0009"
+        ],
+        "compressed": false,
+        "compression_summary": "",
+        "removed_low_priority_content": []
+      },
+      "bbox": {
+        "x": 858.0,
+        "y": 285.5173,
+        "width": 296.799,
+        "height": 97.536
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_role": "bullet",
+        "font_size_pt": 36,
+        "default_size_pt": 24.0,
+        "minimum_size_pt": 36,
+        "font_weight": 400,
+        "line_height_pt": 46.08,
+        "alignment": "left",
+        "size_source": "svg_flow_template_policy"
+      },
+      "lines": [
+        "The paper reports toxicity and bias risks and",
+        "does not provide a complete deployment or",
+        "social-impact evaluation. Public training",
+        "data and research release do not by themselves",
+        "establish safe behavior, fairness, or",
+        "suitability for downstream deployment."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "The paper reports toxicity and bias risks and",
+          "x": 858.0,
+          "y": 285.5173,
+          "width": 291.465,
+          "height": 16.256
+        },
+        {
+          "line_index": 2,
+          "text": "does not provide a complete deployment or",
+          "x": 858.0,
+          "y": 301.7733,
+          "width": 265.176,
+          "height": 16.256
+        },
+        {
+          "line_index": 3,
+          "text": "social-impact evaluation. Public training",
+          "x": 858.0,
+          "y": 318.0293,
+          "width": 271.78,
+          "height": 16.256
+        },
+        {
+          "line_index": 4,
+          "text": "data and research release do not by themselves",
+          "x": 858.0,
+          "y": 334.2853,
+          "width": 296.799,
+          "height": 16.256
+        },
+        {
+          "line_index": 5,
+          "text": "establish safe behavior, fairness, or",
+          "x": 858.0,
+          "y": 350.5413,
+          "width": 238.252,
+          "height": 16.256
+        },
+        {
+          "line_index": 6,
+          "text": "suitability for downstream deployment.",
+          "x": 858.0,
+          "y": 366.7973,
+          "width": 250.19,
+          "height": 16.256
+        }
+      ],
+      "overflow": false,
+      "content_block_id": "content-0009"
+    },
+    {
+      "id": "flow-text-0014",
+      "slot_id": "takeaway-slot",
+      "section_id": "poster-sec-004",
+      "content_kind": "takeaway",
+      "text": "Evaluate language-model scale against inference cost and grounded benchmark evidence; longer training can make a smaller, openly documented model family competitive without implying architecture-level causality.",
+      "source_ids": [
+        "sec-0002-p0007",
+        "sec-0025-p0001"
+      ],
+      "claim_ids": [
+        "clm-0002"
+      ],
+      "evidence_ids": [
+        "evd-0001"
+      ],
+      "lineage": {
+        "original_content_block_ids": [
+          "content-0010"
+        ],
+        "compressed": false,
+        "compression_summary": "",
+        "removed_low_priority_content": []
+      },
+      "bbox": {
+        "x": 858.0,
+        "y": 388.0533,
+        "width": 297.8544,
+        "height": 97.536
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_role": "body",
+        "font_size_pt": 36,
+        "default_size_pt": 24.0,
+        "minimum_size_pt": 36,
+        "font_weight": 700,
+        "line_height_pt": 46.08,
+        "alignment": "left",
+        "size_source": "svg_flow_template_policy"
+      },
+      "lines": [
+        "Evaluate language-model scale against",
+        "inference cost and grounded benchmark",
+        "evidence; longer training can make a smaller,",
+        "openly documented model family competitive",
+        "without implying architecture-level",
+        "causality."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Evaluate language-model scale against",
+          "x": 858.0,
+          "y": 388.0533,
+          "width": 255.3976,
+          "height": 16.256
+        },
+        {
+          "line_index": 2,
+          "text": "inference cost and grounded benchmark",
+          "x": 858.0,
+          "y": 404.3093,
+          "width": 251.5857,
+          "height": 16.256
+        },
+        {
+          "line_index": 3,
+          "text": "evidence; longer training can make a smaller,",
+          "x": 858.0,
+          "y": 420.5653,
+          "width": 297.8544,
+          "height": 16.256
+        },
+        {
+          "line_index": 4,
+          "text": "openly documented model family competitive",
+          "x": 858.0,
+          "y": 436.8213,
+          "width": 287.0759,
+          "height": 16.256
+        },
+        {
+          "line_index": 5,
+          "text": "without implying architecture-level",
+          "x": 858.0,
+          "y": 453.0773,
+          "width": 242.3846,
+          "height": 16.256
+        },
+        {
+          "line_index": 6,
+          "text": "causality.",
+          "x": 858.0,
+          "y": 469.3333,
+          "width": 68.4828,
+          "height": 16.256
+        }
+      ],
+      "overflow": false,
+      "content_block_id": "content-0010"
+    }
+  ],
+  "visuals": [
+    {
+      "source_id": "fig-0002",
+      "slot_id": "result-hero-slot",
+      "section_id": "poster-sec-003",
+      "display_role": "hero",
+      "viewport_bbox": {
+        "x": 373.0,
+        "y": 285.5173,
+        "width": 459.0,
+        "height": 286.694
+      },
+      "fitted_bbox": {
+        "x": 373.0,
+        "y": 285.5173,
+        "width": 459.0,
+        "height": 286.694
+      },
+      "fit": "contain",
+      "crop": false,
+      "effective_coverage_ratio": 1.0,
+      "min_readable_height": 40,
+      "readable": true,
+      "caption_content_block_id": "content-0006"
+    },
+    {
+      "source_id": "tbl-0003",
+      "slot_id": "result-hero-slot",
+      "section_id": "poster-sec-003",
+      "display_role": "hero",
+      "viewport_bbox": {
+        "x": 373.0,
+        "y": 606.3131,
+        "width": 459.0,
+        "height": 176.6862
+      },
+      "fitted_bbox": {
+        "x": 373.0,
+        "y": 606.3131,
+        "width": 459.0,
+        "height": 176.6862
+      },
+      "fit": "contain",
+      "crop": false,
+      "effective_coverage_ratio": 1.0,
+      "min_readable_height": 40,
+      "readable": true,
+      "caption_content_block_id": "content-0007"
+    }
+  ],
+  "slots": [
+    {
+      "slot_id": "header-slot",
+      "section_id": null,
+      "placement": "anchored",
+      "bbox": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1189.0,
+        "height": 132.0
+      },
+      "text_block_ids": [
+        "flow-header-title",
+        "flow-header-authors"
+      ],
+      "visual_source_ids": [],
+      "content_occupancy_ratio": 0.0
+    },
+    {
+      "slot_id": "overview-slot",
+      "section_id": "poster-sec-001",
+      "placement": "flow",
+      "bbox": {
+        "x": 20.0,
+        "y": 150.0,
+        "width": 335.0,
+        "height": 203.5413
+      },
+      "text_block_ids": [
+        "flow-text-0001",
+        "flow-text-0002"
+      ],
+      "visual_source_ids": [],
+      "content_occupancy_ratio": 0.799
+    },
+    {
+      "slot_id": "method-slot",
+      "section_id": "poster-sec-002",
+      "placement": "flow",
+      "bbox": {
+        "x": 20.0,
+        "y": 361.5413,
+        "width": 335.0,
+        "height": 408.6133
+      },
+      "text_block_ids": [
+        "flow-text-0003",
+        "flow-text-0004",
+        "flow-text-0005",
+        "flow-text-0006"
+      ],
+      "visual_source_ids": [],
+      "content_occupancy_ratio": 0.8534
+    },
+    {
+      "slot_id": "result-hero-slot",
+      "section_id": "poster-sec-003",
+      "placement": "flow",
+      "bbox": {
+        "x": 365.0,
+        "y": 150.0,
+        "width": 475.0,
+        "height": 658.0502
+      },
+      "text_block_ids": [
+        "flow-text-0007",
+        "flow-text-0008",
+        "flow-text-0009",
+        "flow-text-0010"
+      ],
+      "visual_source_ids": [
+        "fig-0002",
+        "tbl-0003"
+      ],
+      "content_occupancy_ratio": 0.8873
+    },
+    {
+      "slot_id": "evidence-interpretation-slot",
+      "section_id": null,
+      "placement": "flow",
+      "bbox": {
+        "x": 365.0,
+        "y": 808.0502,
+        "width": 475.0,
+        "height": 0.0
+      },
+      "text_block_ids": [],
+      "visual_source_ids": [],
+      "content_occupancy_ratio": 0.0
+    },
+    {
+      "slot_id": "comparison-slot",
+      "section_id": null,
+      "placement": "flow",
+      "bbox": {
+        "x": 850.0,
+        "y": 150.0,
+        "width": 319.0,
+        "height": 0.0
+      },
+      "text_block_ids": [],
+      "visual_source_ids": [],
+      "content_occupancy_ratio": 0.0
+    },
+    {
+      "slot_id": "limitation-slot",
+      "section_id": null,
+      "placement": "flow",
+      "bbox": {
+        "x": 850.0,
+        "y": 150.0,
+        "width": 319.0,
+        "height": 0.0
+      },
+      "text_block_ids": [],
+      "visual_source_ids": [],
+      "content_occupancy_ratio": 0.0
+    },
+    {
+      "slot_id": "implication-slot",
+      "section_id": null,
+      "placement": "flow",
+      "bbox": {
+        "x": 850.0,
+        "y": 150.0,
+        "width": 319.0,
+        "height": 0.0
+      },
+      "text_block_ids": [],
+      "visual_source_ids": [],
+      "content_occupancy_ratio": 0.0
+    },
+    {
+      "slot_id": "takeaway-slot",
+      "section_id": "poster-sec-004",
+      "placement": "flow",
+      "bbox": {
+        "x": 850.0,
+        "y": 150.0,
+        "width": 319.0,
+        "height": 343.5893
+      },
+      "text_block_ids": [
+        "flow-text-0011",
+        "flow-text-0012",
+        "flow-text-0013",
+        "flow-text-0014"
+      ],
+      "visual_source_ids": [],
+      "content_occupancy_ratio": 0.843
+    }
+  ],
+  "quality": {
+    "status": "complete",
+    "coverage": {
+      "expected_section_count": 4,
+      "laid_out_section_title_count": 4,
+      "expected_content_block_count": 10,
+      "laid_out_content_block_count": 10,
+      "expected_visual_count": 2,
+      "laid_out_visual_count": 2
+    },
+    "overflow": {
+      "any_overflow": false,
+      "overflow_text_block_ids": []
+    },
+    "font_policy": {
+      "font_size_reduction_used": false,
+      "below_minimum_font_size_used": false
+    },
+    "errors": [],
+    "warnings": []
+  }
+}

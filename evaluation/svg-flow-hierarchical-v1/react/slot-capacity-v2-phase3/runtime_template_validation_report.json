@@ -1,0 +1,136 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.fragment_runtime_template_validation_report",
+  "schema_version": "3.0.0",
+  "validator_version": "3.0.0",
+  "profile": "svg_flow_hierarchical",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "valid": true,
+  "checks": {
+    "01_xml_svg_safe": true,
+    "02_source_template_hash": true,
+    "03_template_manifest_hash": true,
+    "04_blue_contract_hash": true,
+    "05_capacity_policy_hash": true,
+    "06_route_contract_hash": true,
+    "07_candidate_measurement_hash": true,
+    "08_capacity_plan_allocation": true,
+    "09_resolved_assignment_hash": true,
+    "10_route_destination_role": true,
+    "11_slot_capacity_role_independent": true,
+    "12_layout_text_hashes": true,
+    "13_runtime_svg_hash": true,
+    "14_unique_ids": true,
+    "15_logical_macro_count": true,
+    "16_home_support_fragment_counts": true,
+    "17_macro_header_once": true,
+    "18_support_has_no_macro_header": true,
+    "19_subsection_primitive_once": true,
+    "20_hero_bundle_complete": true,
+    "21_fragment_bbox_exact": true,
+    "22_text_placeholder_exact": true,
+    "23_design_tokens_palette": true,
+    "24_internal_fields_not_visible": true,
+    "25_no_actual_content": true,
+    "26_no_image_or_data_uri": true,
+    "27_source_style_fingerprint": true,
+    "28_route_fragment_role_exact": true,
+    "29_capacity_warnings_transmitted": true,
+    "30_no_capacity_or_geometry_reallocation": true,
+    "31_destination_measurements_present": true,
+    "32_direct_inputs_hash_locked": true,
+    "33_phase_boundary_respected": true,
+    "34_deterministic_build_id": true,
+    "35_visual_source_hash": true
+  },
+  "metrics": {
+    "element_count": 173,
+    "element_id_count": 156,
+    "unique_element_id_count": 156,
+    "placeholder_count": 132,
+    "text_element_count": 0,
+    "image_element_count": 0,
+    "data_uri_count": 0
+  },
+  "errors": [],
+  "warnings": [
+    {
+      "code": "SLOT_SOFT_MAX_EXCEEDED",
+      "slot_id": "evidence-interpretation-slot",
+      "soft_overflow": 53.6149
+    },
+    {
+      "code": "SLOT_GROWTH_ALLOCATED",
+      "slot_id": "evidence-interpretation-slot",
+      "growth": 203.6149
+    },
+    {
+      "code": "SLOT_GROWTH_ALLOCATED",
+      "slot_id": "limitation-slot",
+      "growth": 218.1342
+    },
+    {
+      "code": "SLOT_SOFT_MAX_EXCEEDED",
+      "slot_id": "method-hero-slot",
+      "soft_overflow": 24.4249
+    },
+    {
+      "code": "SLOT_GROWTH_ALLOCATED",
+      "slot_id": "method-hero-slot",
+      "growth": 329.4249
+    },
+    {
+      "code": "SLOT_SOFT_MAX_EXCEEDED",
+      "slot_id": "overview-slot",
+      "soft_overflow": 36.6444
+    },
+    {
+      "code": "SLOT_GROWTH_ALLOCATED",
+      "slot_id": "overview-slot",
+      "growth": 86.6444
+    },
+    {
+      "code": "SUPPORT_FRAGMENT_ALLOCATED",
+      "subsection_id": "poster-subsec-005",
+      "slot_id": "implication-slot",
+      "route_id": "method-text-to-right-support",
+      "move_cost": 20,
+      "cross_flow": true,
+      "route_contract_sha256": "b8679a382cc56a32c2db03c320c8d9a9c7fd488006d68516c925c86524c8b8fe",
+      "destination_placement_role": "supporting",
+      "target_slot_capacity_role": "support",
+      "placement_role_derivation_source": "manifest_route.destination_placement_role"
+    },
+    {
+      "code": "SUPPORT_FRAGMENT_ALLOCATED",
+      "subsection_id": "poster-subsec-014",
+      "slot_id": "takeaway-slot",
+      "route_id": "closing-text-to-right-support",
+      "move_cost": 20,
+      "cross_flow": true,
+      "route_contract_sha256": "8abd33a0efca69c2af22204f9e45a589b1ff7a73841b0c1ab067457b8708f7ce",
+      "destination_placement_role": "closing",
+      "target_slot_capacity_role": "support",
+      "placement_role_derivation_source": "manifest_route.destination_placement_role"
+    },
+    {
+      "code": "FLOW_GROUP_NEAR_CAPACITY",
+      "flow_group_id": "left-flow",
+      "remaining_height": 10.2214
+    },
+    {
+      "code": "FLOW_GROUP_NEAR_CAPACITY",
+      "flow_group_id": "center-flow",
+      "remaining_height": 3.5751
+    },
+    {
+      "code": "FLOW_GROUP_NEAR_CAPACITY",
+      "flow_group_id": "right-flow",
+      "remaining_height": 9.0712
+    }
+  ],
+  "phase_boundary": {
+    "validated_artifact": "runtime_template.svg",
+    "renderer_invoked": false,
+    "poster_outputs_validated": false
+  }
+}

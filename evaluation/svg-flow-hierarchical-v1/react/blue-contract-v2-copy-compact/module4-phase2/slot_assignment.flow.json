@@ -1,0 +1,209 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.hierarchical_slot_assignment",
+  "schema_version": "4.0.0",
+  "profile": "svg_flow_hierarchical",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "source": {
+    "template_selection": {
+      "path": "template_selection.flow.json",
+      "sha256": "778fb9138b46cd378824c2c634e63df9d0adf942e9213a0ed9c1d7f202de4e29",
+      "schema_version": "2.0.0",
+      "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+      "artifact_type": "paper2poster.experimental.svg_flow.pinned_template_selection"
+    },
+    "poster_content": {
+      "path": "../poster_content.flow.json",
+      "sha256": "964b2eb5c496a2e175cad11b20efa8842717a7c3cb67ec235ab21dc2f2a0824c",
+      "schema_version": "5.0.0",
+      "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+      "artifact_type": "paper2poster.poster_content"
+    },
+    "poster_spec": {
+      "path": "../poster_spec.flow.json",
+      "sha256": "30c75835f43f7131e3e8bf4b89de2a032ccab08ddf1a652e69fbc156f8c71241",
+      "schema_version": "3.0.0",
+      "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+      "artifact_type": "paper2poster.poster_spec"
+    },
+    "poster_assets": {
+      "path": "../poster_assets.flow.json",
+      "sha256": "1f0a0fff7d7a41cbe31aaaed1bf0833eec161171e4491d42cdb03768dd3a3711",
+      "schema_version": "1.1.0",
+      "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+      "artifact_type": "paper2poster.poster_assets"
+    },
+    "template_svg": {
+      "path": "/Users/jin/.codex/skills/paper2poster/module4/experimental/svg_flow_backend/templates/central_hero_v2/template.svg",
+      "sha256": "b2210d428646991700446e29edc85072641024544e4951876ca6e68b96cfc63e",
+      "schema_version": "2.0.0",
+      "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69"
+    },
+    "template_manifest": {
+      "path": "/Users/jin/.codex/skills/paper2poster/module4/experimental/svg_flow_backend/templates/central_hero_v2/template_manifest.json",
+      "sha256": "a061dd656032d01e4eb9e36dea5a1c9c71c6fa2b5242a14f1c16f154c5d97e12",
+      "schema_version": "1.5.0",
+      "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69"
+    }
+  },
+  "template_id": "central_hero_v2",
+  "template_version": "2.0.0",
+  "assignment_policy": {
+    "one_primary_slot_per_macro": true,
+    "descendants_stay_with_parent": true,
+    "primitive_reuse": false,
+    "visual_reuse": false,
+    "coordinates_authored": false,
+    "content_or_visual_reselection": false
+  },
+  "assignments": [
+    {
+      "assignment_id": "macro-assignment-001",
+      "macro_section_id": "poster-sec-001",
+      "target_slot_id": "overview-slot",
+      "subsection_ids": [
+        "poster-subsec-001",
+        "poster-subsec-002",
+        "poster-subsec-003"
+      ],
+      "primitive_ids": [
+        "primitive-0001",
+        "primitive-0002",
+        "primitive-0003"
+      ],
+      "visual_assignment_ids": [],
+      "visual_source_ids": [],
+      "assignment_rationale": "The manifest declares the Macro role compatible with overview-slot; its descendants remain in one parent Slot.",
+      "compatibility": {
+        "status": "compatible",
+        "macro_role_allowed": true,
+        "subsection_capacity": true,
+        "primitive_types_allowed": true,
+        "visual_capacity": true
+      },
+      "source_artifact_hashes": {
+        "poster_content_sha256": "964b2eb5c496a2e175cad11b20efa8842717a7c3cb67ec235ab21dc2f2a0824c",
+        "poster_spec_sha256": "30c75835f43f7131e3e8bf4b89de2a032ccab08ddf1a652e69fbc156f8c71241",
+        "poster_assets_sha256": "1f0a0fff7d7a41cbe31aaaed1bf0833eec161171e4491d42cdb03768dd3a3711"
+      }
+    },
+    {
+      "assignment_id": "macro-assignment-002",
+      "macro_section_id": "poster-sec-002",
+      "target_slot_id": "method-hero-slot",
+      "subsection_ids": [
+        "poster-subsec-004",
+        "poster-subsec-005",
+        "poster-subsec-006",
+        "poster-subsec-007"
+      ],
+      "primitive_ids": [
+        "primitive-0004",
+        "primitive-0005",
+        "primitive-0006",
+        "primitive-0007",
+        "primitive-0015",
+        "primitive-0016",
+        "primitive-0017"
+      ],
+      "visual_assignment_ids": [
+        "visual-assignment-fig-0001"
+      ],
+      "visual_source_ids": [
+        "fig-0001"
+      ],
+      "assignment_rationale": "The manifest declares the Macro role compatible with method-hero-slot; its descendants remain in one parent Slot.",
+      "compatibility": {
+        "status": "compatible",
+        "macro_role_allowed": true,
+        "subsection_capacity": true,
+        "primitive_types_allowed": true,
+        "visual_capacity": true
+      },
+      "source_artifact_hashes": {
+        "poster_content_sha256": "964b2eb5c496a2e175cad11b20efa8842717a7c3cb67ec235ab21dc2f2a0824c",
+        "poster_spec_sha256": "30c75835f43f7131e3e8bf4b89de2a032ccab08ddf1a652e69fbc156f8c71241",
+        "poster_assets_sha256": "1f0a0fff7d7a41cbe31aaaed1bf0833eec161171e4491d42cdb03768dd3a3711"
+      }
+    },
+    {
+      "assignment_id": "macro-assignment-003",
+      "macro_section_id": "poster-sec-003",
+      "target_slot_id": "evidence-interpretation-slot",
+      "subsection_ids": [
+        "poster-subsec-008",
+        "poster-subsec-009",
+        "poster-subsec-010"
+      ],
+      "primitive_ids": [
+        "primitive-0008",
+        "primitive-0018",
+        "primitive-0009",
+        "primitive-0010"
+      ],
+      "visual_assignment_ids": [
+        "visual-assignment-tbl-0001"
+      ],
+      "visual_source_ids": [
+        "tbl-0001"
+      ],
+      "assignment_rationale": "The manifest declares the Macro role compatible with evidence-interpretation-slot; its descendants remain in one parent Slot.",
+      "compatibility": {
+        "status": "compatible",
+        "macro_role_allowed": true,
+        "subsection_capacity": true,
+        "primitive_types_allowed": true,
+        "visual_capacity": true
+      },
+      "source_artifact_hashes": {
+        "poster_content_sha256": "964b2eb5c496a2e175cad11b20efa8842717a7c3cb67ec235ab21dc2f2a0824c",
+        "poster_spec_sha256": "30c75835f43f7131e3e8bf4b89de2a032ccab08ddf1a652e69fbc156f8c71241",
+        "poster_assets_sha256": "1f0a0fff7d7a41cbe31aaaed1bf0833eec161171e4491d42cdb03768dd3a3711"
+      }
+    },
+    {
+      "assignment_id": "macro-assignment-004",
+      "macro_section_id": "poster-sec-004",
+      "target_slot_id": "limitation-slot",
+      "subsection_ids": [
+        "poster-subsec-011",
+        "poster-subsec-012",
+        "poster-subsec-013",
+        "poster-subsec-014"
+      ],
+      "primitive_ids": [
+        "primitive-0011",
+        "primitive-0019",
+        "primitive-0020",
+        "primitive-0012",
+        "primitive-0013",
+        "primitive-0014"
+      ],
+      "visual_assignment_ids": [
+        "visual-assignment-tbl-0002"
+      ],
+      "visual_source_ids": [
+        "tbl-0002"
+      ],
+      "assignment_rationale": "The manifest declares the Macro role compatible with limitation-slot; its descendants remain in one parent Slot.",
+      "compatibility": {
+        "status": "compatible",
+        "macro_role_allowed": true,
+        "subsection_capacity": true,
+        "primitive_types_allowed": true,
+        "visual_capacity": true
+      },
+      "source_artifact_hashes": {
+        "poster_content_sha256": "964b2eb5c496a2e175cad11b20efa8842717a7c3cb67ec235ab21dc2f2a0824c",
+        "poster_spec_sha256": "30c75835f43f7131e3e8bf4b89de2a032ccab08ddf1a652e69fbc156f8c71241",
+        "poster_assets_sha256": "1f0a0fff7d7a41cbe31aaaed1bf0833eec161171e4491d42cdb03768dd3a3711"
+      }
+    }
+  ],
+  "empty_slot_ids": [
+    "analysis-slot",
+    "implication-slot",
+    "takeaway-slot"
+  ],
+  "status": "assigned",
+  "issues": []
+}

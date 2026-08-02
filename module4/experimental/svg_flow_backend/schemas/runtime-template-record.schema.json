@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://paper2poster.local/schemas/experimental/svg-flow/runtime-template-record.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["artifact_type", "schema_version", "profile", "document_id", "backend", "template", "build", "direct_inputs", "derivation", "source_invariants", "hierarchy", "header_components", "output", "warnings", "phase_boundary"],
+  "properties": {
+    "artifact_type": {"const": "paper2poster.experimental.svg_flow.runtime_template_record"},
+    "schema_version": {"const": "2.0.0"},
+    "profile": {"const": "svg_flow_hierarchical"},
+    "document_id": {"type": "string", "pattern": "^sha256:[0-9a-f]{64}$"},
+    "backend": {
+      "type": "object", "additionalProperties": false,
+      "required": ["backend_id", "backend_version", "compiler_version"],
+      "properties": {"backend_id": {"const": "experimental_svg_flow"}, "backend_version": {"type": "string"}, "compiler_version": {"type": "string"}}
+    },
+    "template": {
+      "type": "object", "additionalProperties": false,
+      "required": ["template_family", "template_id", "template_version"],
+      "properties": {"template_family": {"enum": ["central-hero", "method-heavy"]}, "template_id": {"enum": ["central_hero_v2", "method_heavy_v2"]}, "template_version": {"const": "2.0.0"}}
+    },
+    "build": {
+      "type": "object", "additionalProperties": false,
+      "required": ["build_id", "build_timestamp", "timestamp_policy", "deterministic"],
+      "properties": {"build_id": {"type": "string", "pattern": "^sha256:[0-9a-f]{64}$"}, "build_timestamp": {"type": "string"}, "timestamp_policy": {"type": "string"}, "deterministic": {"const": true}}
+    },
+    "direct_inputs": {
+      "type": "array", "minItems": 12,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["artifact_role", "path", "sha256", "schema_version", "artifact_type", "document_id"],
+        "properties": {
+          "artifact_role": {"type": "string"}, "path": {"type": "string"}, "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+          "schema_version": {"type": ["string", "null"]}, "artifact_type": {"type": ["string", "null"]}, "document_id": {"type": ["string", "null"]}
+        }
+      }
+    },
+    "derivation": {"type": "object"},
+    "source_invariants": {"type": "object"},
+    "hierarchy": {
+      "type": "object", "additionalProperties": false,
+      "required": ["object_counts", "placeholder_counts", "placeholder_records", "coverage"],
+      "properties": {
+        "object_counts": {"type": "object"}, "placeholder_counts": {"type": "object"},
+        "placeholder_records": {"type": "array", "items": {"type": "object"}}, "coverage": {"type": "object"}
+      }
+    },
+    "header_components": {"type": "object"},
+    "output": {
+      "type": "object", "additionalProperties": false,
+      "required": ["runtime_template_path", "runtime_template_sha256", "element_count", "element_id_count", "embedded_image_count", "text_node_count"],
+      "properties": {
+        "runtime_template_path": {"type": "string"}, "runtime_template_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "element_count": {"type": "integer", "minimum": 1}, "element_id_count": {"type": "integer", "minimum": 1},
+        "embedded_image_count": {"const": 0}, "text_node_count": {"const": 0}
+      }
+    },
+    "warnings": {"type": "array", "items": {"type": "object"}},
+    "phase_boundary": {"type": "object"}
+  }
+}

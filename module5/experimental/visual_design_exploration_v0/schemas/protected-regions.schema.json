@@ -1,0 +1,112 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://paper2poster.local/schemas/experimental/visual-design-v0/protected-regions.schema.json",
+  "title": "Protected Regions V0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["artifact_type", "schema_version", "profile", "document_id", "source_bundle_sha256", "canvas", "text_regions", "scientific_assets", "hierarchy", "fragments", "content_hashes", "coverage", "policy"],
+  "properties": {
+    "artifact_type": {"const": "paper2poster.experimental.protected_regions"},
+    "schema_version": {"const": "0.1.0"},
+    "profile": {"const": "visual_design_exploration_v0"},
+    "document_id": {"type": "string", "minLength": 1},
+    "source_bundle_sha256": {"$ref": "#/$defs/hash"},
+    "canvas": {"$ref": "#/$defs/bbox"},
+    "text_regions": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/textRegion"}},
+    "scientific_assets": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/asset"}},
+    "hierarchy": {"$ref": "#/$defs/hierarchy"},
+    "fragments": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/fragment"}},
+    "content_hashes": {
+      "type": "object", "additionalProperties": false,
+      "required": ["poster_content_sha256", "poster_narrative_sha256", "visible_text_set_sha256", "numeric_token_set_sha256", "asset_set_sha256"],
+      "properties": {
+        "poster_content_sha256": {"$ref": "#/$defs/hash"},
+        "poster_narrative_sha256": {"$ref": "#/$defs/hash"},
+        "visible_text_set_sha256": {"$ref": "#/$defs/hash"},
+        "numeric_token_set_sha256": {"$ref": "#/$defs/hash"},
+        "asset_set_sha256": {"$ref": "#/$defs/hash"}
+      }
+    },
+    "coverage": {
+      "type": "object", "additionalProperties": false,
+      "required": ["expected_text_blocks", "protected_text_blocks", "expected_numeric_tokens", "protected_numeric_tokens", "expected_assets", "protected_assets", "complete"],
+      "properties": {
+        "expected_text_blocks": {"type": "integer", "minimum": 1},
+        "protected_text_blocks": {"type": "integer", "minimum": 1},
+        "expected_numeric_tokens": {"type": "integer", "minimum": 0},
+        "protected_numeric_tokens": {"type": "integer", "minimum": 0},
+        "expected_assets": {"type": "integer", "minimum": 1},
+        "protected_assets": {"type": "integer", "minimum": 1},
+        "complete": {"const": true}
+      }
+    },
+    "policy": {
+      "type": "object", "additionalProperties": false,
+      "required": ["text_semantics_immutable", "numbers_immutable", "assets_immutable", "figure_aspect_ratios_immutable", "a0_canvas_immutable", "mockup_final_artifact_eligible"],
+      "properties": {
+        "text_semantics_immutable": {"const": true},
+        "numbers_immutable": {"const": true},
+        "assets_immutable": {"const": true},
+        "figure_aspect_ratios_immutable": {"const": true},
+        "a0_canvas_immutable": {"const": true},
+        "mockup_final_artifact_eligible": {"const": false}
+      }
+    }
+  },
+  "$defs": {
+    "hash": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "bbox": {
+      "type": "object", "additionalProperties": false, "required": ["x", "y", "width", "height"],
+      "properties": {"x": {"type": "number"}, "y": {"type": "number"}, "width": {"type": "number", "exclusiveMinimum": 0}, "height": {"type": "number", "exclusiveMinimum": 0}}
+    },
+    "numericToken": {
+      "type": "object", "additionalProperties": false, "required": ["token_id", "value", "value_sha256"],
+      "properties": {"token_id": {"type": "string", "minLength": 1}, "value": {"type": "string", "minLength": 1}, "value_sha256": {"$ref": "#/$defs/hash"}}
+    },
+    "textRegion": {
+      "type": "object", "additionalProperties": false,
+      "required": ["region_id", "region_type", "text_block_id", "layout_object_id", "text_role", "bbox", "visible_text_sha256", "line_count", "numeric_tokens", "content_ids", "protection"],
+      "properties": {
+        "region_id": {"type": "string", "minLength": 1},
+        "region_type": {"enum": ["title_region", "authors_region", "macro_header", "subsection_header", "text_region"]},
+        "text_block_id": {"type": "string", "minLength": 1},
+        "layout_object_id": {"type": "string", "minLength": 1},
+        "text_role": {"type": "string", "minLength": 1},
+        "bbox": {"$ref": "#/$defs/bbox"},
+        "visible_text_sha256": {"$ref": "#/$defs/hash"},
+        "line_count": {"type": "integer", "minimum": 1},
+        "numeric_tokens": {"type": "array", "items": {"$ref": "#/$defs/numericToken"}},
+        "content_ids": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+        "protection": {"enum": ["verbatim_identity", "semantic_and_numeric_identity"]}
+      }
+    },
+    "asset": {
+      "type": "object", "additionalProperties": false,
+      "required": ["source_id", "asset_type", "asset_sha256", "payload_sha256", "layout_object_id", "bbox", "pixel_width", "pixel_height", "aspect_ratio", "scientific_role", "communication_role", "section_id", "subsection_id", "fragment_id", "protection"],
+      "properties": {
+        "source_id": {"type": "string", "minLength": 1}, "asset_type": {"enum": ["figure", "table"]},
+        "asset_sha256": {"$ref": "#/$defs/hash"}, "payload_sha256": {"$ref": "#/$defs/hash"},
+        "layout_object_id": {"type": "string", "minLength": 1}, "bbox": {"$ref": "#/$defs/bbox"},
+        "pixel_width": {"type": "integer", "minimum": 1}, "pixel_height": {"type": "integer", "minimum": 1},
+        "aspect_ratio": {"type": "number", "exclusiveMinimum": 0}, "scientific_role": {"type": "string", "minLength": 1},
+        "communication_role": {"type": "string", "minLength": 1}, "section_id": {"type": "string", "minLength": 1},
+        "subsection_id": {"type": "string", "minLength": 1}, "fragment_id": {"type": "string", "minLength": 1},
+        "protection": {"const": "hash_dimensions_aspect_and_assignment"}
+      }
+    },
+    "hierarchy": {
+      "type": "object", "additionalProperties": false, "required": ["macro_sections"],
+      "properties": {"macro_sections": {"type": "array", "minItems": 1, "items": {
+        "type": "object", "additionalProperties": false, "required": ["section_id", "title_sha256", "reading_order", "subsections"],
+        "properties": {"section_id": {"type": "string"}, "title_sha256": {"$ref": "#/$defs/hash"}, "reading_order": {"type": "integer", "minimum": 1}, "subsections": {"type": "array", "items": {
+          "type": "object", "additionalProperties": false, "required": ["subsection_id", "title_sha256", "semantic_role", "primitive_ids"],
+          "properties": {"subsection_id": {"type": "string"}, "title_sha256": {"$ref": "#/$defs/hash"}, "semantic_role": {"type": "string"}, "primitive_ids": {"type": "array", "items": {"type": "string"}, "minItems": 1, "uniqueItems": true}}
+        }}}
+      }}}
+    },
+    "fragment": {
+      "type": "object", "additionalProperties": false, "required": ["fragment_id", "parent_macro_section_id", "placement_role", "target_slot_id", "subsection_ids", "visual_source_ids"],
+      "properties": {"fragment_id": {"type": "string"}, "parent_macro_section_id": {"type": "string"}, "placement_role": {"type": "string"}, "target_slot_id": {"type": "string"}, "subsection_ids": {"type": "array", "items": {"type": "string"}}, "visual_source_ids": {"type": "array", "items": {"type": "string"}}}
+    }
+  }
+}

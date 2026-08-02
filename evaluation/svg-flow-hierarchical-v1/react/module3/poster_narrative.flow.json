@@ -1,0 +1,1311 @@
+{
+  "artifact_type": "paper2poster.poster_narrative",
+  "schema_version": "4.0.0",
+  "profile": "svg_flow_hierarchical",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "source": {
+    "semantic_representation_path": "../../../baselines/svg-flow-content-rich-blue-v2-20260731T163904Z/react/semantic_representation.eval.json",
+    "semantic_representation_sha256": "de66a5b8f50645cfe7093cfe1a093ceba94da11bee21feef48cc906d80726ced",
+    "semantic_schema_version": "4.0.0",
+    "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69"
+  },
+  "provenance": {
+    "method": "agent_reasoning",
+    "module": "poster_narrative_flow_hierarchical",
+    "skill": "paper2poster",
+    "skill_version": "1.0.0",
+    "generated_at": "2026-08-01T10:38:44.875164Z"
+  },
+  "story_archetype": "problem_solution",
+  "main_message": "ReAct interleaves reasoning, actions, and observations so language-model agents can plan, gather feedback, and revise a visible trajectory; evaluated results show gains while retaining identifiable reasoning and search failures.",
+  "selected_visual_source_ids": [
+    "fig-0001",
+    "tbl-0001",
+    "tbl-0002"
+  ],
+  "macro_sections": [
+    {
+      "section_id": "poster-sec-001",
+      "macro_type": "background",
+      "merged_types": [],
+      "title_intent": "Background",
+      "purpose": "Frame the complementary failures of reasoning-only and action-only agents.",
+      "hierarchy_level": 1,
+      "reading_order": 1,
+      "importance": "essential",
+      "narrative_beat_ids": [
+        "problem",
+        "gap"
+      ],
+      "source_ids": [
+        "sec-0001-p0001",
+        "sec-0002-p0006"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [],
+      "contribution_ids": [],
+      "subsection_ids": [
+        "poster-subsec-001",
+        "poster-subsec-002",
+        "poster-subsec-003"
+      ],
+      "visual_requirement": {
+        "requirement": "none",
+        "communication_need": "Establish the problem with compact structured copy.",
+        "allowed_scientific_roles": [],
+        "allowed_communication_roles": [],
+        "preferred_source_ids": [],
+        "selected_source_ids": [],
+        "max_visuals": 0,
+        "no_visual_reason": "No selected visual is semantically necessary for this subsection."
+      }
+    },
+    {
+      "section_id": "poster-sec-002",
+      "macro_type": "method",
+      "merged_types": [],
+      "title_intent": "Method",
+      "purpose": "Explain the interleaved Thought–Act–Observation loop through the selected trajectory.",
+      "hierarchy_level": 1,
+      "reading_order": 2,
+      "importance": "essential",
+      "narrative_beat_ids": [
+        "insight",
+        "solution"
+      ],
+      "source_ids": [
+        "sec-0002-p0007",
+        "fig-0001"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0001"
+      ],
+      "subsection_ids": [
+        "poster-subsec-004",
+        "poster-subsec-005",
+        "poster-subsec-006",
+        "poster-subsec-007"
+      ],
+      "visual_requirement": {
+        "requirement": "required",
+        "communication_need": "Make the ReAct trajectory the central method visual.",
+        "allowed_scientific_roles": [
+          "key_insight"
+        ],
+        "allowed_communication_roles": [
+          "illustrate_example"
+        ],
+        "preferred_source_ids": [
+          "fig-0001"
+        ],
+        "selected_source_ids": [
+          "fig-0001"
+        ],
+        "max_visuals": 1,
+        "no_visual_reason": null
+      }
+    },
+    {
+      "section_id": "poster-sec-003",
+      "macro_type": "experiments",
+      "merged_types": [
+        "results"
+      ],
+      "title_intent": "Experiments & Results",
+      "purpose": "Present benchmark comparisons and state only what the evaluated evidence supports.",
+      "hierarchy_level": 1,
+      "reading_order": 3,
+      "importance": "essential",
+      "narrative_beat_ids": [
+        "evidence"
+      ],
+      "source_ids": [
+        "sec-0002-p0008",
+        "sec-0007-p0013",
+        "tbl-0001"
+      ],
+      "claim_ids": [
+        "clm-0002"
+      ],
+      "evidence_ids": [
+        "evd-0001",
+        "evd-0002"
+      ],
+      "contribution_ids": [
+        "con-0002"
+      ],
+      "subsection_ids": [
+        "poster-subsec-008",
+        "poster-subsec-009",
+        "poster-subsec-010"
+      ],
+      "visual_requirement": {
+        "requirement": "required",
+        "communication_need": "Show the selected HotpotQA and FEVER benchmark table.",
+        "allowed_scientific_roles": [
+          "evidence"
+        ],
+        "allowed_communication_roles": [
+          "show_evidence"
+        ],
+        "preferred_source_ids": [
+          "tbl-0001"
+        ],
+        "selected_source_ids": [
+          "tbl-0001"
+        ],
+        "max_visuals": 1,
+        "no_visual_reason": null
+      }
+    },
+    {
+      "section_id": "poster-sec-004",
+      "macro_type": "discussion",
+      "merged_types": [],
+      "title_intent": "Discussion",
+      "purpose": "Keep failure modes, correction potential, scope, and takeaway together without overstating generality.",
+      "hierarchy_level": 1,
+      "reading_order": 4,
+      "importance": "high",
+      "narrative_beat_ids": [
+        "impact"
+      ],
+      "source_ids": [
+        "sec-0010-p0001",
+        "tbl-0002"
+      ],
+      "claim_ids": [
+        "clm-0003"
+      ],
+      "evidence_ids": [
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0002"
+      ],
+      "subsection_ids": [
+        "poster-subsec-011",
+        "poster-subsec-012",
+        "poster-subsec-013",
+        "poster-subsec-014"
+      ],
+      "visual_requirement": {
+        "requirement": "required",
+        "communication_need": "Preserve the paper's human-coded failure-mode evidence.",
+        "allowed_scientific_roles": [
+          "evidence"
+        ],
+        "allowed_communication_roles": [
+          "show_evidence"
+        ],
+        "preferred_source_ids": [
+          "tbl-0002"
+        ],
+        "selected_source_ids": [
+          "tbl-0002"
+        ],
+        "max_visuals": 1,
+        "no_visual_reason": null
+      }
+    }
+  ],
+  "subsections": [
+    {
+      "subsection_id": "poster-subsec-001",
+      "parent_section_id": "poster-sec-001",
+      "semantic_role": "paper_overview",
+      "title_intent": "At a Glance",
+      "purpose": "Orient readers with separately grounded challenge, core idea, and evidence bullets.",
+      "hierarchy_level": 2,
+      "emphasis": "essential",
+      "narrative_beat_ids": [
+        "problem",
+        "insight",
+        "evidence"
+      ],
+      "source_ids": [
+        "sec-0001-p0001",
+        "sec-0002-p0006"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [],
+      "contribution_ids": [],
+      "primitive_intents": [
+        {
+          "intent_id": "primitive-intent-001",
+          "primitive_type": "bullet_list",
+          "semantic_role": "paper_overview",
+          "required": true,
+          "purpose": "Orient readers with separately grounded challenge, core idea, and evidence bullets.",
+          "grounding_mode": "claim_synthesis",
+          "source_ids": [
+            "sec-0001-p0001",
+            "sec-0002-p0006"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "evidence_ids": [],
+          "contribution_ids": []
+        }
+      ],
+      "visual_requirements": {
+        "requirement": "none",
+        "communication_need": "Orient readers with separately grounded challenge, core idea, and evidence bullets.",
+        "allowed_scientific_roles": [],
+        "allowed_communication_roles": [],
+        "preferred_source_ids": [],
+        "selected_source_ids": [],
+        "max_visuals": 0,
+        "no_visual_reason": "No selected visual is semantically necessary for this subsection."
+      }
+    },
+    {
+      "subsection_id": "poster-subsec-002",
+      "parent_section_id": "poster-sec-001",
+      "semantic_role": "problem",
+      "title_intent": "Why Existing Approaches Fail",
+      "purpose": "Contrast complementary reasoning-only and action-only failure modes.",
+      "hierarchy_level": 2,
+      "emphasis": "essential",
+      "narrative_beat_ids": [
+        "problem"
+      ],
+      "source_ids": [
+        "sec-0001-p0001",
+        "sec-0002-p0006"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [],
+      "contribution_ids": [],
+      "primitive_intents": [
+        {
+          "intent_id": "primitive-intent-002",
+          "primitive_type": "comparison",
+          "semantic_role": "problem",
+          "required": true,
+          "purpose": "Contrast complementary reasoning-only and action-only failure modes.",
+          "grounding_mode": "claim_synthesis",
+          "source_ids": [
+            "sec-0001-p0001",
+            "sec-0002-p0006"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "evidence_ids": [],
+          "contribution_ids": []
+        }
+      ],
+      "visual_requirements": {
+        "requirement": "none",
+        "communication_need": "Contrast complementary reasoning-only and action-only failure modes.",
+        "allowed_scientific_roles": [],
+        "allowed_communication_roles": [],
+        "preferred_source_ids": [],
+        "selected_source_ids": [],
+        "max_visuals": 0,
+        "no_visual_reason": "No selected visual is semantically necessary for this subsection."
+      }
+    },
+    {
+      "subsection_id": "poster-subsec-003",
+      "parent_section_id": "poster-sec-001",
+      "semantic_role": "gap",
+      "title_intent": "Core Challenge",
+      "purpose": "State the missing closed loop between deliberation and environmental feedback.",
+      "hierarchy_level": 2,
+      "emphasis": "essential",
+      "narrative_beat_ids": [
+        "gap"
+      ],
+      "source_ids": [
+        "sec-0001-p0001",
+        "sec-0002-p0006"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [],
+      "contribution_ids": [],
+      "primitive_intents": [
+        {
+          "intent_id": "primitive-intent-003",
+          "primitive_type": "bullet_list",
+          "semantic_role": "gap",
+          "required": true,
+          "purpose": "State the missing closed loop between deliberation and environmental feedback.",
+          "grounding_mode": "claim_synthesis",
+          "source_ids": [
+            "sec-0001-p0001",
+            "sec-0002-p0006"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "evidence_ids": [],
+          "contribution_ids": []
+        }
+      ],
+      "visual_requirements": {
+        "requirement": "none",
+        "communication_need": "State the missing closed loop between deliberation and environmental feedback.",
+        "allowed_scientific_roles": [],
+        "allowed_communication_roles": [],
+        "preferred_source_ids": [],
+        "selected_source_ids": [],
+        "max_visuals": 0,
+        "no_visual_reason": "No selected visual is semantically necessary for this subsection."
+      }
+    },
+    {
+      "subsection_id": "poster-subsec-004",
+      "parent_section_id": "poster-sec-002",
+      "semantic_role": "procedure",
+      "title_intent": "Reason–Act–Observe",
+      "purpose": "Represent the interaction loop as ordered steps.",
+      "hierarchy_level": 2,
+      "emphasis": "essential",
+      "narrative_beat_ids": [
+        "solution"
+      ],
+      "source_ids": [
+        "sec-0002-p0007",
+        "fig-0001"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0001"
+      ],
+      "primitive_intents": [
+        {
+          "intent_id": "primitive-intent-004",
+          "primitive_type": "numbered_steps",
+          "semantic_role": "procedure",
+          "required": true,
+          "purpose": "Represent the interaction loop as ordered steps.",
+          "grounding_mode": "claim_evidence_synthesis",
+          "source_ids": [
+            "sec-0002-p0007",
+            "fig-0001"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "evidence_ids": [
+            "evd-0003"
+          ],
+          "contribution_ids": [
+            "con-0001"
+          ]
+        }
+      ],
+      "visual_requirements": {
+        "requirement": "none",
+        "communication_need": "Represent the interaction loop as ordered steps.",
+        "allowed_scientific_roles": [],
+        "allowed_communication_roles": [],
+        "preferred_source_ids": [],
+        "selected_source_ids": [],
+        "max_visuals": 0,
+        "no_visual_reason": "No selected visual is semantically necessary for this subsection."
+      }
+    },
+    {
+      "subsection_id": "poster-subsec-005",
+      "parent_section_id": "poster-sec-002",
+      "semantic_role": "method_component",
+      "title_intent": "Interaction Loop",
+      "purpose": "Explain how context and environment state evolve across a trajectory.",
+      "hierarchy_level": 2,
+      "emphasis": "essential",
+      "narrative_beat_ids": [
+        "solution"
+      ],
+      "source_ids": [
+        "sec-0002-p0007",
+        "fig-0001"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0001"
+      ],
+      "primitive_intents": [
+        {
+          "intent_id": "primitive-intent-005",
+          "primitive_type": "bullet_list",
+          "semantic_role": "method_component",
+          "required": true,
+          "purpose": "Explain how context and environment state evolve across a trajectory.",
+          "grounding_mode": "claim_evidence_synthesis",
+          "source_ids": [
+            "sec-0002-p0007",
+            "fig-0001"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "evidence_ids": [
+            "evd-0003"
+          ],
+          "contribution_ids": [
+            "con-0001"
+          ]
+        }
+      ],
+      "visual_requirements": {
+        "requirement": "none",
+        "communication_need": "Explain how context and environment state evolve across a trajectory.",
+        "allowed_scientific_roles": [],
+        "allowed_communication_roles": [],
+        "preferred_source_ids": [],
+        "selected_source_ids": [],
+        "max_visuals": 0,
+        "no_visual_reason": "No selected visual is semantically necessary for this subsection."
+      }
+    },
+    {
+      "subsection_id": "poster-subsec-006",
+      "parent_section_id": "poster-sec-002",
+      "semantic_role": "why_it_works",
+      "title_intent": "Why Interleaving Helps",
+      "purpose": "Explain the grounded division of labor between thoughts, actions, and observations.",
+      "hierarchy_level": 2,
+      "emphasis": "essential",
+      "narrative_beat_ids": [
+        "insight"
+      ],
+      "source_ids": [
+        "sec-0002-p0007",
+        "fig-0001"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0001"
+      ],
+      "primitive_intents": [
+        {
+          "intent_id": "primitive-intent-006",
+          "primitive_type": "bullet_list",
+          "semantic_role": "why_it_works",
+          "required": true,
+          "purpose": "Explain the grounded division of labor between thoughts, actions, and observations.",
+          "grounding_mode": "claim_evidence_synthesis",
+          "source_ids": [
+            "sec-0002-p0007",
+            "fig-0001"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "evidence_ids": [
+            "evd-0003"
+          ],
+          "contribution_ids": [
+            "con-0001"
+          ]
+        }
+      ],
+      "visual_requirements": {
+        "requirement": "none",
+        "communication_need": "Explain the grounded division of labor between thoughts, actions, and observations.",
+        "allowed_scientific_roles": [],
+        "allowed_communication_roles": [],
+        "preferred_source_ids": [],
+        "selected_source_ids": [],
+        "max_visuals": 0,
+        "no_visual_reason": "No selected visual is semantically necessary for this subsection."
+      }
+    },
+    {
+      "subsection_id": "poster-subsec-007",
+      "parent_section_id": "poster-sec-002",
+      "semantic_role": "core_contribution",
+      "title_intent": "ReAct Trajectory",
+      "purpose": "Tie the method to the selected cross-domain trajectory example.",
+      "hierarchy_level": 2,
+      "emphasis": "essential",
+      "narrative_beat_ids": [
+        "insight",
+        "solution"
+      ],
+      "source_ids": [
+        "sec-0002-p0007",
+        "fig-0001"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0001"
+      ],
+      "primitive_intents": [
+        {
+          "intent_id": "primitive-intent-007",
+          "primitive_type": "example_box",
+          "semantic_role": "core_contribution",
+          "required": true,
+          "purpose": "Tie the method to the selected cross-domain trajectory example.",
+          "grounding_mode": "claim_evidence_synthesis",
+          "source_ids": [
+            "sec-0002-p0007",
+            "fig-0001"
+          ],
+          "claim_ids": [
+            "clm-0001"
+          ],
+          "evidence_ids": [
+            "evd-0003"
+          ],
+          "contribution_ids": [
+            "con-0001"
+          ]
+        }
+      ],
+      "visual_requirements": {
+        "requirement": "required",
+        "communication_need": "Tie the method to the selected cross-domain trajectory example.",
+        "allowed_scientific_roles": [
+          "key_insight"
+        ],
+        "allowed_communication_roles": [
+          "illustrate_example"
+        ],
+        "preferred_source_ids": [
+          "fig-0001"
+        ],
+        "selected_source_ids": [
+          "fig-0001"
+        ],
+        "max_visuals": 1,
+        "no_visual_reason": null
+      }
+    },
+    {
+      "subsection_id": "poster-subsec-008",
+      "parent_section_id": "poster-sec-003",
+      "semantic_role": "benchmark",
+      "title_intent": "Knowledge Tasks",
+      "purpose": "Show the selected HotpotQA and FEVER prompting comparison.",
+      "hierarchy_level": 2,
+      "emphasis": "essential",
+      "narrative_beat_ids": [
+        "evidence"
+      ],
+      "source_ids": [
+        "sec-0002-p0008",
+        "sec-0007-p0013",
+        "tbl-0001"
+      ],
+      "claim_ids": [
+        "clm-0002"
+      ],
+      "evidence_ids": [
+        "evd-0001",
+        "evd-0002"
+      ],
+      "contribution_ids": [
+        "con-0002"
+      ],
+      "primitive_intents": [
+        {
+          "intent_id": "primitive-intent-008",
+          "primitive_type": "figure",
+          "semantic_role": "benchmark",
+          "required": true,
+          "purpose": "Show the selected HotpotQA and FEVER prompting comparison.",
+          "grounding_mode": "claim_evidence_synthesis",
+          "source_ids": [
+            "sec-0002-p0008",
+            "sec-0007-p0013",
+            "tbl-0001"
+          ],
+          "claim_ids": [
+            "clm-0002"
+          ],
+          "evidence_ids": [
+            "evd-0001",
+            "evd-0002"
+          ],
+          "contribution_ids": [
+            "con-0002"
+          ]
+        }
+      ],
+      "visual_requirements": {
+        "requirement": "required",
+        "communication_need": "Show the selected HotpotQA and FEVER prompting comparison.",
+        "allowed_scientific_roles": [
+          "evidence"
+        ],
+        "allowed_communication_roles": [
+          "show_evidence"
+        ],
+        "preferred_source_ids": [
+          "tbl-0001"
+        ],
+        "selected_source_ids": [
+          "tbl-0001"
+        ],
+        "max_visuals": 1,
+        "no_visual_reason": null
+      }
+    },
+    {
+      "subsection_id": "poster-subsec-009",
+      "parent_section_id": "poster-sec-003",
+      "semantic_role": "result",
+      "title_intent": "Baseline Comparison",
+      "purpose": "Compare evaluated reasoning-only, action-only, and hybrid prompting outcomes.",
+      "hierarchy_level": 2,
+      "emphasis": "essential",
+      "narrative_beat_ids": [
+        "evidence"
+      ],
+      "source_ids": [
+        "sec-0002-p0008",
+        "sec-0007-p0013",
+        "tbl-0001"
+      ],
+      "claim_ids": [
+        "clm-0002"
+      ],
+      "evidence_ids": [
+        "evd-0001",
+        "evd-0002"
+      ],
+      "contribution_ids": [
+        "con-0002"
+      ],
+      "primitive_intents": [
+        {
+          "intent_id": "primitive-intent-009",
+          "primitive_type": "comparison",
+          "semantic_role": "result",
+          "required": true,
+          "purpose": "Compare evaluated reasoning-only, action-only, and hybrid prompting outcomes.",
+          "grounding_mode": "claim_evidence_synthesis",
+          "source_ids": [
+            "sec-0002-p0008",
+            "sec-0007-p0013",
+            "tbl-0001"
+          ],
+          "claim_ids": [
+            "clm-0002"
+          ],
+          "evidence_ids": [
+            "evd-0001",
+            "evd-0002"
+          ],
+          "contribution_ids": [
+            "con-0002"
+          ]
+        }
+      ],
+      "visual_requirements": {
+        "requirement": "none",
+        "communication_need": "Compare evaluated reasoning-only, action-only, and hybrid prompting outcomes.",
+        "allowed_scientific_roles": [],
+        "allowed_communication_roles": [],
+        "preferred_source_ids": [],
+        "selected_source_ids": [],
+        "max_visuals": 0,
+        "no_visual_reason": "No selected visual is semantically necessary for this subsection."
+      }
+    },
+    {
+      "subsection_id": "poster-subsec-010",
+      "parent_section_id": "poster-sec-003",
+      "semantic_role": "evidence_interpretation",
+      "title_intent": "What Evidence Shows",
+      "purpose": "Bound the result claim to the evaluated tasks and sample budgets.",
+      "hierarchy_level": 2,
+      "emphasis": "essential",
+      "narrative_beat_ids": [
+        "evidence"
+      ],
+      "source_ids": [
+        "sec-0002-p0008",
+        "sec-0007-p0013",
+        "tbl-0001"
+      ],
+      "claim_ids": [
+        "clm-0002"
+      ],
+      "evidence_ids": [
+        "evd-0001",
+        "evd-0002"
+      ],
+      "contribution_ids": [
+        "con-0002"
+      ],
+      "primitive_intents": [
+        {
+          "intent_id": "primitive-intent-010",
+          "primitive_type": "evidence_interpretation",
+          "semantic_role": "evidence_interpretation",
+          "required": true,
+          "purpose": "Bound the result claim to the evaluated tasks and sample budgets.",
+          "grounding_mode": "claim_evidence_synthesis",
+          "source_ids": [
+            "sec-0002-p0008",
+            "sec-0007-p0013",
+            "tbl-0001"
+          ],
+          "claim_ids": [
+            "clm-0002"
+          ],
+          "evidence_ids": [
+            "evd-0001",
+            "evd-0002"
+          ],
+          "contribution_ids": [
+            "con-0002"
+          ]
+        }
+      ],
+      "visual_requirements": {
+        "requirement": "none",
+        "communication_need": "Bound the result claim to the evaluated tasks and sample budgets.",
+        "allowed_scientific_roles": [],
+        "allowed_communication_roles": [],
+        "preferred_source_ids": [],
+        "selected_source_ids": [],
+        "max_visuals": 0,
+        "no_visual_reason": "No selected visual is semantically necessary for this subsection."
+      }
+    },
+    {
+      "subsection_id": "poster-subsec-011",
+      "parent_section_id": "poster-sec-004",
+      "semantic_role": "analysis",
+      "title_intent": "Failure Modes",
+      "purpose": "Show the selected human-coded reasoning, search, hallucination, and label-error categories.",
+      "hierarchy_level": 2,
+      "emphasis": "essential",
+      "narrative_beat_ids": [
+        "impact"
+      ],
+      "source_ids": [
+        "sec-0010-p0001",
+        "tbl-0002"
+      ],
+      "claim_ids": [
+        "clm-0003"
+      ],
+      "evidence_ids": [
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0002"
+      ],
+      "primitive_intents": [
+        {
+          "intent_id": "primitive-intent-011",
+          "primitive_type": "figure",
+          "semantic_role": "analysis",
+          "required": true,
+          "purpose": "Show the selected human-coded reasoning, search, hallucination, and label-error categories.",
+          "grounding_mode": "claim_evidence_synthesis",
+          "source_ids": [
+            "sec-0010-p0001",
+            "tbl-0002"
+          ],
+          "claim_ids": [
+            "clm-0003"
+          ],
+          "evidence_ids": [
+            "evd-0003"
+          ],
+          "contribution_ids": [
+            "con-0002"
+          ]
+        }
+      ],
+      "visual_requirements": {
+        "requirement": "required",
+        "communication_need": "Show the selected human-coded reasoning, search, hallucination, and label-error categories.",
+        "allowed_scientific_roles": [
+          "evidence"
+        ],
+        "allowed_communication_roles": [
+          "show_evidence"
+        ],
+        "preferred_source_ids": [
+          "tbl-0002"
+        ],
+        "selected_source_ids": [
+          "tbl-0002"
+        ],
+        "max_visuals": 1,
+        "no_visual_reason": null
+      }
+    },
+    {
+      "subsection_id": "poster-subsec-012",
+      "parent_section_id": "poster-sec-004",
+      "semantic_role": "practical_implication",
+      "title_intent": "Human Correction",
+      "purpose": "Explain why an inspectable trajectory creates a correction interface.",
+      "hierarchy_level": 2,
+      "emphasis": "high",
+      "narrative_beat_ids": [
+        "impact"
+      ],
+      "source_ids": [
+        "sec-0010-p0001",
+        "tbl-0002"
+      ],
+      "claim_ids": [
+        "clm-0003"
+      ],
+      "evidence_ids": [
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0002"
+      ],
+      "primitive_intents": [
+        {
+          "intent_id": "primitive-intent-012",
+          "primitive_type": "bullet_list",
+          "semantic_role": "practical_implication",
+          "required": true,
+          "purpose": "Explain why an inspectable trajectory creates a correction interface.",
+          "grounding_mode": "claim_evidence_synthesis",
+          "source_ids": [
+            "sec-0010-p0001",
+            "tbl-0002"
+          ],
+          "claim_ids": [
+            "clm-0003"
+          ],
+          "evidence_ids": [
+            "evd-0003"
+          ],
+          "contribution_ids": [
+            "con-0002"
+          ]
+        }
+      ],
+      "visual_requirements": {
+        "requirement": "none",
+        "communication_need": "Explain why an inspectable trajectory creates a correction interface.",
+        "allowed_scientific_roles": [],
+        "allowed_communication_roles": [],
+        "preferred_source_ids": [],
+        "selected_source_ids": [],
+        "max_visuals": 0,
+        "no_visual_reason": "No selected visual is semantically necessary for this subsection."
+      }
+    },
+    {
+      "subsection_id": "poster-subsec-013",
+      "parent_section_id": "poster-sec-004",
+      "semantic_role": "limitation",
+      "title_intent": "Scope & Limitations",
+      "purpose": "Preserve the retained reasoning and retrieval failures and evaluated scope.",
+      "hierarchy_level": 2,
+      "emphasis": "high",
+      "narrative_beat_ids": [
+        "evidence",
+        "impact"
+      ],
+      "source_ids": [
+        "sec-0010-p0001",
+        "tbl-0002"
+      ],
+      "claim_ids": [
+        "clm-0003"
+      ],
+      "evidence_ids": [
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0002"
+      ],
+      "primitive_intents": [
+        {
+          "intent_id": "primitive-intent-013",
+          "primitive_type": "limitation_callout",
+          "semantic_role": "limitation",
+          "required": true,
+          "purpose": "Preserve the retained reasoning and retrieval failures and evaluated scope.",
+          "grounding_mode": "claim_evidence_synthesis",
+          "source_ids": [
+            "sec-0010-p0001",
+            "tbl-0002"
+          ],
+          "claim_ids": [
+            "clm-0003"
+          ],
+          "evidence_ids": [
+            "evd-0003"
+          ],
+          "contribution_ids": [
+            "con-0002"
+          ]
+        }
+      ],
+      "visual_requirements": {
+        "requirement": "none",
+        "communication_need": "Preserve the retained reasoning and retrieval failures and evaluated scope.",
+        "allowed_scientific_roles": [],
+        "allowed_communication_roles": [],
+        "preferred_source_ids": [],
+        "selected_source_ids": [],
+        "max_visuals": 0,
+        "no_visual_reason": "No selected visual is semantically necessary for this subsection."
+      }
+    },
+    {
+      "subsection_id": "poster-subsec-014",
+      "parent_section_id": "poster-sec-004",
+      "semantic_role": "takeaway",
+      "title_intent": "Takeaway",
+      "purpose": "Close with the grounded capability and inspectability claim.",
+      "hierarchy_level": 2,
+      "emphasis": "high",
+      "narrative_beat_ids": [
+        "impact"
+      ],
+      "source_ids": [
+        "sec-0010-p0001",
+        "tbl-0002"
+      ],
+      "claim_ids": [
+        "clm-0003"
+      ],
+      "evidence_ids": [
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0002"
+      ],
+      "primitive_intents": [
+        {
+          "intent_id": "primitive-intent-014",
+          "primitive_type": "takeaway",
+          "semantic_role": "takeaway",
+          "required": true,
+          "purpose": "Close with the grounded capability and inspectability claim.",
+          "grounding_mode": "claim_evidence_synthesis",
+          "source_ids": [
+            "sec-0010-p0001",
+            "tbl-0002"
+          ],
+          "claim_ids": [
+            "clm-0003"
+          ],
+          "evidence_ids": [
+            "evd-0003"
+          ],
+          "contribution_ids": [
+            "con-0002"
+          ]
+        }
+      ],
+      "visual_requirements": {
+        "requirement": "none",
+        "communication_need": "Close with the grounded capability and inspectability claim.",
+        "allowed_scientific_roles": [],
+        "allowed_communication_roles": [],
+        "preferred_source_ids": [],
+        "selected_source_ids": [],
+        "max_visuals": 0,
+        "no_visual_reason": "No selected visual is semantically necessary for this subsection."
+      }
+    }
+  ],
+  "narrative_mappings": [
+    {
+      "beat_role": "problem",
+      "primary_subsection_id": "poster-subsec-002",
+      "supporting_subsection_ids": [
+        "poster-subsec-001"
+      ],
+      "primitive_intent_ids": [
+        "primitive-intent-001",
+        "primitive-intent-002"
+      ],
+      "visual_source_ids": [],
+      "source_ids": [
+        "sec-0001-p0001",
+        "sec-0002-p0006"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [],
+      "contribution_ids": []
+    },
+    {
+      "beat_role": "gap",
+      "primary_subsection_id": "poster-subsec-003",
+      "supporting_subsection_ids": [
+        "poster-subsec-002"
+      ],
+      "primitive_intent_ids": [
+        "primitive-intent-003"
+      ],
+      "visual_source_ids": [],
+      "source_ids": [
+        "sec-0001-p0001",
+        "sec-0002-p0006"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [],
+      "contribution_ids": []
+    },
+    {
+      "beat_role": "insight",
+      "primary_subsection_id": "poster-subsec-006",
+      "supporting_subsection_ids": [
+        "poster-subsec-007"
+      ],
+      "primitive_intent_ids": [
+        "primitive-intent-006",
+        "primitive-intent-007"
+      ],
+      "visual_source_ids": [
+        "fig-0001"
+      ],
+      "source_ids": [
+        "sec-0002-p0007",
+        "fig-0001"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0001"
+      ]
+    },
+    {
+      "beat_role": "solution",
+      "primary_subsection_id": "poster-subsec-004",
+      "supporting_subsection_ids": [
+        "poster-subsec-005",
+        "poster-subsec-007"
+      ],
+      "primitive_intent_ids": [
+        "primitive-intent-004",
+        "primitive-intent-005",
+        "primitive-intent-007"
+      ],
+      "visual_source_ids": [
+        "fig-0001"
+      ],
+      "source_ids": [
+        "sec-0002-p0007",
+        "fig-0001"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0001"
+      ]
+    },
+    {
+      "beat_role": "evidence",
+      "primary_subsection_id": "poster-subsec-008",
+      "supporting_subsection_ids": [
+        "poster-subsec-009",
+        "poster-subsec-010",
+        "poster-subsec-013"
+      ],
+      "primitive_intent_ids": [
+        "primitive-intent-008",
+        "primitive-intent-009",
+        "primitive-intent-010",
+        "primitive-intent-013"
+      ],
+      "visual_source_ids": [
+        "tbl-0001",
+        "tbl-0002"
+      ],
+      "source_ids": [
+        "sec-0002-p0008",
+        "sec-0007-p0013",
+        "tbl-0001"
+      ],
+      "claim_ids": [
+        "clm-0002"
+      ],
+      "evidence_ids": [
+        "evd-0001",
+        "evd-0002"
+      ],
+      "contribution_ids": [
+        "con-0002"
+      ]
+    },
+    {
+      "beat_role": "impact",
+      "primary_subsection_id": "poster-subsec-012",
+      "supporting_subsection_ids": [
+        "poster-subsec-011",
+        "poster-subsec-014"
+      ],
+      "primitive_intent_ids": [
+        "primitive-intent-011",
+        "primitive-intent-012",
+        "primitive-intent-014"
+      ],
+      "visual_source_ids": [
+        "tbl-0002"
+      ],
+      "source_ids": [
+        "sec-0010-p0001",
+        "tbl-0002"
+      ],
+      "claim_ids": [
+        "clm-0003"
+      ],
+      "evidence_ids": [
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0002"
+      ]
+    }
+  ],
+  "visual_assignments": [
+    {
+      "source_id": "fig-0001",
+      "section_id": "poster-sec-002",
+      "subsection_id": "poster-subsec-007",
+      "scientific_role": "key_insight",
+      "communication_role": "illustrate_example",
+      "content_intent": "Tie the method to the selected cross-domain trajectory example.",
+      "reason": "Illustrate interleaved Thought, Act, and Observation trajectories across knowledge and interactive tasks.",
+      "primary": true,
+      "source_ids": [
+        "sec-0002-p0007",
+        "fig-0001"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0001"
+      ],
+      "semantic_field_lineage": [
+        "semantic_representation#/content_elements/7"
+      ]
+    },
+    {
+      "source_id": "tbl-0001",
+      "section_id": "poster-sec-003",
+      "subsection_id": "poster-subsec-008",
+      "scientific_role": "evidence",
+      "communication_role": "show_evidence",
+      "content_intent": "Show the selected HotpotQA and FEVER prompting comparison.",
+      "reason": "Show the selected HotpotQA and FEVER prompting comparison.",
+      "primary": true,
+      "source_ids": [
+        "sec-0002-p0008",
+        "sec-0007-p0013",
+        "tbl-0001"
+      ],
+      "claim_ids": [
+        "clm-0002"
+      ],
+      "evidence_ids": [
+        "evd-0001",
+        "evd-0002"
+      ],
+      "contribution_ids": [
+        "con-0002"
+      ],
+      "semantic_field_lineage": [
+        "semantic_representation#/content_elements/12"
+      ]
+    },
+    {
+      "source_id": "tbl-0002",
+      "section_id": "poster-sec-004",
+      "subsection_id": "poster-subsec-011",
+      "scientific_role": "evidence",
+      "communication_role": "show_evidence",
+      "content_intent": "Show the selected human-coded reasoning, search, hallucination, and label-error categories.",
+      "reason": "Show the human-coded success and failure categories without reconstructing table cells.",
+      "primary": true,
+      "source_ids": [
+        "sec-0010-p0001",
+        "tbl-0002"
+      ],
+      "claim_ids": [
+        "clm-0003"
+      ],
+      "evidence_ids": [
+        "evd-0003"
+      ],
+      "contribution_ids": [
+        "con-0002"
+      ],
+      "semantic_field_lineage": [
+        "semantic_representation#/content_elements/13"
+      ]
+    }
+  ],
+  "quality": {
+    "status": "complete",
+    "input_validation": {
+      "semantic_schema_valid": true,
+      "semantic_graph_valid": true,
+      "source_checked": true,
+      "assets_checked": false,
+      "hierarchical_profile_valid": true
+    },
+    "coverage": {
+      "macro_sections": 4,
+      "subsections": 14,
+      "primitive_intents": 14,
+      "visual_assignments": 3
+    },
+    "warnings": []
+  }
+}

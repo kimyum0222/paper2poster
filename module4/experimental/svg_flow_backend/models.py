@@ -258,6 +258,7 @@ class Slot:
     max_visuals: int
     budget: TextBudget
     height_policy: HeightPolicy
+    height_policy_v2: dict[str, Any] | None
     figure_policy: FigurePolicy
     padding: float
     internal_gap: float
@@ -298,6 +299,8 @@ class Slot:
                     "empty_height": round(self.empty_height, 4),
                 }
             )
+        if self.height_policy_v2 is not None:
+            value["height_v2"] = self.height_policy_v2
         return value
 
 
@@ -345,6 +348,11 @@ class ParsedTemplate:
     surface_policy: SurfacePolicy
     content_policy: ContentPolicy
     typography_policy: TypographyPolicy
+    hierarchical_capabilities: dict[str, Any] | None
+    hierarchical_geometry: dict[str, Any] | None
+    design_tokens: dict[str, Any] | None
+    blue_family_design_contract: dict[str, Any] | None
+    slot_capacity_policy: dict[str, Any] | None
     svg_path: Path
     manifest_path: Path
     svg_sha256: str
@@ -363,8 +371,8 @@ class ParsedTemplate:
         return {column.id: column for column in self.columns}
 
     def as_dict(self) -> dict[str, Any]:
-        rich = self.manifest_schema_version == "1.5.0"
-        return {
+        rich = self.manifest_schema_version in {"1.5.0", "3.0.0"}
+        value = {
             "artifact_type": "paper2poster.experimental.svg_flow.parsed_template",
             "schema_version": RICH_SCHEMA_VERSION if rich else SCHEMA_VERSION,
             "protocol_version": PROTOCOL_VERSION,
@@ -393,3 +401,14 @@ class ParsedTemplate:
             "flow_groups": [group.as_dict() for group in self.flow_groups],
             "slots": [slot.as_dict(rich=rich) for slot in self.slots],
         }
+        if self.hierarchical_capabilities is not None:
+            value["hierarchical_capabilities"] = self.hierarchical_capabilities
+        if self.hierarchical_geometry is not None:
+            value["hierarchical_geometry"] = self.hierarchical_geometry
+        if self.design_tokens is not None:
+            value["design_tokens"] = self.design_tokens
+        if self.blue_family_design_contract is not None:
+            value["blue_family_design_contract"] = self.blue_family_design_contract
+        if self.slot_capacity_policy is not None:
+            value["slot_capacity_policy"] = self.slot_capacity_policy
+        return value

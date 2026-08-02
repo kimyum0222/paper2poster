@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://paper2poster.local/schemas/experimental/svg-flow/hierarchical-template-selection.schema.json",
+  "type": "object", "additionalProperties": false,
+  "required": ["artifact_type", "schema_version", "profile", "document_id", "source", "selected_template_id", "selected_template_version", "template_family", "migration", "quality"],
+  "properties": {
+    "artifact_type": {"const": "paper2poster.experimental.svg_flow.pinned_template_selection"}, "schema_version": {"const": "2.0.0"}, "profile": {"const": "svg_flow_hierarchical"},
+    "document_id": {"type": "string", "pattern": "^sha256:[0-9a-f]{64}$"}, "source": {"type": "object"},
+    "selected_template_id": {"enum": ["central_hero_v2", "method_heavy_v2"]}, "selected_template_version": {"const": "2.0.0"}, "template_family": {"enum": ["central-hero", "method-heavy"]},
+    "migration": {"type": "object", "additionalProperties": false, "required": ["previous_selected_template_id", "selection_changed", "scoring_executed", "selection_rationale_generated", "visual_or_content_changed"], "properties": {"previous_selected_template_id": {"enum": ["central_hero_v2", "method_heavy_v2"]}, "selection_changed": {"const": false}, "scoring_executed": {"const": false}, "selection_rationale_generated": {"const": false}, "visual_or_content_changed": {"const": false}}},
+    "quality": {"type": "object"}
+  }
+}

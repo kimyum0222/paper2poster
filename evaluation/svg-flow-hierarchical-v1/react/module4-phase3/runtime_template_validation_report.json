@@ -1,0 +1,35 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.runtime_template_validation_report",
+  "schema_version": "1.0.0",
+  "profile": "svg_flow_hierarchical",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "valid": true,
+  "checks": {
+    "record_schema_valid": true,
+    "direct_input_hashes_valid": true,
+    "runtime_xml_safe": true,
+    "source_template_invariants_preserved": true,
+    "flow_layout_geometry_exact": true,
+    "flow_text_layout_exact": true,
+    "hierarchy_complete": true,
+    "no_content_or_asset_leakage": true,
+    "legacy_patch_absent": true,
+    "phase_boundary_respected": true
+  },
+  "metrics": {
+    "runtime_sha256": "0cec9fee7b4af82c9bd5c8f6d09918872e30c0147001462d1184aa6e4753b7c4",
+    "element_count": 245,
+    "element_id_count": 228,
+    "unique_element_id_count": 228,
+    "placeholder_count": 128,
+    "embedded_image_count": 0,
+    "text_node_count": 0
+  },
+  "errors": [],
+  "warnings": [],
+  "phase_boundary": {
+    "validated_artifact": "runtime_template.svg",
+    "renderer_invoked": false,
+    "poster_outputs_validated": false
+  }
+}

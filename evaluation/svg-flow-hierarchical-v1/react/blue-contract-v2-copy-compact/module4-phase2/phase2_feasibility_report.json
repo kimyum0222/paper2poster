@@ -1,0 +1,141 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.phase2_feasibility_report",
+  "schema_version": "1.0.0",
+  "profile": "svg_flow_hierarchical",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "scope": {
+    "paper": "react",
+    "phase": 2,
+    "template_id": "central_hero_v2",
+    "terminal_artifact": "flow_text_layout.json",
+    "runtime_template_compiler_invoked": false,
+    "renderer_invoked": false,
+    "preview_invoked": false,
+    "external_api_or_network_invoked": false
+  },
+  "artifact_chain": {
+    "template_selection": {
+      "path": "template_selection.flow.json",
+      "sha256": "778fb9138b46cd378824c2c634e63df9d0adf942e9213a0ed9c1d7f202de4e29",
+      "schema_version": "2.0.0",
+      "artifact_type": "paper2poster.experimental.svg_flow.pinned_template_selection"
+    },
+    "slot_assignment": {
+      "path": "slot_assignment.flow.json",
+      "sha256": "99880281a2f5cbf1cba6fb71835cedd06010fb72acdd959f37dbf6e90afb50ee",
+      "schema_version": "4.0.0",
+      "artifact_type": "paper2poster.experimental.svg_flow.hierarchical_slot_assignment"
+    },
+    "fitted_content": {
+      "path": "fitted_poster_content.flow.json",
+      "sha256": "42ef00a32fe8cb79a63e10f0065e49e25c90f30ba7fbc97e3b4090a5d582fcbc",
+      "schema_version": "3.0.0",
+      "artifact_type": "paper2poster.experimental.svg_flow.fitted_hierarchical_content"
+    },
+    "resolved_design_tokens": {
+      "path": "resolved_design_tokens.json",
+      "sha256": "6e620012088365102b30fae401b7745180c7c0d31111a45bb8876e4ac825a429",
+      "schema_version": "2.0.0",
+      "artifact_type": "paper2poster.experimental.svg_flow.resolved_design_tokens"
+    },
+    "typography_measurement": {
+      "path": "flow_typography_measurement.json",
+      "sha256": "46cd45e222585a00cf564c15491cfd14c2008e8eb595bbc853e18632f8b7549e",
+      "schema_version": "2.0.0",
+      "artifact_type": "paper2poster.experimental.svg_flow.typography_measurement"
+    },
+    "flow_layout": {
+      "path": "flow_layout.json",
+      "sha256": "24d34f6b696707183cdcd255f51d784f118b4b7051477f7a91b2ba2f1d4e7d32",
+      "schema_version": "3.0.0",
+      "artifact_type": "paper2poster.experimental.svg_flow.hierarchical_layout"
+    },
+    "flow_text_layout": {
+      "path": "flow_text_layout.json",
+      "sha256": "0ed3eee9ce40984599192d410d516a64ad116e545fe1a67a2a3cfc3492aba90f",
+      "schema_version": "3.0.0",
+      "artifact_type": "paper2poster.experimental.svg_flow.hierarchical_text_layout"
+    }
+  },
+  "checks": {
+    "document_id_consistent": true,
+    "hash_chain_valid": true,
+    "hash_chain_issues": {
+      "template_selection": [],
+      "slot_assignment": [],
+      "fitted_content": [],
+      "resolved_design_tokens": [],
+      "typography_measurement": [],
+      "flow_layout": [],
+      "flow_text_layout": []
+    },
+    "selected_template_fixed": true,
+    "validation_reports_valid": {
+      "slot_assignment": true,
+      "fitted_projection": true,
+      "typography_measurement": true,
+      "flow_layout": false,
+      "flow_text_layout": true
+    },
+    "validation_reports_feasible": {
+      "slot_assignment": true,
+      "fitted_projection": true,
+      "typography_measurement": true,
+      "flow_layout": false,
+      "flow_text_layout": false
+    },
+    "baseline": {
+      "baseline_manifest_path": "evaluation/baselines/svg-flow-content-rich-blue-v2-20260731T163904Z/baseline_manifest.json",
+      "baseline_manifest_sha256": "3a495700912056551054a5dc56e20e6fe390ec2411e9ac833fbf805817fcd590",
+      "source_svg_checks": {
+        "react": {
+          "template_id": "central_hero_v2",
+          "path": "module4/experimental/svg_flow_backend/templates/central_hero_v2/template.svg",
+          "expected_sha256": "b2210d428646991700446e29edc85072641024544e4951876ca6e68b96cfc63e",
+          "actual_sha256": "b2210d428646991700446e29edc85072641024544e4951876ca6e68b96cfc63e",
+          "unchanged": true
+        },
+        "resnet": {
+          "template_id": "method_heavy_v2",
+          "path": "module4/experimental/svg_flow_backend/templates/method_heavy_v2/template.svg",
+          "expected_sha256": "186ac28b731fd13b70c6a1cac928a91a93c37476a6b83710d5a0d63f91e59b8a",
+          "actual_sha256": "186ac28b731fd13b70c6a1cac928a91a93c37476a6b83710d5a0d63f91e59b8a",
+          "unchanged": true
+        },
+        "llama": {
+          "template_id": "result_heavy_v2",
+          "path": "module4/experimental/svg_flow_backend/templates/result_heavy_v2/template.svg",
+          "expected_sha256": "0d8ba2d39cbd0985295242b60fe9ba7e841929e546b7bd862159a8cafed1d108",
+          "actual_sha256": "0d8ba2d39cbd0985295242b60fe9ba7e841929e546b7bd862159a8cafed1d108",
+          "unchanged": true
+        }
+      },
+      "all_source_svgs_unchanged": true
+    },
+    "forbidden_outputs_absent": true,
+    "forbidden_outputs_present": [],
+    "phase_boundary_respected": true
+  },
+  "environment": {
+    "cairosvg": {
+      "package_found": true,
+      "importable": true,
+      "error": null
+    },
+    "pillow": {
+      "package_found": true,
+      "importable": true,
+      "error": null
+    },
+    "png_or_cairo_tests_required_for_exit": false
+  },
+  "status": "failed",
+  "exit_code": 2,
+  "errors": [
+    {
+      "code": "PHASE2_GATE_FAILED",
+      "message": "One or more immutable-input, assignment, typography, layout, or placement gates failed.",
+      "severity": "error"
+    }
+  ]
+}

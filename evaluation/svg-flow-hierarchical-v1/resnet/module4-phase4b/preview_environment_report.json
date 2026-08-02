@@ -1,0 +1,22 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.hierarchical_preview_environment_report",
+  "schema_version": "1.0.0",
+  "status": "available",
+  "checked_at": "2026-08-01T08:56:28.724450Z",
+  "operating_system": "Darwin 24.2.0",
+  "architecture": "arm64",
+  "python_version": "3.11.7",
+  "cairosvg_version": "2.9.0",
+  "cairocffi_version": "1.7.1",
+  "cairo_version": "1.18.4",
+  "cairo_dynamic_library": "/opt/homebrew/opt/cairo/lib/libcairo.dylib",
+  "font_environment": {
+    "svg_font_families": [
+      "Arial Unicode MS"
+    ],
+    "fc_match": "Arial Unicode.ttf: \"Arial Unicode MS\" \"Regular\"",
+    "match_available": true
+  },
+  "output_directory_writable": true,
+  "warnings": []
+}

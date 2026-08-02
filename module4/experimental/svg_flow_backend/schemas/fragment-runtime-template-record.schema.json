@@ -1,0 +1,107 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://paper2poster.local/schemas/experimental/svg-flow/fragment-runtime-template-record.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "artifact_type", "schema_version", "profile", "document_id", "identity",
+    "template", "direct_inputs", "capacity_lineage", "hierarchy", "derivation",
+    "source_invariants", "output", "warnings", "phase_boundary"
+  ],
+  "properties": {
+    "artifact_type": {"const": "paper2poster.experimental.svg_flow.fragment_runtime_template_record"},
+    "schema_version": {"const": "3.0.0"},
+    "profile": {"const": "svg_flow_hierarchical"},
+    "document_id": {"type": "string", "pattern": "^sha256:[0-9a-f]{64}$"},
+    "identity": {
+      "type": "object", "additionalProperties": false,
+      "required": ["backend_id", "backend_version", "compiler_version", "build_id"],
+      "properties": {
+        "backend_id": {"const": "paper2poster.experimental.svg_flow.hierarchical_blue"},
+        "backend_version": {"const": "0.10.0"},
+        "compiler_version": {"const": "2.0.0"},
+        "build_id": {"type": "string", "pattern": "^sha256:[0-9a-f]{64}$"}
+      }
+    },
+    "template": {
+      "type": "object", "additionalProperties": false,
+      "required": ["template_family", "template_id", "template_version", "manifest_schema_version"],
+      "properties": {
+        "template_family": {"const": "central-hero"},
+        "template_id": {"const": "central_hero_v2"},
+        "template_version": {"const": "2.0.0"},
+        "manifest_schema_version": {"const": "3.0.0"}
+      }
+    },
+    "direct_inputs": {
+      "type": "array", "minItems": 20,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["role", "path", "sha256", "schema_version", "artifact_type", "document_id"],
+        "properties": {
+          "role": {"type": "string", "minLength": 1},
+          "path": {"type": "string", "minLength": 1},
+          "sha256": {"$ref": "#/$defs/sha256"},
+          "schema_version": {"type": ["string", "null"]},
+          "artifact_type": {"type": ["string", "null"]},
+          "document_id": {"type": ["string", "null"]}
+        }
+      }
+    },
+    "capacity_lineage": {
+      "type": "object", "additionalProperties": false,
+      "required": ["support_route_contract", "policy_id", "policy_version", "capacity_allocation_hash", "resolved_allocation_hash", "flow_groups", "warnings"],
+      "properties": {
+        "support_route_contract": {"type": "object"},
+        "policy_id": {"const": "blue_v2_slot_capacity_v2"},
+        "policy_version": {"const": "2.1.0"},
+        "capacity_allocation_hash": {"$ref": "#/$defs/sha256"},
+        "resolved_allocation_hash": {"$ref": "#/$defs/sha256"},
+        "flow_groups": {"type": "array", "minItems": 3},
+        "warnings": {"type": "array"}
+      }
+    },
+    "hierarchy": {
+      "type": "object", "additionalProperties": false,
+      "required": [
+        "logical_macro_count", "home_fragment_count", "support_fragment_count",
+        "macro_header_count", "subsection_count", "primitive_count", "visual_count",
+        "caption_count", "annotation_count", "placement_role_distribution",
+        "fragment_records", "placeholder_records", "placeholder_counts"
+      ],
+      "properties": {
+        "logical_macro_count": {"type": "integer", "minimum": 1},
+        "home_fragment_count": {"type": "integer", "minimum": 1},
+        "support_fragment_count": {"type": "integer", "minimum": 0},
+        "macro_header_count": {"type": "integer", "minimum": 1},
+        "subsection_count": {"type": "integer", "minimum": 1},
+        "primitive_count": {"type": "integer", "minimum": 1},
+        "visual_count": {"type": "integer", "minimum": 0},
+        "caption_count": {"type": "integer", "minimum": 0},
+        "annotation_count": {"type": "integer", "minimum": 0},
+        "placement_role_distribution": {"type": "object"},
+        "fragment_records": {"type": "array", "minItems": 1},
+        "placeholder_records": {"type": "array", "minItems": 1},
+        "placeholder_counts": {"type": "object"}
+      }
+    },
+    "derivation": {"type": "object"},
+    "source_invariants": {"type": "object"},
+    "output": {
+      "type": "object", "additionalProperties": false,
+      "required": ["path", "sha256", "element_count", "element_id_count", "placeholder_count", "text_element_count", "image_element_count", "data_uri_count", "generated_surface_count", "object_counts"],
+      "properties": {
+        "path": {"const": "runtime_template.svg"}, "sha256": {"$ref": "#/$defs/sha256"},
+        "element_count": {"type": "integer", "minimum": 1},
+        "element_id_count": {"type": "integer", "minimum": 1},
+        "placeholder_count": {"type": "integer", "minimum": 1},
+        "text_element_count": {"const": 0}, "image_element_count": {"const": 0},
+        "data_uri_count": {"const": 0}, "generated_surface_count": {"type": "integer", "minimum": 0},
+        "object_counts": {"type": "object"}
+      }
+    },
+    "warnings": {"type": "array"},
+    "phase_boundary": {"type": "object"}
+  },
+  "$defs": {"sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+}

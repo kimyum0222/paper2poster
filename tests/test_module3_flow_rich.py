@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from copy import deepcopy
+import json
 from pathlib import Path
 import re
 import tempfile
@@ -185,10 +186,22 @@ class Module3FlowRichTest(unittest.TestCase):
                 workspace=flow_workspace,
             )
             self.assertTrue(all(Path(path).is_file() for path in assignment_paths.values() if not path.endswith("response.json")))
+            # The Phase 7A hierarchy extension changes only the central-v2
+            # manifest hash. Adapt this temporary boundary fixture to the
+            # currently parsed manifest without rewriting the frozen legacy
+            # Flow-rich artifact.
+            assignment = deepcopy(base["assignment"])
+            manifest = TEMPLATES / "central_hero_v2" / "template_manifest.json"
+            assignment["source"]["template_manifest"].update({
+                "sha256": file_sha256(manifest),
+                "schema_version": load_json_object(manifest)["schema_version"],
+            })
+            current_assignment = root / "slot_assignment.current-manifest.flow.json"
+            current_assignment.write_text(json.dumps(assignment, indent=2) + "\n", encoding="utf-8")
             fitting_paths = prepare_fitting(
                 **common,
                 selection=profile / "artifacts" / "template_selection.flow.json",
-                assignment=profile / "artifacts" / "slot_assignment.flow.json",
+                assignment=current_assignment,
                 workspace=flow_workspace,
                 fitting_round=1,
             )
@@ -418,7 +431,8 @@ class Module3FlowRichTest(unittest.TestCase):
                 directory = TEMPLATES / template_id
                 template = parse_template(directory / "template.svg", directory / "template_manifest.json")
                 self.assertEqual(template.template_version, "2.0.0")
-                self.assertEqual(template.manifest_schema_version, "1.5.0")
+                expected_manifest_version = "3.0.0" if template_id == "central_hero_v2" else "1.5.0"
+                self.assertEqual(template.manifest_schema_version, expected_manifest_version)
                 self.assertEqual((template.canvas.width, template.canvas.height), (1189.0, 841.0))
                 self.assertIn("overview-slot", template.slot_by_id)
                 optional = [slot for slot in template.slots if slot.requirement_policy != "required" and slot.placement == "flow"]

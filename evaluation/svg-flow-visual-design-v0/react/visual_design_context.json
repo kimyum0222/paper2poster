@@ -1,0 +1,781 @@
+{
+  "artifact_type": "paper2poster.experimental.visual_design_context",
+  "schema_version": "0.1.0",
+  "profile": "visual_design_exploration_v0",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "source_bundle_sha256": "497588477eef8b9957246b7cf11274fabb1770cc45dac39729f84c2db4a3e902",
+  "protected_regions_sha256": "37a3e27f2e33c532993311f23a148e64da637db771e4c945d143e0d31ff9ecbc",
+  "inspection": {
+    "preview_path": "evaluation/svg-flow-hierarchical-v1/react/slot-capacity-v2-phase4b/poster_flow_preview.png",
+    "preview_sha256": "09bfd1c71edf5b291934f05291b550cb212ba4c631d9cb513f7d9bcd76b6fb5c",
+    "highres_preview_path": "evaluation/svg-flow-hierarchical-v1/react/slot-capacity-v2-phase4b/poster_flow_preview_highres.png",
+    "highres_preview_sha256": "b5fd41768508d7d085d8452c7e72793269599e872359f4ec1395d55a9d8d71d0",
+    "style_scaffold": {
+      "width_px": 4494,
+      "height_px": 3179,
+      "aspect_ratio": 1.4136520919,
+      "mode": "RGB",
+      "sha256": "d2b6d8241a1dbf7fe0896ca3ec83662d4910dfd277613ce9ad51d120b04323c5",
+      "path": "evaluation/svg-flow-visual-design-v0/react/poster_style_scaffold.png"
+    }
+  },
+  "paper_context": {
+    "paper_type": "agent_method_interactive_reasoning_system",
+    "story_archetype": "problem_solution",
+    "narrative_summary": "ReAct interleaves reasoning, actions, and observations so language-model agents can plan, gather feedback, and revise a visible trajectory; evaluated results show gains while retaining identifiable reasoning and search failures.",
+    "narrative_summary_sha256": "fa73ff0a854b41099a9d0faed9256a7ad2e97e1e6f12bb12a00d67c85cf59157",
+    "hero_and_evidence_roles": {
+      "hero": [
+        {
+          "fragment_id": "fragment-poster-sec-002-hero-method-hero-slot",
+          "section_id": "poster-sec-002",
+          "visual_source_ids": [
+            "fig-0001"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "fragment_id": "fragment-poster-sec-003-evidence-evidence-interpretation-slot",
+          "section_id": "poster-sec-003",
+          "visual_source_ids": [
+            "tbl-0001"
+          ]
+        }
+      ]
+    }
+  },
+  "template_context": {
+    "template_id": "central_hero_v2",
+    "template_version": "2.0.0",
+    "source_template_sha256": "b2210d428646991700446e29edc85072641024544e4951876ca6e68b96cfc63e",
+    "canvas": {
+      "width": 1189.0,
+      "height": 841.0
+    },
+    "object_counts": {
+      "Canvas": 1,
+      "Column": 3,
+      "TemplateSlot": 8,
+      "Header": 1,
+      "TextRegion": 51,
+      "MacroSection": 4,
+      "MacroHeader": 4,
+      "MacroBody": 6,
+      "Subsection": 14,
+      "SubsectionHeader": 14,
+      "Primitive": 20,
+      "ComparisonItem": 4,
+      "Visual": 3,
+      "Caption": 3,
+      "Annotation": 2,
+      "FigureBundle": 3,
+      "ExampleBox": 1,
+      "MacroSectionFragment": 2
+    }
+  },
+  "component_catalog": [
+    {
+      "component_id": "fig-0001",
+      "component_kind": "scientific_asset"
+    },
+    {
+      "component_id": "fragment-poster-sec-001-home-overview-slot",
+      "component_kind": "fragment"
+    },
+    {
+      "component_id": "fragment-poster-sec-002-hero-method-hero-slot",
+      "component_kind": "fragment"
+    },
+    {
+      "component_id": "fragment-poster-sec-002-supporting-implication-slot",
+      "component_kind": "fragment"
+    },
+    {
+      "component_id": "fragment-poster-sec-003-evidence-evidence-interpretation-slot",
+      "component_kind": "fragment"
+    },
+    {
+      "component_id": "fragment-poster-sec-004-closing-takeaway-slot",
+      "component_kind": "fragment"
+    },
+    {
+      "component_id": "fragment-poster-sec-004-home-limitation-slot",
+      "component_kind": "fragment"
+    },
+    {
+      "component_id": "poster-sec-001",
+      "component_kind": "macro_section"
+    },
+    {
+      "component_id": "poster-sec-002",
+      "component_kind": "macro_section"
+    },
+    {
+      "component_id": "poster-sec-003",
+      "component_kind": "macro_section"
+    },
+    {
+      "component_id": "poster-sec-004",
+      "component_kind": "macro_section"
+    },
+    {
+      "component_id": "poster-subsec-001",
+      "component_kind": "subsection"
+    },
+    {
+      "component_id": "poster-subsec-002",
+      "component_kind": "subsection"
+    },
+    {
+      "component_id": "poster-subsec-003",
+      "component_kind": "subsection"
+    },
+    {
+      "component_id": "poster-subsec-004",
+      "component_kind": "subsection"
+    },
+    {
+      "component_id": "poster-subsec-005",
+      "component_kind": "subsection"
+    },
+    {
+      "component_id": "poster-subsec-006",
+      "component_kind": "subsection"
+    },
+    {
+      "component_id": "poster-subsec-007",
+      "component_kind": "subsection"
+    },
+    {
+      "component_id": "poster-subsec-008",
+      "component_kind": "subsection"
+    },
+    {
+      "component_id": "poster-subsec-009",
+      "component_kind": "subsection"
+    },
+    {
+      "component_id": "poster-subsec-010",
+      "component_kind": "subsection"
+    },
+    {
+      "component_id": "poster-subsec-011",
+      "component_kind": "subsection"
+    },
+    {
+      "component_id": "poster-subsec-012",
+      "component_kind": "subsection"
+    },
+    {
+      "component_id": "poster-subsec-013",
+      "component_kind": "subsection"
+    },
+    {
+      "component_id": "poster-subsec-014",
+      "component_kind": "subsection"
+    },
+    {
+      "component_id": "primitive-0001",
+      "component_kind": "primitive"
+    },
+    {
+      "component_id": "primitive-0002",
+      "component_kind": "primitive"
+    },
+    {
+      "component_id": "primitive-0003",
+      "component_kind": "primitive"
+    },
+    {
+      "component_id": "primitive-0004",
+      "component_kind": "primitive"
+    },
+    {
+      "component_id": "primitive-0005",
+      "component_kind": "primitive"
+    },
+    {
+      "component_id": "primitive-0006",
+      "component_kind": "primitive"
+    },
+    {
+      "component_id": "primitive-0007",
+      "component_kind": "primitive"
+    },
+    {
+      "component_id": "primitive-0008",
+      "component_kind": "primitive"
+    },
+    {
+      "component_id": "primitive-0009",
+      "component_kind": "primitive"
+    },
+    {
+      "component_id": "primitive-0010",
+      "component_kind": "primitive"
+    },
+    {
+      "component_id": "primitive-0011",
+      "component_kind": "primitive"
+    },
+    {
+      "component_id": "primitive-0012",
+      "component_kind": "primitive"
+    },
+    {
+      "component_id": "primitive-0013",
+      "component_kind": "primitive"
+    },
+    {
+      "component_id": "primitive-0014",
+      "component_kind": "primitive"
+    },
+    {
+      "component_id": "primitive-0015",
+      "component_kind": "primitive"
+    },
+    {
+      "component_id": "primitive-0016",
+      "component_kind": "primitive"
+    },
+    {
+      "component_id": "primitive-0017",
+      "component_kind": "primitive"
+    },
+    {
+      "component_id": "primitive-0018",
+      "component_kind": "primitive"
+    },
+    {
+      "component_id": "primitive-0019",
+      "component_kind": "primitive"
+    },
+    {
+      "component_id": "primitive-0020",
+      "component_kind": "primitive"
+    },
+    {
+      "component_id": "protected-text-001",
+      "component_kind": "title_region"
+    },
+    {
+      "component_id": "protected-text-002",
+      "component_kind": "authors_region"
+    },
+    {
+      "component_id": "protected-text-003",
+      "component_kind": "macro_header"
+    },
+    {
+      "component_id": "protected-text-004",
+      "component_kind": "macro_header"
+    },
+    {
+      "component_id": "protected-text-005",
+      "component_kind": "macro_header"
+    },
+    {
+      "component_id": "protected-text-006",
+      "component_kind": "macro_header"
+    },
+    {
+      "component_id": "protected-text-007",
+      "component_kind": "subsection_header"
+    },
+    {
+      "component_id": "protected-text-008",
+      "component_kind": "text_region"
+    },
+    {
+      "component_id": "protected-text-009",
+      "component_kind": "text_region"
+    },
+    {
+      "component_id": "protected-text-010",
+      "component_kind": "text_region"
+    },
+    {
+      "component_id": "protected-text-011",
+      "component_kind": "subsection_header"
+    },
+    {
+      "component_id": "protected-text-012",
+      "component_kind": "text_region"
+    },
+    {
+      "component_id": "protected-text-013",
+      "component_kind": "text_region"
+    },
+    {
+      "component_id": "protected-text-014",
+      "component_kind": "text_region"
+    },
+    {
+      "component_id": "protected-text-015",
+      "component_kind": "text_region"
+    },
+    {
+      "component_id": "protected-text-016",
+      "component_kind": "subsection_header"
+    },
+    {
+      "component_id": "protected-text-017",
+      "component_kind": "text_region"
+    },
+    {
+      "component_id": "protected-text-018",
+      "component_kind": "text_region"
+    },
+    {
+      "component_id": "protected-text-019",
+      "component_kind": "subsection_header"
+    },
+    {
+      "component_id": "protected-text-020",
+      "component_kind": "text_region"
+    },
+    {
+      "component_id": "protected-text-021",
+      "component_kind": "text_region"
+    },
+    {
+      "component_id": "protected-text-022",
+      "component_kind": "text_region"
+    },
+    {
+      "component_id": "protected-text-023",
+      "component_kind": "subsection_header"
+    },
+    {
+      "component_id": "protected-text-024",
+      "component_kind": "text_region"
+    },
+    {
+      "component_id": "protected-text-025",
+      "component_kind": "text_region"
+    },
+    {
+      "component_id": "protected-text-026",
+      "component_kind": "subsection_header"
+    },
+    {
+      "component_id": "protected-text-027",
+      "component_kind": "text_region"
+    },
+    {
+      "component_id": "protected-text-028",
+      "component_kind": "text_region"
+    },
+    {
+      "component_id": "protected-text-029",
+      "component_kind": "text_region"
+    },
+    {
+      "component_id": "protected-text-030",
+      "component_kind": "text_region"
+    },
+    {
+      "component_id": "protected-text-031",
+      "component_kind": "text_region"
+    },
+    {
+      "component_id": "protected-text-032",
+      "component_kind": "subsection_header"
+    },
+    {
+      "component_id": "protected-text-033",
+      "component_kind": "text_region"
+    },
+    {
+      "component_id": "protected-text-034",
+      "component_kind": "text_region"
+    },
+    {
+      "component_id": "protected-text-035",
+      "component_kind": "subsection_header"
+    },
+    {
+      "component_id": "protected-text-036",
+      "component_kind": "text_region"
+    },
+    {
+      "component_id": "protected-text-037",
+      "component_kind": "subsection_header"
+    },
+    {
+      "component_id": "protected-text-038",
+      "component_kind": "text_region"
+    },
+    {
+      "component_id": "protected-text-039",
+      "component_kind": "text_region"
+    },
+    {
+      "component_id": "protected-text-040",
+      "component_kind": "text_region"
+    },
+    {
+      "component_id": "protected-text-041",
+      "component_kind": "text_region"
+    },
+    {
+      "component_id": "protected-text-042",
+      "component_kind": "subsection_header"
+    },
+    {
+      "component_id": "protected-text-043",
+      "component_kind": "text_region"
+    },
+    {
+      "component_id": "protected-text-044",
+      "component_kind": "text_region"
+    },
+    {
+      "component_id": "protected-text-045",
+      "component_kind": "text_region"
+    },
+    {
+      "component_id": "protected-text-046",
+      "component_kind": "subsection_header"
+    },
+    {
+      "component_id": "protected-text-047",
+      "component_kind": "text_region"
+    },
+    {
+      "component_id": "protected-text-048",
+      "component_kind": "text_region"
+    },
+    {
+      "component_id": "protected-text-049",
+      "component_kind": "subsection_header"
+    },
+    {
+      "component_id": "protected-text-050",
+      "component_kind": "text_region"
+    },
+    {
+      "component_id": "protected-text-051",
+      "component_kind": "text_region"
+    },
+    {
+      "component_id": "protected-text-052",
+      "component_kind": "subsection_header"
+    },
+    {
+      "component_id": "protected-text-053",
+      "component_kind": "text_region"
+    },
+    {
+      "component_id": "protected-text-054",
+      "component_kind": "text_region"
+    },
+    {
+      "component_id": "protected-text-055",
+      "component_kind": "subsection_header"
+    },
+    {
+      "component_id": "protected-text-056",
+      "component_kind": "text_region"
+    },
+    {
+      "component_id": "tbl-0001",
+      "component_kind": "scientific_asset"
+    },
+    {
+      "component_id": "tbl-0002",
+      "component_kind": "scientific_asset"
+    },
+    {
+      "component_id": "text-measure-header-authors",
+      "component_kind": "text_block"
+    },
+    {
+      "component_id": "text-measure-header-title",
+      "component_kind": "text_block"
+    },
+    {
+      "component_id": "text-measure-macro-poster-sec-001",
+      "component_kind": "text_block"
+    },
+    {
+      "component_id": "text-measure-macro-poster-sec-002",
+      "component_kind": "text_block"
+    },
+    {
+      "component_id": "text-measure-macro-poster-sec-003",
+      "component_kind": "text_block"
+    },
+    {
+      "component_id": "text-measure-macro-poster-sec-004",
+      "component_kind": "text_block"
+    },
+    {
+      "component_id": "text-measure-primitive-0001-01",
+      "component_kind": "text_block"
+    },
+    {
+      "component_id": "text-measure-primitive-0001-02",
+      "component_kind": "text_block"
+    },
+    {
+      "component_id": "text-measure-primitive-0001-03",
+      "component_kind": "text_block"
+    },
+    {
+      "component_id": "text-measure-primitive-0002-01",
+      "component_kind": "text_block"
+    },
+    {
+      "component_id": "text-measure-primitive-0002-02",
+      "component_kind": "text_block"
+    },
+    {
+      "component_id": "text-measure-primitive-0002-03",
+      "component_kind": "text_block"
+    },
+    {
+      "component_id": "text-measure-primitive-0002-04",
+      "component_kind": "text_block"
+    },
+    {
+      "component_id": "text-measure-primitive-0003-01",
+      "component_kind": "text_block"
+    },
+    {
+      "component_id": "text-measure-primitive-0003-02",
+      "component_kind": "text_block"
+    },
+    {
+      "component_id": "text-measure-primitive-0004-01",
+      "component_kind": "text_block"
+    },
+    {
+      "component_id": "text-measure-primitive-0004-02",
+      "component_kind": "text_block"
+    },
+    {
+      "component_id": "text-measure-primitive-0004-03",
+      "component_kind": "text_block"
+    },
+    {
+      "component_id": "text-measure-primitive-0005-01",
+      "component_kind": "text_block"
+    },
+    {
+      "component_id": "text-measure-primitive-0005-02",
+      "component_kind": "text_block"
+    },
+    {
+      "component_id": "text-measure-primitive-0006-01",
+      "component_kind": "text_block"
+    },
+    {
+      "component_id": "text-measure-primitive-0006-02",
+      "component_kind": "text_block"
+    },
+    {
+      "component_id": "text-measure-primitive-0007-01",
+      "component_kind": "text_block"
+    },
+    {
+      "component_id": "text-measure-primitive-0007-02",
+      "component_kind": "text_block"
+    },
+    {
+      "component_id": "text-measure-primitive-0007-03",
+      "component_kind": "text_block"
+    },
+    {
+      "component_id": "text-measure-primitive-0009-01",
+      "component_kind": "text_block"
+    },
+    {
+      "component_id": "text-measure-primitive-0009-02",
+      "component_kind": "text_block"
+    },
+    {
+      "component_id": "text-measure-primitive-0009-03",
+      "component_kind": "text_block"
+    },
+    {
+      "component_id": "text-measure-primitive-0009-04",
+      "component_kind": "text_block"
+    },
+    {
+      "component_id": "text-measure-primitive-0010-01",
+      "component_kind": "text_block"
+    },
+    {
+      "component_id": "text-measure-primitive-0010-02",
+      "component_kind": "text_block"
+    },
+    {
+      "component_id": "text-measure-primitive-0010-03",
+      "component_kind": "text_block"
+    },
+    {
+      "component_id": "text-measure-primitive-0012-01",
+      "component_kind": "text_block"
+    },
+    {
+      "component_id": "text-measure-primitive-0012-02",
+      "component_kind": "text_block"
+    },
+    {
+      "component_id": "text-measure-primitive-0013-01",
+      "component_kind": "text_block"
+    },
+    {
+      "component_id": "text-measure-primitive-0013-02",
+      "component_kind": "text_block"
+    },
+    {
+      "component_id": "text-measure-primitive-0014-01",
+      "component_kind": "text_block"
+    },
+    {
+      "component_id": "text-measure-primitive-0016-01",
+      "component_kind": "text_block"
+    },
+    {
+      "component_id": "text-measure-primitive-0017-01",
+      "component_kind": "text_block"
+    },
+    {
+      "component_id": "text-measure-primitive-0018-01",
+      "component_kind": "text_block"
+    },
+    {
+      "component_id": "text-measure-primitive-0019-01",
+      "component_kind": "text_block"
+    },
+    {
+      "component_id": "text-measure-primitive-0020-01",
+      "component_kind": "text_block"
+    },
+    {
+      "component_id": "text-measure-subsection-poster-subsec-001",
+      "component_kind": "text_block"
+    },
+    {
+      "component_id": "text-measure-subsection-poster-subsec-002",
+      "component_kind": "text_block"
+    },
+    {
+      "component_id": "text-measure-subsection-poster-subsec-003",
+      "component_kind": "text_block"
+    },
+    {
+      "component_id": "text-measure-subsection-poster-subsec-004",
+      "component_kind": "text_block"
+    },
+    {
+      "component_id": "text-measure-subsection-poster-subsec-005",
+      "component_kind": "text_block"
+    },
+    {
+      "component_id": "text-measure-subsection-poster-subsec-006",
+      "component_kind": "text_block"
+    },
+    {
+      "component_id": "text-measure-subsection-poster-subsec-007",
+      "component_kind": "text_block"
+    },
+    {
+      "component_id": "text-measure-subsection-poster-subsec-008",
+      "component_kind": "text_block"
+    },
+    {
+      "component_id": "text-measure-subsection-poster-subsec-009",
+      "component_kind": "text_block"
+    },
+    {
+      "component_id": "text-measure-subsection-poster-subsec-010",
+      "component_kind": "text_block"
+    },
+    {
+      "component_id": "text-measure-subsection-poster-subsec-011",
+      "component_kind": "text_block"
+    },
+    {
+      "component_id": "text-measure-subsection-poster-subsec-012",
+      "component_kind": "text_block"
+    },
+    {
+      "component_id": "text-measure-subsection-poster-subsec-013",
+      "component_kind": "text_block"
+    },
+    {
+      "component_id": "text-measure-subsection-poster-subsec-014",
+      "component_kind": "text_block"
+    },
+    {
+      "component_id": "visual-primitive-0008",
+      "component_kind": "visual_region"
+    },
+    {
+      "component_id": "visual-primitive-0011",
+      "component_kind": "visual_region"
+    },
+    {
+      "component_id": "visual-primitive-0015",
+      "component_kind": "visual_region"
+    }
+  ],
+  "critique_contract": {
+    "dimensions": [
+      "visual_hierarchy",
+      "reading_flow",
+      "density",
+      "balance",
+      "typography",
+      "figure_prominence",
+      "result_salience",
+      "professional_appearance",
+      "template_fit",
+      "support_fragment_coherence"
+    ],
+    "separate_fields": [
+      "observation",
+      "diagnosis",
+      "recommendation",
+      "uncertainty"
+    ],
+    "scientific_correctness_out_of_scope": true
+  },
+  "exploration_contract": {
+    "levels": [
+      "conservative",
+      "editorial",
+      "exploratory"
+    ],
+    "allowed": [
+      "visual hierarchy",
+      "color rhythm",
+      "section surfaces",
+      "whitespace",
+      "spacing",
+      "hero emphasis",
+      "key-result emphasis",
+      "reading-path cues",
+      "subsection presentation",
+      "comparison style"
+    ],
+    "forbidden": [
+      "scientific copy rewrite",
+      "number changes",
+      "scientific figure redraw as final asset",
+      "direct SVG edit",
+      "coordinate patch",
+      "mockup as final poster"
+    ]
+  },
+  "content_safety": {
+    "scaffold_body_text_replaced_by_neutral_bars": true,
+    "scaffold_scientific_pixels_replaced_by_source_id_placeholders": true,
+    "scientific_numeric_values_exposed_in_scaffold": false,
+    "placeholder_source_ids_exposed": true
+  }
+}

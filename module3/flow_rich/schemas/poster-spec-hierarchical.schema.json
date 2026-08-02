@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://paper2poster.local/schemas/module3/poster-spec-hierarchical.schema.json",
+  "title": "Paper2Poster hierarchical content specification",
+  "type": "object", "additionalProperties": false,
+  "required": ["artifact_type", "schema_version", "profile", "document_id", "source", "provenance", "selected_template_id", "selection_policy", "reading_order", "macro_sections", "visual_assignments", "fitted_content_contract", "quality"],
+  "properties": {
+    "artifact_type": {"const": "paper2poster.poster_spec"}, "schema_version": {"const": "3.0.0"}, "profile": {"const": "svg_flow_hierarchical"},
+    "document_id": {"type": "string", "pattern": "^sha256:[0-9a-f]{64}$"},
+    "source": {"type": "object"}, "provenance": {"type": "object"},
+    "selected_template_id": {"type": "string", "minLength": 1}, "selection_policy": {"const": "locked_input_not_executed"},
+    "reading_order": {"type": "array", "minItems": 4, "uniqueItems": true, "items": {"type": "string", "pattern": "^poster-sec-[0-9]{3}$"}},
+    "macro_sections": {"type": "array", "minItems": 4, "maxItems": 7, "items": {"type": "object", "additionalProperties": false, "required": ["section_id", "subsection_ids", "primitive_ids", "visual_source_ids"], "properties": {"section_id": {"type": "string", "pattern": "^poster-sec-[0-9]{3}$"}, "subsection_ids": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string", "pattern": "^poster-subsec-[0-9]{3}$"}}, "primitive_ids": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string", "pattern": "^primitive-[0-9]{4}$"}}, "visual_source_ids": {"type": "array", "uniqueItems": true, "items": {"type": "string", "pattern": "^(fig|tbl)-[0-9]{4}$"}}}}},
+    "visual_assignments": {"type": "array", "minItems": 1, "items": {"type": "object"}},
+    "fitted_content_contract": {"type": "object", "additionalProperties": false, "required": ["future_schema_version", "authoring_allowed", "lossless_budget_projection_only", "may_merge_primitives", "may_change_visual_assignment", "may_change_intent_ownership", "may_change_scientific_semantics"], "properties": {"future_schema_version": {"const": "3.0.0"}, "authoring_allowed": {"const": false}, "lossless_budget_projection_only": {"const": true}, "may_merge_primitives": {"const": false}, "may_change_visual_assignment": {"const": false}, "may_change_intent_ownership": {"const": false}, "may_change_scientific_semantics": {"const": false}}},
+    "quality": {"type": "object"}
+  }
+}

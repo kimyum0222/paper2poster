@@ -1,0 +1,90 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.visual_design_baseline",
+  "schema_version": "1.0.0",
+  "baseline_id": "react-visual-design-baseline-v0",
+  "status": "frozen",
+  "frozen_at": "2026-08-02T10:57:08.810891Z",
+  "immutability_policy": "hash_locked_read_only_baseline",
+  "source_phase": "4B-1",
+  "source_artifacts": [
+    {
+      "role": "poster_flow.svg",
+      "path": "evaluation/svg-flow-hierarchical-v1/react/slot-capacity-v2-phase4a/poster_flow.svg",
+      "sha256": "c4daabbbab68808b8a8eb511f43b5a2e7fad4d94de24405cd467b6547505b22d"
+    },
+    {
+      "role": "flow_render_manifest.json",
+      "path": "evaluation/svg-flow-hierarchical-v1/react/slot-capacity-v2-phase4a/flow_render_manifest.json",
+      "sha256": "5ee4deb939262f548327fc2823508d13398cc644f528738b6ccf3e40b6d265b0"
+    },
+    {
+      "role": "flow_render_report.json",
+      "path": "evaluation/svg-flow-hierarchical-v1/react/slot-capacity-v2-phase4a/flow_render_report.json",
+      "sha256": "abe3eb76ae80d3765a46da85a6859e2ad527c103c0c31d7e83da0a680d9f3f3f"
+    },
+    {
+      "role": "phase4a_v2_summary.md",
+      "path": "evaluation/svg-flow-hierarchical-v1/react/slot-capacity-v2-phase4a/phase4a_v2_summary.md",
+      "sha256": "1d38291ea4e79082873492375d24daa1e8a652488232241c62011619f15ab9c3"
+    },
+    {
+      "role": "poster_flow_preview.png",
+      "path": "evaluation/svg-flow-hierarchical-v1/react/slot-capacity-v2-phase4b/poster_flow_preview.png",
+      "sha256": "09bfd1c71edf5b291934f05291b550cb212ba4c631d9cb513f7d9bcd76b6fb5c"
+    },
+    {
+      "role": "poster_flow_preview_highres.png",
+      "path": "evaluation/svg-flow-hierarchical-v1/react/slot-capacity-v2-phase4b/poster_flow_preview_highres.png",
+      "sha256": "b5fd41768508d7d085d8452c7e72793269599e872359f4ec1395d55a9d8d71d0"
+    },
+    {
+      "role": "preview_manifest.json",
+      "path": "evaluation/svg-flow-hierarchical-v1/react/slot-capacity-v2-phase4b/preview_manifest.json",
+      "sha256": "15fcae0b2eb3189f710b9aaf3921311ec16d5e6afb18e21df9dffa0a98092d7d"
+    },
+    {
+      "role": "preview_environment_report.json",
+      "path": "evaluation/svg-flow-hierarchical-v1/react/slot-capacity-v2-phase4b/preview_environment_report.json",
+      "sha256": "f6273a2ac5e3da8d20320d9094e70b1f7d755c456626e6fb683d09c05a8eb871"
+    },
+    {
+      "role": "preview_validation_report.json",
+      "path": "evaluation/svg-flow-hierarchical-v1/react/slot-capacity-v2-phase4b/preview_validation_report.json",
+      "sha256": "1827fad7532c251c253a33b953ed00f8ba0b02524acf7052c9d4a39fce5bdbdb"
+    }
+  ],
+  "frozen_files": [
+    {
+      "role": "poster_flow.svg",
+      "path": "poster_flow.svg",
+      "sha256": "c4daabbbab68808b8a8eb511f43b5a2e7fad4d94de24405cd467b6547505b22d",
+      "source_sha256": "c4daabbbab68808b8a8eb511f43b5a2e7fad4d94de24405cd467b6547505b22d",
+      "bytes_identical_to_source": true
+    },
+    {
+      "role": "poster_flow_preview.png",
+      "path": "poster_flow_preview.png",
+      "sha256": "09bfd1c71edf5b291934f05291b550cb212ba4c631d9cb513f7d9bcd76b6fb5c",
+      "source_sha256": "09bfd1c71edf5b291934f05291b550cb212ba4c631d9cb513f7d9bcd76b6fb5c",
+      "bytes_identical_to_source": true
+    },
+    {
+      "role": "poster_flow_preview_highres.png",
+      "path": "poster_flow_preview_highres.png",
+      "sha256": "b5fd41768508d7d085d8452c7e72793269599e872359f4ec1395d55a9d8d71d0",
+      "source_sha256": "b5fd41768508d7d085d8452c7e72793269599e872359f4ec1395d55a9d8d71d0",
+      "bytes_identical_to_source": true
+    }
+  ],
+  "verification": {
+    "all_source_hashes_recorded": true,
+    "all_frozen_files_match_sources": true,
+    "phase4a_report_status": "passed",
+    "preview_validation_status": "passed"
+  },
+  "phase_boundary": {
+    "visual_critic_invoked": false,
+    "mockup_generated": false,
+    "module5_invoked": false
+  }
+}

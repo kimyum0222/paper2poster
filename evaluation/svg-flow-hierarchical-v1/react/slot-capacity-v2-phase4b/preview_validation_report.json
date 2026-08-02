@@ -1,0 +1,108 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.hierarchical_preview_validation_report",
+  "schema_version": "1.0.0",
+  "status": "passed",
+  "valid": true,
+  "validated_at": "2026-08-02T10:57:08.793038Z",
+  "source_svg_sha256": "c4daabbbab68808b8a8eb511f43b5a2e7fad4d94de24405cd467b6547505b22d",
+  "preview_manifest_sha256": "15fcae0b2eb3189f710b9aaf3921311ec16d5e6afb18e21df9dffa0a98092d7d",
+  "checks": {
+    "phase4a_passed": true,
+    "source_hash_matches_manifest": true,
+    "source_unchanged": true,
+    "normal_png_signature": true,
+    "highres_png_signature": true,
+    "normal_dimensions": true,
+    "highres_dimensions": true,
+    "aspect_ratio_preserved": true,
+    "canvas_not_cropped": true,
+    "images_non_blank": true,
+    "same_environment_determinism": true,
+    "warnings_transmitted": true,
+    "phase_boundary_respected": true
+  },
+  "determinism_scope": "same_environment_byte_deterministic; cross_environment_not_asserted",
+  "warnings": [
+    {
+      "code": "SLOT_SOFT_MAX_EXCEEDED",
+      "slot_id": "evidence-interpretation-slot",
+      "soft_overflow": 53.6149
+    },
+    {
+      "code": "SLOT_GROWTH_ALLOCATED",
+      "slot_id": "evidence-interpretation-slot",
+      "growth": 203.6149
+    },
+    {
+      "code": "SLOT_GROWTH_ALLOCATED",
+      "slot_id": "limitation-slot",
+      "growth": 218.1342
+    },
+    {
+      "code": "SLOT_SOFT_MAX_EXCEEDED",
+      "slot_id": "method-hero-slot",
+      "soft_overflow": 24.4249
+    },
+    {
+      "code": "SLOT_GROWTH_ALLOCATED",
+      "slot_id": "method-hero-slot",
+      "growth": 329.4249
+    },
+    {
+      "code": "SLOT_SOFT_MAX_EXCEEDED",
+      "slot_id": "overview-slot",
+      "soft_overflow": 36.6444
+    },
+    {
+      "code": "SLOT_GROWTH_ALLOCATED",
+      "slot_id": "overview-slot",
+      "growth": 86.6444
+    },
+    {
+      "code": "SUPPORT_FRAGMENT_ALLOCATED",
+      "subsection_id": "poster-subsec-005",
+      "slot_id": "implication-slot",
+      "route_id": "method-text-to-right-support",
+      "move_cost": 20,
+      "cross_flow": true,
+      "route_contract_sha256": "b8679a382cc56a32c2db03c320c8d9a9c7fd488006d68516c925c86524c8b8fe",
+      "destination_placement_role": "supporting",
+      "target_slot_capacity_role": "support",
+      "placement_role_derivation_source": "manifest_route.destination_placement_role"
+    },
+    {
+      "code": "SUPPORT_FRAGMENT_ALLOCATED",
+      "subsection_id": "poster-subsec-014",
+      "slot_id": "takeaway-slot",
+      "route_id": "closing-text-to-right-support",
+      "move_cost": 20,
+      "cross_flow": true,
+      "route_contract_sha256": "8abd33a0efca69c2af22204f9e45a589b1ff7a73841b0c1ab067457b8708f7ce",
+      "destination_placement_role": "closing",
+      "target_slot_capacity_role": "support",
+      "placement_role_derivation_source": "manifest_route.destination_placement_role"
+    },
+    {
+      "code": "FLOW_GROUP_NEAR_CAPACITY",
+      "flow_group_id": "left-flow",
+      "remaining_height": 10.2214
+    },
+    {
+      "code": "FLOW_GROUP_NEAR_CAPACITY",
+      "flow_group_id": "center-flow",
+      "remaining_height": 3.5751
+    },
+    {
+      "code": "FLOW_GROUP_NEAR_CAPACITY",
+      "flow_group_id": "right-flow",
+      "remaining_height": 9.0712
+    }
+  ],
+  "errors": [],
+  "phase_boundary": {
+    "phase4b2_started": false,
+    "visual_critic_invoked": false,
+    "module5_invoked": false,
+    "source_artifacts_modified": false
+  }
+}

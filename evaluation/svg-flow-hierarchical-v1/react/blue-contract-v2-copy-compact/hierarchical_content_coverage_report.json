@@ -1,0 +1,110 @@
+{
+  "artifact_type": "paper2poster.hierarchical_content_coverage_report",
+  "schema_version": "2.0.0",
+  "profile": "svg_flow_hierarchical",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "source": {
+    "poster_content_path": "poster_content.compact.flow.json",
+    "poster_content_sha256": "964b2eb5c496a2e175cad11b20efa8842717a7c3cb67ec235ab21dc2f2a0824c",
+    "poster_content_schema_version": "5.0.0",
+    "poster_narrative_path": "poster_narrative.flow.json",
+    "poster_narrative_sha256": "54a9b8d539bee889260b2007cb405124aa670bca14558297bea1a9025aa70269",
+    "poster_narrative_schema_version": "4.0.0"
+  },
+  "counts": {
+    "macro_sections": 4,
+    "subsections": 14,
+    "primitives": 20,
+    "primitive_types": {
+      "bullet_list": 5,
+      "comparison": 2,
+      "evidence_interpretation": 1,
+      "example_box": 1,
+      "figure": 3,
+      "figure_annotation": 2,
+      "figure_caption": 3,
+      "limitation_callout": 1,
+      "numbered_steps": 1,
+      "takeaway": 1
+    },
+    "atomic_units": 28,
+    "grounded_atomic_units": 28
+  },
+  "intent_coverage": {
+    "required": 14,
+    "unique_primary_owners": 14,
+    "primary_owners": {
+      "primitive-intent-001": [
+        "primitive-0001"
+      ],
+      "primitive-intent-002": [
+        "primitive-0002"
+      ],
+      "primitive-intent-003": [
+        "primitive-0003"
+      ],
+      "primitive-intent-004": [
+        "primitive-0004"
+      ],
+      "primitive-intent-005": [
+        "primitive-0005"
+      ],
+      "primitive-intent-006": [
+        "primitive-0006"
+      ],
+      "primitive-intent-007": [
+        "primitive-0007"
+      ],
+      "primitive-intent-008": [
+        "primitive-0008"
+      ],
+      "primitive-intent-009": [
+        "primitive-0009"
+      ],
+      "primitive-intent-010": [
+        "primitive-0010"
+      ],
+      "primitive-intent-011": [
+        "primitive-0011"
+      ],
+      "primitive-intent-012": [
+        "primitive-0012"
+      ],
+      "primitive-intent-013": [
+        "primitive-0013"
+      ],
+      "primitive-intent-014": [
+        "primitive-0014"
+      ]
+    }
+  },
+  "grounding": {
+    "atomic_units": 28,
+    "grounded_atomic_units": 28,
+    "ratio": 1.0
+  },
+  "omissions": [
+    {
+      "primitive_type": "equation_callout",
+      "reason": "The semantic representation contains no independently addressable equation payload.",
+      "source_ids": []
+    },
+    {
+      "primitive_type": "key_number",
+      "reason": "No isolated key-number callout is required; the selected source tables preserve the reported values and context.",
+      "source_ids": [
+        "tbl-0001",
+        "tbl-0002"
+      ]
+    },
+    {
+      "primitive_type": "compact_table",
+      "reason": "The selected table cells concatenate multiple values, so the original table images are retained without reconstructing cells.",
+      "source_ids": [
+        "tbl-0001",
+        "tbl-0002"
+      ]
+    }
+  ],
+  "valid": true
+}

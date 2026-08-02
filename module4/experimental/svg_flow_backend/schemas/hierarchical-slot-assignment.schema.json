@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://paper2poster.local/schemas/experimental/svg-flow/hierarchical-slot-assignment.schema.json",
+  "type": "object", "additionalProperties": false,
+  "required": ["artifact_type", "schema_version", "profile", "document_id", "source", "template_id", "template_version", "assignment_policy", "assignments", "empty_slot_ids", "status", "issues"],
+  "properties": {
+    "artifact_type": {"const": "paper2poster.experimental.svg_flow.hierarchical_slot_assignment"}, "schema_version": {"const": "4.0.0"}, "profile": {"const": "svg_flow_hierarchical"},
+    "document_id": {"type": "string", "pattern": "^sha256:[0-9a-f]{64}$"}, "source": {"type": "object"}, "template_id": {"enum": ["central_hero_v2", "method_heavy_v2"]}, "template_version": {"const": "2.0.0"},
+    "assignment_policy": {"type": "object"}, "assignments": {"type": "array", "minItems": 1, "items": {"type": "object"}}, "empty_slot_ids": {"type": "array", "uniqueItems": true, "items": {"type": "string"}},
+    "status": {"enum": ["assigned", "infeasible"]}, "issues": {"type": "array", "items": {"type": "object"}}
+  }
+}

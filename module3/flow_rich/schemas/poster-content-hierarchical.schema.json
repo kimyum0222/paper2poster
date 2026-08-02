@@ -1,0 +1,106 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://paper2poster.local/schemas/module3/poster-content-hierarchical.schema.json",
+  "title": "Paper2Poster hierarchical poster content",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["artifact_type", "schema_version", "profile", "document_id", "source", "provenance", "poster_identity", "language", "macro_sections", "omissions", "quality"],
+  "properties": {
+    "artifact_type": {"const": "paper2poster.poster_content"},
+    "schema_version": {"const": "5.0.0"},
+    "profile": {"const": "svg_flow_hierarchical"},
+    "document_id": {"$ref": "#/$defs/documentId"},
+    "source": {"$ref": "#/$defs/source"},
+    "provenance": {"$ref": "#/$defs/provenance"},
+    "poster_identity": {"type": "object"},
+    "language": {"type": "string", "minLength": 2},
+    "macro_sections": {"$ref": "#/$defs/macroSections"},
+    "omissions": {"type": "array", "items": {"$ref": "#/$defs/omission"}},
+    "quality": {"type": "object"}
+  },
+  "$defs": {
+    "documentId": {"type": "string", "pattern": "^sha256:[0-9a-f]{64}$"},
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "sectionId": {"type": "string", "pattern": "^poster-sec-[0-9]{3}$"},
+    "subsectionId": {"type": "string", "pattern": "^poster-subsec-[0-9]{3}$"},
+    "primitiveId": {"type": "string", "pattern": "^primitive-[0-9]{4}$"},
+    "intentId": {"type": "string", "pattern": "^primitive-intent-[0-9]{3}$"},
+    "stringList": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+    "nonemptyStringList": {"allOf": [{"$ref": "#/$defs/stringList"}, {"minItems": 1}]},
+    "macroType": {"enum": ["overview", "background", "related_work", "problem", "method", "experiments", "benchmarks", "results", "analysis", "discussion", "limitations", "conclusion", "references"]},
+    "primitiveType": {"enum": ["short_lede", "bullet_list", "numbered_steps", "equation_callout", "key_number", "comparison", "compact_table", "example_box", "figure", "figure_caption", "figure_annotation", "evidence_interpretation", "limitation_callout", "takeaway"]},
+    "grounding": {
+      "type": "object", "additionalProperties": false,
+      "required": ["source_ids", "claim_ids", "evidence_ids", "contribution_ids", "semantic_field_lineage"],
+      "properties": {
+        "source_ids": {"$ref": "#/$defs/nonemptyStringList"},
+        "claim_ids": {"$ref": "#/$defs/stringList"},
+        "evidence_ids": {"$ref": "#/$defs/stringList"},
+        "contribution_ids": {"$ref": "#/$defs/stringList"},
+        "semantic_field_lineage": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string", "pattern": "^semantic_representation#/"}}
+      }
+    },
+    "atomicText": {"type": "object", "additionalProperties": false, "required": ["text", "grounding"], "properties": {"text": {"type": "string", "minLength": 1}, "grounding": {"$ref": "#/$defs/grounding"}}},
+    "bulletItem": {"type": "object", "additionalProperties": false, "required": ["item_id", "label", "text", "grounding"], "properties": {"item_id": {"type": "string", "pattern": "^bullet-item-[0-9]{4}$"}, "label": {"type": ["string", "null"]}, "text": {"type": "string", "minLength": 1}, "grounding": {"$ref": "#/$defs/grounding"}}},
+    "numberedStep": {"type": "object", "additionalProperties": false, "required": ["step_id", "order", "title", "description", "grounding"], "properties": {"step_id": {"type": "string", "pattern": "^step-[0-9]{4}$"}, "order": {"type": "integer", "minimum": 1}, "title": {"type": "string", "minLength": 1, "maxLength": 60}, "description": {"type": "string", "minLength": 1}, "grounding": {"$ref": "#/$defs/grounding"}}},
+    "comparisonItem": {"type": "object", "additionalProperties": false, "required": ["item_id", "label", "statement", "grounding"], "properties": {"item_id": {"type": "string", "pattern": "^comparison-item-[0-9]{4}$"}, "label": {"type": "string", "minLength": 1}, "statement": {"type": "string", "minLength": 1}, "grounding": {"$ref": "#/$defs/grounding"}}},
+    "figureAnnotationItem": {"type": "object", "additionalProperties": false, "required": ["target_label", "text", "grounding"], "properties": {"target_label": {"type": "string", "minLength": 1}, "text": {"type": "string", "minLength": 1}, "grounding": {"$ref": "#/$defs/grounding"}}},
+    "tableCell": {"type": "object", "additionalProperties": false, "required": ["column_index", "value", "source_cell_pointer"], "properties": {"column_index": {"type": "integer", "minimum": 0}, "value": {"type": "string"}, "source_cell_pointer": {"type": "string", "pattern": "^semantic_representation#/content_elements/[0-9]+/source_payload/content/[0-9]+/[0-9]+$"}}},
+    "tableRow": {"type": "object", "additionalProperties": false, "required": ["row_index", "cells"], "properties": {"row_index": {"type": "integer", "minimum": 0}, "cells": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/tableCell"}}}},
+    "primitiveBase": {
+      "type": "object", "additionalProperties": false,
+      "required": ["primitive_id", "primitive_type", "semantic_role", "presentation_type", "emphasis", "intent_ids", "coverage_mode", "grounding", "payload"],
+      "properties": {
+        "primitive_id": {"$ref": "#/$defs/primitiveId"},
+        "primitive_type": {"$ref": "#/$defs/primitiveType"},
+        "semantic_role": {"type": "string", "minLength": 1},
+        "presentation_type": {"$ref": "#/$defs/primitiveType"},
+        "emphasis": {"enum": ["essential", "high", "supporting"]},
+        "intent_ids": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/$defs/intentId"}},
+        "coverage_mode": {"enum": ["primary", "summary", "visual_support", "caption_support", "annotation_support"]},
+        "grounding": {"$ref": "#/$defs/grounding"},
+        "payload": {"type": "object"}
+      }
+    },
+    "shortLede": {"allOf": [{"$ref": "#/$defs/primitiveBase"}, {"properties": {"primitive_type": {"const": "short_lede"}, "presentation_type": {"const": "short_lede"}, "payload": {"type": "object", "required": ["text"]}}}]},
+    "bulletList": {"allOf": [{"$ref": "#/$defs/primitiveBase"}, {"properties": {"primitive_type": {"const": "bullet_list"}, "presentation_type": {"const": "bullet_list"}, "payload": {"type": "object", "additionalProperties": false, "required": ["items"], "properties": {"items": {"type": "array", "minItems": 2, "maxItems": 4, "items": {"$ref": "#/$defs/bulletItem"}}}}}}]},
+    "numberedSteps": {"allOf": [{"$ref": "#/$defs/primitiveBase"}, {"properties": {"primitive_type": {"const": "numbered_steps"}, "presentation_type": {"const": "numbered_steps"}, "payload": {"type": "object", "additionalProperties": false, "required": ["steps"], "properties": {"steps": {"type": "array", "minItems": 2, "maxItems": 6, "items": {"$ref": "#/$defs/numberedStep"}}}}}}]},
+    "equationCallout": {"allOf": [{"$ref": "#/$defs/primitiveBase"}, {"properties": {"primitive_type": {"const": "equation_callout"}, "presentation_type": {"const": "equation_callout"}, "payload": {"type": "object", "additionalProperties": false, "required": ["equation", "interpretation", "symbol_notes", "equation_source_lineage"], "properties": {"equation": {"type": "string", "minLength": 1}, "interpretation": {"type": "string", "minLength": 1}, "symbol_notes": {"type": "array", "items": {"$ref": "#/$defs/atomicText"}}, "equation_source_lineage": {"type": "string", "pattern": "^semantic_representation#/"}}}}}]},
+    "keyNumber": {"allOf": [{"$ref": "#/$defs/primitiveBase"}, {"properties": {"primitive_type": {"const": "key_number"}, "presentation_type": {"const": "key_number"}, "payload": {"type": "object", "required": ["exact_value", "unit", "label", "comparison_context", "evidence_id"]}}}]},
+    "comparison": {"allOf": [{"$ref": "#/$defs/primitiveBase"}, {"properties": {"primitive_type": {"const": "comparison"}, "presentation_type": {"const": "comparison"}, "payload": {"type": "object", "additionalProperties": false, "required": ["basis", "items"], "properties": {"basis": {"type": "string", "minLength": 1}, "items": {"type": "array", "minItems": 2, "maxItems": 4, "items": {"$ref": "#/$defs/comparisonItem"}}}}}}]},
+    "compactTable": {"allOf": [{"$ref": "#/$defs/primitiveBase"}, {"properties": {"primitive_type": {"const": "compact_table"}, "presentation_type": {"const": "compact_table"}, "payload": {"type": "object", "additionalProperties": false, "required": ["table_source_id", "columns", "rows"], "properties": {"table_source_id": {"type": "string", "pattern": "^tbl-[0-9]{4}$"}, "columns": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}}, "rows": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/tableRow"}}}}}}]},
+    "exampleBox": {"allOf": [{"$ref": "#/$defs/primitiveBase"}, {"properties": {"primitive_type": {"const": "example_box"}, "presentation_type": {"const": "example_box"}, "payload": {"type": "object", "additionalProperties": false, "required": ["title", "setup", "observation"], "properties": {"title": {"type": "string", "minLength": 1}, "setup": {"$ref": "#/$defs/atomicText"}, "observation": {"$ref": "#/$defs/atomicText"}}}}}]},
+    "figure": {"allOf": [{"$ref": "#/$defs/primitiveBase"}, {"properties": {"primitive_type": {"const": "figure"}, "presentation_type": {"const": "figure"}, "payload": {"type": "object", "required": ["source_id", "scientific_role", "communication_role"]}}}]},
+    "figureCaption": {"allOf": [{"$ref": "#/$defs/primitiveBase"}, {"properties": {"primitive_type": {"const": "figure_caption"}, "presentation_type": {"const": "figure_caption"}, "payload": {"type": "object", "required": ["visual_source_id", "text"]}}}]},
+    "figureAnnotation": {"allOf": [{"$ref": "#/$defs/primitiveBase"}, {"properties": {"primitive_type": {"const": "figure_annotation"}, "presentation_type": {"const": "figure_annotation"}, "payload": {"type": "object", "additionalProperties": false, "required": ["visual_source_id", "annotations"], "properties": {"visual_source_id": {"type": "string", "pattern": "^(fig|tbl)-[0-9]{4}$"}, "annotations": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/figureAnnotationItem"}}}}}}]},
+    "evidenceInterpretation": {"allOf": [{"$ref": "#/$defs/primitiveBase"}, {"properties": {"primitive_type": {"const": "evidence_interpretation"}, "presentation_type": {"const": "evidence_interpretation"}, "payload": {"type": "object", "required": ["statement", "support_level", "conditions"]}}}]},
+    "limitationCallout": {"allOf": [{"$ref": "#/$defs/primitiveBase"}, {"properties": {"primitive_type": {"const": "limitation_callout"}, "presentation_type": {"const": "limitation_callout"}, "payload": {"type": "object", "required": ["statement", "scope"]}}}]},
+    "takeaway": {"allOf": [{"$ref": "#/$defs/primitiveBase"}, {"properties": {"primitive_type": {"const": "takeaway"}, "presentation_type": {"const": "takeaway"}, "payload": {"type": "object", "required": ["text"]}}}]},
+    "primitive": {"oneOf": [{"$ref": "#/$defs/shortLede"}, {"$ref": "#/$defs/bulletList"}, {"$ref": "#/$defs/numberedSteps"}, {"$ref": "#/$defs/equationCallout"}, {"$ref": "#/$defs/keyNumber"}, {"$ref": "#/$defs/comparison"}, {"$ref": "#/$defs/compactTable"}, {"$ref": "#/$defs/exampleBox"}, {"$ref": "#/$defs/figure"}, {"$ref": "#/$defs/figureCaption"}, {"$ref": "#/$defs/figureAnnotation"}, {"$ref": "#/$defs/evidenceInterpretation"}, {"$ref": "#/$defs/limitationCallout"}, {"$ref": "#/$defs/takeaway"}]},
+    "subsection": {
+      "type": "object", "additionalProperties": false,
+      "required": ["subsection_id", "parent_section_id", "semantic_role", "display_title", "purpose", "hierarchy_level", "emphasis", "source_ids", "claim_ids", "evidence_ids", "contribution_ids", "visual_requirements", "primitives"],
+      "properties": {
+        "subsection_id": {"$ref": "#/$defs/subsectionId"}, "parent_section_id": {"$ref": "#/$defs/sectionId"}, "semantic_role": {"type": "string", "minLength": 1},
+        "display_title": {"type": "string", "minLength": 1, "maxLength": 80}, "purpose": {"type": "string", "minLength": 1}, "hierarchy_level": {"const": 2}, "emphasis": {"enum": ["essential", "high", "supporting"]},
+        "source_ids": {"$ref": "#/$defs/nonemptyStringList"}, "claim_ids": {"$ref": "#/$defs/stringList"}, "evidence_ids": {"$ref": "#/$defs/stringList"}, "contribution_ids": {"$ref": "#/$defs/stringList"},
+        "visual_requirements": {"type": "object"}, "primitives": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/primitive"}}
+      }
+    },
+    "macroSection": {
+      "type": "object", "additionalProperties": false,
+      "required": ["section_id", "macro_type", "merged_types", "display_title", "hierarchy_level", "reading_order", "purpose", "source_ids", "claim_ids", "evidence_ids", "contribution_ids", "subsections"],
+      "properties": {
+        "section_id": {"$ref": "#/$defs/sectionId"}, "macro_type": {"$ref": "#/$defs/macroType"}, "merged_types": {"type": "array", "maxItems": 2, "uniqueItems": true, "items": {"$ref": "#/$defs/macroType"}},
+        "display_title": {"type": "string", "minLength": 1, "maxLength": 80}, "hierarchy_level": {"const": 1}, "reading_order": {"type": "integer", "minimum": 1, "maximum": 7}, "purpose": {"type": "string", "minLength": 1},
+        "source_ids": {"$ref": "#/$defs/nonemptyStringList"}, "claim_ids": {"$ref": "#/$defs/stringList"}, "evidence_ids": {"$ref": "#/$defs/stringList"}, "contribution_ids": {"$ref": "#/$defs/stringList"},
+        "subsections": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/subsection"}}
+      }
+    },
+    "macroSections": {"type": "array", "minItems": 4, "maxItems": 7, "items": {"$ref": "#/$defs/macroSection"}},
+    "omission": {"type": "object", "additionalProperties": false, "required": ["primitive_type", "reason", "source_ids"], "properties": {"primitive_type": {"$ref": "#/$defs/primitiveType"}, "reason": {"type": "string", "minLength": 1}, "source_ids": {"$ref": "#/$defs/stringList"}}},
+    "hierarchicalContentResponse": {"type": "object", "additionalProperties": false, "required": ["language", "macro_sections", "omissions"], "properties": {"language": {"type": "string", "minLength": 2}, "macro_sections": {"$ref": "#/$defs/macroSections"}, "omissions": {"type": "array", "items": {"$ref": "#/$defs/omission"}}}},
+    "source": {"type": "object", "additionalProperties": false, "required": ["semantic_representation_path", "semantic_representation_sha256", "semantic_schema_version", "poster_narrative_path", "poster_narrative_sha256", "poster_narrative_schema_version", "document_id"], "properties": {"semantic_representation_path": {"type": "string", "minLength": 1}, "semantic_representation_sha256": {"$ref": "#/$defs/sha256"}, "semantic_schema_version": {"type": "string", "minLength": 1}, "poster_narrative_path": {"type": "string", "minLength": 1}, "poster_narrative_sha256": {"$ref": "#/$defs/sha256"}, "poster_narrative_schema_version": {"const": "4.0.0"}, "document_id": {"$ref": "#/$defs/documentId"}}},
+    "provenance": {"type": "object", "additionalProperties": false, "required": ["method", "module", "skill", "skill_version", "generated_at"], "properties": {"method": {"const": "agent_reasoning"}, "module": {"const": "poster_content_flow_hierarchical"}, "skill": {"const": "paper2poster"}, "skill_version": {"type": "string", "minLength": 1}, "generated_at": {"type": "string", "format": "date-time"}}}
+  }
+}

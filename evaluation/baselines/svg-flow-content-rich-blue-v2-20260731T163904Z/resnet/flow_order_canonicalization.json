@@ -1,0 +1,23 @@
+{
+  "artifact_type": "paper2poster.evaluation.flow_order_canonicalization",
+  "schema_version": "1.0.0",
+  "rule": "omit collapsed unassigned Slots from active flow order",
+  "geometry_changed": false,
+  "removed_slot_ids_by_flow_group": {
+    "left-flow": [
+      "problem-slot"
+    ],
+    "center-flow": [
+      "analysis-slot"
+    ],
+    "right-flow": [
+      "implication-slot",
+      "takeaway-slot"
+    ]
+  },
+  "reason": "Layout validation already treats collapsed unassigned Slots as non-participating; this output-only canonicalization gives the full render validator the same active order without changing bbox.",
+  "upstream_path": "flow_layout.json",
+  "upstream_sha256": "d1bb9e0a9c3a44554dd96faadf333f5b29cd55576104b48ae304da746c6edab7",
+  "output_path": "flow_layout.json",
+  "output_sha256": "2cae5f3d08b0b45d05193d833a668d797c26bae6e28bf2eeb9e0225db33c4ade"
+}

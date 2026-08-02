@@ -1,0 +1,126 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://paper2poster.local/schemas/experimental/svg-flow/fragment-hierarchical-flow-render-manifest.schema.json",
+  "title": "Fragment-aware Hierarchical SVG Flow Render Manifest v3",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "artifact_type", "schema_version", "profile", "document_id", "status",
+    "identity", "template", "direct_inputs", "runtime_provenance",
+    "render_rules", "geometry_truth", "text_truth", "hierarchy",
+    "rendered_text", "embedded_assets", "capacity", "output", "warnings",
+    "phase_boundary"
+  ],
+  "properties": {
+    "artifact_type": {"const": "paper2poster.experimental.svg_flow.fragment_hierarchical_render_manifest"},
+    "schema_version": {"const": "3.0.0"},
+    "profile": {"const": "svg_flow_hierarchical"},
+    "document_id": {"type": "string", "pattern": "^sha256:[0-9a-f]{64}$"},
+    "status": {"enum": ["rendered", "failed"]},
+    "identity": {
+      "type": "object", "additionalProperties": false,
+      "required": ["backend_id", "backend_version", "renderer_version", "build_id", "build_timestamp", "timestamp_policy"],
+      "properties": {
+        "backend_id": {"const": "paper2poster.experimental.svg_flow.hierarchical_blue"},
+        "backend_version": {"const": "0.11.0"},
+        "renderer_version": {"const": "2.0.0"},
+        "build_id": {"type": "string", "pattern": "^sha256:[0-9a-f]{64}$"},
+        "build_timestamp": {"type": "string"},
+        "timestamp_policy": {"const": "deterministic_epoch_not_written_to_svg"}
+      }
+    },
+    "template": {"type": "object"},
+    "direct_inputs": {
+      "type": "array", "minItems": 19, "maxItems": 19,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["role", "path", "sha256", "schema_version", "artifact_type", "document_id"],
+        "properties": {
+          "role": {"type": "string", "minLength": 1},
+          "path": {"type": "string", "minLength": 1},
+          "sha256": {"$ref": "#/$defs/sha256"},
+          "schema_version": {"type": ["string", "null"]},
+          "artifact_type": {"type": ["string", "null"]},
+          "document_id": {"type": ["string", "null"]}
+        }
+      }
+    },
+    "runtime_provenance": {"type": "object"},
+    "render_rules": {"type": "object"},
+    "geometry_truth": {"type": "object"},
+    "text_truth": {"type": "object"},
+    "hierarchy": {
+      "type": "object", "additionalProperties": false,
+      "required": ["counts", "placement_role_distribution", "primitive_type_counts", "fragment_records", "placeholder_consumption"],
+      "properties": {
+        "counts": {"type": "object"},
+        "placement_role_distribution": {"type": "object"},
+        "primitive_type_counts": {"type": "object"},
+        "fragment_records": {"type": "array", "minItems": 1},
+        "placeholder_consumption": {
+          "type": "array", "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["object_id", "element_id", "object_type", "consumption_count", "consumption_mode", "rendered_status", "rendered_element_ids", "bbox", "design_token_id"],
+            "properties": {
+              "consumption_count": {"const": 1},
+              "consumption_mode": {"enum": ["populated", "structural"]},
+              "rendered_status": {"enum": ["rendered", "structural_preserved"]}
+            }
+          }
+        }
+      }
+    },
+    "rendered_text": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "text_block_id", "layout_object_id", "parent_id", "text_role",
+          "visible_text_sha256", "text", "lines", "line_boxes", "bbox",
+          "font_family", "font_size_pt", "minimum_font_size_pt", "font_weight",
+          "color_role", "fill", "alignment_role", "alignment", "text_anchor",
+          "anchor_x", "design_token_id", "padding_policy", "grounding",
+          "lineage", "rendered_group_id", "rendered_element_ids", "rendered_status"
+        ]
+      }
+    },
+    "embedded_assets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "source_id", "registry_path", "resolved_path", "registry_sha256",
+          "asset_sha256", "payload_sha256", "media_type", "pixel_width",
+          "pixel_height", "source_aspect_ratio", "layout_object_id", "bbox",
+          "viewport_bbox", "fitted_bbox", "fit", "crop", "fragment_id",
+          "parent_macro_section_id", "subsection_id", "target_slot_id",
+          "placement_role", "slot_capacity_role", "embedded",
+          "rendered_group_id", "rendered_element_id"
+        ]
+      }
+    },
+    "capacity": {"type": "object"},
+    "output": {
+      "type": "object",
+      "required": [
+        "poster_svg_path", "poster_svg_sha256", "svg_element_count",
+        "svg_element_id_count", "svg_group_count", "svg_text_element_count",
+        "svg_image_element_count", "runtime_placeholder_count",
+        "populated_placeholder_count", "structural_placeholder_count",
+        "text_block_count", "text_line_count", "embedded_image_count",
+        "bullet_marker_count", "renderer_added_surface_count",
+        "renderer_added_stroke_count"
+      ],
+      "properties": {
+        "poster_svg_path": {"const": "poster_flow.svg"},
+        "poster_svg_sha256": {"$ref": "#/$defs/sha256"},
+        "renderer_added_surface_count": {"const": 0},
+        "renderer_added_stroke_count": {"const": 0}
+      }
+    },
+    "warnings": {"type": "array"},
+    "phase_boundary": {"type": "object"}
+  },
+  "$defs": {"sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+}

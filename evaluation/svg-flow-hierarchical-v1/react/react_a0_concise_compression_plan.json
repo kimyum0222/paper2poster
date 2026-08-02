@@ -1,0 +1,190 @@
+{
+  "artifact_type": "paper2poster.poster_copy_compression_plan",
+  "schema_version": "1.0.0",
+  "profile_id": "a0_concise_copy_v1",
+  "source_content_sha256": "84daf357d2b656dbe791d8c58315e34f7cb78af636e339a9aae17a152b257524",
+  "replacements": [
+    {
+      "atomic_unit_id": "primitive-0001:payload/items/0/text",
+      "after_text": "Challenge: isolated reasoning can hallucinate; action-only agents lack planning and recovery.",
+      "removed_redundancy_categories": ["summary_detail_overlap", "redundant_modifier"],
+      "compression_status": "compressed",
+      "semantic_assertions": {"core_relation_preserved": true, "entity_scope_preserved": true, "comparison_direction_preserved": true, "negation_preserved": true, "qualifier_preserved": true, "no_new_conclusion": true, "no_filler": true, "single_claim_preserved": true}
+    },
+    {
+      "atomic_unit_id": "primitive-0001:payload/items/1/text",
+      "after_text": "Core Idea: interleave thoughts, actions, and observations in one evolving trajectory.",
+      "removed_redundancy_categories": ["core_idea_method_overlap", "redundant_modifier"],
+      "compression_status": "compressed",
+      "semantic_assertions": {"core_relation_preserved": true, "entity_scope_preserved": true, "comparison_direction_preserved": true, "negation_preserved": true, "qualifier_preserved": true, "no_new_conclusion": true, "no_filler": true, "single_claim_preserved": true}
+    },
+    {
+      "atomic_unit_id": "primitive-0001:payload/items/2/text",
+      "after_text": "Evidence: benchmarks and failure analyses show gains plus identifiable reasoning and search errors.",
+      "removed_redundancy_categories": ["summary_detail_overlap", "abstract_prose"],
+      "compression_status": "compressed",
+      "semantic_assertions": {"core_relation_preserved": true, "entity_scope_preserved": true, "comparison_direction_preserved": true, "negation_preserved": true, "qualifier_preserved": true, "no_new_conclusion": true, "no_filler": true, "single_claim_preserved": true}
+    },
+    {
+      "atomic_unit_id": "primitive-0002:payload/items/0/statement",
+      "after_text": "Ungrounded reasoning can hallucinate facts and propagate errors to later steps.",
+      "removed_redundancy_categories": ["redundant_modifier"],
+      "compression_status": "compressed",
+      "semantic_assertions": {"core_relation_preserved": true, "entity_scope_preserved": true, "comparison_direction_preserved": true, "negation_preserved": true, "qualifier_preserved": true, "no_new_conclusion": true, "no_filler": true, "single_claim_preserved": true}
+    },
+    {
+      "atomic_unit_id": "primitive-0002:payload/items/1/statement",
+      "after_text": "Action-only trajectories lack planning, working memory, and recovery from unexpected outcomes.",
+      "removed_redundancy_categories": ["redundant_modifier"],
+      "compression_status": "compressed",
+      "semantic_assertions": {"core_relation_preserved": true, "entity_scope_preserved": true, "comparison_direction_preserved": true, "negation_preserved": true, "qualifier_preserved": true, "no_new_conclusion": true, "no_filler": true, "single_claim_preserved": true}
+    },
+    {
+      "atomic_unit_id": "primitive-0003:payload/items/0/text",
+      "after_text": "Prior work studies reasoning traces and action generation separately.",
+      "removed_redundancy_categories": ["summary_detail_overlap", "redundant_modifier"],
+      "compression_status": "compressed",
+      "semantic_assertions": {"core_relation_preserved": true, "entity_scope_preserved": true, "comparison_direction_preserved": true, "negation_preserved": true, "qualifier_preserved": true, "no_new_conclusion": true, "no_filler": true, "single_claim_preserved": true}
+    },
+    {
+      "atomic_unit_id": "primitive-0003:payload/items/1/text",
+      "after_text": "In a closed loop, feedback can update later reasoning.",
+      "removed_redundancy_categories": ["summary_detail_overlap", "redundant_transition"],
+      "compression_status": "compressed",
+      "semantic_assertions": {"core_relation_preserved": true, "entity_scope_preserved": true, "comparison_direction_preserved": true, "negation_preserved": true, "qualifier_preserved": true, "no_new_conclusion": true, "no_filler": true, "single_claim_preserved": true}
+    },
+    {
+      "atomic_unit_id": "primitive-0004:payload/steps/0/description",
+      "after_text": "Track goals, plan the next move, or handle exceptions.",
+      "removed_redundancy_categories": ["method_annotation_overlap", "redundant_transition"],
+      "compression_status": "compressed",
+      "semantic_assertions": {"core_relation_preserved": true, "entity_scope_preserved": true, "comparison_direction_preserved": true, "negation_preserved": true, "qualifier_preserved": true, "no_new_conclusion": true, "no_filler": true, "single_claim_preserved": true}
+    },
+    {
+      "atomic_unit_id": "primitive-0004:payload/steps/1/description",
+      "after_text": "Query a source or change the environment with task-specific actions.",
+      "removed_redundancy_categories": ["method_annotation_overlap", "redundant_transition"],
+      "compression_status": "compressed",
+      "semantic_assertions": {"core_relation_preserved": true, "entity_scope_preserved": true, "comparison_direction_preserved": true, "negation_preserved": true, "qualifier_preserved": true, "no_new_conclusion": true, "no_filler": true, "single_claim_preserved": true}
+    },
+    {
+      "atomic_unit_id": "primitive-0004:payload/steps/2/description",
+      "after_text": "Append feedback before the next thought or action.",
+      "removed_redundancy_categories": ["method_annotation_overlap", "redundant_transition"],
+      "compression_status": "compressed",
+      "semantic_assertions": {"core_relation_preserved": true, "entity_scope_preserved": true, "comparison_direction_preserved": true, "negation_preserved": true, "qualifier_preserved": true, "no_new_conclusion": true, "no_filler": true, "single_claim_preserved": true}
+    },
+    {
+      "atomic_unit_id": "primitive-0005:payload/items/0/text",
+      "after_text": "Thoughts update context without changing the external environment.",
+      "removed_redundancy_categories": ["method_annotation_overlap", "redundant_modifier"],
+      "compression_status": "compressed",
+      "semantic_assertions": {"core_relation_preserved": true, "entity_scope_preserved": true, "comparison_direction_preserved": true, "negation_preserved": true, "qualifier_preserved": true, "no_new_conclusion": true, "no_filler": true, "single_claim_preserved": true}
+    },
+    {
+      "atomic_unit_id": "primitive-0005:payload/items/1/text",
+      "after_text": "Actions change state or gather information; observations return feedback.",
+      "removed_redundancy_categories": ["method_annotation_overlap", "redundant_modifier"],
+      "compression_status": "compressed",
+      "semantic_assertions": {"core_relation_preserved": true, "entity_scope_preserved": true, "comparison_direction_preserved": true, "negation_preserved": true, "qualifier_preserved": true, "no_new_conclusion": true, "no_filler": true, "single_claim_preserved": true}
+    },
+    {
+      "atomic_unit_id": "primitive-0006:payload/items/0/text",
+      "after_text": "Reasoning selects external actions and identifies needed evidence.",
+      "removed_redundancy_categories": ["core_idea_method_overlap", "method_annotation_overlap"],
+      "compression_status": "compressed",
+      "semantic_assertions": {"core_relation_preserved": true, "entity_scope_preserved": true, "comparison_direction_preserved": true, "negation_preserved": true, "qualifier_preserved": true, "no_new_conclusion": true, "no_filler": true, "single_claim_preserved": true}
+    },
+    {
+      "atomic_unit_id": "primitive-0006:payload/items/1/text",
+      "after_text": "Observations ground later reasoning and support plan revision.",
+      "removed_redundancy_categories": ["core_idea_method_overlap", "method_annotation_overlap"],
+      "compression_status": "compressed",
+      "semantic_assertions": {"core_relation_preserved": true, "entity_scope_preserved": true, "comparison_direction_preserved": true, "negation_preserved": true, "qualifier_preserved": true, "no_new_conclusion": true, "no_filler": true, "single_claim_preserved": true}
+    },
+    {
+      "atomic_unit_id": "primitive-0007:payload/setup/text",
+      "after_text": "The figure compares four prompting strategies on HotpotQA and ALFWorld.",
+      "removed_redundancy_categories": ["core_idea_method_overlap", "redundant_modifier"],
+      "compression_status": "compressed",
+      "semantic_assertions": {"core_relation_preserved": true, "entity_scope_preserved": true, "comparison_direction_preserved": true, "negation_preserved": true, "qualifier_preserved": true, "no_new_conclusion": true, "no_filler": true, "single_claim_preserved": true}
+    },
+    {
+      "atomic_unit_id": "primitive-0007:payload/observation/text",
+      "after_text": "ReAct alternates thoughts and actions, using observations to continue the visible trajectory.",
+      "removed_redundancy_categories": ["core_idea_method_overlap", "method_annotation_overlap"],
+      "compression_status": "compressed",
+      "semantic_assertions": {"core_relation_preserved": true, "entity_scope_preserved": true, "comparison_direction_preserved": true, "negation_preserved": true, "qualifier_preserved": true, "no_new_conclusion": true, "no_filler": true, "single_claim_preserved": true}
+    },
+    {
+      "atomic_unit_id": "primitive-0017:payload/annotations/0/text",
+      "after_text": "Thoughts plan; actions interact; observations ground the next step.",
+      "removed_redundancy_categories": ["method_annotation_overlap"],
+      "compression_status": "compressed",
+      "semantic_assertions": {"core_relation_preserved": true, "entity_scope_preserved": true, "comparison_direction_preserved": true, "negation_preserved": true, "qualifier_preserved": true, "no_new_conclusion": true, "no_filler": true, "single_claim_preserved": true}
+    },
+    {
+      "atomic_unit_id": "primitive-0009:payload/items/0/statement",
+      "after_text": "Reasoning-only and action-only baselines show complementary weaknesses.",
+      "removed_redundancy_categories": ["redundant_modifier"],
+      "compression_status": "compressed",
+      "semantic_assertions": {"core_relation_preserved": true, "entity_scope_preserved": true, "comparison_direction_preserved": true, "negation_preserved": true, "qualifier_preserved": true, "no_new_conclusion": true, "no_filler": true, "single_claim_preserved": true}
+    },
+    {
+      "atomic_unit_id": "primitive-0009:payload/items/1/statement",
+      "after_text": "ReAct hybrids improve over compared single-mode baselines under evaluated tasks and budgets.",
+      "removed_redundancy_categories": ["redundant_modifier"],
+      "compression_status": "compressed",
+      "semantic_assertions": {"core_relation_preserved": true, "entity_scope_preserved": true, "comparison_direction_preserved": true, "negation_preserved": true, "qualifier_preserved": true, "no_new_conclusion": true, "no_filler": true, "single_claim_preserved": true}
+    },
+    {
+      "atomic_unit_id": "primitive-0010:payload/statement",
+      "after_text": "Reported results support interleaving reasoning and action on evaluated knowledge and interactive tasks, not universal superiority.",
+      "removed_redundancy_categories": ["caption_interpretation_overlap", "abstract_prose"],
+      "compression_status": "compressed",
+      "semantic_assertions": {"core_relation_preserved": true, "entity_scope_preserved": true, "comparison_direction_preserved": true, "negation_preserved": true, "qualifier_preserved": true, "no_new_conclusion": true, "no_filler": true, "single_claim_preserved": true}
+    },
+    {
+      "atomic_unit_id": "primitive-0020:payload/annotations/0/text",
+      "after_text": "ReAct retains reasoning and search errors despite different hallucination behavior from CoT.",
+      "removed_redundancy_categories": ["failure_limitation_overlap", "redundant_modifier"],
+      "compression_status": "compressed",
+      "semantic_assertions": {"core_relation_preserved": true, "entity_scope_preserved": true, "comparison_direction_preserved": true, "negation_preserved": true, "qualifier_preserved": true, "no_new_conclusion": true, "no_filler": true, "single_claim_preserved": true}
+    },
+    {
+      "atomic_unit_id": "primitive-0012:payload/items/0/text",
+      "after_text": "Visible trajectories expose where agent reasoning or action failed.",
+      "removed_redundancy_categories": ["failure_limitation_overlap", "redundant_modifier"],
+      "compression_status": "compressed",
+      "semantic_assertions": {"core_relation_preserved": true, "entity_scope_preserved": true, "comparison_direction_preserved": true, "negation_preserved": true, "qualifier_preserved": true, "no_new_conclusion": true, "no_filler": true, "single_claim_preserved": true}
+    },
+    {
+      "atomic_unit_id": "primitive-0012:payload/items/1/text",
+      "after_text": "Inspectable steps support human correction and grounded tool use.",
+      "removed_redundancy_categories": ["failure_limitation_overlap", "redundant_transition"],
+      "compression_status": "compressed",
+      "semantic_assertions": {"core_relation_preserved": true, "entity_scope_preserved": true, "comparison_direction_preserved": true, "negation_preserved": true, "qualifier_preserved": true, "no_new_conclusion": true, "no_filler": true, "single_claim_preserved": true}
+    },
+    {
+      "atomic_unit_id": "primitive-0013:payload/statement",
+      "after_text": "ReAct retains reasoning and retrieval failures; interleaving does not eliminate errors.",
+      "removed_redundancy_categories": ["failure_limitation_overlap", "redundant_modifier"],
+      "compression_status": "compressed",
+      "semantic_assertions": {"core_relation_preserved": true, "entity_scope_preserved": true, "comparison_direction_preserved": true, "negation_preserved": true, "qualifier_preserved": true, "no_new_conclusion": true, "no_filler": true, "single_claim_preserved": true}
+    },
+    {
+      "atomic_unit_id": "primitive-0013:payload/scope",
+      "after_text": "Claims cover only evaluated tasks, prompting setups, and sample budgets.",
+      "removed_redundancy_categories": ["failure_limitation_overlap", "redundant_modifier"],
+      "compression_status": "compressed",
+      "semantic_assertions": {"core_relation_preserved": true, "entity_scope_preserved": true, "comparison_direction_preserved": true, "negation_preserved": true, "qualifier_preserved": true, "no_new_conclusion": true, "no_filler": true, "single_claim_preserved": true}
+    },
+    {
+      "atomic_unit_id": "primitive-0014:payload/text",
+      "after_text": "ReAct grounds reasoning in environment interaction, improving evaluated performance while preserving inspectable failures.",
+      "removed_redundancy_categories": ["result_takeaway_overlap", "redundant_modifier"],
+      "compression_status": "compressed",
+      "semantic_assertions": {"core_relation_preserved": true, "entity_scope_preserved": true, "comparison_direction_preserved": true, "negation_preserved": true, "qualifier_preserved": true, "no_new_conclusion": true, "no_filler": true, "single_claim_preserved": true}
+    }
+  ]
+}

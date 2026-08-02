@@ -1,0 +1,907 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.hierarchical_phase4b2_comparison",
+  "schema_version": "1.1.0",
+  "profile": "svg_flow_hierarchical",
+  "paper": "react",
+  "status": "passed",
+  "build": {
+    "build_timestamp": "1970-01-01T00:00:00Z",
+    "timestamp_policy": "reproducible_epoch",
+    "deterministic": true
+  },
+  "comparison_policy": {
+    "baseline_side": "left",
+    "hierarchical_side": "right",
+    "aesthetic_winner_declared": false,
+    "visual_critic_invoked": false,
+    "preview_rerendered": false,
+    "preview_enhanced": false,
+    "same_relative_canvas_regions": true
+  },
+  "canvas": {
+    "width": 1189.0,
+    "height": 841.0,
+    "unit": "mm",
+    "viewBox": "0 0 1189 841"
+  },
+  "input_lineage": {
+    "baseline": {
+      "root": "evaluation/baselines/svg-flow-content-rich-blue-v2-20260731T163904Z/react",
+      "artifact_hashes_path": "evaluation/baselines/svg-flow-content-rich-blue-v2-20260731T163904Z/react/artifact_hashes.json",
+      "artifact_hashes_sha256": "bb54007576856b59ee488584846a680042b9e63203f8399b84e97767c32b3b82",
+      "file_count": 47,
+      "failures": [],
+      "all_hashes_verified": true,
+      "poster_svg_sha256": "69f5efb086be47baefa838e1ce1a792796babf9dbbbd8d0169b1071441fc0af0",
+      "preview_sha256": "d79b9a3648c8ffa16769030d70cbdc9058bd699df423e063edeedb01ba632711"
+    },
+    "hierarchical": {
+      "phase4a_poster_svg_sha256": "28bd1b915cbd446a432ddd2763fd3515e0ace9cb2852f001e6dbee81062781eb",
+      "phase4a_manifest_sha256": "0ba1433b30a7f46b3fdd1a0e25784f9dd047fafce33f9e7b14a3aeb4611a5f9d",
+      "phase4a_report_sha256": "234a67bc95608b365438c0a873fe2b616102aa477d0300e9037382918056a62d",
+      "phase4b1_highres_preview_sha256": "3055d18c37e116758c3e98eb152e349a8d50cc5d4d7f0abbc8ebd394bc84dd83",
+      "phase4b1_manifest_sha256": "a92ee4f577f5fe7e7b9fb3b2c9af402531d67803ae1e825ab6db8aaa6efbc262",
+      "phase4b1_validation_sha256": "09e7e0299fcf69006c132ae2cbe08e37baffd6ac67d592369348e38b9a015ef9"
+    },
+    "all_frozen_baseline_hashes_verified": true,
+    "phase4a_status_passed": true,
+    "phase4b1_status_passed": true
+  },
+  "template_invariants": {
+    "template_id": "central_hero_v2",
+    "source_template_sha256": "b2210d428646991700446e29edc85072641024544e4951876ca6e68b96cfc63e",
+    "source_template_hash_equal": true,
+    "canvas_equal": true,
+    "blue_primary_equal": true,
+    "blue_primary": "#244f88",
+    "header_surface_and_base_geometry_equal": true,
+    "white_body_panels_equal": true,
+    "three_column_topology_equal": true,
+    "border_contract_equal": true,
+    "rounding_contract_equal": true,
+    "template_selection_baseline": "central_hero_v2",
+    "template_selection_hierarchical": "central_hero_v2",
+    "template_selection_unchanged": true
+  },
+  "content_hierarchy": {
+    "baseline": {
+      "schema_version": "4.0.0",
+      "macro_section_count": 0,
+      "macro_section_titles": [],
+      "legacy_section_count": 4,
+      "legacy_section_titles": [
+        "ReAct at a Glance",
+        "Reason, Act, Observe",
+        "What the Evidence Supports",
+        "Use the Loop, Keep the Limits"
+      ],
+      "subsection_count": 0,
+      "subsection_titles": [],
+      "structured_primitive_count": 0,
+      "legacy_content_block_count": 11,
+      "legacy_content_block_type_counts": {
+        "bullet_list": 3,
+        "figure_caption": 3,
+        "method_steps": 1,
+        "result_highlight": 1,
+        "section_lede": 2,
+        "takeaway": 1
+      },
+      "long_prose_count": 1,
+      "long_prose_block_ids": [
+        "content-0001"
+      ],
+      "independent_bullet_item_count": 0,
+      "average_bullet_length_words": null,
+      "numbered_step_item_count": 0,
+      "comparison_item_count": 0,
+      "example_box_count": 0,
+      "evidence_interpretation_primitive_count": 0,
+      "limitation_callout_count": 0,
+      "takeaway_count": 1
+    },
+    "hierarchical": {
+      "schema_version": "5.0.0",
+      "macro_section_count": 4,
+      "macro_section_titles": [
+        "Background",
+        "Method",
+        "Experiments & Results",
+        "Discussion"
+      ],
+      "subsection_count": 14,
+      "subsection_titles": [
+        "At a Glance",
+        "Why Existing Approaches Fail",
+        "Core Challenge",
+        "Reason–Act–Observe",
+        "Interaction Loop",
+        "Why Interleaving Helps",
+        "ReAct Trajectory",
+        "Knowledge Tasks",
+        "Baseline Comparison",
+        "What Evidence Shows",
+        "Failure Modes",
+        "Human Correction",
+        "Scope & Limitations",
+        "Takeaway"
+      ],
+      "structured_primitive_count": 20,
+      "primitive_type_counts": {
+        "bullet_list": 5,
+        "comparison": 2,
+        "evidence_interpretation": 1,
+        "example_box": 1,
+        "figure": 3,
+        "figure_annotation": 2,
+        "figure_caption": 3,
+        "limitation_callout": 1,
+        "numbered_steps": 1,
+        "takeaway": 1
+      },
+      "long_prose_count": 0,
+      "long_prose_primitive_ids": [],
+      "independent_bullet_item_count": 11,
+      "bullet_length_words": [
+        13,
+        12,
+        14,
+        12,
+        13,
+        11,
+        11,
+        13,
+        12,
+        12,
+        13
+      ],
+      "average_bullet_length_words": 12.3636,
+      "numbered_steps_primitive_count": 1,
+      "numbered_step_item_count": 3,
+      "comparison_primitive_count": 2,
+      "comparison_item_count": 4,
+      "example_box_count": 1,
+      "evidence_interpretation_primitive_count": 1,
+      "limitation_callout_count": 1,
+      "takeaway_count": 1
+    }
+  },
+  "alignment_contract": {
+    "status": "passed",
+    "checks": {
+      "poster_title": {
+        "passed": true,
+        "count": 1,
+        "expected_count": 1,
+        "alignment": "center",
+        "text_anchor": "middle"
+      },
+      "authors": {
+        "passed": true,
+        "count": 1,
+        "expected_count": 1,
+        "alignment": "center",
+        "text_anchor": "middle"
+      },
+      "macro_section_title": {
+        "passed": true,
+        "count": 4,
+        "expected_count": 4,
+        "alignment": "center",
+        "text_anchor": "middle"
+      },
+      "subsection_title": {
+        "passed": true,
+        "count": 14,
+        "expected_count": 14,
+        "alignment": "left",
+        "text_anchor": "start"
+      },
+      "body_roles_left": {
+        "passed": true
+      },
+      "no_legacy_88pt_authors_patch": {
+        "passed": true,
+        "actual_font_size_pt": 62.0
+      }
+    }
+  },
+  "geometry_and_typography": {
+    "macro_section_bboxes": {
+      "hierarchical": [
+        {
+          "section_id": "poster-sec-001",
+          "title": "Background",
+          "bbox": {
+            "x": 28.0,
+            "y": 158.0,
+            "width": 284.0,
+            "height": 239.7926,
+            "area": 68101.0984
+          }
+        },
+        {
+          "section_id": "poster-sec-004",
+          "title": "Discussion",
+          "bbox": {
+            "x": 28.0,
+            "y": 417.7926,
+            "width": 284.0,
+            "height": 305.2701,
+            "area": 86696.7084
+          }
+        },
+        {
+          "section_id": "poster-sec-002",
+          "title": "Method",
+          "bbox": {
+            "x": 338.0,
+            "y": 158.0,
+            "width": 504.0,
+            "height": 632.9228,
+            "area": 318993.0912
+          }
+        },
+        {
+          "section_id": "poster-sec-003",
+          "title": "Experiments & Results",
+          "bbox": {
+            "x": 868.0,
+            "y": 158.0,
+            "width": 293.0,
+            "height": 402.3821,
+            "area": 117897.9553
+          }
+        }
+      ]
+    },
+    "subsection_bboxes": {
+      "hierarchical": [
+        {
+          "subsection_id": "poster-subsec-001",
+          "title": "At a Glance",
+          "bbox": {
+            "x": 28.0,
+            "y": 181.9813,
+            "width": 284.0,
+            "height": 83.1049,
+            "area": 23601.7916
+          }
+        },
+        {
+          "subsection_id": "poster-subsec-002",
+          "title": "Why Existing Approaches Fail",
+          "bbox": {
+            "x": 28.0,
+            "y": 267.5862,
+            "width": 284.0,
+            "height": 67.9737,
+            "area": 19304.5308
+          }
+        },
+        {
+          "subsection_id": "poster-subsec-003",
+          "title": "Core Challenge",
+          "bbox": {
+            "x": 28.0,
+            "y": 338.0599,
+            "width": 284.0,
+            "height": 59.7327,
+            "area": 16964.0868
+          }
+        },
+        {
+          "subsection_id": "poster-subsec-011",
+          "title": "Failure Modes",
+          "bbox": {
+            "x": 28.0,
+            "y": 441.7739,
+            "width": 284.0,
+            "height": 101.268,
+            "area": 28760.112
+          }
+        },
+        {
+          "subsection_id": "poster-subsec-012",
+          "title": "Human Correction",
+          "bbox": {
+            "x": 28.0,
+            "y": 545.5419,
+            "width": 284.0,
+            "height": 59.7327,
+            "area": 16964.0868
+          }
+        },
+        {
+          "subsection_id": "poster-subsec-013",
+          "title": "Scope & Limitations",
+          "bbox": {
+            "x": 28.0,
+            "y": 607.7746,
+            "width": 284.0,
+            "height": 61.4383,
+            "area": 17448.4772
+          }
+        },
+        {
+          "subsection_id": "poster-subsec-014",
+          "title": "Takeaway",
+          "bbox": {
+            "x": 28.0,
+            "y": 671.7129,
+            "width": 284.0,
+            "height": 51.3498,
+            "area": 14583.3432
+          }
+        },
+        {
+          "subsection_id": "poster-subsec-004",
+          "title": "Reason–Act–Observe",
+          "bbox": {
+            "x": 338.0,
+            "y": 181.9813,
+            "width": 504.0,
+            "height": 50.2966,
+            "area": 25349.4864
+          }
+        },
+        {
+          "subsection_id": "poster-subsec-005",
+          "title": "Interaction Loop",
+          "bbox": {
+            "x": 338.0,
+            "y": 234.7779,
+            "width": 504.0,
+            "height": 37.8605,
+            "area": 19081.692
+          }
+        },
+        {
+          "subsection_id": "poster-subsec-006",
+          "title": "Why Interleaving Helps",
+          "bbox": {
+            "x": 338.0,
+            "y": 275.1384,
+            "width": 504.0,
+            "height": 37.8605,
+            "area": 19081.692
+          }
+        },
+        {
+          "subsection_id": "poster-subsec-007",
+          "title": "ReAct Trajectory",
+          "bbox": {
+            "x": 338.0,
+            "y": 315.4989,
+            "width": 504.0,
+            "height": 475.4239,
+            "area": 239613.6456
+          }
+        },
+        {
+          "subsection_id": "poster-subsec-008",
+          "title": "Knowledge Tasks",
+          "bbox": {
+            "x": 868.0,
+            "y": 181.9813,
+            "width": 293.0,
+            "height": 232.3763,
+            "area": 68086.2559
+          }
+        },
+        {
+          "subsection_id": "poster-subsec-009",
+          "title": "Baseline Comparison",
+          "bbox": {
+            "x": 868.0,
+            "y": 416.8576,
+            "width": 293.0,
+            "height": 67.9737,
+            "area": 19916.2941
+          }
+        },
+        {
+          "subsection_id": "poster-subsec-010",
+          "title": "What Evidence Shows",
+          "bbox": {
+            "x": 868.0,
+            "y": 487.3313,
+            "width": 293.0,
+            "height": 73.0508,
+            "area": 21403.8844
+          }
+        }
+      ]
+    },
+    "primitive_bbox_count": 20,
+    "flow_groups": {
+      "baseline": [
+        {
+          "flow_group_id": "left-flow",
+          "column_id": "column-left",
+          "used_height": 690.0,
+          "available_height": 690.0,
+          "remaining_height": 0.0,
+          "overflow": 0.0
+        },
+        {
+          "flow_group_id": "center-flow",
+          "column_id": "column-center",
+          "used_height": 580.1551,
+          "available_height": 690.0,
+          "remaining_height": 109.8449,
+          "overflow": 0.0
+        },
+        {
+          "flow_group_id": "right-flow",
+          "column_id": "column-right",
+          "used_height": 401.0673,
+          "available_height": 690.0,
+          "remaining_height": 288.9327,
+          "overflow": 0.0
+        }
+      ],
+      "hierarchical": [
+        {
+          "flow_group_id": "left-flow",
+          "column_id": "column-left",
+          "used_height": 581.0627,
+          "available_height": 690.0,
+          "remaining_height": 108.9373,
+          "overflow": 0.0
+        },
+        {
+          "flow_group_id": "center-flow",
+          "column_id": "column-center",
+          "used_height": 648.9228,
+          "available_height": 690.0,
+          "remaining_height": 41.0772,
+          "overflow": 0.0
+        },
+        {
+          "flow_group_id": "right-flow",
+          "column_id": "column-right",
+          "used_height": 418.3821,
+          "available_height": 690.0,
+          "remaining_height": 271.6179,
+          "overflow": 0.0
+        }
+      ]
+    },
+    "typography": {
+      "baseline": {
+        "minimum_font_size_pt": 28.0,
+        "role_sizes_pt": {
+          "authors": [
+            62.0
+          ],
+          "bullet_list": [
+            36.0
+          ],
+          "figure_caption": [
+            28.0
+          ],
+          "method_steps": [
+            36.0
+          ],
+          "poster_title": [
+            96.0
+          ],
+          "result_highlight": [
+            36.0
+          ],
+          "section_lede": [
+            36.0
+          ],
+          "section_title": [
+            48.0
+          ],
+          "takeaway": [
+            36.0
+          ]
+        },
+        "overflow_count": 0
+      },
+      "hierarchical": {
+        "minimum_font_size_pt": 20.0,
+        "role_sizes_pt": {
+          "annotation": [
+            20.0
+          ],
+          "authors": [
+            62.0
+          ],
+          "body": [
+            25.0
+          ],
+          "bullet": [
+            25.0
+          ],
+          "caption": [
+            22.0
+          ],
+          "comparison_body": [
+            24.0
+          ],
+          "comparison_label": [
+            24.0
+          ],
+          "evidence_interpretation": [
+            25.0
+          ],
+          "example_box": [
+            24.0
+          ],
+          "inline_label": [
+            24.0
+          ],
+          "macro_section_title": [
+            48.0
+          ],
+          "numbered_step": [
+            25.0
+          ],
+          "poster_title": [
+            96.0
+          ],
+          "subsection_title": [
+            30.0
+          ],
+          "takeaway": [
+            27.0
+          ]
+        },
+        "overflow_count": 0
+      }
+    },
+    "phase2_status": "feasible",
+    "full_validator_overlap_overflow_checks": "passed"
+  },
+  "visual_assignment_and_area": [
+    {
+      "source_id": "fig-0001",
+      "baseline_assignment": {
+        "section_id": "poster-sec-002",
+        "legacy_section": "Reason, Act, Observe",
+        "slot_id": "method-hero-slot"
+      },
+      "hierarchical_assignment": {
+        "section_id": "poster-sec-002",
+        "macro_section": "Method",
+        "subsection_id": "poster-subsec-007",
+        "subsection": "ReAct Trajectory",
+        "unique_primary": true
+      },
+      "baseline": {
+        "bbox": {
+          "x": 408.7301,
+          "y": 393.0533,
+          "width": 362.5398,
+          "height": 300.0,
+          "area": 108761.94
+        },
+        "readable": true,
+        "min_readable_height": 40,
+        "display_aspect_ratio": 1.208466
+      },
+      "hierarchical": {
+        "bbox": {
+          "x": 340.0,
+          "y": 378.2199,
+          "width": 500.0,
+          "height": 388.9229,
+          "area": 194461.45
+        },
+        "readable": true,
+        "source_aspect_ratio": 1.20846561,
+        "display_aspect_ratio": 1.285602,
+        "figure_bundle_bbox": {
+          "x": 338.0,
+          "y": 376.2199,
+          "width": 504.0,
+          "height": 414.7029,
+          "area": 209010.2616
+        },
+        "figure_bundle_height": 414.7029
+      },
+      "area_delta_hierarchical_minus_baseline": 85699.51,
+      "area_ratio_hierarchical_to_baseline": 1.787955
+    },
+    {
+      "source_id": "tbl-0001",
+      "baseline_assignment": {
+        "section_id": "poster-sec-003",
+        "legacy_section": "What the Evidence Supports",
+        "slot_id": "evidence-interpretation-slot"
+      },
+      "hierarchical_assignment": {
+        "section_id": "poster-sec-003",
+        "macro_section": "Experiments & Results",
+        "subsection_id": "poster-subsec-008",
+        "subsection": "Knowledge Tasks",
+        "unique_primary": true
+      },
+      "baseline": {
+        "bbox": {
+          "x": 868.0,
+          "y": 318.0293,
+          "width": 293.0,
+          "height": 195.9362,
+          "area": 57409.3066
+        },
+        "readable": true,
+        "min_readable_height": 40,
+        "display_aspect_ratio": 1.495385
+      },
+      "hierarchical": {
+        "bbox": {
+          "x": 870.0,
+          "y": 198.4696,
+          "width": 289.0,
+          "height": 193.2613,
+          "area": 55852.5157
+        },
+        "readable": true,
+        "source_aspect_ratio": 1.49538462,
+        "display_aspect_ratio": 1.495385,
+        "figure_bundle_bbox": {
+          "x": 868.0,
+          "y": 196.4696,
+          "width": 293.0,
+          "height": 217.888,
+          "area": 63841.184
+        },
+        "figure_bundle_height": 217.888
+      },
+      "area_delta_hierarchical_minus_baseline": -1556.7909,
+      "area_ratio_hierarchical_to_baseline": 0.972883
+    },
+    {
+      "source_id": "tbl-0002",
+      "baseline_assignment": {
+        "section_id": "poster-sec-004",
+        "legacy_section": "Use the Loop, Keep the Limits",
+        "slot_id": "limitation-slot"
+      },
+      "hierarchical_assignment": {
+        "section_id": "poster-sec-004",
+        "macro_section": "Discussion",
+        "subsection_id": "poster-subsec-011",
+        "subsection": "Failure Modes",
+        "unique_primary": true
+      },
+      "baseline": {
+        "bbox": {
+          "x": 28.0,
+          "y": 747.0102,
+          "width": 284.0,
+          "height": 43.8371,
+          "area": 12449.7364
+        },
+        "readable": true,
+        "min_readable_height": 40,
+        "display_aspect_ratio": 6.478531
+      },
+      "hierarchical": {
+        "bbox": {
+          "x": 30.0,
+          "y": 458.2622,
+          "width": 280.0,
+          "height": 43.2197,
+          "area": 12101.516
+        },
+        "readable": true,
+        "source_aspect_ratio": 6.47852761,
+        "display_aspect_ratio": 6.478527,
+        "figure_bundle_bbox": {
+          "x": 28.0,
+          "y": 456.2622,
+          "width": 284.0,
+          "height": 86.7797,
+          "area": 24645.4348
+        },
+        "figure_bundle_height": 86.7797
+      },
+      "area_delta_hierarchical_minus_baseline": -348.2204,
+      "area_ratio_hierarchical_to_baseline": 0.97203
+    }
+  ],
+  "crop_regions": {
+    "header": {
+      "canvas_bbox": [
+        0.0,
+        0.0,
+        1189.0,
+        145.0
+      ],
+      "baseline_pixel_bbox": [
+        0,
+        0,
+        7022,
+        856
+      ],
+      "hierarchical_pixel_bbox": [
+        0,
+        0,
+        7022,
+        856
+      ],
+      "identical_relative_region": true
+    },
+    "left_column": {
+      "canvas_bbox": [
+        20.0,
+        145.0,
+        320.0,
+        841.0
+      ],
+      "baseline_pixel_bbox": [
+        118,
+        856,
+        1890,
+        4967
+      ],
+      "hierarchical_pixel_bbox": [
+        118,
+        856,
+        1890,
+        4967
+      ],
+      "identical_relative_region": true
+    },
+    "center_column": {
+      "canvas_bbox": [
+        330.0,
+        145.0,
+        850.0,
+        841.0
+      ],
+      "baseline_pixel_bbox": [
+        1949,
+        856,
+        5020,
+        4967
+      ],
+      "hierarchical_pixel_bbox": [
+        1949,
+        856,
+        5020,
+        4967
+      ],
+      "identical_relative_region": true
+    },
+    "right_column": {
+      "canvas_bbox": [
+        860.0,
+        145.0,
+        1169.0,
+        841.0
+      ],
+      "baseline_pixel_bbox": [
+        5079,
+        856,
+        6904,
+        4967
+      ],
+      "hierarchical_pixel_bbox": [
+        5079,
+        856,
+        6904,
+        4967
+      ],
+      "identical_relative_region": true
+    }
+  },
+  "comparison_images": {
+    "baseline_preview.png": {
+      "path": "evaluation/svg-flow-hierarchical-v1/react/module4-phase4b/comparison/baseline_preview.png",
+      "sha256": "d79b9a3648c8ffa16769030d70cbdc9058bd699df423e063edeedb01ba632711",
+      "width_px": 7022,
+      "height_px": 4967,
+      "mode": "RGBA",
+      "png_signature_valid": true
+    },
+    "center_column_comparison.png": {
+      "path": "evaluation/svg-flow-hierarchical-v1/react/module4-phase4b/comparison/center_column_comparison.png",
+      "sha256": "32f60e6f5e0b2eecab0d213cc1a2f8edde928a64af090f5771204feb1ec31dc7",
+      "width_px": 6174,
+      "height_px": 4111,
+      "mode": "RGBA",
+      "png_signature_valid": true
+    },
+    "header_comparison.png": {
+      "path": "evaluation/svg-flow-hierarchical-v1/react/module4-phase4b/comparison/header_comparison.png",
+      "sha256": "ca132cdd6589b8f5d31e1399276ea35d05c573c197b4759d47b35549fe26e0fb",
+      "width_px": 14076,
+      "height_px": 856,
+      "mode": "RGBA",
+      "png_signature_valid": true
+    },
+    "hierarchical_preview.png": {
+      "path": "evaluation/svg-flow-hierarchical-v1/react/module4-phase4b/comparison/hierarchical_preview.png",
+      "sha256": "3055d18c37e116758c3e98eb152e349a8d50cc5d4d7f0abbc8ebd394bc84dd83",
+      "width_px": 7022,
+      "height_px": 4967,
+      "mode": "RGBA",
+      "png_signature_valid": true
+    },
+    "left_column_comparison.png": {
+      "path": "evaluation/svg-flow-hierarchical-v1/react/module4-phase4b/comparison/left_column_comparison.png",
+      "sha256": "481aff5a740f6eb245bad687bbfb9a456596e269da1872a35440efa05ab52e05",
+      "width_px": 3576,
+      "height_px": 4111,
+      "mode": "RGBA",
+      "png_signature_valid": true
+    },
+    "right_column_comparison.png": {
+      "path": "evaluation/svg-flow-hierarchical-v1/react/module4-phase4b/comparison/right_column_comparison.png",
+      "sha256": "2edfa37c5538b7d91e0124862b9941ced0a5e691b34ded271b8bc3a4aca07210",
+      "width_px": 3682,
+      "height_px": 4111,
+      "mode": "RGBA",
+      "png_signature_valid": true
+    },
+    "side_by_side.png": {
+      "path": "evaluation/svg-flow-hierarchical-v1/react/module4-phase4b/comparison/side_by_side.png",
+      "sha256": "e5a74c453d1d921542519b626f8152156a72bea70842c19d9184d043a45c2814",
+      "width_px": 14076,
+      "height_px": 4967,
+      "mode": "RGBA",
+      "png_signature_valid": true
+    }
+  },
+  "warnings": [
+    {
+      "code": "SOURCE_OWNED_STROKE_PAINTED_BOUNDS",
+      "severity": "warning",
+      "message": "Immutable blue-v2 column strokes extend 0.75 unit past the A0 bottom edge; Phase 4A preserved the validated runtime skeleton and added no strokes.",
+      "elements": [
+        {
+          "element_id": null,
+          "column_id": "column-left",
+          "painted_bbox": {
+            "x": 19.25,
+            "y": 144.25,
+            "width": 301.5,
+            "height": 697.5
+          }
+        },
+        {
+          "element_id": null,
+          "column_id": "column-center",
+          "painted_bbox": {
+            "x": 329.25,
+            "y": 144.25,
+            "width": 521.5,
+            "height": 697.5
+          }
+        },
+        {
+          "element_id": null,
+          "column_id": "column-right",
+          "painted_bbox": {
+            "x": 859.25,
+            "y": 144.25,
+            "width": 310.5,
+            "height": 697.5
+          }
+        }
+      ]
+    }
+  ],
+  "validation": {
+    "baseline_hash_verification": "passed",
+    "new_preview_hash_verification": "passed",
+    "crop_region_consistency": "passed",
+    "alignment_contract_validation": "passed",
+    "comparison_artifact_validation": "passed",
+    "output_set_exact": true
+  },
+  "phase_boundary": {
+    "poster_artifacts_modified": false,
+    "baseline_overwritten": false,
+    "visual_critic_invoked": false,
+    "llama_started": false,
+    "module5_started": false
+  }
+}

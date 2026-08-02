@@ -1,0 +1,372 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.resolved_fragment_assignment",
+  "schema_version": "3.0.0",
+  "profile": "svg_flow_hierarchical",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "source": {
+    "home_slot_assignment": {
+      "path": "home_slot_assignment.flow.json",
+      "sha256": "1e2a27070765f465d41f403745967014f6e967c79223aa58b7f9d1d117fa6548",
+      "schema_version": "4.0.0",
+      "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+      "artifact_type": "paper2poster.experimental.svg_flow.hierarchical_slot_assignment"
+    },
+    "candidate_typography_measurement": {
+      "path": "candidate_typography_measurement.json",
+      "sha256": "a3dca2c250d20f05ce399033996f6cfcd007e905e8805809e0776ae5bcb2f626",
+      "schema_version": "2.0.0",
+      "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+      "artifact_type": "paper2poster.experimental.svg_flow.candidate_typography_measurement"
+    },
+    "slot_capacity_plan": {
+      "sha256": "4bf8a894b827b39dcfe22ddfe654c1e2a65473782ba6ec4d68fa0d2eefa32ac1",
+      "schema_version": "2.0.0"
+    },
+    "support_route_contract": {
+      "sha256": "a2109c27e57c5c0b7971aec50a0b783bab335f32a2ce3732b6aa7fc2c25e9eb2",
+      "route_hashes": {
+        "closing-text-to-right-support": "8abd33a0efca69c2af22204f9e45a589b1ff7a73841b0c1ab067457b8708f7ce",
+        "method-text-to-right-support": "b8679a382cc56a32c2db03c320c8d9a9c7fd488006d68516c925c86524c8b8fe"
+      },
+      "derivation_source": "manifest_route.destination_placement_role"
+    }
+  },
+  "template_id": "central_hero_v2",
+  "policy_id": "blue_v2_slot_capacity_v2",
+  "assignment_policy": {
+    "whole_subsection_only": true,
+    "macro_header_home_only": true,
+    "primitive_split_allowed": false,
+    "content_copy_allowed": false,
+    "hero_visual_move_allowed": false,
+    "renderer_reflow_allowed": false,
+    "placement_role_derivation_source": "manifest_route.destination_placement_role",
+    "slot_capacity_role_is_placement_role": false
+  },
+  "fragments": [
+    {
+      "fragment_id": "fragment-poster-sec-001-home-overview-slot",
+      "parent_macro_section_id": "poster-sec-001",
+      "placement_role": "home",
+      "destination_placement_role": "home",
+      "target_slot_id": "overview-slot",
+      "target_slot_capacity_role": "home",
+      "subsection_ids": [
+        "poster-subsec-001",
+        "poster-subsec-002",
+        "poster-subsec-003"
+      ],
+      "primitive_ids": [
+        "primitive-0001",
+        "primitive-0002",
+        "primitive-0003"
+      ],
+      "visual_source_ids": [],
+      "route_id": null,
+      "route_contract_sha256": null,
+      "placement_role_derivation_source": "home_assignment_capacity_policy",
+      "flow_order": 1,
+      "destination_measurement_hash": "2300c7a87917237954a9ddf0910bbf9907639102c013917008d8238d954dfd50",
+      "content_hashes": {
+        "subsections": {
+          "poster-subsec-001": "4beb8072614430ef11c68a62102b1c6782cec66fd4fcf798390f2b49d8bd3167",
+          "poster-subsec-002": "4978f0c59167eadeba28e5894988ce3447065389f9f2d7f704bc04403a799147",
+          "poster-subsec-003": "8e3daeebdd517e69c865da4dd29216397765f264392c9b93031f76becb308b45"
+        },
+        "primitives": {
+          "primitive-0001": "f3180778ec86538eb3ae4e961ff82c5d77b92a4f8a0366e4fe0c2dbaf4c30cf3",
+          "primitive-0002": "a9f7ce923bfc34606312cea2bb866889813bf2db7d9ef3e08f24f7467e2246f1",
+          "primitive-0003": "8787bb208539f87c0828989445ac33e013e62c8208888b53ea7ae9b8d1e9539d"
+        },
+        "grounding": {
+          "poster-subsec-001": "bde26ab57348547940e959bceb6ac643883c42e79e01c7bd19d885f799d98c13",
+          "poster-subsec-002": "b3c0e670344b74f30d26f82a5365876b31f5404c7320538af94298ffff64d25e",
+          "poster-subsec-003": "451920395b9fd1520a9dfc666f6eefb5c34018d9002495ef04057e16a5ad6b1b"
+        },
+        "visuals": {
+          "poster-subsec-001": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "poster-subsec-002": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "poster-subsec-003": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      },
+      "macro_header_mode": "home"
+    },
+    {
+      "fragment_id": "fragment-poster-sec-002-hero-method-hero-slot",
+      "parent_macro_section_id": "poster-sec-002",
+      "placement_role": "hero",
+      "destination_placement_role": "hero",
+      "target_slot_id": "method-hero-slot",
+      "target_slot_capacity_role": "hero",
+      "subsection_ids": [
+        "poster-subsec-004",
+        "poster-subsec-006",
+        "poster-subsec-007"
+      ],
+      "primitive_ids": [
+        "primitive-0004",
+        "primitive-0006",
+        "primitive-0007",
+        "primitive-0015",
+        "primitive-0016",
+        "primitive-0017"
+      ],
+      "visual_source_ids": [
+        "fig-0001"
+      ],
+      "route_id": null,
+      "route_contract_sha256": null,
+      "placement_role_derivation_source": "home_assignment_capacity_policy",
+      "flow_order": 2,
+      "destination_measurement_hash": "06e392b636fcacb84afb20353ac8010fdeb428167024f801bbd22f059170c9a2",
+      "content_hashes": {
+        "subsections": {
+          "poster-subsec-004": "7532933434e54ab6fd7e27d8408d07b61172ba5c2b59b2ae1cac648e54fbeb0a",
+          "poster-subsec-006": "baff493f6dc098b1608f2384e8fd0c0c63d15b34f03939858a97a03a462d8b21",
+          "poster-subsec-007": "4ba6464a38cd7951cd231ddea5e140613ee080efbb68cccd868c9d7ffc0a460e"
+        },
+        "primitives": {
+          "primitive-0004": "9e973f2803558c757d197171a1f7d5ee354d6f5f8fd8b190010f03aee100c17b",
+          "primitive-0006": "88f8fd87326d99e9a8aea8e2af9c11a075fb8012c931be9f884488c45c636638",
+          "primitive-0007": "0c2e5e1c7e4c3760c6ed53e60df2338a19f5cbba1fe008f5911d4db21b0e7a8a",
+          "primitive-0015": "a748f1e7525ad8ec0836a03f6dd13cd11dc66e9936998dce95afe876da9e9337",
+          "primitive-0016": "b9abe246e6aae8731c2e2d0f8fa1bb37da708d2401e15ad2e9fc63833acedf7d",
+          "primitive-0017": "2c27088fbebef1c3a373ec0407ba49f192ba0d5b563411d4b90f1ec7eebf5346"
+        },
+        "grounding": {
+          "poster-subsec-004": "9624240a289e47c51b1e2536fba46242338b9af452f47437de1e11f646df3eee",
+          "poster-subsec-006": "e46bfeb21c9b9113043252fd7d59402279515b243744b0a5551407b8f42700f3",
+          "poster-subsec-007": "f547be58130d771281d339c3404c405c0054bc0d354cffcb672ba6ae9305cee2"
+        },
+        "visuals": {
+          "poster-subsec-004": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "poster-subsec-006": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "poster-subsec-007": "6a02f593f6cba35bae05028bd6cc97f5cea81cadfb0621dcf1651dc88cd9b0fd"
+        }
+      },
+      "macro_header_mode": "home"
+    },
+    {
+      "fragment_id": "fragment-poster-sec-002-supporting-implication-slot",
+      "parent_macro_section_id": "poster-sec-002",
+      "placement_role": "supporting",
+      "destination_placement_role": "supporting",
+      "target_slot_id": "implication-slot",
+      "target_slot_capacity_role": "support",
+      "subsection_ids": [
+        "poster-subsec-005"
+      ],
+      "primitive_ids": [
+        "primitive-0005"
+      ],
+      "visual_source_ids": [],
+      "route_id": "method-text-to-right-support",
+      "route_contract_sha256": "b8679a382cc56a32c2db03c320c8d9a9c7fd488006d68516c925c86524c8b8fe",
+      "placement_role_derivation_source": "manifest_route.destination_placement_role",
+      "flow_order": 3,
+      "destination_measurement_hash": "8801ac660de187e8973b5544d36f60acccbb6aaa2651c206f5de3d87645f70d0",
+      "content_hashes": {
+        "subsections": {
+          "poster-subsec-005": "b092d3aeae4b267799cf4554a1fa7bf69ebb463d47472d7178ba6d08d11d24db"
+        },
+        "primitives": {
+          "primitive-0005": "282c46802302aeb47a53383775e3f687ac51e7bf28bbec34b18e0b10b470fa99"
+        },
+        "grounding": {
+          "poster-subsec-005": "c3b711ac5662b57b3f96832f140167e358b8a4cc993d630453bf08a1999a59f3"
+        },
+        "visuals": {
+          "poster-subsec-005": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      },
+      "macro_header_mode": "suppressed_support_fragment"
+    },
+    {
+      "fragment_id": "fragment-poster-sec-003-evidence-evidence-interpretation-slot",
+      "parent_macro_section_id": "poster-sec-003",
+      "placement_role": "evidence",
+      "destination_placement_role": "evidence",
+      "target_slot_id": "evidence-interpretation-slot",
+      "target_slot_capacity_role": "evidence",
+      "subsection_ids": [
+        "poster-subsec-008",
+        "poster-subsec-009",
+        "poster-subsec-010"
+      ],
+      "primitive_ids": [
+        "primitive-0008",
+        "primitive-0018",
+        "primitive-0009",
+        "primitive-0010"
+      ],
+      "visual_source_ids": [
+        "tbl-0001"
+      ],
+      "route_id": null,
+      "route_contract_sha256": null,
+      "placement_role_derivation_source": "home_assignment_capacity_policy",
+      "flow_order": 4,
+      "destination_measurement_hash": "bca6ef3834ea5beb6261cad6a16785a41ff4b19a16f4965d81d2702849dafca9",
+      "content_hashes": {
+        "subsections": {
+          "poster-subsec-008": "7485ab03aeface22dca313cc7c382ace027d62a87b987496f6970ed2db21493b",
+          "poster-subsec-009": "739844b76f5291e15875218fa8e8e2548e98811981f6a00d0d66ee856d034986",
+          "poster-subsec-010": "7b7f92a42842f38804eb5098aca78b5780ef6e72179836721776f7310f58a6b0"
+        },
+        "primitives": {
+          "primitive-0008": "58911da0c95652dde960a6b8748694dd9f4485d26ee0dc691f518ea042df4a59",
+          "primitive-0018": "a2eceeb7219b0bc9d8ae5048ad87735804ae4bd92509251565d4edf1def0122b",
+          "primitive-0009": "1b58c0a79070171333872b83108a3f56259669d5ac56a1cfadf3821764b92705",
+          "primitive-0010": "91be064b59c67003db2f13a3442db6ddb8b6de74c7a4fdceaf1728cee2eae8d8"
+        },
+        "grounding": {
+          "poster-subsec-008": "eacfa036ae68e0af9515d602da166b8f59eada581e3cf4e9f6e31bf173f2a476",
+          "poster-subsec-009": "7c93a2a5ec829932246d938ed6126bd7867934d7a2f87da81b246f27b06464a5",
+          "poster-subsec-010": "7468eb422dffe9a641fadd762912a22b88b97fae6234b69775e3284136800dc6"
+        },
+        "visuals": {
+          "poster-subsec-008": "5600749042fe7f73114fe0c58be39281a0c6348c3eeab14c9c775072981fa2e0",
+          "poster-subsec-009": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "poster-subsec-010": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      },
+      "macro_header_mode": "home"
+    },
+    {
+      "fragment_id": "fragment-poster-sec-004-home-limitation-slot",
+      "parent_macro_section_id": "poster-sec-004",
+      "placement_role": "home",
+      "destination_placement_role": "home",
+      "target_slot_id": "limitation-slot",
+      "target_slot_capacity_role": "home",
+      "subsection_ids": [
+        "poster-subsec-011",
+        "poster-subsec-012",
+        "poster-subsec-013"
+      ],
+      "primitive_ids": [
+        "primitive-0011",
+        "primitive-0019",
+        "primitive-0020",
+        "primitive-0012",
+        "primitive-0013"
+      ],
+      "visual_source_ids": [
+        "tbl-0002"
+      ],
+      "route_id": null,
+      "route_contract_sha256": null,
+      "placement_role_derivation_source": "home_assignment_capacity_policy",
+      "flow_order": 5,
+      "destination_measurement_hash": "09ee12d8ca692d1dae390bd72bacc2360dd6714cd7135c6372169a4232b01674",
+      "content_hashes": {
+        "subsections": {
+          "poster-subsec-011": "c665be7228ae3327e26c450830ed40487a444799dc83198cf344fe5c084b4fc3",
+          "poster-subsec-012": "8e4d84fe0ec9d48189d023b2e825a100dd2ac7c44a494de7c70da10c121a9468",
+          "poster-subsec-013": "3079e3841b3c55994c0406655f496a5168f9e17392bd6e5e380e0d3e3d3bec18"
+        },
+        "primitives": {
+          "primitive-0011": "671d6b044016640c44dc135211c355d28d7278d79af1e7311e99f51c54462283",
+          "primitive-0019": "cd8507af8991852bd6c3f8b0f778a9742bd81d7ea0609381533065751ebe714d",
+          "primitive-0020": "6bd436d2a5318666fec556bdded4eb1bb036aa0016fb7b4e696a54658eb6c0e7",
+          "primitive-0012": "133bb71ad59fb5fe65523c78c7f5335b3d782c7a66ab716630a4385b65bbaa2d",
+          "primitive-0013": "bbc984be30f4c5604f851bb5df2c14a5c6410989a2639bd00300adf15225d630"
+        },
+        "grounding": {
+          "poster-subsec-011": "dd51c6665e03608bcc532b3f617b3059f9faea021768bb701fb93e0869fafb21",
+          "poster-subsec-012": "79b99358e7f59842529c47eef3c0c651c4d947060b1f8fc2f8f0b35a3c1aa16f",
+          "poster-subsec-013": "c89713a57674f4e9de6e761c7efffca66cc1e6278b593a34af1421a0323cc5a6"
+        },
+        "visuals": {
+          "poster-subsec-011": "c76f63d0a431e28e8fa145e7c5d5945f8f172f260e8168c253dcf7552ece629d",
+          "poster-subsec-012": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "poster-subsec-013": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      },
+      "macro_header_mode": "home"
+    },
+    {
+      "fragment_id": "fragment-poster-sec-004-closing-takeaway-slot",
+      "parent_macro_section_id": "poster-sec-004",
+      "placement_role": "closing",
+      "destination_placement_role": "closing",
+      "target_slot_id": "takeaway-slot",
+      "target_slot_capacity_role": "support",
+      "subsection_ids": [
+        "poster-subsec-014"
+      ],
+      "primitive_ids": [
+        "primitive-0014"
+      ],
+      "visual_source_ids": [],
+      "route_id": "closing-text-to-right-support",
+      "route_contract_sha256": "8abd33a0efca69c2af22204f9e45a589b1ff7a73841b0c1ab067457b8708f7ce",
+      "placement_role_derivation_source": "manifest_route.destination_placement_role",
+      "flow_order": 6,
+      "destination_measurement_hash": "ce7bb0af9bfae3d3ec8d1adfd573e1ee3086f646ad6b029d63009b9197e7138d",
+      "content_hashes": {
+        "subsections": {
+          "poster-subsec-014": "ed7f56bc2acc3dd9221266bb45ea14b158251c9c408f9efec8b0a1c06346e4ef"
+        },
+        "primitives": {
+          "primitive-0014": "82700830519746fda18e4f0721a62b9937ef9e483fa3cc1573632d76e8836850"
+        },
+        "grounding": {
+          "poster-subsec-014": "d16454b6d5139f854521027dd2833d300c78c88a2dbfbfa5336ab7462c93c1fd"
+        },
+        "visuals": {
+          "poster-subsec-014": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      },
+      "macro_header_mode": "suppressed_support_fragment"
+    }
+  ],
+  "integrity": {
+    "poster_content_canonical_sha256": "bdd95e293f07f212da6b4fa0f9c0b84be24b9dc12e3161949b36852ab6bcc43a",
+    "primitive_hashes": {
+      "primitive-0001": "f3180778ec86538eb3ae4e961ff82c5d77b92a4f8a0366e4fe0c2dbaf4c30cf3",
+      "primitive-0002": "a9f7ce923bfc34606312cea2bb866889813bf2db7d9ef3e08f24f7467e2246f1",
+      "primitive-0003": "8787bb208539f87c0828989445ac33e013e62c8208888b53ea7ae9b8d1e9539d",
+      "primitive-0004": "9e973f2803558c757d197171a1f7d5ee354d6f5f8fd8b190010f03aee100c17b",
+      "primitive-0005": "282c46802302aeb47a53383775e3f687ac51e7bf28bbec34b18e0b10b470fa99",
+      "primitive-0006": "88f8fd87326d99e9a8aea8e2af9c11a075fb8012c931be9f884488c45c636638",
+      "primitive-0007": "0c2e5e1c7e4c3760c6ed53e60df2338a19f5cbba1fe008f5911d4db21b0e7a8a",
+      "primitive-0015": "a748f1e7525ad8ec0836a03f6dd13cd11dc66e9936998dce95afe876da9e9337",
+      "primitive-0016": "b9abe246e6aae8731c2e2d0f8fa1bb37da708d2401e15ad2e9fc63833acedf7d",
+      "primitive-0017": "2c27088fbebef1c3a373ec0407ba49f192ba0d5b563411d4b90f1ec7eebf5346",
+      "primitive-0008": "58911da0c95652dde960a6b8748694dd9f4485d26ee0dc691f518ea042df4a59",
+      "primitive-0018": "a2eceeb7219b0bc9d8ae5048ad87735804ae4bd92509251565d4edf1def0122b",
+      "primitive-0009": "1b58c0a79070171333872b83108a3f56259669d5ac56a1cfadf3821764b92705",
+      "primitive-0010": "91be064b59c67003db2f13a3442db6ddb8b6de74c7a4fdceaf1728cee2eae8d8",
+      "primitive-0011": "671d6b044016640c44dc135211c355d28d7278d79af1e7311e99f51c54462283",
+      "primitive-0019": "cd8507af8991852bd6c3f8b0f778a9742bd81d7ea0609381533065751ebe714d",
+      "primitive-0020": "6bd436d2a5318666fec556bdded4eb1bb036aa0016fb7b4e696a54658eb6c0e7",
+      "primitive-0012": "133bb71ad59fb5fe65523c78c7f5335b3d782c7a66ab716630a4385b65bbaa2d",
+      "primitive-0013": "bbc984be30f4c5604f851bb5df2c14a5c6410989a2639bd00300adf15225d630",
+      "primitive-0014": "82700830519746fda18e4f0721a62b9937ef9e483fa3cc1573632d76e8836850"
+    },
+    "subsection_hashes": {
+      "poster-subsec-001": "4beb8072614430ef11c68a62102b1c6782cec66fd4fcf798390f2b49d8bd3167",
+      "poster-subsec-002": "4978f0c59167eadeba28e5894988ce3447065389f9f2d7f704bc04403a799147",
+      "poster-subsec-003": "8e3daeebdd517e69c865da4dd29216397765f264392c9b93031f76becb308b45",
+      "poster-subsec-004": "7532933434e54ab6fd7e27d8408d07b61172ba5c2b59b2ae1cac648e54fbeb0a",
+      "poster-subsec-005": "b092d3aeae4b267799cf4554a1fa7bf69ebb463d47472d7178ba6d08d11d24db",
+      "poster-subsec-006": "baff493f6dc098b1608f2384e8fd0c0c63d15b34f03939858a97a03a462d8b21",
+      "poster-subsec-007": "4ba6464a38cd7951cd231ddea5e140613ee080efbb68cccd868c9d7ffc0a460e",
+      "poster-subsec-008": "7485ab03aeface22dca313cc7c382ace027d62a87b987496f6970ed2db21493b",
+      "poster-subsec-009": "739844b76f5291e15875218fa8e8e2548e98811981f6a00d0d66ee856d034986",
+      "poster-subsec-010": "7b7f92a42842f38804eb5098aca78b5780ef6e72179836721776f7310f58a6b0",
+      "poster-subsec-011": "c665be7228ae3327e26c450830ed40487a444799dc83198cf344fe5c084b4fc3",
+      "poster-subsec-012": "8e4d84fe0ec9d48189d023b2e825a100dd2ac7c44a494de7c70da10c121a9468",
+      "poster-subsec-013": "3079e3841b3c55994c0406655f496a5168f9e17392bd6e5e380e0d3e3d3bec18",
+      "poster-subsec-014": "ed7f56bc2acc3dd9221266bb45ea14b158251c9c408f9efec8b0a1c06346e4ef"
+    },
+    "visual_source_ids_sha256": "bea2783c3a1c3c6cab40dc66334477b390133371be7ab2dda0f7604b25793a9e",
+    "primitive_count": 20,
+    "subsection_count": 14,
+    "logical_macro_section_count": 4
+  },
+  "allocation_hash": "de41d66a5a89c6abba342b92157a725b91f61f08ef191004b0205f5f31935f87",
+  "status": "assigned",
+  "issues": []
+}

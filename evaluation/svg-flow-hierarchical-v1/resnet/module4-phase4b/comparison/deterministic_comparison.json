@@ -1,0 +1,1668 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.hierarchical_phase4b2_comparison",
+  "schema_version": "1.1.0",
+  "profile": "svg_flow_hierarchical",
+  "paper": "resnet",
+  "status": "passed",
+  "build": {
+    "build_timestamp": "1970-01-01T00:00:00Z",
+    "timestamp_policy": "reproducible_epoch",
+    "deterministic": true
+  },
+  "comparison_policy": {
+    "baseline_side": "left",
+    "hierarchical_side": "right",
+    "aesthetic_winner_declared": false,
+    "visual_critic_invoked": false,
+    "preview_rerendered": false,
+    "preview_resized": false,
+    "preview_enhanced": false,
+    "same_relative_canvas_regions": true
+  },
+  "canvas": {
+    "width": 1189.0,
+    "height": 841.0,
+    "unit": "mm",
+    "viewBox": "0 0 1189 841"
+  },
+  "input_lineage": {
+    "baseline": {
+      "root": "evaluation/baselines/svg-flow-content-rich-blue-v2-20260731T163904Z/resnet",
+      "read_only": true,
+      "artifact_hashes_sha256": "169a844bfbef54fa5cf2fad10b2d11b3937c29dc7d653e86f27fa1a328bacbb9",
+      "poster_svg_sha256": "fc1e297ca35ae3d7bb6354e1280388f68c390a7d13aa65addf1154fcd328df1e",
+      "preview_sha256": "b3294979b02445a5aa5eecd3e4c43a594847e36b3fcd83444206a564e8343d71",
+      "render_manifest_sha256": "c27949f5144557a4cf6cc597f36eb22f1d24f23c0cf4f8dba2876ad69869ec99",
+      "render_report_sha256": "6d280c5aeee20c33865cbf7700f198b23cdee4d63daa0772fee7c96f2a572931"
+    },
+    "hierarchical": {
+      "phase4a_poster_svg_sha256": "abbb5e60d1caf4f6c2983c736fe72733e208a7e8c61f59da93747e11924a6d19",
+      "phase4a_manifest_sha256": "438b5683853084d3538fd28eb1c42e0bdd5362622dcf05b8548544894eaa0520",
+      "phase4a_report_sha256": "3ed216778dd99bedf4bb66f5e36be9c0479eaa335b461ce2a3db78b55dfa67c4",
+      "phase4b1_normal_preview_sha256": "38e4e76ca681ee258c78c89fc5f700cdd33acfd45a5bbce9b1b875c5d593c232",
+      "phase4b1_highres_preview_sha256": "4dac4381fe76a650733449f22ce76e2e1f63a9501e36ff2d885efcc2925b8cd9",
+      "phase4b1_manifest_sha256": "0995da384e3830b5ae57edb78fa5c7f9c02a8cb89b02f0a3ed3fe291101ee07c",
+      "phase4b1_validation_sha256": "0ecb016d8010b28ec2c6ec828ce498be77b8e3833540204e82cdff57ef7d8a82"
+    },
+    "all_frozen_baseline_hashes_verified": true,
+    "phase4a_status_passed": true,
+    "phase4b1_status_passed": true
+  },
+  "template_invariants": {
+    "template_id": "method_heavy_v2",
+    "source_template_sha256": "186ac28b731fd13b70c6a1cac928a91a93c37476a6b83710d5a0d63f91e59b8a",
+    "source_template_hash_equal": true,
+    "canvas_equal": true,
+    "blue_primary_equal": true,
+    "blue_primary": "#244f88",
+    "white_body_panels_equal": true,
+    "three_column_topology_equal": true,
+    "border_contract_equal": true,
+    "rounding_contract_equal": true,
+    "runtime_template_hash_equal": false,
+    "runtime_template_note": "Runtime artifacts are deterministic derivatives and are not expected to share a hash across legacy and hierarchical representations.",
+    "template_selection_baseline": "method_heavy_v2",
+    "template_selection_hierarchical": "method_heavy_v2",
+    "template_selection_unchanged": true,
+    "header_surface_and_base_geometry_equal": true
+  },
+  "content_hierarchy": {
+    "metric_definitions": {
+      "long_prose": "one visible text atom over 70 English word tokens or containing at least three complete sentences",
+      "bullet_count": "independently stored bullet items; a legacy block named bullet_list with only one prose string contributes zero items",
+      "numbered_step_count": "independently stored step objects; a legacy method_steps prose string contributes zero steps"
+    },
+    "baseline": {
+      "schema_version": "2.0.0",
+      "macro_section_count": 0,
+      "macro_section_titles": [],
+      "legacy_section_count": 4,
+      "legacy_section_titles": [
+        "Residual Learning at a Glance",
+        "Learn the Residual",
+        "Evidence: Optimization and Accuracy",
+        "Transfer, Scope, Takeaway"
+      ],
+      "subsection_count": 0,
+      "subsection_titles": [],
+      "structured_primitive_count": 0,
+      "legacy_content_block_count": 12,
+      "legacy_content_block_type_counts": {
+        "bullet_list": 3,
+        "figure_caption": 4,
+        "method_steps": 1,
+        "result_highlight": 1,
+        "section_lede": 2,
+        "takeaway": 1
+      },
+      "long_prose_count": 2,
+      "long_prose_block_ids": [
+        "content-0001",
+        "content-0006"
+      ],
+      "bullet_list_declared_block_count": 3,
+      "independent_bullet_item_count": 0,
+      "average_bullet_length_words": null,
+      "numbered_steps_primitive_count": 0,
+      "numbered_step_item_count": 0,
+      "comparison_primitive_count": 0,
+      "comparison_item_count": 0,
+      "example_box_count": 0,
+      "evidence_interpretation_primitive_count": 0,
+      "takeaway_count": 1,
+      "takeaway_representation": "legacy unified prose block"
+    },
+    "hierarchical": {
+      "schema_version": "5.0.0",
+      "macro_section_count": 4,
+      "macro_section_titles": [
+        "Background",
+        "Method",
+        "Experiments & Results",
+        "Discussion"
+      ],
+      "subsection_count": 12,
+      "subsection_titles": [
+        "At a Glance",
+        "The Degradation Problem",
+        "Residual Formulation",
+        "Why It Works",
+        "Shortcut Design",
+        "Residual Block",
+        "Optimization",
+        "ImageNet Benchmarks",
+        "Result Interpretation",
+        "Transferability",
+        "Scope & Limitation",
+        "Takeaway"
+      ],
+      "structured_primitive_count": 24,
+      "primitive_type_counts": {
+        "bullet_list": 3,
+        "comparison": 1,
+        "evidence_interpretation": 2,
+        "example_box": 1,
+        "figure": 4,
+        "figure_annotation": 3,
+        "figure_caption": 4,
+        "numbered_steps": 1,
+        "short_lede": 4,
+        "takeaway": 1
+      },
+      "long_prose_count": 0,
+      "independent_bullet_item_count": 7,
+      "average_bullet_length_words": 12.1429,
+      "bullet_length_words": [
+        12,
+        14,
+        12,
+        12,
+        13,
+        11,
+        11
+      ],
+      "numbered_steps_primitive_count": 1,
+      "numbered_step_item_count": 2,
+      "comparison_primitive_count": 1,
+      "comparison_item_count": 2,
+      "example_box_count": 1,
+      "evidence_interpretation_primitive_count": 2,
+      "takeaway_count": 1,
+      "takeaway_representation": "structured primitive"
+    }
+  },
+  "geometry_and_readability": {
+    "macro_section_bboxes": {
+      "baseline": [
+        {
+          "section_id": "poster-sec-002",
+          "title": "Learn the Residual",
+          "slot_id": "method-hero-slot",
+          "bbox": {
+            "x": 360.0,
+            "y": 150.0,
+            "width": 490.0,
+            "height": 582.7155,
+            "area": 285530.595
+          }
+        },
+        {
+          "section_id": "poster-sec-001",
+          "title": "Residual Learning at a Glance",
+          "slot_id": "overview-slot",
+          "bbox": {
+            "x": 20.0,
+            "y": 150.0,
+            "width": 330.0,
+            "height": 187.2853,
+            "area": 61804.149
+          }
+        },
+        {
+          "section_id": "poster-sec-004",
+          "title": "Transfer, Scope, Takeaway",
+          "slot_id": "limitation-slot",
+          "bbox": {
+            "x": 20.0,
+            "y": 343.8936,
+            "width": 330.0,
+            "height": 496.1064,
+            "area": 163715.112
+          }
+        },
+        {
+          "section_id": "poster-sec-003",
+          "title": "Evidence: Optimization and Accuracy",
+          "slot_id": "evidence-interpretation-slot",
+          "bbox": {
+            "x": 860.0,
+            "y": 150.0,
+            "width": 309.0,
+            "height": 647.9419,
+            "area": 200214.0471
+          }
+        }
+      ],
+      "hierarchical": [
+        {
+          "section_id": "poster-sec-001",
+          "title": "Background",
+          "bbox": {
+            "x": 28.0,
+            "y": 158.0,
+            "width": 314.0,
+            "height": 337.3989,
+            "area": 105943.2546
+          }
+        },
+        {
+          "section_id": "poster-sec-004",
+          "title": "Discussion",
+          "bbox": {
+            "x": 28.0,
+            "y": 519.3989,
+            "width": 314.0,
+            "height": 169.3819,
+            "area": 53185.9166
+          }
+        },
+        {
+          "section_id": "poster-sec-002",
+          "title": "Method",
+          "bbox": {
+            "x": 368.0,
+            "y": 158.0,
+            "width": 474.0,
+            "height": 599.1947,
+            "area": 284018.2878
+          }
+        },
+        {
+          "section_id": "poster-sec-003",
+          "title": "Experiments & Results",
+          "bbox": {
+            "x": 868.0,
+            "y": 158.0,
+            "width": 293.0,
+            "height": 673.568,
+            "area": 197355.424
+          }
+        }
+      ]
+    },
+    "subsection_bboxes": {
+      "baseline": [],
+      "hierarchical": [
+        {
+          "subsection_id": "poster-subsec-001",
+          "title": "At a Glance",
+          "bbox": {
+            "x": 28.0,
+            "y": 185.9813,
+            "width": 314.0,
+            "height": 90.1049,
+            "area": 28292.9386
+          }
+        },
+        {
+          "subsection_id": "poster-subsec-002",
+          "title": "The Degradation Problem",
+          "bbox": {
+            "x": 28.0,
+            "y": 280.0862,
+            "width": 314.0,
+            "height": 215.3127,
+            "area": 67608.1878
+          }
+        },
+        {
+          "subsection_id": "poster-subsec-011",
+          "title": "Scope & Limitation",
+          "bbox": {
+            "x": 28.0,
+            "y": 547.3802,
+            "width": 314.0,
+            "height": 80.0508,
+            "area": 25135.9512
+          }
+        },
+        {
+          "subsection_id": "poster-subsec-012",
+          "title": "Takeaway",
+          "bbox": {
+            "x": 28.0,
+            "y": 631.431,
+            "width": 314.0,
+            "height": 57.3498,
+            "area": 18007.8372
+          }
+        },
+        {
+          "subsection_id": "poster-subsec-003",
+          "title": "Residual Formulation",
+          "bbox": {
+            "x": 368.0,
+            "y": 185.9813,
+            "width": 474.0,
+            "height": 85.3364,
+            "area": 40449.4536
+          }
+        },
+        {
+          "subsection_id": "poster-subsec-004",
+          "title": "Why It Works",
+          "bbox": {
+            "x": 368.0,
+            "y": 275.3177,
+            "width": 474.0,
+            "height": 44.3605,
+            "area": 21026.877
+          }
+        },
+        {
+          "subsection_id": "poster-subsec-005",
+          "title": "Shortcut Design",
+          "bbox": {
+            "x": 368.0,
+            "y": 323.6782,
+            "width": 474.0,
+            "height": 55.2966,
+            "area": 26210.5884
+          }
+        },
+        {
+          "subsection_id": "poster-subsec-006",
+          "title": "Residual Block",
+          "bbox": {
+            "x": 368.0,
+            "y": 382.9748,
+            "width": 474.0,
+            "height": 374.2199,
+            "area": 177380.2326
+          }
+        },
+        {
+          "subsection_id": "poster-subsec-007",
+          "title": "Optimization",
+          "bbox": {
+            "x": 868.0,
+            "y": 181.9813,
+            "width": 293.0,
+            "height": 204.9936,
+            "area": 60063.1248
+          }
+        },
+        {
+          "subsection_id": "poster-subsec-008",
+          "title": "ImageNet Benchmarks",
+          "bbox": {
+            "x": 868.0,
+            "y": 389.4749,
+            "width": 293.0,
+            "height": 304.3096,
+            "area": 89162.7128
+          }
+        },
+        {
+          "subsection_id": "poster-subsec-009",
+          "title": "Result Interpretation",
+          "bbox": {
+            "x": 868.0,
+            "y": 696.2845,
+            "width": 293.0,
+            "height": 73.0508,
+            "area": 21403.8844
+          }
+        },
+        {
+          "subsection_id": "poster-subsec-010",
+          "title": "Transferability",
+          "bbox": {
+            "x": 868.0,
+            "y": 771.8353,
+            "width": 293.0,
+            "height": 59.7327,
+            "area": 17501.6811
+          }
+        }
+      ]
+    },
+    "visual_assignment_and_area": [
+      {
+        "source_id": "fig-0001",
+        "expected_hierarchical_assignment": {
+          "macro_section": "Background",
+          "subsection": "The Degradation Problem"
+        },
+        "hierarchical_assignment": {
+          "macro_section": "Background",
+          "subsection": "The Degradation Problem",
+          "section_id": "poster-sec-001",
+          "subsection_id": "poster-subsec-002",
+          "matches_expected": true
+        },
+        "baseline_assignment": {
+          "legacy_section": "Transfer, Scope, Takeaway",
+          "section_id": "poster-sec-004",
+          "slot_id": "limitation-slot",
+          "subsection": null
+        },
+        "baseline": {
+          "viewport_bbox": {
+            "x": 28.0,
+            "y": 684.4829,
+            "width": 314.0,
+            "height": 118.4153,
+            "area": 37182.4042
+          },
+          "fitted_bbox": {
+            "x": 28.0,
+            "y": 684.4829,
+            "width": 314.0,
+            "height": 118.4153,
+            "area": 37182.4042
+          },
+          "actual_area": 37182.4042,
+          "min_readable_height": 40,
+          "readable": true,
+          "display_aspect_ratio": 2.65168437,
+          "caption": "The plain-network curves expose the degradation problem that residual parameterization is designed to address.",
+          "annotations": [],
+          "figure_bundle_bbox": {
+            "x": 28.0,
+            "y": 684.4829,
+            "width": 314.0,
+            "height": 147.5171,
+            "area": 46320.3694
+          },
+          "figure_bundle_height": 147.5171
+        },
+        "hierarchical": {
+          "viewport_bbox": {
+            "x": 30.0,
+            "y": 340.2455,
+            "width": 310.0,
+            "height": 116.9068,
+            "area": 36241.108
+          },
+          "fitted_bbox": {
+            "x": 30.0,
+            "y": 340.2455,
+            "width": 310.0,
+            "height": 116.9068,
+            "area": 36241.108
+          },
+          "actual_area": 36241.108,
+          "min_readable_height": 40.0,
+          "readable": true,
+          "display_aspect_ratio": 2.65168493,
+          "source_aspect_ratio": 2.65168539,
+          "caption": "CIFAR-10 training and test error for 20-layer and 56-layer plain networks.",
+          "annotations": [
+            {
+              "target_label": "Training error",
+              "text": "The 56-layer plain network finishes with higher training error than the 20-layer network."
+            }
+          ],
+          "figure_bundle_bbox": {
+            "x": 28.0,
+            "y": 338.2455,
+            "width": 314.0,
+            "height": 157.1534,
+            "area": 49346.1676
+          },
+          "figure_bundle_height": 157.1534,
+          "figure_bundle_member_primitive_ids": [
+            "primitive-0013",
+            "primitive-0014",
+            "primitive-0015"
+          ]
+        },
+        "area_delta_hierarchical_minus_baseline": -941.2962,
+        "area_ratio_hierarchical_to_baseline": 0.974684
+      },
+      {
+        "source_id": "fig-0002",
+        "expected_hierarchical_assignment": {
+          "macro_section": "Method",
+          "subsection": "Residual Block"
+        },
+        "hierarchical_assignment": {
+          "macro_section": "Method",
+          "subsection": "Residual Block",
+          "section_id": "poster-sec-002",
+          "subsection_id": "poster-subsec-006",
+          "matches_expected": true
+        },
+        "baseline_assignment": {
+          "legacy_section": "Learn the Residual",
+          "section_id": "poster-sec-002",
+          "slot_id": "method-hero-slot",
+          "subsection": null
+        },
+        "baseline": {
+          "viewport_bbox": {
+            "x": 368.0,
+            "y": 409.3093,
+            "width": 474.0,
+            "height": 298.3553,
+            "area": 141420.4122
+          },
+          "fitted_bbox": {
+            "x": 368.0,
+            "y": 409.3093,
+            "width": 474.0,
+            "height": 298.3553,
+            "area": 141420.4122
+          },
+          "actual_area": 141420.4122,
+          "min_readable_height": 40,
+          "readable": true,
+          "display_aspect_ratio": 1.58870984,
+          "caption": "The residual block learns a change while the identity path carries the input forward.",
+          "annotations": [],
+          "figure_bundle_bbox": {
+            "x": 368.0,
+            "y": 409.3093,
+            "width": 474.0,
+            "height": 315.4062,
+            "area": 149502.5388
+          },
+          "figure_bundle_height": 315.4062
+        },
+        "hierarchical": {
+          "viewport_bbox": {
+            "x": 370.0,
+            "y": 431.5771,
+            "width": 470.0,
+            "height": 295.8376,
+            "area": 139043.672
+          },
+          "fitted_bbox": {
+            "x": 370.0,
+            "y": 431.5771,
+            "width": 470.0,
+            "height": 295.8376,
+            "area": 139043.672
+          },
+          "actual_area": 139043.672,
+          "min_readable_height": 40.0,
+          "readable": true,
+          "display_aspect_ratio": 1.58870948,
+          "source_aspect_ratio": 1.58870968,
+          "caption": "Residual learning building block with a stacked path and identity shortcut.",
+          "annotations": [
+            {
+              "target_label": "Shortcut path",
+              "text": "The identity path carries the input directly to element-wise addition."
+            }
+          ],
+          "figure_bundle_bbox": {
+            "x": 368.0,
+            "y": 429.5771,
+            "width": 474.0,
+            "height": 327.6176,
+            "area": 155290.7424
+          },
+          "figure_bundle_height": 327.6176,
+          "figure_bundle_member_primitive_ids": [
+            "primitive-0017",
+            "primitive-0018",
+            "primitive-0019"
+          ]
+        },
+        "area_delta_hierarchical_minus_baseline": -2376.7402,
+        "area_ratio_hierarchical_to_baseline": 0.983194
+      },
+      {
+        "source_id": "fig-0004",
+        "expected_hierarchical_assignment": {
+          "macro_section": "Experiments & Results",
+          "subsection": "Optimization"
+        },
+        "hierarchical_assignment": {
+          "macro_section": "Experiments & Results",
+          "subsection": "Optimization",
+          "section_id": "poster-sec-003",
+          "subsection_id": "poster-subsec-007",
+          "matches_expected": true
+        },
+        "baseline_assignment": {
+          "legacy_section": "Evidence: Optimization and Accuracy",
+          "section_id": "poster-sec-003",
+          "slot_id": "evidence-interpretation-slot",
+          "subsection": null
+        },
+        "baseline": {
+          "viewport_bbox": {
+            "x": 868.0,
+            "y": 370.5227,
+            "width": 293.0,
+            "height": 103.3698,
+            "area": 30287.3514
+          },
+          "fitted_bbox": {
+            "x": 868.0,
+            "y": 370.5227,
+            "width": 293.0,
+            "height": 103.3698,
+            "area": 30287.3514
+          },
+          "actual_area": 30287.3514,
+          "min_readable_height": 40,
+          "readable": true,
+          "display_aspect_ratio": 2.83448357,
+          "caption": "Matched curves show residual networks reversing the degradation pattern seen in deeper plain networks.",
+          "annotations": [],
+          "figure_bundle_bbox": {
+            "x": 868.0,
+            "y": 370.5227,
+            "width": 293.0,
+            "height": 132.4716,
+            "area": 38814.1788
+          },
+          "figure_bundle_height": 132.4716
+        },
+        "hierarchical": {
+          "viewport_bbox": {
+            "x": 870.0,
+            "y": 243.4563,
+            "width": 289.0,
+            "height": 101.9586,
+            "area": 29466.0354
+          },
+          "fitted_bbox": {
+            "x": 870.0,
+            "y": 243.4563,
+            "width": 289.0,
+            "height": 101.9586,
+            "area": 29466.0354
+          },
+          "actual_area": 29466.0354,
+          "min_readable_height": 40.0,
+          "readable": true,
+          "display_aspect_ratio": 2.8344838,
+          "source_aspect_ratio": 2.83448276,
+          "caption": "ImageNet training and validation curves for matched 18-layer and 34-layer plain networks and ResNets.",
+          "annotations": [
+            {
+              "target_label": "Right panel",
+              "text": "Depth helps the residual counterpart under the matched training setup."
+            }
+          ],
+          "figure_bundle_bbox": {
+            "x": 868.0,
+            "y": 241.4563,
+            "width": 293.0,
+            "height": 145.5186,
+            "area": 42636.9498
+          },
+          "figure_bundle_height": 145.5186,
+          "figure_bundle_member_primitive_ids": [
+            "primitive-0020",
+            "primitive-0021",
+            "primitive-0022"
+          ]
+        },
+        "area_delta_hierarchical_minus_baseline": -821.316,
+        "area_ratio_hierarchical_to_baseline": 0.972883
+      },
+      {
+        "source_id": "tbl-0003",
+        "expected_hierarchical_assignment": {
+          "macro_section": "Experiments & Results",
+          "subsection": "ImageNet Benchmarks"
+        },
+        "hierarchical_assignment": {
+          "macro_section": "Experiments & Results",
+          "subsection": "ImageNet Benchmarks",
+          "section_id": "poster-sec-003",
+          "subsection_id": "poster-subsec-008",
+          "matches_expected": true
+        },
+        "baseline_assignment": {
+          "legacy_section": "Evidence: Optimization and Accuracy",
+          "section_id": "poster-sec-003",
+          "slot_id": "evidence-interpretation-slot",
+          "subsection": null
+        },
+        "baseline": {
+          "viewport_bbox": {
+            "x": 868.0,
+            "y": 507.9943,
+            "width": 293.0,
+            "height": 252.8458,
+            "area": 74083.8194
+          },
+          "fitted_bbox": {
+            "x": 868.0,
+            "y": 507.9943,
+            "width": 293.0,
+            "height": 252.8458,
+            "area": 74083.8194
+          },
+          "actual_area": 74083.8194,
+          "min_readable_height": 40,
+          "readable": true,
+          "display_aspect_ratio": 1.15880904,
+          "caption": "Reported recognition errors compare deeper residual variants with prior systems and shallower counterparts.",
+          "annotations": [],
+          "figure_bundle_bbox": {
+            "x": 868.0,
+            "y": 507.9943,
+            "width": 293.0,
+            "height": 281.9476,
+            "area": 82610.6468
+          },
+          "figure_bundle_height": 281.9476
+        },
+        "hierarchical": {
+          "viewport_bbox": {
+            "x": 870.0,
+            "y": 431.0772,
+            "width": 289.0,
+            "height": 249.394,
+            "area": 72074.866
+          },
+          "fitted_bbox": {
+            "x": 870.0,
+            "y": 431.0772,
+            "width": 289.0,
+            "height": 249.394,
+            "area": 72074.866
+          },
+          "actual_area": 72074.866,
+          "min_readable_height": 40.0,
+          "readable": true,
+          "display_aspect_ratio": 1.15880895,
+          "source_aspect_ratio": 1.15880893,
+          "caption": "ImageNet validation error rates from the paper's Table 3.",
+          "annotations": [],
+          "figure_bundle_bbox": {
+            "x": 868.0,
+            "y": 429.0772,
+            "width": 293.0,
+            "height": 264.7073,
+            "area": 77559.2389
+          },
+          "figure_bundle_height": 264.7073,
+          "figure_bundle_member_primitive_ids": [
+            "primitive-0023",
+            "primitive-0024"
+          ]
+        },
+        "area_delta_hierarchical_minus_baseline": -2008.9534,
+        "area_ratio_hierarchical_to_baseline": 0.972883
+      }
+    ],
+    "typography": {
+      "baseline": {
+        "minimum_font_size_pt": 28.0,
+        "poster_title_pt": 96.0,
+        "authors_pt": 88.0,
+        "legacy_section_title_pt": 48.0
+      },
+      "hierarchical": {
+        "minimum_font_size_pt": 20.0,
+        "poster_title_pt": 96.0,
+        "authors_pt": 72.0,
+        "macro_section_title_pt": 48.0,
+        "subsection_title_pt": 30.0
+      }
+    },
+    "columns": {
+      "baseline": [
+        {
+          "flow_group_id": "left-flow",
+          "used_height": 690.0,
+          "available_height": 690.0,
+          "remaining_height": 0.0,
+          "overflow": 0.0
+        },
+        {
+          "flow_group_id": "center-flow",
+          "used_height": 582.7155,
+          "available_height": 690.0,
+          "remaining_height": 107.2845,
+          "overflow": 0.0
+        },
+        {
+          "flow_group_id": "right-flow",
+          "used_height": 647.9419,
+          "available_height": 690.0,
+          "remaining_height": 42.0581,
+          "overflow": 0.0
+        }
+      ],
+      "hierarchical": [
+        {
+          "flow_group_id": "left-flow",
+          "used_height": 546.7808,
+          "available_height": 690.0,
+          "remaining_height": 143.2192,
+          "overflow": 0.0
+        },
+        {
+          "flow_group_id": "center-flow",
+          "used_height": 615.1947,
+          "available_height": 690.0,
+          "remaining_height": 74.8053,
+          "overflow": 0.0
+        },
+        {
+          "flow_group_id": "right-flow",
+          "used_height": 689.568,
+          "available_height": 690.0,
+          "remaining_height": 0.432,
+          "overflow": 0.0
+        }
+      ]
+    },
+    "validation_signals": {
+      "baseline": {
+        "status": "passed",
+        "overflow_count": 0,
+        "overlap_count": 0,
+        "overlap_basis": "slot_overlap check passed",
+        "near_capacity_warnings": [],
+        "painted_bound_warning_reported": false
+      },
+      "hierarchical": {
+        "status": "passed",
+        "overflow_count": 0,
+        "overlap_count": 0,
+        "overlap_basis": "layout_canvas_parent_sibling_header_bundle_geometry check passed",
+        "near_capacity_warnings": [
+          {
+            "code": "COLUMN_NEAR_CAPACITY",
+            "column_id": "column-right",
+            "flow_group_id": "right-flow",
+            "used_height": 689.568,
+            "available_height": 690.0,
+            "remaining_height": 0.432,
+            "severity": "warning"
+          }
+        ],
+        "painted_bound_warnings": [
+          {
+            "code": "SOURCE_OWNED_STROKE_PAINTED_BOUNDS",
+            "severity": "warning",
+            "message": "Immutable blue-v2 column strokes extend 0.75 unit past the A0 bottom edge; Phase 4A preserved the validated runtime skeleton and added no strokes.",
+            "elements": [
+              {
+                "element_id": null,
+                "column_id": "column-left",
+                "painted_bbox": {
+                  "x": 19.25,
+                  "y": 144.25,
+                  "width": 331.5,
+                  "height": 697.5
+                }
+              },
+              {
+                "element_id": null,
+                "column_id": "column-center",
+                "painted_bbox": {
+                  "x": 359.25,
+                  "y": 144.25,
+                  "width": 491.5,
+                  "height": 697.5
+                }
+              },
+              {
+                "element_id": null,
+                "column_id": "column-right",
+                "painted_bbox": {
+                  "x": 859.25,
+                  "y": 144.25,
+                  "width": 310.5,
+                  "height": 697.5
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "required_warning_codes_present": true,
+      "painted_bound_interpretation": "The current report records the immutable source-owned 1.5-unit column strokes extending 0.75 unit past the canvas. The frozen Baseline validator did not encode this warning; both versions share the same source template hash, so no comparison-time fix is applied."
+    },
+    "primitive_bboxes": {
+      "baseline": [],
+      "hierarchical": [
+        {
+          "primitive_id": "primitive-0001",
+          "primitive_type": "bullet_list",
+          "parent_subsection_id": "poster-subsec-001",
+          "bbox": {
+            "x": 28.0,
+            "y": 202.4696,
+            "width": 314.0,
+            "height": 73.6166,
+            "area": 23115.6124
+          },
+          "flow_order": 2,
+          "collapsed": false
+        },
+        {
+          "primitive_id": "primitive-0002",
+          "primitive_type": "short_lede",
+          "parent_subsection_id": "poster-subsec-002",
+          "bbox": {
+            "x": 28.0,
+            "y": 296.5745,
+            "width": 314.0,
+            "height": 38.671,
+            "area": 12142.694
+          },
+          "flow_order": 2,
+          "collapsed": false
+        },
+        {
+          "primitive_id": "primitive-0013",
+          "primitive_type": "figure",
+          "parent_subsection_id": "poster-subsec-002",
+          "bbox": {
+            "x": 28.0,
+            "y": 338.2455,
+            "width": 314.0,
+            "height": 120.9068,
+            "area": 37964.7352
+          },
+          "flow_order": 3,
+          "collapsed": false
+        },
+        {
+          "primitive_id": "primitive-0014",
+          "primitive_type": "figure_caption",
+          "parent_subsection_id": "poster-subsec-002",
+          "bbox": {
+            "x": 28.0,
+            "y": 462.1523,
+            "width": 314.0,
+            "height": 11.3133,
+            "area": 3552.3762
+          },
+          "flow_order": 4,
+          "collapsed": false
+        },
+        {
+          "primitive_id": "primitive-0015",
+          "primitive_type": "figure_annotation",
+          "parent_subsection_id": "poster-subsec-002",
+          "bbox": {
+            "x": 28.0,
+            "y": 476.4656,
+            "width": 314.0,
+            "height": 18.9333,
+            "area": 5945.0562
+          },
+          "flow_order": 5,
+          "collapsed": false
+        },
+        {
+          "primitive_id": "primitive-0011",
+          "primitive_type": "evidence_interpretation",
+          "parent_subsection_id": "poster-subsec-011",
+          "bbox": {
+            "x": 28.0,
+            "y": 563.8685,
+            "width": 314.0,
+            "height": 63.5625,
+            "area": 19958.625
+          },
+          "flow_order": 2,
+          "collapsed": false
+        },
+        {
+          "primitive_id": "primitive-0012",
+          "primitive_type": "takeaway",
+          "parent_subsection_id": "poster-subsec-012",
+          "bbox": {
+            "x": 28.0,
+            "y": 647.9193,
+            "width": 314.0,
+            "height": 40.8615,
+            "area": 12830.511
+          },
+          "flow_order": 2,
+          "collapsed": false
+        },
+        {
+          "primitive_id": "primitive-0003",
+          "primitive_type": "short_lede",
+          "parent_subsection_id": "poster-subsec-003",
+          "bbox": {
+            "x": 368.0,
+            "y": 202.4696,
+            "width": 474.0,
+            "height": 27.114,
+            "area": 12852.036
+          },
+          "flow_order": 2,
+          "collapsed": false
+        },
+        {
+          "primitive_id": "primitive-0016",
+          "primitive_type": "example_box",
+          "parent_subsection_id": "poster-subsec-003",
+          "bbox": {
+            "x": 368.0,
+            "y": 232.5836,
+            "width": 474.0,
+            "height": 38.7341,
+            "area": 18359.9634
+          },
+          "flow_order": 3,
+          "collapsed": false
+        },
+        {
+          "primitive_id": "primitive-0004",
+          "primitive_type": "bullet_list",
+          "parent_subsection_id": "poster-subsec-004",
+          "bbox": {
+            "x": 368.0,
+            "y": 291.806,
+            "width": 474.0,
+            "height": 27.8722,
+            "area": 13211.4228
+          },
+          "flow_order": 2,
+          "collapsed": false
+        },
+        {
+          "primitive_id": "primitive-0005",
+          "primitive_type": "numbered_steps",
+          "parent_subsection_id": "poster-subsec-005",
+          "bbox": {
+            "x": 368.0,
+            "y": 340.1665,
+            "width": 474.0,
+            "height": 38.8083,
+            "area": 18395.1342
+          },
+          "flow_order": 2,
+          "collapsed": false
+        },
+        {
+          "primitive_id": "primitive-0006",
+          "primitive_type": "short_lede",
+          "parent_subsection_id": "poster-subsec-006",
+          "bbox": {
+            "x": 368.0,
+            "y": 399.4631,
+            "width": 474.0,
+            "height": 27.114,
+            "area": 12852.036
+          },
+          "flow_order": 2,
+          "collapsed": false
+        },
+        {
+          "primitive_id": "primitive-0017",
+          "primitive_type": "figure",
+          "parent_subsection_id": "poster-subsec-006",
+          "bbox": {
+            "x": 368.0,
+            "y": 429.5771,
+            "width": 474.0,
+            "height": 299.8376,
+            "area": 142123.0224
+          },
+          "flow_order": 3,
+          "collapsed": false
+        },
+        {
+          "primitive_id": "primitive-0018",
+          "primitive_type": "figure_caption",
+          "parent_subsection_id": "poster-subsec-006",
+          "bbox": {
+            "x": 368.0,
+            "y": 732.4147,
+            "width": 474.0,
+            "height": 11.3133,
+            "area": 5362.5042
+          },
+          "flow_order": 4,
+          "collapsed": false
+        },
+        {
+          "primitive_id": "primitive-0019",
+          "primitive_type": "figure_annotation",
+          "parent_subsection_id": "poster-subsec-006",
+          "bbox": {
+            "x": 368.0,
+            "y": 746.728,
+            "width": 474.0,
+            "height": 10.4667,
+            "area": 4961.2158
+          },
+          "flow_order": 5,
+          "collapsed": false
+        },
+        {
+          "primitive_id": "primitive-0007",
+          "primitive_type": "comparison",
+          "parent_subsection_id": "poster-subsec-007",
+          "bbox": {
+            "x": 868.0,
+            "y": 196.4696,
+            "width": 293.0,
+            "height": 42.9867,
+            "area": 12595.1031
+          },
+          "flow_order": 2,
+          "collapsed": false
+        },
+        {
+          "primitive_id": "primitive-0020",
+          "primitive_type": "figure",
+          "parent_subsection_id": "poster-subsec-007",
+          "bbox": {
+            "x": 868.0,
+            "y": 241.4563,
+            "width": 293.0,
+            "height": 105.9586,
+            "area": 31045.8698
+          },
+          "flow_order": 3,
+          "collapsed": false
+        },
+        {
+          "primitive_id": "primitive-0021",
+          "primitive_type": "figure_caption",
+          "parent_subsection_id": "poster-subsec-007",
+          "bbox": {
+            "x": 868.0,
+            "y": 349.4149,
+            "width": 293.0,
+            "height": 18.6267,
+            "area": 5457.6231
+          },
+          "flow_order": 4,
+          "collapsed": false
+        },
+        {
+          "primitive_id": "primitive-0022",
+          "primitive_type": "figure_annotation",
+          "parent_subsection_id": "poster-subsec-007",
+          "bbox": {
+            "x": 868.0,
+            "y": 370.0416,
+            "width": 293.0,
+            "height": 16.9333,
+            "area": 4961.4569
+          },
+          "flow_order": 5,
+          "collapsed": false
+        },
+        {
+          "primitive_id": "primitive-0008",
+          "primitive_type": "short_lede",
+          "parent_subsection_id": "poster-subsec-008",
+          "bbox": {
+            "x": 868.0,
+            "y": 403.9632,
+            "width": 293.0,
+            "height": 23.114,
+            "area": 6772.402
+          },
+          "flow_order": 2,
+          "collapsed": false
+        },
+        {
+          "primitive_id": "primitive-0023",
+          "primitive_type": "figure",
+          "parent_subsection_id": "poster-subsec-008",
+          "bbox": {
+            "x": 868.0,
+            "y": 429.0772,
+            "width": 293.0,
+            "height": 253.394,
+            "area": 74244.442
+          },
+          "flow_order": 3,
+          "collapsed": false
+        },
+        {
+          "primitive_id": "primitive-0024",
+          "primitive_type": "figure_caption",
+          "parent_subsection_id": "poster-subsec-008",
+          "bbox": {
+            "x": 868.0,
+            "y": 684.4712,
+            "width": 293.0,
+            "height": 9.3133,
+            "area": 2728.7969
+          },
+          "flow_order": 4,
+          "collapsed": false
+        },
+        {
+          "primitive_id": "primitive-0009",
+          "primitive_type": "evidence_interpretation",
+          "parent_subsection_id": "poster-subsec-009",
+          "bbox": {
+            "x": 868.0,
+            "y": 710.7728,
+            "width": 293.0,
+            "height": 58.5625,
+            "area": 17158.8125
+          },
+          "flow_order": 2,
+          "collapsed": false
+        },
+        {
+          "primitive_id": "primitive-0010",
+          "primitive_type": "bullet_list",
+          "parent_subsection_id": "poster-subsec-010",
+          "bbox": {
+            "x": 868.0,
+            "y": 786.3236,
+            "width": 293.0,
+            "height": 45.2444,
+            "area": 13256.6092
+          },
+          "flow_order": 2,
+          "collapsed": false
+        }
+      ]
+    },
+    "canvas_bounds": {
+      "baseline": {
+        "canvas_check": "passed",
+        "geometry_out_of_bounds_count": 0,
+        "painted_bound_warning_reported": false
+      },
+      "hierarchical": {
+        "canvas_check": "passed",
+        "geometry_out_of_bounds_count": 0,
+        "renderer_owned_painted_out_of_bounds_count": 0,
+        "source_owned_painted_bound_warning_count": 1
+      }
+    }
+  },
+  "crop_contract": {
+    "header": {
+      "canvas_bbox_xyxy": [
+        0.0,
+        0.0,
+        1189.0,
+        132.0
+      ],
+      "normalized_bbox_xyxy": [
+        0.0,
+        0.0,
+        1.0,
+        0.1569560048
+      ],
+      "baseline_pixel_bbox_xyxy": [
+        0,
+        0,
+        7022,
+        780
+      ],
+      "hierarchical_pixel_bbox_xyxy": [
+        0,
+        0,
+        7022,
+        780
+      ],
+      "identical_relative_region": true,
+      "output": "header_comparison.png"
+    },
+    "left_column": {
+      "canvas_bbox_xyxy": [
+        20.0,
+        145.0,
+        350.0,
+        841.0
+      ],
+      "normalized_bbox_xyxy": [
+        0.0168208579,
+        0.1724137931,
+        0.2943650126,
+        1.0
+      ],
+      "baseline_pixel_bbox_xyxy": [
+        118,
+        856,
+        2067,
+        4967
+      ],
+      "hierarchical_pixel_bbox_xyxy": [
+        118,
+        856,
+        2067,
+        4967
+      ],
+      "identical_relative_region": true,
+      "output": "left_column_comparison.png"
+    },
+    "center_column": {
+      "canvas_bbox_xyxy": [
+        360.0,
+        145.0,
+        850.0,
+        841.0
+      ],
+      "normalized_bbox_xyxy": [
+        0.3027754415,
+        0.1724137931,
+        0.7148864592,
+        1.0
+      ],
+      "baseline_pixel_bbox_xyxy": [
+        2126,
+        856,
+        5020,
+        4967
+      ],
+      "hierarchical_pixel_bbox_xyxy": [
+        2126,
+        856,
+        5020,
+        4967
+      ],
+      "identical_relative_region": true,
+      "output": "center_column_comparison.png"
+    },
+    "right_column": {
+      "canvas_bbox_xyxy": [
+        860.0,
+        145.0,
+        1169.0,
+        841.0
+      ],
+      "normalized_bbox_xyxy": [
+        0.7232968881,
+        0.1724137931,
+        0.9831791421,
+        1.0
+      ],
+      "baseline_pixel_bbox_xyxy": [
+        5079,
+        856,
+        6904,
+        4967
+      ],
+      "hierarchical_pixel_bbox_xyxy": [
+        5079,
+        856,
+        6904,
+        4967
+      ],
+      "identical_relative_region": true,
+      "output": "right_column_comparison.png"
+    }
+  },
+  "outputs": {
+    "baseline_preview.png": {
+      "path": "evaluation/svg-flow-hierarchical-v1/resnet/module4-phase4b/comparison/baseline_preview.png",
+      "sha256": "b3294979b02445a5aa5eecd3e4c43a594847e36b3fcd83444206a564e8343d71",
+      "width_px": 7022,
+      "height_px": 4967,
+      "mode": "RGBA"
+    },
+    "center_column_comparison.png": {
+      "path": "evaluation/svg-flow-hierarchical-v1/resnet/module4-phase4b/comparison/center_column_comparison.png",
+      "sha256": "15b6d6a542280094cbc0f397a7bcfdba1699c087ac24aa945a2856397ce31276",
+      "width_px": 5820,
+      "height_px": 4111,
+      "mode": "RGBA"
+    },
+    "header_comparison.png": {
+      "path": "evaluation/svg-flow-hierarchical-v1/resnet/module4-phase4b/comparison/header_comparison.png",
+      "sha256": "31c4d54c643453f07d87a74083b010da38b84004536c676c12d922a1e0b3e28f",
+      "width_px": 14076,
+      "height_px": 780,
+      "mode": "RGBA"
+    },
+    "hierarchical_preview.png": {
+      "path": "evaluation/svg-flow-hierarchical-v1/resnet/module4-phase4b/comparison/hierarchical_preview.png",
+      "sha256": "4dac4381fe76a650733449f22ce76e2e1f63a9501e36ff2d885efcc2925b8cd9",
+      "width_px": 7022,
+      "height_px": 4967,
+      "mode": "RGBA"
+    },
+    "left_column_comparison.png": {
+      "path": "evaluation/svg-flow-hierarchical-v1/resnet/module4-phase4b/comparison/left_column_comparison.png",
+      "sha256": "839d0bbd2744af338e56595f9d6eae75b4d4849e2cf39d3d5a719b550462f53d",
+      "width_px": 3930,
+      "height_px": 4111,
+      "mode": "RGBA"
+    },
+    "right_column_comparison.png": {
+      "path": "evaluation/svg-flow-hierarchical-v1/resnet/module4-phase4b/comparison/right_column_comparison.png",
+      "sha256": "1b4e0fef4b4087a89c3ff596b43ba4f2a8f6e5748e60298964a541db5458fb56",
+      "width_px": 3682,
+      "height_px": 4111,
+      "mode": "RGBA"
+    },
+    "side_by_side.png": {
+      "path": "evaluation/svg-flow-hierarchical-v1/resnet/module4-phase4b/comparison/side_by_side.png",
+      "sha256": "439b5a063a1eac88539e5b3642dba7056a4b51bcf024ba8cfd42006083857026",
+      "width_px": 14076,
+      "height_px": 4967,
+      "mode": "RGBA"
+    }
+  },
+  "warnings": [
+    {
+      "code": "SOURCE_OWNED_STROKE_PAINTED_BOUNDS",
+      "severity": "warning",
+      "message": "Immutable blue-v2 column strokes extend 0.75 unit past the A0 bottom edge; Phase 4A preserved the validated runtime skeleton and added no strokes.",
+      "elements": [
+        {
+          "element_id": null,
+          "column_id": "column-left",
+          "painted_bbox": {
+            "x": 19.25,
+            "y": 144.25,
+            "width": 331.5,
+            "height": 697.5
+          }
+        },
+        {
+          "element_id": null,
+          "column_id": "column-center",
+          "painted_bbox": {
+            "x": 359.25,
+            "y": 144.25,
+            "width": 491.5,
+            "height": 697.5
+          }
+        },
+        {
+          "element_id": null,
+          "column_id": "column-right",
+          "painted_bbox": {
+            "x": 859.25,
+            "y": 144.25,
+            "width": 310.5,
+            "height": 697.5
+          }
+        }
+      ]
+    },
+    {
+      "code": "COLUMN_NEAR_CAPACITY",
+      "column_id": "column-right",
+      "flow_group_id": "right-flow",
+      "used_height": 689.568,
+      "available_height": 690.0,
+      "remaining_height": 0.432,
+      "severity": "warning"
+    }
+  ],
+  "validation": {
+    "input_hashes_verified": true,
+    "output_png_signatures_valid": true,
+    "same_environment_repeatability_checked": true,
+    "comparison_bundle_byte_repeatability": "verified after second independent build",
+    "protected_inputs_unchanged": true,
+    "output_set_exact": true,
+    "comparison_artifact_validation": "passed",
+    "baseline_hash_verification": "passed",
+    "new_preview_hash_verification": "passed",
+    "crop_region_consistency": "passed",
+    "alignment_contract_validation": "passed",
+    "responsibility_separation_validation": "passed",
+    "checklist_question_count": 37
+  },
+  "phase_boundary": {
+    "poster_artifacts_modified": false,
+    "baseline_overwritten": false,
+    "visual_critic_invoked": false,
+    "react_or_llama_started": false,
+    "module5_started": false
+  },
+  "alignment_contract": {
+    "status": "passed",
+    "checks": {
+      "poster_title_centered": {
+        "passed": true,
+        "count": 1,
+        "expected_count": 1,
+        "alignment": "center",
+        "text_anchor": "middle",
+        "design_token_id": "poster_title",
+        "text_block_ids": [
+          "text-measure-header-title"
+        ]
+      },
+      "authors_centered": {
+        "passed": true,
+        "count": 1,
+        "expected_count": 1,
+        "alignment": "center",
+        "text_anchor": "middle",
+        "design_token_id": "authors",
+        "text_block_ids": [
+          "text-measure-header-authors"
+        ]
+      },
+      "macro_section_titles_centered": {
+        "passed": true,
+        "count": 4,
+        "expected_count": 4,
+        "alignment": "center",
+        "text_anchor": "middle",
+        "design_token_id": "macro_section_title",
+        "text_block_ids": [
+          "text-measure-macro-poster-sec-001",
+          "text-measure-macro-poster-sec-002",
+          "text-measure-macro-poster-sec-003",
+          "text-measure-macro-poster-sec-004"
+        ]
+      },
+      "subsection_titles_left": {
+        "passed": true,
+        "count": 12,
+        "expected_count": 12,
+        "alignment": "left",
+        "text_anchor": "start",
+        "design_token_id": "subsection_title",
+        "text_block_ids": [
+          "text-measure-subsection-poster-subsec-001",
+          "text-measure-subsection-poster-subsec-002",
+          "text-measure-subsection-poster-subsec-003",
+          "text-measure-subsection-poster-subsec-004",
+          "text-measure-subsection-poster-subsec-005",
+          "text-measure-subsection-poster-subsec-006",
+          "text-measure-subsection-poster-subsec-007",
+          "text-measure-subsection-poster-subsec-008",
+          "text-measure-subsection-poster-subsec-009",
+          "text-measure-subsection-poster-subsec-010",
+          "text-measure-subsection-poster-subsec-011",
+          "text-measure-subsection-poster-subsec-012"
+        ]
+      },
+      "bullets_left": {
+        "passed": true,
+        "count": 7,
+        "expected_count": 7,
+        "alignment": "left",
+        "text_anchor": "start",
+        "design_token_id": "bullet",
+        "text_block_ids": [
+          "text-measure-primitive-0001-01",
+          "text-measure-primitive-0001-02",
+          "text-measure-primitive-0001-03",
+          "text-measure-primitive-0004-01",
+          "text-measure-primitive-0004-02",
+          "text-measure-primitive-0010-01",
+          "text-measure-primitive-0010-02"
+        ]
+      },
+      "short_lede_body_left": {
+        "passed": true,
+        "count": 4,
+        "expected_count": 4,
+        "alignment": "left",
+        "text_anchor": "start",
+        "design_token_id": "short_lede",
+        "text_block_ids": [
+          "text-measure-primitive-0002-01",
+          "text-measure-primitive-0003-01",
+          "text-measure-primitive-0006-01",
+          "text-measure-primitive-0008-01"
+        ]
+      },
+      "body_left": {
+        "passed": true,
+        "count": 4,
+        "expected_count": 4,
+        "alignment": "left",
+        "text_anchor": "start",
+        "design_token_id": "body",
+        "text_block_ids": [
+          "text-measure-primitive-0009-02",
+          "text-measure-primitive-0009-03",
+          "text-measure-primitive-0011-02",
+          "text-measure-primitive-0011-03"
+        ]
+      },
+      "annotations_left": {
+        "passed": true,
+        "count": 3,
+        "expected_count": 3,
+        "alignment": "left",
+        "text_anchor": "start",
+        "design_token_id": "annotation",
+        "text_block_ids": [
+          "text-measure-primitive-0015-01",
+          "text-measure-primitive-0019-01",
+          "text-measure-primitive-0022-01"
+        ]
+      },
+      "captions_follow_caption_token": {
+        "passed": true,
+        "count": 4,
+        "expected_count": 4,
+        "alignment": "center",
+        "text_anchor": "middle",
+        "design_token_id": "caption",
+        "text_block_ids": [
+          "text-measure-primitive-0014-01",
+          "text-measure-primitive-0018-01",
+          "text-measure-primitive-0021-01",
+          "text-measure-primitive-0024-01"
+        ]
+      },
+      "no_legacy_88pt_authors_patch": {
+        "passed": true,
+        "actual_font_size_pt": 72.0,
+        "forbidden_legacy_patch_size_pt": 88.0,
+        "phase4a_validator_check": "passed"
+      },
+      "renderer_did_not_override_alignment": {
+        "passed": true,
+        "text_block_count_compared": 52,
+        "override_count": 0,
+        "overrides": [],
+        "alignment_policy": "flow_text_layout_verbatim"
+      }
+    }
+  },
+  "responsibility_separation": {
+    "status": "passed",
+    "primitive_counts": {
+      "figure_caption": 4,
+      "figure_annotation": 3,
+      "evidence_interpretation": 2
+    },
+    "caption_visual_cardinality": {
+      "fig-0001": 1,
+      "fig-0002": 1,
+      "fig-0004": 1,
+      "tbl-0003": 1
+    },
+    "annotation_visual_cardinality": {
+      "fig-0001": 1,
+      "fig-0002": 1,
+      "fig-0004": 1
+    },
+    "caption_annotation_interpretation_roles_separate": true,
+    "note": "Deterministic validation confirms separate payload types and visual cardinality; whether each interpretation adds useful information remains a human-review question."
+  }
+}

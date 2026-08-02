@@ -1,0 +1,228 @@
+{
+  "artifact_type": "paper2poster.poster_spec",
+  "schema_version": "3.0.0",
+  "profile": "svg_flow_hierarchical",
+  "document_id": "sha256:1e0651b6810ecba34a3dbc5b5b0209226f889004607c1f203540a48d64e5a93a",
+  "source": {
+    "poster_content_path": "poster_content.flow.json",
+    "poster_content_sha256": "f23a2e5c66ece16938229955ec3b41ff4ddfa2f34f415852599d1f15dc4dd5fb",
+    "poster_content_schema_version": "5.0.0",
+    "poster_narrative_path": "poster_narrative.flow.json",
+    "poster_narrative_sha256": "58ac452fad402f2b2bbcdbbc8004b73b464cb7f6e4d2778ca844b96b8ce08473",
+    "poster_narrative_schema_version": "4.0.0",
+    "document_id": "sha256:1e0651b6810ecba34a3dbc5b5b0209226f889004607c1f203540a48d64e5a93a"
+  },
+  "provenance": {
+    "method": "agent_reasoning",
+    "module": "poster_spec_flow_hierarchical",
+    "skill": "paper2poster",
+    "skill_version": "1.0.0",
+    "generated_at": "2026-07-31T17:09:26.867208Z"
+  },
+  "selected_template_id": "method_heavy_v2",
+  "selection_policy": "locked_input_not_executed",
+  "reading_order": [
+    "poster-sec-001",
+    "poster-sec-002",
+    "poster-sec-003",
+    "poster-sec-004"
+  ],
+  "macro_sections": [
+    {
+      "section_id": "poster-sec-001",
+      "subsection_ids": [
+        "poster-subsec-001",
+        "poster-subsec-002"
+      ],
+      "primitive_ids": [
+        "primitive-0001",
+        "primitive-0002",
+        "primitive-0013",
+        "primitive-0014",
+        "primitive-0015"
+      ],
+      "visual_source_ids": [
+        "fig-0001"
+      ]
+    },
+    {
+      "section_id": "poster-sec-002",
+      "subsection_ids": [
+        "poster-subsec-003",
+        "poster-subsec-004",
+        "poster-subsec-005",
+        "poster-subsec-006"
+      ],
+      "primitive_ids": [
+        "primitive-0003",
+        "primitive-0016",
+        "primitive-0004",
+        "primitive-0005",
+        "primitive-0006",
+        "primitive-0017",
+        "primitive-0018",
+        "primitive-0019"
+      ],
+      "visual_source_ids": [
+        "fig-0002"
+      ]
+    },
+    {
+      "section_id": "poster-sec-003",
+      "subsection_ids": [
+        "poster-subsec-007",
+        "poster-subsec-008",
+        "poster-subsec-009",
+        "poster-subsec-010"
+      ],
+      "primitive_ids": [
+        "primitive-0007",
+        "primitive-0020",
+        "primitive-0021",
+        "primitive-0022",
+        "primitive-0008",
+        "primitive-0023",
+        "primitive-0024",
+        "primitive-0009",
+        "primitive-0010"
+      ],
+      "visual_source_ids": [
+        "fig-0004",
+        "tbl-0003"
+      ]
+    },
+    {
+      "section_id": "poster-sec-004",
+      "subsection_ids": [
+        "poster-subsec-011",
+        "poster-subsec-012"
+      ],
+      "primitive_ids": [
+        "primitive-0011",
+        "primitive-0012"
+      ],
+      "visual_source_ids": []
+    }
+  ],
+  "visual_assignments": [
+    {
+      "source_id": "fig-0001",
+      "section_id": "poster-sec-001",
+      "subsection_id": "poster-subsec-002",
+      "scientific_role": "problem",
+      "communication_role": "explain_problem",
+      "content_intent": "Distinguish optimization degradation from overfitting.",
+      "reason": "Show the deeper plain network's higher training error.",
+      "primary": true,
+      "source_ids": [
+        "sec-0001-p0001",
+        "sec-0002-p0020",
+        "fig-0001"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0001"
+      ],
+      "contribution_ids": [],
+      "semantic_field_lineage": [
+        "semantic_representation#/content_elements/6"
+      ]
+    },
+    {
+      "source_id": "fig-0002",
+      "section_id": "poster-sec-002",
+      "subsection_id": "poster-subsec-006",
+      "scientific_role": "key_insight",
+      "communication_role": "explain_method",
+      "content_intent": "Tie the method copy to the selected residual-block figure.",
+      "reason": "Explain the residual block and identity shortcut.",
+      "primary": true,
+      "source_ids": [
+        "sec-0002-p0030",
+        "fig-0002"
+      ],
+      "claim_ids": [
+        "clm-0001"
+      ],
+      "evidence_ids": [
+        "evd-0001"
+      ],
+      "contribution_ids": [
+        "con-0001"
+      ],
+      "semantic_field_lineage": [
+        "semantic_representation#/content_elements/7"
+      ]
+    },
+    {
+      "source_id": "fig-0004",
+      "section_id": "poster-sec-003",
+      "subsection_id": "poster-subsec-007",
+      "scientific_role": "evidence",
+      "communication_role": "compare_baseline",
+      "content_intent": "Compare matched plain and residual optimization behavior.",
+      "reason": "Compare matched plain and residual optimization curves.",
+      "primary": true,
+      "source_ids": [
+        "fig-0004",
+        "sec-0002-p0032"
+      ],
+      "claim_ids": [
+        "clm-0001",
+        "clm-0002"
+      ],
+      "evidence_ids": [
+        "evd-0001"
+      ],
+      "contribution_ids": [
+        "con-0002"
+      ],
+      "semantic_field_lineage": [
+        "semantic_representation#/content_elements/9"
+      ]
+    },
+    {
+      "source_id": "tbl-0003",
+      "section_id": "poster-sec-003",
+      "subsection_id": "poster-subsec-008",
+      "scientific_role": "evidence",
+      "communication_role": "show_evidence",
+      "content_intent": "Present the selected benchmark table as a visual without reconstructing cells.",
+      "reason": "Show the selected ImageNet validation benchmark.",
+      "primary": true,
+      "source_ids": [
+        "tbl-0003",
+        "sec-0002-p0032"
+      ],
+      "claim_ids": [
+        "clm-0002"
+      ],
+      "evidence_ids": [
+        "evd-0002"
+      ],
+      "contribution_ids": [],
+      "semantic_field_lineage": [
+        "semantic_representation#/content_elements/15"
+      ]
+    }
+  ],
+  "fitted_content_contract": {
+    "future_schema_version": "3.0.0",
+    "authoring_allowed": false,
+    "lossless_budget_projection_only": true,
+    "may_merge_primitives": false,
+    "may_change_visual_assignment": false,
+    "may_change_intent_ownership": false,
+    "may_change_scientific_semantics": false
+  },
+  "quality": {
+    "status": "complete",
+    "checks": {
+      "hierarchy_preserved": true,
+      "selection_not_executed": true,
+      "module4_not_started": true
+    }
+  }
+}

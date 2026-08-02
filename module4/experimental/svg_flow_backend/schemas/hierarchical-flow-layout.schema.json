@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://paper2poster.local/schemas/experimental/svg-flow/hierarchical-flow-layout.schema.json",
+  "type": "object", "additionalProperties": false,
+  "required": ["artifact_type", "schema_version", "profile", "document_id", "source", "coordinate_system", "canvas", "objects", "flow_groups", "repair_log", "status", "issues", "quality"],
+  "properties": {
+    "artifact_type": {"const": "paper2poster.experimental.svg_flow.hierarchical_layout"}, "schema_version": {"enum": ["2.0.0", "3.0.0", "4.0.0"]}, "profile": {"const": "svg_flow_hierarchical"},
+    "document_id": {"type": "string", "pattern": "^sha256:[0-9a-f]{64}$"}, "source": {"type": "object"}, "coordinate_system": {"type": "object"}, "canvas": {"type": "object"},
+    "objects": {"type": "array", "minItems": 1, "items": {"type": "object"}}, "flow_groups": {"type": "array"}, "repair_log": {"type": "array"},
+    "status": {"enum": ["feasible", "infeasible"]}, "issues": {"type": "array", "items": {"type": "object"}}, "quality": {"type": "object"}
+  }
+}

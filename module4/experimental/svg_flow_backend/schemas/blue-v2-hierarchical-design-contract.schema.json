@@ -1,0 +1,185 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://paper2poster.local/schemas/experimental/svg-flow/blue-v2-hierarchical-design-contract.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["artifact_type", "schema_version", "contract_version", "template_family", "resolution_policy", "hierarchical_geometry", "design_tokens"],
+  "properties": {
+    "artifact_type": {"const": "paper2poster.experimental.svg_flow.blue_family_design_contract"},
+    "schema_version": {"const": "1.0.0"},
+    "contract_version": {"const": "2.0.0"},
+    "template_family": {"const": "blue_content_rich_v2"},
+    "resolution_policy": {"const": "family_contract_overrides_inline_hierarchical_tokens"},
+    "hierarchical_geometry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["subsection_gap", "minimum_subsection_gap", "primitive_gap", "minimum_primitive_gap", "primitive_padding", "minimum_primitive_height", "maximum_text_measure_width", "figure_bundle", "optional_primitive_collapse", "macro_header_policy", "subsection_header_policy", "primitive_insets"],
+      "properties": {
+        "subsection_gap": {"const": 6},
+        "minimum_subsection_gap": {"const": 4},
+        "primitive_gap": {"type": "number", "minimum": 0},
+        "minimum_primitive_gap": {"type": "number", "minimum": 0},
+        "primitive_padding": {"type": "number", "minimum": 0},
+        "minimum_primitive_height": {"type": "number", "minimum": 0},
+        "maximum_text_measure_width": {"type": "number", "exclusiveMinimum": 0},
+        "figure_bundle": {"type": "object"},
+        "optional_primitive_collapse": {"type": "object"},
+        "macro_header_policy": {"type": "object"},
+        "subsection_header_policy": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["horizontal_padding", "vertical_padding", "compact_vertical_padding", "header_to_first_primitive_gap", "minimum_height", "maximum_lines"],
+          "properties": {
+            "horizontal_padding": {"const": 4},
+            "vertical_padding": {"const": 3},
+            "compact_vertical_padding": {"const": 3},
+            "header_to_first_primitive_gap": {"const": 2.5},
+            "minimum_height": {"type": "number", "minimum": 0},
+            "maximum_lines": {"const": 2}
+          }
+        },
+        "primitive_insets": {"$ref": "#/$defs/primitiveInsets"}
+      }
+    },
+    "design_tokens": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["contract_version", "theme_id", "font_family_roles", "color_roles", "text_color_roles", "text_roles", "alignment_roles", "font_weight_roles"],
+      "properties": {
+        "contract_version": {"const": "2.0.0"},
+        "theme_id": {"const": "blue_content_rich_v2"},
+        "font_family_roles": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["sans_primary"],
+          "properties": {"sans_primary": {"$ref": "#/$defs/fontFamilyPolicy"}}
+        },
+        "color_roles": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["brand_blue", "subsection_accent", "on_blue", "body_ink", "secondary_ink", "light_blue_surface"],
+          "properties": {
+            "brand_blue": {"const": "#244f88"},
+            "subsection_accent": {"const": "#244f88"},
+            "on_blue": {"const": "#ffffff"},
+            "body_ink": {"const": "#1f2933"},
+            "secondary_ink": {"const": "#364152"},
+            "light_blue_surface": {"const": "#eef3f9"}
+          }
+        },
+        "text_color_roles": {
+          "type": "object",
+          "additionalProperties": {"enum": ["brand_blue", "subsection_accent", "on_blue", "body_ink", "secondary_ink"]},
+          "required": ["poster_title", "authors", "macro_section_title", "subsection_title", "inline_label", "body", "short_lede", "bullet", "numbered_step", "comparison_label", "comparison_body", "example_box_body", "evidence_interpretation", "caption", "annotation", "takeaway"]
+        },
+        "text_roles": {
+          "type": "object",
+          "additionalProperties": {"$ref": "#/$defs/textRole"},
+          "required": ["poster_title", "authors", "macro_section_title", "subsection_title", "inline_label", "body", "short_lede", "bullet", "numbered_step", "comparison_label", "comparison_body", "example_box_body", "evidence_interpretation", "caption", "annotation", "takeaway"]
+        },
+        "alignment_roles": {
+          "type": "object",
+          "additionalProperties": {"$ref": "#/$defs/alignmentRole"},
+          "required": ["poster_title", "authors", "macro_section_title", "subsection_title", "inline_label", "body", "short_lede", "bullet", "numbered_step", "comparison_label", "comparison_body", "example_box_body", "evidence_interpretation", "caption", "annotation", "takeaway"]
+        },
+        "font_weight_roles": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["regular", "semibold", "bold", "extra_bold"],
+          "properties": {"regular": {"const": 400}, "semibold": {"const": 600}, "bold": {"const": 700}, "extra_bold": {"const": 800}}
+        }
+      }
+    }
+  },
+  "$defs": {
+    "fontFamilyPolicy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["requested_family", "candidates"],
+      "properties": {
+        "requested_family": {"const": "Arial Unicode MS"},
+        "candidates": {
+          "type": "array",
+          "minItems": 2,
+          "uniqueItems": true,
+          "items": {"type": "string", "minLength": 1},
+          "contains": {"const": "sans-serif"}
+        }
+      }
+    },
+    "textRole": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["font_family_role", "font_size_pt", "minimum_font_size_pt", "font_weight_role", "line_height_ratio", "paragraph_spacing", "item_spacing", "padding", "surface_role_id", "border_role_id"],
+      "properties": {
+        "font_family_role": {"const": "sans_primary"},
+        "font_size_pt": {"type": "number", "exclusiveMinimum": 0},
+        "minimum_font_size_pt": {"type": "number", "exclusiveMinimum": 0},
+        "font_weight_role": {"enum": ["regular", "semibold", "bold", "extra_bold"]},
+        "line_height_ratio": {"type": "number", "minimum": 1},
+        "paragraph_spacing": {"type": "number", "minimum": 0},
+        "item_spacing": {"type": "number", "minimum": 0},
+        "padding": {"type": "number", "minimum": 0},
+        "surface_role_id": {"type": "string", "minLength": 1},
+        "border_role_id": {"type": "string", "minLength": 1}
+      }
+    },
+    "alignmentRole": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["alignment", "text_anchor", "padding_policy", "padding_left", "padding_right"],
+      "properties": {
+        "alignment": {"enum": ["left", "center", "right"]},
+        "text_anchor": {"enum": ["start", "middle", "end"]},
+        "padding_policy": {"type": "string", "minLength": 1},
+        "padding_left": {"type": "number", "minimum": 0},
+        "padding_right": {"type": "number", "minimum": 0}
+      }
+    },
+    "insetPolicy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["padding_top", "padding_right", "padding_bottom", "padding_left", "item_gap", "label_body_gap", "column_gap", "border_inset_policy", "stroke_width"],
+      "properties": {
+        "padding_top": {"type": "number", "minimum": 0},
+        "padding_right": {"type": "number", "minimum": 0},
+        "padding_bottom": {"type": "number", "minimum": 0},
+        "padding_left": {"type": "number", "minimum": 0},
+        "item_gap": {"type": "number", "minimum": 0},
+        "label_body_gap": {"type": "number", "minimum": 0},
+        "column_gap": {"type": "number", "minimum": 0},
+        "border_inset_policy": {"const": "inside_painted_border"},
+        "stroke_width": {"type": "number", "minimum": 0}
+      }
+    },
+    "primitiveInsets": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["contract_version", "unit", "fixed_in_compact_mode", "painted_border_formula", "default", "by_primitive", "comparison_cell", "table_cell", "table_adjacent_text"],
+      "properties": {
+        "contract_version": {"const": "2.0.0"},
+        "unit": {"const": "mm"},
+        "fixed_in_compact_mode": {"const": true},
+        "painted_border_formula": {
+          "type": "object", "additionalProperties": false,
+          "required": ["text_x", "text_y", "text_width", "text_height"],
+          "properties": {
+            "text_x": {"const": "bbox.x + stroke_width / 2 + padding_left"},
+            "text_y": {"const": "bbox.y + stroke_width / 2 + padding_top"},
+            "text_width": {"const": "bbox.width - stroke_width - padding_left - padding_right"},
+            "text_height": {"const": "bbox.height - stroke_width - padding_top - padding_bottom"}
+          }
+        },
+        "default": {"$ref": "#/$defs/insetPolicy"},
+        "by_primitive": {
+          "type": "object",
+          "additionalProperties": {"$ref": "#/$defs/insetPolicy"},
+          "required": ["comparison", "example_box", "evidence_interpretation", "figure_caption", "figure_annotation", "compact_table", "takeaway", "limitation_callout"]
+        },
+        "comparison_cell": {"$ref": "#/$defs/insetPolicy"},
+        "table_cell": {"$ref": "#/$defs/insetPolicy"},
+        "table_adjacent_text": {"$ref": "#/$defs/insetPolicy"}
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.fitted_projection_validation_report",
+  "schema_version": "1.0.0",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "valid": true,
+  "checks": {
+    "schema": true,
+    "macro_subsection_primitive_lossless": true,
+    "primitive_types_payload_grounding_preserved": true,
+    "identity_preserved": true,
+    "visual_assignment_preserved": true,
+    "hash_chain": true
+  },
+  "errors": [],
+  "warnings": []
+}

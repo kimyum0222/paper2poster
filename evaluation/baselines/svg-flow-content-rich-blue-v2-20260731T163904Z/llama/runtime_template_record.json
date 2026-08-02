@@ -1,0 +1,19 @@
+{
+  "artifact_type": "paper2poster.evaluation.runtime_template_record",
+  "schema_version": "1.0.0",
+  "template_id": "result_heavy_v2",
+  "template_version": "2.0.0",
+  "core_template_modified": false,
+  "source_template_svg_sha256": "0d8ba2d39cbd0985295242b60fe9ba7e841929e546b7bd862159a8cafed1d108",
+  "source_template_manifest_sha256": "0a3493314b437661ae1f0c0fc223ae375d818a86c74bab074cba83a0ca57413c",
+  "runtime_template_svg_sha256": "0c989da0b5e6a9a0bd58d6852c769939ac0abef00d598dfdf90991213f8f393a",
+  "runtime_template_manifest_sha256": "0a3493314b437661ae1f0c0fc223ae375d818a86c74bab074cba83a0ca57413c",
+  "adjustments": [
+    {
+      "field": "template.svg.assigned_flow_slot_title_bars",
+      "before": "absent in v2 source SVG",
+      "after": "24 mm bars; 27 mm for the Hero Slot",
+      "reason": "The renderer's fixed white section-title text requires the blue title surface represented by the template style. Only assigned runtime Slots receive a bar, so collapsed optional Slots stay invisible."
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "artifact_type": "paper2poster.experimental.svg_flow.flow_render_report",
+  "schema_version": "1.0.0",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "validation_mode": "full",
+  "source": {
+    "slot_assignment": {
+      "path": "slot_assignment.flow.json",
+      "sha256": "02baa7feb7773fb90fb3b5681831bb0ea1da4bb1501ee7cdfe84855c6669f0c3"
+    },
+    "flow_layout": {
+      "path": "flow_layout.json",
+      "sha256": "029a162c2ada9e927b122db00fc0e989ba1985ddf118666831239a16b48934d3"
+    },
+    "fitted_content": {
+      "path": "fitted_poster_content.flow.json",
+      "sha256": "0db52b5d3d3c5b0ad1b6ac39aebb458e6f5162ac1e3a35eb5122f56c7c97f937"
+    },
+    "flow_text_layout": {
+      "path": "flow_text_layout.json",
+      "sha256": "117a2647a67cb9d2345c7645a46ca8b877d1b3194f6471cc0eaeff6b371b1cff"
+    },
+    "poster_assets": {
+      "path": "poster_assets.flow.json",
+      "sha256": "63d6fa3e46a20dd22bd2efeb87f81b96e7fa453966e9b997696d3ba063ba8332"
+    },
+    "poster_content": {
+      "path": "poster_content.flow.json",
+      "sha256": "59dcdc1af35666afd4dffa65b3797a85a6dbdd2d64c419efc91ca10ec2302d6d"
+    },
+    "flow_render_manifest": {
+      "path": "flow_render_manifest.json",
+      "sha256": "3681fb2fcc7bfa912f7aa5ba944ccbcceff97cf22f5d50851962c9d6c14d5900"
+    },
+    "poster_narrative": {
+      "path": "poster_narrative.flow.json",
+      "sha256": "a573bd72191216088c23372d2646031a235435517d314ea26b4da9feac6ba798"
+    },
+    "poster_spec": {
+      "path": "poster_spec.flow.json",
+      "sha256": "412639c3c7de034360b7abbcf798d4c7e3b6d1092bbb5e9f9c637f2633625b24"
+    },
+    "template_selection": {
+      "path": "template_selection.flow.json",
+      "sha256": "49c36acec1b4930539f071583fc26d726324b044780bc3420c39c95380c844a5"
+    },
+    "semantic_representation": {
+      "path": "semantic_representation.eval.json",
+      "sha256": "de66a5b8f50645cfe7093cfe1a093ceba94da11bee21feef48cc906d80726ced"
+    },
+    "svg": {
+      "path": "poster_flow.svg",
+      "sha256": "69f5efb086be47baefa838e1ce1a792796babf9dbbbd8d0169b1071441fc0af0"
+    }
+  },
+  "provenance": {
+    "method": "independent_full_validation",
+    "module": "experimental_svg_flow_render_validator",
+    "flow_backend_version": "0.7.0",
+    "generated_at": "2026-07-31T12:42:29.297175Z"
+  },
+  "valid": true,
+  "status": "passed",
+  "checks": {
+    "svg_xml": {
+      "status": "passed",
+      "issue_count": 0
+    },
+    "canvas_viewbox": {
+      "status": "passed",
+      "issue_count": 0
+    },
+    "slot_coverage": {
+      "status": "passed",
+      "issue_count": 0
+    },
+    "section_slot_consistency": {
+      "status": "passed",
+      "issue_count": 0
+    },
+    "selected_visuals": {
+      "status": "passed",
+      "issue_count": 0
+    },
+    "asset_hashes": {
+      "status": "passed",
+      "issue_count": 0
+    },
+    "text_overflow": {
+      "status": "passed",
+      "issue_count": 0
+    },
+    "minimum_font_size": {
+      "status": "passed",
+      "issue_count": 0
+    },
+    "flow_order": {
+      "status": "passed",
+      "issue_count": 0
+    },
+    "anchored_geometry": {
+      "status": "passed",
+      "issue_count": 0
+    },
+    "column_bounds": {
+      "status": "passed",
+      "issue_count": 0
+    },
+    "slot_overlap": {
+      "status": "passed",
+      "issue_count": 0
+    },
+    "figure_coverage": {
+      "status": "passed",
+      "issue_count": 0
+    },
+    "figure_readability": {
+      "status": "passed",
+      "issue_count": 0
+    },
+    "captions": {
+      "status": "passed",
+      "issue_count": 0
+    },
+    "header": {
+      "status": "passed",
+      "issue_count": 0
+    },
+    "required_slots": {
+      "status": "passed",
+      "issue_count": 0
+    },
+    "fitted_content_coverage": {
+      "status": "passed",
+      "issue_count": 0
+    },
+    "slot_content_fit": {
+      "status": "passed",
+      "issue_count": 0
+    },
+    "input_artifact_hashes": {
+      "status": "passed",
+      "issue_count": 0
+    },
+    "layout_geometry": {
+      "status": "passed",
+      "issue_count": 0
+    }
+  },
+  "metrics": {
+    "canvas_area": 999949.0,
+    "slot_count": 8,
+    "assigned_section_count": 4,
+    "rendered_text_block_count": 17,
+    "rendered_content_block_count": 11,
+    "rendered_visual_count": 3,
+    "selected_visual_count": 3,
+    "visual_area": 178620.983,
+    "hero_visual_area": 108761.94,
+    "hero_focal_ratio": 0.36052,
+    "effective_image_coverage_mean": 0.906433,
+    "assigned_slot_area": 631376.9677,
+    "content_area": 496985.4825,
+    "geometric_whitespace_ratio": 0.212855,
+    "minimum_font_size_pt": 28.0,
+    "overflow_count": 0,
+    "section_occupancy": {
+      "poster-sec-001": 0.8227,
+      "poster-sec-004": 0.8404,
+      "poster-sec-002": 0.7301,
+      "poster-sec-003": 0.8478
+    },
+    "assigned_slot_internal_blank_height": {
+      "overview-slot": 0.0,
+      "method-hero-slot": 0.0,
+      "evidence-interpretation-slot": 0.0,
+      "limitation-slot": 0.0
+    },
+    "max_assigned_slot_internal_blank_height": 0.0,
+    "visual_areas": {
+      "tbl-0002": 12449.7364,
+      "fig-0001": 108761.94,
+      "tbl-0001": 57409.3066
+    }
+  },
+  "issues": [],
+  "summary": {
+    "error_count": 0,
+    "warning_count": 0,
+    "failed_check_count": 0
+  }
+}

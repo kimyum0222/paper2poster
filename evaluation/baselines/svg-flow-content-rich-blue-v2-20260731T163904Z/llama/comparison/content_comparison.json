@@ -1,0 +1,394 @@
+{
+  "artifact_type": "paper2poster.evaluation.svg_flow_content_comparison",
+  "schema_version": "1.0.0",
+  "paper": "llama",
+  "document_id": "sha256:2e663675ae36ad12adb2f5a05281bac2747ecf8d23d92bedd9f937a89fee7136",
+  "input_identity": {
+    "document_id_same": true,
+    "selected_visual_ids_same": true,
+    "selected_visual_ids": [
+      "fig-0002",
+      "tbl-0003"
+    ],
+    "header_identity_same": true,
+    "module3_content_hash_same": false
+  },
+  "content": {
+    "sparse": {
+      "section_count": 5,
+      "body_block_count": 5,
+      "caption_count": 2,
+      "annotation_count": 0,
+      "body_word_count": 61,
+      "caption_word_count": 17,
+      "annotation_word_count": 0,
+      "per_section": {
+        "poster-sec-001": {
+          "title": "Quality Keeps Improving",
+          "body_block_count": 1,
+          "caption_count": 2,
+          "body_word_count": 14,
+          "caption_word_count": 17
+        },
+        "poster-sec-002": {
+          "title": "Scale Is Not the Goal",
+          "body_block_count": 1,
+          "caption_count": 0,
+          "body_word_count": 12,
+          "caption_word_count": 0
+        },
+        "poster-sec-003": {
+          "title": "A Family for Inference Budgets",
+          "body_block_count": 1,
+          "caption_count": 0,
+          "body_word_count": 14,
+          "caption_word_count": 0
+        },
+        "poster-sec-004": {
+          "title": "Spend Tokens, Save Parameters",
+          "body_block_count": 1,
+          "caption_count": 0,
+          "body_word_count": 10,
+          "caption_word_count": 0
+        },
+        "poster-sec-005": {
+          "title": "Accessible Models Were Missing",
+          "body_block_count": 1,
+          "caption_count": 0,
+          "body_word_count": 11,
+          "caption_word_count": 0
+        }
+      },
+      "content_roles": [],
+      "content_role_count": 0,
+      "content_role_metadata_available": false,
+      "overview_present": false,
+      "overview_facets": {},
+      "core_contribution_present": false,
+      "why_it_works_or_rationale_present": false,
+      "evidence_interpretation_present": false,
+      "implication_or_limitation_present": false,
+      "primary_claim_coverage": null,
+      "evidence_coverage": null,
+      "grounded_block_ratio": 1.0,
+      "omitted_roles": []
+    },
+    "content_rich": {
+      "section_count": 4,
+      "body_block_count": 8,
+      "caption_count": 2,
+      "annotation_count": 0,
+      "body_word_count": 327,
+      "caption_word_count": 22,
+      "annotation_word_count": 0,
+      "per_section": {
+        "poster-sec-001": {
+          "title": "LLaMA at a Glance",
+          "body_block_count": 1,
+          "caption_count": 0,
+          "body_word_count": 54,
+          "caption_word_count": 0
+        },
+        "poster-sec-002": {
+          "title": "Train Longer for Inference Budgets",
+          "body_block_count": 3,
+          "caption_count": 0,
+          "body_word_count": 129,
+          "caption_word_count": 0
+        },
+        "poster-sec-003": {
+          "title": "Read the Curves and Comparisons",
+          "body_block_count": 1,
+          "caption_count": 2,
+          "body_word_count": 48,
+          "caption_word_count": 22
+        },
+        "poster-sec-004": {
+          "title": "Access with Explicit Limits",
+          "body_block_count": 3,
+          "caption_count": 0,
+          "body_word_count": 96,
+          "caption_word_count": 0
+        }
+      },
+      "content_roles": [
+        "core_contribution",
+        "design_rationale",
+        "evidence_interpretation",
+        "limitation",
+        "paper_overview",
+        "practical_implication",
+        "takeaway",
+        "why_it_works"
+      ],
+      "content_role_count": 8,
+      "content_role_metadata_available": true,
+      "overview_present": true,
+      "overview_facets": {
+        "problem": "Training-compute-optimal scale is not always the best choice when inference cost matters, and inaccessible corpora limit reproducibility.",
+        "approach": "LLaMA develops a family of smaller models trained longer on documented public data.",
+        "finding_or_impact": "Reported training curves and broad benchmarks support competitive performance across model sizes, including comparisons with substantially larger systems, while keeping the inference-budget trade-off central."
+      },
+      "core_contribution_present": true,
+      "why_it_works_or_rationale_present": true,
+      "evidence_interpretation_present": true,
+      "implication_or_limitation_present": true,
+      "primary_claim_coverage": 1.0,
+      "evidence_coverage": 1.0,
+      "grounded_block_ratio": 1.0,
+      "omitted_roles": []
+    }
+  },
+  "fitting": {
+    "rounds_used": 1,
+    "original_word_count": 349,
+    "fitted_word_count": 349,
+    "compression_ratio": 0.0,
+    "compressed_block_ids": [],
+    "compressed_block_count": 0
+  },
+  "deduplication": {
+    "sparse": {
+      "primary_intent_metadata_available": false,
+      "duplicate_primary_intent_count": 0,
+      "exact_duplicate_text_count": 0,
+      "high_similarity_warning_count": 0
+    },
+    "content_rich": {
+      "primary_intent_metadata_available": true,
+      "duplicate_primary_intent_count": 0,
+      "exact_duplicate_text_count": 0,
+      "high_similarity_warning_count": 0
+    }
+  },
+  "render": {
+    "sparse": {
+      "canvas_area": 999949.0,
+      "slot_count": 8,
+      "assigned_section_count": 5,
+      "rendered_text_block_count": 14,
+      "rendered_content_block_count": 7,
+      "rendered_visual_count": 2,
+      "selected_visual_count": 2,
+      "visual_area": 167662.7304,
+      "hero_visual_area": 167662.7304,
+      "hero_focal_ratio": 0.64005,
+      "effective_image_coverage_mean": 0.86385,
+      "assigned_slot_area": 376122.3081,
+      "content_area": 265067.0959,
+      "geometric_whitespace_ratio": 0.295264,
+      "minimum_font_size_pt": 28.0,
+      "overflow_count": 0,
+      "section_occupancy": {
+        "poster-sec-001": 0.7442,
+        "poster-sec-002": 0.5154,
+        "poster-sec-003": 0.6863,
+        "poster-sec-004": 0.5866,
+        "poster-sec-005": 0.6945
+      },
+      "assigned_slot_internal_blank_height": {
+        "story-start-hero-slot": 0.0,
+        "story-start-support-slot": 0.0,
+        "story-middle-primary-slot": 0.0,
+        "story-middle-support-slot": 0.0,
+        "story-end-primary-slot": 0.0
+      },
+      "max_assigned_slot_internal_blank_height": 0.0,
+      "visual_areas": {
+        "fig-0002": 77488.884,
+        "tbl-0003": 90173.8464
+      },
+      "slot_heights": {
+        "story-middle-primary-slot": 89.7493,
+        "story-middle-support-slot": 73.4933,
+        "story-start-hero-slot": 523.9047,
+        "story-start-support-slot": 73.4933,
+        "story-end-primary-slot": 89.7493
+      },
+      "column_overflow": {
+        "left-flow": 0.0,
+        "center-flow": 0.0,
+        "right-flow": 0.0
+      },
+      "canvas_whitespace_ratio": 0.623859,
+      "panel_internal_ineffective_whitespace_ratio": 0.295264,
+      "visual_canvas_area_ratio": 0.167671,
+      "visual_geometry": {
+        "fig-0002": {
+          "width": 352.2222,
+          "height": 220.0,
+          "area": 77488.884,
+          "effective_coverage_ratio": 0.7277,
+          "readable": true
+        },
+        "tbl-0003": {
+          "width": 484.0,
+          "height": 186.3096,
+          "area": 90173.8464,
+          "effective_coverage_ratio": 1.0,
+          "readable": true
+        }
+      }
+    },
+    "content_rich": {
+      "canvas_area": 999949.0,
+      "slot_count": 9,
+      "assigned_section_count": 4,
+      "rendered_text_block_count": 16,
+      "rendered_content_block_count": 10,
+      "rendered_visual_count": 2,
+      "selected_visual_count": 2,
+      "visual_area": 212691.5118,
+      "hero_visual_area": 212691.5118,
+      "hero_focal_ratio": 0.680452,
+      "effective_image_coverage_mean": 1.0,
+      "assigned_slot_area": 627250.6227,
+      "content_area": 541034.5399,
+      "geometric_whitespace_ratio": 0.137451,
+      "minimum_font_size_pt": 28.0,
+      "overflow_count": 0,
+      "section_occupancy": {
+        "poster-sec-001": 0.799,
+        "poster-sec-002": 0.8534,
+        "poster-sec-003": 0.8873,
+        "poster-sec-004": 0.843
+      },
+      "assigned_slot_internal_blank_height": {
+        "overview-slot": 0.0,
+        "method-slot": 0.0,
+        "result-hero-slot": 0.0,
+        "takeaway-slot": 0.0
+      },
+      "max_assigned_slot_internal_blank_height": 0.0,
+      "visual_areas": {
+        "fig-0002": 131592.546,
+        "tbl-0003": 81098.9658
+      },
+      "slot_heights": {
+        "result-hero-slot": 658.0502,
+        "overview-slot": 203.5413,
+        "method-slot": 408.6133,
+        "takeaway-slot": 343.5893
+      },
+      "column_overflow": {
+        "left-flow": 0.0,
+        "center-flow": 0.0,
+        "right-flow": 0.0
+      },
+      "canvas_whitespace_ratio": 0.372717,
+      "panel_internal_ineffective_whitespace_ratio": 0.137451,
+      "visual_canvas_area_ratio": 0.212702,
+      "visual_geometry": {
+        "fig-0002": {
+          "width": 459.0,
+          "height": 286.694,
+          "area": 131592.546,
+          "effective_coverage_ratio": 1.0,
+          "readable": true
+        },
+        "tbl-0003": {
+          "width": 459.0,
+          "height": 176.6862,
+          "area": 81098.9658,
+          "effective_coverage_ratio": 1.0,
+          "readable": true
+        }
+      }
+    }
+  },
+  "validation": {
+    "sparse_full_render": true,
+    "content_rich_full_render": true,
+    "content_rich_all_required_valid": true,
+    "content_rich_advisory_warnings": [
+      {
+        "code": "SPARSE_HIGH_IMPORTANCE_SECTION",
+        "path": "$.sections[0].content_blocks",
+        "message": "poster-sec-001 should use multiple complementary grounded block types when sources support them",
+        "source_ids": [
+          "sec-0001-p0001",
+          "sec-0002-p0002",
+          "sec-0002-p0006",
+          "sec-0002-p0007",
+          "sec-0025-p0001"
+        ]
+      },
+      {
+        "code": "UNNECESSARY_INSUFFICIENT_STATUS",
+        "path": "$.sections[3].content_blocks[2].budget_status",
+        "message": "block meets the advisory minimum",
+        "source_ids": [
+          "sec-0002-p0007",
+          "sec-0025-p0001"
+        ]
+      }
+    ]
+  },
+  "paper_specific_checks": {
+    "paper": "llama",
+    "valid": true,
+    "checks": {
+      "architecture_mechanisms_not_asserted": {
+        "passed": true,
+        "evidence_text": "Training curves show that downstream quality continues improving late in pre-training, including for smaller models. This evidence supports longer training as an empirical explanation for the reported inference trade-off; it does not establish that RMSNorm, RoPE, SwiGLU, or another architectural choice caused the benchmark outcomes."
+      },
+      "longer_training_is_empirical_not_causal": {
+        "passed": true,
+        "evidence_text": "Training curves show that downstream quality continues improving late in pre-training, including for smaller models. This evidence supports longer training as an empirical explanation for the reported inference trade-off; it does not establish that RMSNorm, RoPE, SwiGLU, or another architectural choice caused the benchmark outcomes."
+      },
+      "toxicity_and_bias_are_grounded": {
+        "passed": true,
+        "source_ids": [
+          "sec-0002-p0007",
+          "sec-0025-p0001"
+        ]
+      },
+      "overview_does_not_occupy_hero_slot": {
+        "passed": true,
+        "overview_slot_id": "overview-slot",
+        "hero_slot_id": "result-hero-slot"
+      },
+      "two_visuals_preserved": {
+        "passed": true,
+        "source_ids": [
+          "fig-0002",
+          "tbl-0003"
+        ]
+      },
+      "no_font_size_reduction": {
+        "passed": true
+      }
+    }
+  },
+  "runtime_template_adjustments": [
+    {
+      "field": "template.svg.assigned_flow_slot_title_bars",
+      "before": "absent in v2 source SVG",
+      "after": "24 mm bars; 27 mm for the Hero Slot",
+      "reason": "The renderer's fixed white section-title text requires the blue title surface represented by the template style. Only assigned runtime Slots receive a bar, so collapsed optional Slots stay invisible."
+    }
+  ],
+  "artifact_hashes": {
+    "sparse_fitted_content": "692758b336459be33b8f7f3ea8959cf783cdd3e2cad24752034882023f0c2eed",
+    "sparse_flow_layout": "c518c663b4e55efa11971148087309829670ec31973d23b43bfcb70d96bf28bc",
+    "sparse_poster_svg": "94e58793736b7bfa6f9f3145327c488145d9d7b1c39b783013dd26dd29a2714e",
+    "sparse_preview": "9e7a7bb239bfcb2e196206a158d0579de31535a2f7e9f90dfa6312180885a58c",
+    "content_rich_narrative": "e1e7347435ee1ee26ba11ef825c879df19592f6799e7eceeeca99cebb7ed4fcd",
+    "content_rich_content": "ec039107318240abcc52d33236d7999c0dc338a620bda8daa79c02721f646cc8",
+    "content_rich_assignment": "3062bee762ddf4b64eb9fc9a4c4fbe051de4456634753c16d3f04b49697aa6f7",
+    "content_rich_fitted_content": "0d6a82f40a6685e3410fdb189d2b1454f2d69e722dde7d5d05fb83bf812e62dc",
+    "content_rich_flow_layout_upstream": "fd28bfc5c0b0d16ca04d0abbfc7e7f4ff9c9050b4dfd4b1c4917c94fd55010c4",
+    "content_rich_flow_layout_rendered": "2ffb8eb5ee7c2c157b02130e81d0f35b0d0cf08393b5bce44eece7c8e7118a37",
+    "content_rich_text_layout": "8a3936baaaaa1c08f38e083867710d4ab24c39335547771e1fd0f2ac81571041",
+    "content_rich_poster_svg": "4859e32749c5db24e05982300aee53a0cadcedece2e6913967fc3bea9f767f0d",
+    "content_rich_preview": "a97abd3819852da3487b9abd9c31ed2b495afa1ac6426d59f7a333c54088f35d",
+    "content_rich_manifest": "aed1b03013bf8fb709b73264530c0a11347c7bedf245073ba4a5d99972aaa6cd",
+    "content_rich_render_report": "f149f743eea3895e2686f5f69b32c34c7c011304eabe86dbbc0bc4a606f2997f"
+  },
+  "baseline_snapshot_sha256": "3804850db3848e9f50dbdc700fb79b830e381f6cc1488c14ec280e66989ec69c",
+  "notes": [
+    "Word count is not a quality score.",
+    "No aesthetic preference is inferred from deterministic metrics.",
+    "Collapsed optional Slot order was canonicalized without changing geometry."
+  ]
+}
