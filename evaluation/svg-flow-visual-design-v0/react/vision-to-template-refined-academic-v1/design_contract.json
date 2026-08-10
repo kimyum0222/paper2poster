@@ -1,0 +1,91 @@
+{
+  "artifact_type": "paper2poster.experimental.refined_academic_v1.design_contract",
+  "schema_version": "0.1.0",
+  "profile": "vision_to_template_refined_academic_v1",
+  "template_id": "refined_academic_v1",
+  "template_version": "1.0.0",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "content_policy": {
+    "mockup_ocr_text_allowed": false,
+    "mockup_numbers_allowed": false,
+    "mockup_scientific_assets_allowed": false,
+    "full_mockup_png_embedding_allowed": false,
+    "official_text_source": "evaluation/svg-flow-hierarchical-v1/react/slot-capacity-v2-phase2/flow_text_layout.json",
+    "official_asset_source": "evaluation/svg-flow-hierarchical-v1/react/blue-contract-v2-copy-compact/poster_assets.flow.json"
+  },
+  "layout_policy": {
+    "old_flow_layout_v4_final_geometry_allowed": false,
+    "old_flow_text_layout_v4_final_geometry_allowed": false,
+    "old_layout_usage": "identity_and_reference_only",
+    "figure_aspect_ratio_policy": "preserve_source_aspect_with_meet",
+    "figure_crop_policy": "no_crop",
+    "a0_canvas_required": true,
+    "safety_reserve_mm": 8
+  },
+  "palette": {
+    "canvas": "#edf5f9",
+    "header_start": "#041f3f",
+    "header_mid": "#0a3d68",
+    "header_end": "#146a9f",
+    "macro_start": "#07345d",
+    "macro_end": "#1a75b7",
+    "panel": "#fbfdff",
+    "panel_alt": "#f2f8fd",
+    "line": "#86b5db",
+    "accent": "#30a3d9",
+    "warning": "#c77b33",
+    "success": "#2f8b7a",
+    "ink": "#14263a",
+    "muted": "#536679",
+    "on_dark": "#ffffff"
+  },
+  "typography": {
+    "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+    "minimum_font_size_policy": "inherit_from_official_flow_text_layout",
+    "roles": {
+      "poster_title": {
+        "source": "official_flow_text_layout",
+        "color": "#ffffff"
+      },
+      "authors": {
+        "source": "official_flow_text_layout",
+        "color": "#d9ecff"
+      },
+      "macro_section_title": {
+        "source": "official_flow_text_layout",
+        "color": "#ffffff"
+      },
+      "subsection_title": {
+        "source": "official_flow_text_layout",
+        "color": "#164d7d"
+      },
+      "body": {
+        "source": "official_flow_text_layout",
+        "color": "#14263a"
+      },
+      "caption": {
+        "source": "official_flow_text_layout",
+        "color": "#536679"
+      },
+      "annotation": {
+        "source": "official_flow_text_layout",
+        "color": "#536679"
+      },
+      "takeaway": {
+        "source": "official_flow_text_layout",
+        "color": "#0f2c46"
+      }
+    }
+  },
+  "visual_components": {
+    "gradient_header": "required",
+    "angled_header_decoration": "required",
+    "number_badges": "formal_section_order_generated",
+    "section_icons": "controlled_icon_registry",
+    "rounded_surfaces": "required",
+    "borders_and_dividers": "required",
+    "comparison_cards": "required",
+    "evidence_cards": "required",
+    "footer": "required"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "artifact_type": "paper2poster.experimental.mockup_composition_manifest",
+  "schema_version": "2.0.0",
+  "profile": "visual_design_exploration_v0",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "status": "composed",
+  "source_bundle_sha256": "497588477eef8b9957246b7cf11274fabb1770cc45dac39729f84c2db4a3e902",
+  "effectiveness_report_sha256": "eda1af15ff1739764b038d71f826e7dae1f2fbe8e12f8ad9594eeba28308cf9f",
+  "inputs": [
+    {
+      "role": "styled_background_conservative_v2",
+      "path": "evaluation/svg-flow-visual-design-v0/react/conservative-v2/styled_background_conservative_v2.png",
+      "sha256": "87323e75acf5ee71ec3c74ea16dff3664fbb2876d007fce3b78c08b2bae8778d",
+      "width_px": 7022,
+      "height_px": 4967,
+      "mode": "RGB"
+    },
+    {
+      "role": "exact_content_overlay_v2",
+      "path": "evaluation/svg-flow-visual-design-v0/react/conservative-v2/exact_content_overlay_v2.png",
+      "sha256": "50eb64f5eded89c16837eebb460225401eefd10f7fe952f46e9de60ebada75e8",
+      "width_px": 7022,
+      "height_px": 4967,
+      "mode": "RGBA"
+    },
+    {
+      "role": "protected_content_mask_v2",
+      "path": "evaluation/svg-flow-visual-design-v0/react/conservative-v2/protected_content_mask_v2.png",
+      "sha256": "be6ff81d1bc9b1d7fb7db857ae7ff53239118be1395d394e55fb678cced3eb8f",
+      "width_px": 7022,
+      "height_px": 4967,
+      "mode": "L"
+    },
+    {
+      "role": "content_locked_reference",
+      "path": "evaluation/svg-flow-visual-design-v0/react/conservative-v2/content_locked_reference.png",
+      "sha256": "b5fd41768508d7d085d8452c7e72793269599e872359f4ec1395d55a9d8d71d0",
+      "width_px": 7022,
+      "height_px": 4967,
+      "mode": "RGBA"
+    }
+  ],
+  "output": {
+    "role": "conservative_content_locked_mockup_v2",
+    "path": "evaluation/svg-flow-visual-design-v0/react/conservative-v2/conservative_content_locked_mockup_v2.png",
+    "sha256": "f5337d2adcd99cf577a69cafcadbb9435095be7e3bf6859e264afaa4811c2d98",
+    "width_px": 7022,
+    "height_px": 4967,
+    "mode": "RGB"
+  },
+  "composition_rules": {
+    "effectiveness_gate_passed_before_composition": true,
+    "overlay_position_changed": false,
+    "overlay_scaled": false,
+    "overlay_alpha_changed": false,
+    "overlay_filtered": false,
+    "background_cannot_source_content": true
+  },
+  "content_integrity": {
+    "actual_content_pixels_exact": true,
+    "protected_geometry_unchanged": true,
+    "scientific_asset_regions_exact": true,
+    "text_source_unchanged": true,
+    "numbers_source_unchanged": true,
+    "authors_source_unchanged": true
+  },
+  "phase_boundary": {
+    "design_reference_only": true,
+    "final_poster_eligible": false,
+    "final_svg_modified": false,
+    "mockup_interpreter_started": false,
+    "revision_plan_started": false,
+    "refinement_loop_started": false
+  }
+}

@@ -1,0 +1,1294 @@
+{
+  "artifact_type": "paper2poster.experimental.mockup_component_inventory",
+  "schema_version": "0.1.0",
+  "profile": "vision_to_svg_refined_academic_v0",
+  "reconstruction_mode": "style_with_locked_content_geometry",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "component_type_allowlist": [
+    "deferred_layout_change",
+    "raster_decoration",
+    "registered_vector_icon",
+    "svg_pattern_or_gradient",
+    "svg_primitive",
+    "unsupported"
+  ],
+  "components": [
+    {
+      "component_id": "vts-canvas-background",
+      "component_type": "svg_pattern_or_gradient",
+      "detected_bbox": {
+        "coordinate_space": "registered_mockup_px_estimate",
+        "x": 44.1379,
+        "y": 0.0,
+        "width": 1447.7241,
+        "height": 1024.0
+      },
+      "canonical_bbox": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1189.0,
+        "height": 841.0
+      },
+      "bbox_ref": "flow_layout.json#/objects/canvas",
+      "parent_object_id": "canvas",
+      "z_index": 0,
+      "design_role": "canvas_background",
+      "vectorizability": "direct_svg",
+      "contains_text": false,
+      "overlaps_protected_content": true,
+      "recommended_implementation": "mockup_visual_analysis.palette",
+      "confidence": 0.9,
+      "inventory_order": 1
+    },
+    {
+      "component_id": "vts-header-background",
+      "component_type": "svg_pattern_or_gradient",
+      "detected_bbox": {
+        "coordinate_space": "registered_mockup_px_estimate",
+        "x": 44.1379,
+        "y": 0.0,
+        "width": 1447.7241,
+        "height": 160.7229
+      },
+      "canonical_bbox": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1189.0,
+        "height": 132.0
+      },
+      "bbox_ref": "flow_layout.json#/objects/header-slot",
+      "parent_object_id": "header-slot",
+      "z_index": 5,
+      "design_role": "header_treatment",
+      "vectorizability": "direct_svg",
+      "contains_text": false,
+      "overlaps_protected_content": true,
+      "recommended_implementation": "mockup_registration.major_region_alignment.global_header",
+      "confidence": 0.9,
+      "inventory_order": 2
+    },
+    {
+      "component_id": "vts-header-accent-left",
+      "component_type": "svg_primitive",
+      "detected_bbox": {
+        "coordinate_space": "registered_mockup_px_estimate",
+        "x": 44.1379,
+        "y": 0.0,
+        "width": 255.6956,
+        "height": 160.7229
+      },
+      "canonical_bbox": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 210.0,
+        "height": 132.0
+      },
+      "bbox_ref": "flow_layout.json#/objects/header-slot#controlled-left-accent",
+      "parent_object_id": "header-slot",
+      "z_index": 6,
+      "design_role": "angled_header_accent",
+      "vectorizability": "direct_svg",
+      "contains_text": false,
+      "overlaps_protected_content": true,
+      "recommended_implementation": "mockup_visual_analysis.geometric_decoration",
+      "confidence": 0.76,
+      "inventory_order": 3
+    },
+    {
+      "component_id": "vts-header-accent-right",
+      "component_type": "svg_primitive",
+      "detected_bbox": {
+        "coordinate_space": "registered_mockup_px_estimate",
+        "x": 1187.4625,
+        "y": 0.0,
+        "width": 304.3995,
+        "height": 160.7229
+      },
+      "canonical_bbox": {
+        "x": 939.0,
+        "y": 0.0,
+        "width": 250.0,
+        "height": 132.0
+      },
+      "bbox_ref": "flow_layout.json#/objects/header-slot#controlled-right-accent",
+      "parent_object_id": "header-slot",
+      "z_index": 7,
+      "design_role": "angled_header_accent",
+      "vectorizability": "direct_svg",
+      "contains_text": false,
+      "overlaps_protected_content": true,
+      "recommended_implementation": "mockup_visual_analysis.geometric_decoration",
+      "confidence": 0.75,
+      "inventory_order": 4
+    },
+    {
+      "component_id": "vts-column-panel-column-left",
+      "component_type": "svg_primitive",
+      "detected_bbox": {
+        "coordinate_space": "registered_mockup_px_estimate",
+        "x": 68.4899,
+        "y": 176.5517,
+        "width": 365.2794,
+        "height": 847.4483
+      },
+      "canonical_bbox": {
+        "x": 20.0,
+        "y": 145.0,
+        "width": 300.0,
+        "height": 696.0
+      },
+      "bbox_ref": "flow_layout.json#/objects/column-left",
+      "parent_object_id": "column-left",
+      "z_index": 10,
+      "design_role": "column_panel_surface",
+      "vectorizability": "direct_svg",
+      "contains_text": false,
+      "overlaps_protected_content": true,
+      "recommended_implementation": "flow_layout.column_bbox",
+      "confidence": 0.86,
+      "inventory_order": 5
+    },
+    {
+      "component_id": "vts-column-panel-column-center",
+      "component_type": "svg_primitive",
+      "detected_bbox": {
+        "coordinate_space": "registered_mockup_px_estimate",
+        "x": 445.9453,
+        "y": 176.5517,
+        "width": 633.151,
+        "height": 847.4483
+      },
+      "canonical_bbox": {
+        "x": 330.0,
+        "y": 145.0,
+        "width": 520.0,
+        "height": 696.0
+      },
+      "bbox_ref": "flow_layout.json#/objects/column-center",
+      "parent_object_id": "column-center",
+      "z_index": 10,
+      "design_role": "column_panel_surface",
+      "vectorizability": "direct_svg",
+      "contains_text": false,
+      "overlaps_protected_content": true,
+      "recommended_implementation": "flow_layout.column_bbox",
+      "confidence": 0.86,
+      "inventory_order": 6
+    },
+    {
+      "component_id": "vts-column-panel-column-right",
+      "component_type": "svg_primitive",
+      "detected_bbox": {
+        "coordinate_space": "registered_mockup_px_estimate",
+        "x": 1091.2723,
+        "y": 176.5517,
+        "width": 376.2378,
+        "height": 847.4483
+      },
+      "canonical_bbox": {
+        "x": 860.0,
+        "y": 145.0,
+        "width": 309.0,
+        "height": 696.0
+      },
+      "bbox_ref": "flow_layout.json#/objects/column-right",
+      "parent_object_id": "column-right",
+      "z_index": 10,
+      "design_role": "column_panel_surface",
+      "vectorizability": "direct_svg",
+      "contains_text": false,
+      "overlaps_protected_content": true,
+      "recommended_implementation": "flow_layout.column_bbox",
+      "confidence": 0.86,
+      "inventory_order": 7
+    },
+    {
+      "component_id": "vts-slot-panel-overview-slot",
+      "component_type": "svg_primitive",
+      "detected_bbox": {
+        "coordinate_space": "registered_mockup_px_estimate",
+        "x": 68.4899,
+        "y": 182.6397,
+        "width": 365.2794,
+        "height": 385.5456
+      },
+      "canonical_bbox": {
+        "x": 20.0,
+        "y": 150.0,
+        "width": 300.0,
+        "height": 316.6444
+      },
+      "bbox_ref": "flow_layout.json#/objects/overview-slot",
+      "parent_object_id": "overview-slot",
+      "z_index": 15,
+      "design_role": "slot_panel_home",
+      "vectorizability": "direct_svg",
+      "contains_text": false,
+      "overlaps_protected_content": true,
+      "recommended_implementation": "flow_layout.template_slot_bbox",
+      "confidence": 0.87,
+      "inventory_order": 8
+    },
+    {
+      "component_id": "vts-accent-rule-overview-slot",
+      "component_type": "svg_primitive",
+      "detected_bbox": {
+        "coordinate_space": "registered_mockup_px_estimate",
+        "x": 78.2307,
+        "y": 565.1413,
+        "width": 345.7979,
+        "height": 0.9741
+      },
+      "canonical_bbox": {
+        "x": 28.0,
+        "y": 464.1444,
+        "width": 284.0,
+        "height": 0.8
+      },
+      "bbox_ref": "flow_layout.json#/objects/overview-slot#bottom-accent-rule",
+      "parent_object_id": "overview-slot",
+      "z_index": 18,
+      "design_role": "accent_rule",
+      "vectorizability": "direct_svg",
+      "contains_text": false,
+      "overlaps_protected_content": false,
+      "recommended_implementation": "mockup_visual_analysis.border_divider_system",
+      "confidence": 0.8,
+      "inventory_order": 9
+    },
+    {
+      "component_id": "vts-slot-panel-limitation-slot",
+      "component_type": "svg_primitive",
+      "detected_bbox": {
+        "coordinate_space": "registered_mockup_px_estimate",
+        "x": 68.4899,
+        "y": 577.9261,
+        "width": 365.2794,
+        "height": 417.7995
+      },
+      "canonical_bbox": {
+        "x": 20.0,
+        "y": 474.6444,
+        "width": 300.0,
+        "height": 343.1342
+      },
+      "bbox_ref": "flow_layout.json#/objects/limitation-slot",
+      "parent_object_id": "limitation-slot",
+      "z_index": 15,
+      "design_role": "slot_panel_home",
+      "vectorizability": "direct_svg",
+      "contains_text": false,
+      "overlaps_protected_content": true,
+      "recommended_implementation": "flow_layout.template_slot_bbox",
+      "confidence": 0.87,
+      "inventory_order": 10
+    },
+    {
+      "component_id": "vts-accent-rule-limitation-slot",
+      "component_type": "svg_primitive",
+      "detected_bbox": {
+        "coordinate_space": "registered_mockup_px_estimate",
+        "x": 78.2307,
+        "y": 992.6817,
+        "width": 345.7979,
+        "height": 0.9741
+      },
+      "canonical_bbox": {
+        "x": 28.0,
+        "y": 815.2786,
+        "width": 284.0,
+        "height": 0.8
+      },
+      "bbox_ref": "flow_layout.json#/objects/limitation-slot#bottom-accent-rule",
+      "parent_object_id": "limitation-slot",
+      "z_index": 18,
+      "design_role": "accent_rule",
+      "vectorizability": "direct_svg",
+      "contains_text": false,
+      "overlaps_protected_content": false,
+      "recommended_implementation": "mockup_visual_analysis.border_divider_system",
+      "confidence": 0.8,
+      "inventory_order": 11
+    },
+    {
+      "component_id": "vts-slot-panel-method-hero-slot",
+      "component_type": "svg_primitive",
+      "detected_bbox": {
+        "coordinate_space": "registered_mockup_px_estimate",
+        "x": 445.9453,
+        "y": 182.6397,
+        "width": 633.151,
+        "height": 821.1785
+      },
+      "canonical_bbox": {
+        "x": 330.0,
+        "y": 150.0,
+        "width": 520.0,
+        "height": 674.4249
+      },
+      "bbox_ref": "flow_layout.json#/objects/method-hero-slot",
+      "parent_object_id": "method-hero-slot",
+      "z_index": 15,
+      "design_role": "slot_panel_hero",
+      "vectorizability": "direct_svg",
+      "contains_text": false,
+      "overlaps_protected_content": true,
+      "recommended_implementation": "flow_layout.template_slot_bbox",
+      "confidence": 0.87,
+      "inventory_order": 12
+    },
+    {
+      "component_id": "vts-accent-rule-method-hero-slot",
+      "component_type": "svg_primitive",
+      "detected_bbox": {
+        "coordinate_space": "registered_mockup_px_estimate",
+        "x": 455.6861,
+        "y": 1000.7742,
+        "width": 613.6694,
+        "height": 0.9741
+      },
+      "canonical_bbox": {
+        "x": 338.0,
+        "y": 821.9249,
+        "width": 504.0,
+        "height": 0.8
+      },
+      "bbox_ref": "flow_layout.json#/objects/method-hero-slot#bottom-accent-rule",
+      "parent_object_id": "method-hero-slot",
+      "z_index": 18,
+      "design_role": "accent_rule",
+      "vectorizability": "direct_svg",
+      "contains_text": false,
+      "overlaps_protected_content": false,
+      "recommended_implementation": "mockup_visual_analysis.border_divider_system",
+      "confidence": 0.8,
+      "inventory_order": 13
+    },
+    {
+      "component_id": "vts-slot-panel-evidence-interpretation-slot",
+      "component_type": "svg_primitive",
+      "detected_bbox": {
+        "coordinate_space": "registered_mockup_px_estimate",
+        "x": 1091.2723,
+        "y": 182.6397,
+        "width": 376.2378,
+        "height": 588.8486
+      },
+      "canonical_bbox": {
+        "x": 860.0,
+        "y": 150.0,
+        "width": 309.0,
+        "height": 483.6149
+      },
+      "bbox_ref": "flow_layout.json#/objects/evidence-interpretation-slot",
+      "parent_object_id": "evidence-interpretation-slot",
+      "z_index": 15,
+      "design_role": "slot_panel_evidence",
+      "vectorizability": "direct_svg",
+      "contains_text": false,
+      "overlaps_protected_content": true,
+      "recommended_implementation": "flow_layout.template_slot_bbox",
+      "confidence": 0.87,
+      "inventory_order": 14
+    },
+    {
+      "component_id": "vts-accent-rule-evidence-interpretation-slot",
+      "component_type": "svg_primitive",
+      "detected_bbox": {
+        "coordinate_space": "registered_mockup_px_estimate",
+        "x": 1101.0131,
+        "y": 768.4443,
+        "width": 356.7562,
+        "height": 0.9741
+      },
+      "canonical_bbox": {
+        "x": 868.0,
+        "y": 631.1149,
+        "width": 293.0,
+        "height": 0.8
+      },
+      "bbox_ref": "flow_layout.json#/objects/evidence-interpretation-slot#bottom-accent-rule",
+      "parent_object_id": "evidence-interpretation-slot",
+      "z_index": 18,
+      "design_role": "accent_rule",
+      "vectorizability": "direct_svg",
+      "contains_text": false,
+      "overlaps_protected_content": false,
+      "recommended_implementation": "mockup_visual_analysis.border_divider_system",
+      "confidence": 0.8,
+      "inventory_order": 15
+    },
+    {
+      "component_id": "vts-slot-panel-implication-slot",
+      "component_type": "svg_primitive",
+      "detected_bbox": {
+        "coordinate_space": "registered_mockup_px_estimate",
+        "x": 1091.2723,
+        "y": 776.3587,
+        "width": 376.2378,
+        "height": 113.3769
+      },
+      "canonical_bbox": {
+        "x": 860.0,
+        "y": 637.6149,
+        "width": 309.0,
+        "height": 93.1152
+      },
+      "bbox_ref": "flow_layout.json#/objects/implication-slot",
+      "parent_object_id": "implication-slot",
+      "z_index": 15,
+      "design_role": "slot_panel_support",
+      "vectorizability": "direct_svg",
+      "contains_text": false,
+      "overlaps_protected_content": true,
+      "recommended_implementation": "flow_layout.template_slot_bbox",
+      "confidence": 0.87,
+      "inventory_order": 16
+    },
+    {
+      "component_id": "vts-accent-rule-implication-slot",
+      "component_type": "svg_primitive",
+      "detected_bbox": {
+        "coordinate_space": "registered_mockup_px_estimate",
+        "x": 1101.0131,
+        "y": 886.6916,
+        "width": 356.7562,
+        "height": 0.9741
+      },
+      "canonical_bbox": {
+        "x": 868.0,
+        "y": 728.2301,
+        "width": 293.0,
+        "height": 0.8
+      },
+      "bbox_ref": "flow_layout.json#/objects/implication-slot#bottom-accent-rule",
+      "parent_object_id": "implication-slot",
+      "z_index": 18,
+      "design_role": "accent_rule",
+      "vectorizability": "direct_svg",
+      "contains_text": false,
+      "overlaps_protected_content": false,
+      "recommended_implementation": "mockup_visual_analysis.border_divider_system",
+      "confidence": 0.8,
+      "inventory_order": 17
+    },
+    {
+      "component_id": "vts-slot-panel-takeaway-slot",
+      "component_type": "svg_primitive",
+      "detected_bbox": {
+        "coordinate_space": "registered_mockup_px_estimate",
+        "x": 1091.2723,
+        "y": 894.606,
+        "width": 376.2378,
+        "height": 102.5202
+      },
+      "canonical_bbox": {
+        "x": 860.0,
+        "y": 734.7301,
+        "width": 309.0,
+        "height": 84.1987
+      },
+      "bbox_ref": "flow_layout.json#/objects/takeaway-slot",
+      "parent_object_id": "takeaway-slot",
+      "z_index": 15,
+      "design_role": "slot_panel_support",
+      "vectorizability": "direct_svg",
+      "contains_text": false,
+      "overlaps_protected_content": true,
+      "recommended_implementation": "flow_layout.template_slot_bbox",
+      "confidence": 0.87,
+      "inventory_order": 18
+    },
+    {
+      "component_id": "vts-accent-rule-takeaway-slot",
+      "component_type": "svg_primitive",
+      "detected_bbox": {
+        "coordinate_space": "registered_mockup_px_estimate",
+        "x": 1101.0131,
+        "y": 994.0822,
+        "width": 356.7562,
+        "height": 0.9741
+      },
+      "canonical_bbox": {
+        "x": 868.0,
+        "y": 816.4288,
+        "width": 293.0,
+        "height": 0.8
+      },
+      "bbox_ref": "flow_layout.json#/objects/takeaway-slot#bottom-accent-rule",
+      "parent_object_id": "takeaway-slot",
+      "z_index": 18,
+      "design_role": "accent_rule",
+      "vectorizability": "direct_svg",
+      "contains_text": false,
+      "overlaps_protected_content": false,
+      "recommended_implementation": "mockup_visual_analysis.border_divider_system",
+      "confidence": 0.8,
+      "inventory_order": 19
+    },
+    {
+      "component_id": "vts-macro-header-bar-poster-sec-001",
+      "component_type": "svg_pattern_or_gradient",
+      "detected_bbox": {
+        "coordinate_space": "registered_mockup_px_estimate",
+        "x": 78.2307,
+        "y": 192.3805,
+        "width": 345.7979,
+        "height": 34.07
+      },
+      "canonical_bbox": {
+        "x": 28.0,
+        "y": 158.0,
+        "width": 284.0,
+        "height": 27.9813
+      },
+      "bbox_ref": "flow_layout.json#/objects/macro-header-poster-sec-001",
+      "parent_object_id": "macro-header-poster-sec-001",
+      "z_index": 30,
+      "design_role": "macro_header_bar",
+      "vectorizability": "direct_svg",
+      "contains_text": false,
+      "overlaps_protected_content": false,
+      "recommended_implementation": "flow_layout.macro_header_bbox",
+      "confidence": 0.88,
+      "inventory_order": 20
+    },
+    {
+      "component_id": "vts-badge-surface-poster-sec-001",
+      "component_type": "svg_primitive",
+      "detected_bbox": {
+        "coordinate_space": "registered_mockup_px_estimate",
+        "x": 79.9353,
+        "y": 206.2497,
+        "width": 6.3315,
+        "height": 6.3315
+      },
+      "canonical_bbox": {
+        "x": 29.4,
+        "y": 169.3906,
+        "width": 5.2,
+        "height": 5.2
+      },
+      "bbox_ref": "flow_layout.json#/objects/macro-header-poster-sec-001#safe-left-badge",
+      "parent_object_id": "macro-header-poster-sec-001",
+      "z_index": 60,
+      "design_role": "section_number_badge_surface",
+      "vectorizability": "direct_svg",
+      "contains_text": false,
+      "overlaps_protected_content": false,
+      "recommended_implementation": "formal_section_order_no_numeral_text",
+      "confidence": 0.78,
+      "inventory_order": 21
+    },
+    {
+      "component_id": "vts-icon-idea-poster-sec-001",
+      "component_type": "registered_vector_icon",
+      "detected_bbox": {
+        "coordinate_space": "registered_mockup_px_estimate",
+        "x": 415.5054,
+        "y": 206.0063,
+        "width": 6.8185,
+        "height": 6.8185
+      },
+      "canonical_bbox": {
+        "x": 305.0,
+        "y": 169.1907,
+        "width": 5.6,
+        "height": 5.6
+      },
+      "bbox_ref": "flow_layout.json#/objects/macro-header-poster-sec-001#safe-right-icon",
+      "parent_object_id": "macro-header-poster-sec-001",
+      "z_index": 62,
+      "design_role": "Background / idea",
+      "vectorizability": "direct_svg",
+      "contains_text": false,
+      "overlaps_protected_content": false,
+      "recommended_implementation": "registered_icon:vts-icon-idea",
+      "confidence": 0.83,
+      "inventory_order": 22
+    },
+    {
+      "component_id": "vts-macro-header-bar-poster-sec-004",
+      "component_type": "svg_pattern_or_gradient",
+      "detected_bbox": {
+        "coordinate_space": "registered_mockup_px_estimate",
+        "x": 78.2307,
+        "y": 587.6669,
+        "width": 345.7979,
+        "height": 34.07
+      },
+      "canonical_bbox": {
+        "x": 28.0,
+        "y": 482.6444,
+        "width": 284.0,
+        "height": 27.9813
+      },
+      "bbox_ref": "flow_layout.json#/objects/macro-header-poster-sec-004",
+      "parent_object_id": "macro-header-poster-sec-004",
+      "z_index": 30,
+      "design_role": "macro_header_bar",
+      "vectorizability": "direct_svg",
+      "contains_text": false,
+      "overlaps_protected_content": false,
+      "recommended_implementation": "flow_layout.macro_header_bbox",
+      "confidence": 0.88,
+      "inventory_order": 23
+    },
+    {
+      "component_id": "vts-badge-surface-poster-sec-004",
+      "component_type": "svg_primitive",
+      "detected_bbox": {
+        "coordinate_space": "registered_mockup_px_estimate",
+        "x": 79.9353,
+        "y": 601.5362,
+        "width": 6.3315,
+        "height": 6.3315
+      },
+      "canonical_bbox": {
+        "x": 29.4,
+        "y": 494.0351,
+        "width": 5.2,
+        "height": 5.2
+      },
+      "bbox_ref": "flow_layout.json#/objects/macro-header-poster-sec-004#safe-left-badge",
+      "parent_object_id": "macro-header-poster-sec-004",
+      "z_index": 60,
+      "design_role": "section_number_badge_surface",
+      "vectorizability": "direct_svg",
+      "contains_text": false,
+      "overlaps_protected_content": false,
+      "recommended_implementation": "formal_section_order_no_numeral_text",
+      "confidence": 0.78,
+      "inventory_order": 24
+    },
+    {
+      "component_id": "vts-icon-discussion-poster-sec-004",
+      "component_type": "registered_vector_icon",
+      "detected_bbox": {
+        "coordinate_space": "registered_mockup_px_estimate",
+        "x": 415.5054,
+        "y": 601.2927,
+        "width": 6.8185,
+        "height": 6.8185
+      },
+      "canonical_bbox": {
+        "x": 305.0,
+        "y": 493.8351,
+        "width": 5.6,
+        "height": 5.6
+      },
+      "bbox_ref": "flow_layout.json#/objects/macro-header-poster-sec-004#safe-right-icon",
+      "parent_object_id": "macro-header-poster-sec-004",
+      "z_index": 62,
+      "design_role": "Discussion",
+      "vectorizability": "direct_svg",
+      "contains_text": false,
+      "overlaps_protected_content": false,
+      "recommended_implementation": "registered_icon:vts-icon-discussion",
+      "confidence": 0.83,
+      "inventory_order": 25
+    },
+    {
+      "component_id": "vts-macro-header-bar-poster-sec-002",
+      "component_type": "svg_pattern_or_gradient",
+      "detected_bbox": {
+        "coordinate_space": "registered_mockup_px_estimate",
+        "x": 455.6861,
+        "y": 192.3805,
+        "width": 613.6694,
+        "height": 29.1996
+      },
+      "canonical_bbox": {
+        "x": 338.0,
+        "y": 158.0,
+        "width": 504.0,
+        "height": 23.9813
+      },
+      "bbox_ref": "flow_layout.json#/objects/macro-header-poster-sec-002",
+      "parent_object_id": "macro-header-poster-sec-002",
+      "z_index": 30,
+      "design_role": "macro_header_bar",
+      "vectorizability": "direct_svg",
+      "contains_text": false,
+      "overlaps_protected_content": false,
+      "recommended_implementation": "flow_layout.macro_header_bbox",
+      "confidence": 0.88,
+      "inventory_order": 26
+    },
+    {
+      "component_id": "vts-badge-surface-poster-sec-002",
+      "component_type": "svg_primitive",
+      "detected_bbox": {
+        "coordinate_space": "registered_mockup_px_estimate",
+        "x": 457.3907,
+        "y": 203.8145,
+        "width": 6.3315,
+        "height": 6.3315
+      },
+      "canonical_bbox": {
+        "x": 339.4,
+        "y": 167.3906,
+        "width": 5.2,
+        "height": 5.2
+      },
+      "bbox_ref": "flow_layout.json#/objects/macro-header-poster-sec-002#safe-left-badge",
+      "parent_object_id": "macro-header-poster-sec-002",
+      "z_index": 60,
+      "design_role": "section_number_badge_surface",
+      "vectorizability": "direct_svg",
+      "contains_text": false,
+      "overlaps_protected_content": false,
+      "recommended_implementation": "formal_section_order_no_numeral_text",
+      "confidence": 0.78,
+      "inventory_order": 27
+    },
+    {
+      "component_id": "vts-icon-gear-poster-sec-002",
+      "component_type": "registered_vector_icon",
+      "detected_bbox": {
+        "coordinate_space": "registered_mockup_px_estimate",
+        "x": 1060.8323,
+        "y": 203.5711,
+        "width": 6.8185,
+        "height": 6.8185
+      },
+      "canonical_bbox": {
+        "x": 835.0,
+        "y": 167.1907,
+        "width": 5.6,
+        "height": 5.6
+      },
+      "bbox_ref": "flow_layout.json#/objects/macro-header-poster-sec-002#safe-right-icon",
+      "parent_object_id": "macro-header-poster-sec-002",
+      "z_index": 62,
+      "design_role": "Method / gear",
+      "vectorizability": "direct_svg",
+      "contains_text": false,
+      "overlaps_protected_content": false,
+      "recommended_implementation": "registered_icon:vts-icon-gear",
+      "confidence": 0.83,
+      "inventory_order": 28
+    },
+    {
+      "component_id": "vts-macro-header-bar-poster-sec-003",
+      "component_type": "svg_pattern_or_gradient",
+      "detected_bbox": {
+        "coordinate_space": "registered_mockup_px_estimate",
+        "x": 1101.0131,
+        "y": 192.3805,
+        "width": 356.7562,
+        "height": 29.1996
+      },
+      "canonical_bbox": {
+        "x": 868.0,
+        "y": 158.0,
+        "width": 293.0,
+        "height": 23.9813
+      },
+      "bbox_ref": "flow_layout.json#/objects/macro-header-poster-sec-003",
+      "parent_object_id": "macro-header-poster-sec-003",
+      "z_index": 30,
+      "design_role": "macro_header_bar",
+      "vectorizability": "direct_svg",
+      "contains_text": false,
+      "overlaps_protected_content": false,
+      "recommended_implementation": "flow_layout.macro_header_bbox",
+      "confidence": 0.88,
+      "inventory_order": 29
+    },
+    {
+      "component_id": "vts-badge-surface-poster-sec-003",
+      "component_type": "svg_primitive",
+      "detected_bbox": {
+        "coordinate_space": "registered_mockup_px_estimate",
+        "x": 1102.7177,
+        "y": 203.8145,
+        "width": 6.3315,
+        "height": 6.3315
+      },
+      "canonical_bbox": {
+        "x": 869.4,
+        "y": 167.3906,
+        "width": 5.2,
+        "height": 5.2
+      },
+      "bbox_ref": "flow_layout.json#/objects/macro-header-poster-sec-003#safe-left-badge",
+      "parent_object_id": "macro-header-poster-sec-003",
+      "z_index": 60,
+      "design_role": "section_number_badge_surface",
+      "vectorizability": "direct_svg",
+      "contains_text": false,
+      "overlaps_protected_content": false,
+      "recommended_implementation": "formal_section_order_no_numeral_text",
+      "confidence": 0.78,
+      "inventory_order": 30
+    },
+    {
+      "component_id": "vts-icon-flask-poster-sec-003",
+      "component_type": "registered_vector_icon",
+      "detected_bbox": {
+        "coordinate_space": "registered_mockup_px_estimate",
+        "x": 1449.2461,
+        "y": 203.5711,
+        "width": 6.8185,
+        "height": 6.8185
+      },
+      "canonical_bbox": {
+        "x": 1154.0,
+        "y": 167.1907,
+        "width": 5.6,
+        "height": 5.6
+      },
+      "bbox_ref": "flow_layout.json#/objects/macro-header-poster-sec-003#safe-right-icon",
+      "parent_object_id": "macro-header-poster-sec-003",
+      "z_index": 62,
+      "design_role": "Experiment / evidence",
+      "vectorizability": "direct_svg",
+      "contains_text": false,
+      "overlaps_protected_content": false,
+      "recommended_implementation": "registered_icon:vts-icon-flask",
+      "confidence": 0.83,
+      "inventory_order": 31
+    },
+    {
+      "component_id": "vts-comparison-cell-comparison-item-primitive-0002-01",
+      "component_type": "svg_primitive",
+      "detected_bbox": {
+        "coordinate_space": "registered_mockup_px_estimate",
+        "x": 81.2747,
+        "y": 389.9124,
+        "width": 167.4197,
+        "height": 78.5824
+      },
+      "canonical_bbox": {
+        "x": 30.5,
+        "y": 320.2308,
+        "width": 137.5,
+        "height": 64.5389
+      },
+      "bbox_ref": "flow_layout.json#/objects/comparison-item-primitive-0002-01",
+      "parent_object_id": "comparison-item-primitive-0002-01",
+      "z_index": 34,
+      "design_role": "comparison_cell_surface",
+      "vectorizability": "direct_svg",
+      "contains_text": false,
+      "overlaps_protected_content": false,
+      "recommended_implementation": "flow_layout.comparison_item_bbox",
+      "confidence": 0.84,
+      "inventory_order": 32
+    },
+    {
+      "component_id": "vts-icon-comparison-comparison-item-primitive-0002-01",
+      "component_type": "registered_vector_icon",
+      "detected_bbox": {
+        "coordinate_space": "registered_mockup_px_estimate",
+        "x": 244.4328,
+        "y": 391.7388,
+        "width": 3.6528,
+        "height": 3.6528
+      },
+      "canonical_bbox": {
+        "x": 164.5,
+        "y": 321.7308,
+        "width": 3.0,
+        "height": 3.0
+      },
+      "bbox_ref": "flow_layout.json#/objects/comparison-item-primitive-0002-01#safe-corner-icon",
+      "parent_object_id": "comparison-item-primitive-0002-01",
+      "z_index": 64,
+      "design_role": "Baseline comparison",
+      "vectorizability": "direct_svg",
+      "contains_text": false,
+      "overlaps_protected_content": false,
+      "recommended_implementation": "registered_icon:vts-icon-comparison",
+      "confidence": 0.78,
+      "inventory_order": 33
+    },
+    {
+      "component_id": "vts-comparison-cell-comparison-item-primitive-0002-02",
+      "component_type": "svg_primitive",
+      "detected_bbox": {
+        "coordinate_space": "registered_mockup_px_estimate",
+        "x": 253.5648,
+        "y": 389.9124,
+        "width": 167.4197,
+        "height": 78.5824
+      },
+      "canonical_bbox": {
+        "x": 172.0,
+        "y": 320.2308,
+        "width": 137.5,
+        "height": 64.5389
+      },
+      "bbox_ref": "flow_layout.json#/objects/comparison-item-primitive-0002-02",
+      "parent_object_id": "comparison-item-primitive-0002-02",
+      "z_index": 34,
+      "design_role": "comparison_cell_surface",
+      "vectorizability": "direct_svg",
+      "contains_text": false,
+      "overlaps_protected_content": false,
+      "recommended_implementation": "flow_layout.comparison_item_bbox",
+      "confidence": 0.84,
+      "inventory_order": 34
+    },
+    {
+      "component_id": "vts-icon-comparison-comparison-item-primitive-0002-02",
+      "component_type": "registered_vector_icon",
+      "detected_bbox": {
+        "coordinate_space": "registered_mockup_px_estimate",
+        "x": 416.7229,
+        "y": 391.7388,
+        "width": 3.6528,
+        "height": 3.6528
+      },
+      "canonical_bbox": {
+        "x": 306.0,
+        "y": 321.7308,
+        "width": 3.0,
+        "height": 3.0
+      },
+      "bbox_ref": "flow_layout.json#/objects/comparison-item-primitive-0002-02#safe-corner-icon",
+      "parent_object_id": "comparison-item-primitive-0002-02",
+      "z_index": 64,
+      "design_role": "Baseline comparison",
+      "vectorizability": "direct_svg",
+      "contains_text": false,
+      "overlaps_protected_content": false,
+      "recommended_implementation": "registered_icon:vts-icon-comparison",
+      "confidence": 0.78,
+      "inventory_order": 35
+    },
+    {
+      "component_id": "vts-comparison-cell-comparison-item-primitive-0009-01",
+      "component_type": "svg_primitive",
+      "detected_bbox": {
+        "coordinate_space": "registered_mockup_px_estimate",
+        "x": 1104.0571,
+        "y": 559.4901,
+        "width": 172.8989,
+        "height": 78.5824
+      },
+      "canonical_bbox": {
+        "x": 870.5,
+        "y": 459.5031,
+        "width": 142.0,
+        "height": 64.5389
+      },
+      "bbox_ref": "flow_layout.json#/objects/comparison-item-primitive-0009-01",
+      "parent_object_id": "comparison-item-primitive-0009-01",
+      "z_index": 34,
+      "design_role": "comparison_cell_surface",
+      "vectorizability": "direct_svg",
+      "contains_text": false,
+      "overlaps_protected_content": false,
+      "recommended_implementation": "flow_layout.comparison_item_bbox",
+      "confidence": 0.84,
+      "inventory_order": 36
+    },
+    {
+      "component_id": "vts-icon-comparison-comparison-item-primitive-0009-01",
+      "component_type": "registered_vector_icon",
+      "detected_bbox": {
+        "coordinate_space": "registered_mockup_px_estimate",
+        "x": 1272.6944,
+        "y": 561.3165,
+        "width": 3.6528,
+        "height": 3.6528
+      },
+      "canonical_bbox": {
+        "x": 1009.0,
+        "y": 461.0031,
+        "width": 3.0,
+        "height": 3.0
+      },
+      "bbox_ref": "flow_layout.json#/objects/comparison-item-primitive-0009-01#safe-corner-icon",
+      "parent_object_id": "comparison-item-primitive-0009-01",
+      "z_index": 64,
+      "design_role": "Baseline comparison",
+      "vectorizability": "direct_svg",
+      "contains_text": false,
+      "overlaps_protected_content": false,
+      "recommended_implementation": "registered_icon:vts-icon-comparison",
+      "confidence": 0.78,
+      "inventory_order": 37
+    },
+    {
+      "component_id": "vts-comparison-cell-comparison-item-primitive-0009-02",
+      "component_type": "svg_primitive",
+      "detected_bbox": {
+        "coordinate_space": "registered_mockup_px_estimate",
+        "x": 1281.8264,
+        "y": 559.4901,
+        "width": 172.8989,
+        "height": 78.5824
+      },
+      "canonical_bbox": {
+        "x": 1016.5,
+        "y": 459.5031,
+        "width": 142.0,
+        "height": 64.5389
+      },
+      "bbox_ref": "flow_layout.json#/objects/comparison-item-primitive-0009-02",
+      "parent_object_id": "comparison-item-primitive-0009-02",
+      "z_index": 34,
+      "design_role": "comparison_cell_surface",
+      "vectorizability": "direct_svg",
+      "contains_text": false,
+      "overlaps_protected_content": false,
+      "recommended_implementation": "flow_layout.comparison_item_bbox",
+      "confidence": 0.84,
+      "inventory_order": 38
+    },
+    {
+      "component_id": "vts-icon-comparison-comparison-item-primitive-0009-02",
+      "component_type": "registered_vector_icon",
+      "detected_bbox": {
+        "coordinate_space": "registered_mockup_px_estimate",
+        "x": 1450.4637,
+        "y": 561.3165,
+        "width": 3.6528,
+        "height": 3.6528
+      },
+      "canonical_bbox": {
+        "x": 1155.0,
+        "y": 461.0031,
+        "width": 3.0,
+        "height": 3.0
+      },
+      "bbox_ref": "flow_layout.json#/objects/comparison-item-primitive-0009-02#safe-corner-icon",
+      "parent_object_id": "comparison-item-primitive-0009-02",
+      "z_index": 64,
+      "design_role": "Baseline comparison",
+      "vectorizability": "direct_svg",
+      "contains_text": false,
+      "overlaps_protected_content": false,
+      "recommended_implementation": "registered_icon:vts-icon-comparison",
+      "confidence": 0.78,
+      "inventory_order": 39
+    },
+    {
+      "component_id": "vts-visual-frame-visual-primitive-0011",
+      "component_type": "svg_primitive",
+      "detected_bbox": {
+        "coordinate_space": "registered_mockup_px_estimate",
+        "x": 79.083,
+        "y": 650.1719,
+        "width": 344.0932,
+        "height": 56.8196
+      },
+      "canonical_bbox": {
+        "x": 28.7,
+        "y": 533.9791,
+        "width": 282.6,
+        "height": 46.6653
+      },
+      "bbox_ref": "flow_layout.json#/objects/visual-primitive-0011#controlled-frame-inset",
+      "parent_object_id": "visual-primitive-0011",
+      "z_index": 36,
+      "design_role": "evidence_frame",
+      "vectorizability": "direct_svg",
+      "contains_text": false,
+      "overlaps_protected_content": false,
+      "recommended_implementation": "flow_layout.visual_bbox_controlled_inset",
+      "confidence": 0.82,
+      "inventory_order": 40
+    },
+    {
+      "component_id": "vts-visual-frame-visual-primitive-0015",
+      "component_type": "svg_primitive",
+      "detected_bbox": {
+        "coordinate_space": "registered_mockup_px_estimate",
+        "x": 456.5384,
+        "y": 469.4382,
+        "width": 611.9648,
+        "height": 476.9276
+      },
+      "canonical_bbox": {
+        "x": 338.7,
+        "y": 385.5445,
+        "width": 502.6,
+        "height": 391.6954
+      },
+      "bbox_ref": "flow_layout.json#/objects/visual-primitive-0015#controlled-frame-inset",
+      "parent_object_id": "visual-primitive-0015",
+      "z_index": 36,
+      "design_role": "hero_frame",
+      "vectorizability": "direct_svg",
+      "contains_text": false,
+      "overlaps_protected_content": false,
+      "recommended_implementation": "flow_layout.visual_bbox_controlled_inset",
+      "confidence": 0.82,
+      "inventory_order": 41
+    },
+    {
+      "component_id": "vts-visual-frame-visual-primitive-0008",
+      "component_type": "svg_primitive",
+      "detected_bbox": {
+        "coordinate_space": "registered_mockup_px_estimate",
+        "x": 1101.8654,
+        "y": 250.0151,
+        "width": 355.0516,
+        "height": 238.8837
+      },
+      "canonical_bbox": {
+        "x": 868.7,
+        "y": 205.3347,
+        "width": 291.6,
+        "height": 196.1926
+      },
+      "bbox_ref": "flow_layout.json#/objects/visual-primitive-0008#controlled-frame-inset",
+      "parent_object_id": "visual-primitive-0008",
+      "z_index": 36,
+      "design_role": "evidence_frame",
+      "vectorizability": "direct_svg",
+      "contains_text": false,
+      "overlaps_protected_content": false,
+      "recommended_implementation": "flow_layout.visual_bbox_controlled_inset",
+      "confidence": 0.82,
+      "inventory_order": 42
+    },
+    {
+      "component_id": "vts-icon-evidence-poster-subsec-008",
+      "component_type": "registered_vector_icon",
+      "detected_bbox": {
+        "coordinate_space": "registered_mockup_px_estimate",
+        "x": 1453.2642,
+        "y": 224.2588,
+        "width": 3.8963,
+        "height": 3.8963
+      },
+      "canonical_bbox": {
+        "x": 1157.3,
+        "y": 184.1813,
+        "width": 3.2,
+        "height": 3.2
+      },
+      "bbox_ref": "flow_layout.json#/objects/poster-subsec-008#safe-right-icon",
+      "parent_object_id": "poster-subsec-008",
+      "z_index": 66,
+      "design_role": "Evidence",
+      "vectorizability": "direct_svg",
+      "contains_text": false,
+      "overlaps_protected_content": false,
+      "recommended_implementation": "registered_icon:vts-icon-evidence",
+      "confidence": 0.78,
+      "inventory_order": 43
+    },
+    {
+      "component_id": "vts-icon-human-correction-poster-subsec-012",
+      "component_type": "registered_vector_icon",
+      "detected_bbox": {
+        "coordinate_space": "registered_mockup_px_estimate",
+        "x": 419.5234,
+        "y": 788.6558,
+        "width": 3.8963,
+        "height": 3.8963
+      },
+      "canonical_bbox": {
+        "x": 308.3,
+        "y": 647.7144,
+        "width": 3.2,
+        "height": 3.2
+      },
+      "bbox_ref": "flow_layout.json#/objects/poster-subsec-012#safe-right-icon",
+      "parent_object_id": "poster-subsec-012",
+      "z_index": 66,
+      "design_role": "Human correction",
+      "vectorizability": "direct_svg",
+      "contains_text": false,
+      "overlaps_protected_content": false,
+      "recommended_implementation": "registered_icon:vts-icon-human-correction",
+      "confidence": 0.78,
+      "inventory_order": 44
+    },
+    {
+      "component_id": "vts-icon-limitation-poster-subsec-013",
+      "component_type": "registered_vector_icon",
+      "detected_bbox": {
+        "coordinate_space": "registered_mockup_px_estimate",
+        "x": 419.5234,
+        "y": 889.8567,
+        "width": 3.8963,
+        "height": 3.8963
+      },
+      "canonical_bbox": {
+        "x": 308.3,
+        "y": 730.8296,
+        "width": 3.2,
+        "height": 3.2
+      },
+      "bbox_ref": "flow_layout.json#/objects/poster-subsec-013#safe-right-icon",
+      "parent_object_id": "poster-subsec-013",
+      "z_index": 66,
+      "design_role": "Limitation",
+      "vectorizability": "direct_svg",
+      "contains_text": false,
+      "overlaps_protected_content": false,
+      "recommended_implementation": "registered_icon:vts-icon-limitation",
+      "confidence": 0.78,
+      "inventory_order": 45
+    },
+    {
+      "component_id": "vts-icon-takeaway-poster-subsec-014",
+      "component_type": "registered_vector_icon",
+      "detected_bbox": {
+        "coordinate_space": "registered_mockup_px_estimate",
+        "x": 1453.2642,
+        "y": 907.0255,
+        "width": 3.8963,
+        "height": 3.8963
+      },
+      "canonical_bbox": {
+        "x": 1157.3,
+        "y": 744.9301,
+        "width": 3.2,
+        "height": 3.2
+      },
+      "bbox_ref": "flow_layout.json#/objects/poster-subsec-014#safe-right-icon",
+      "parent_object_id": "poster-subsec-014",
+      "z_index": 66,
+      "design_role": "Takeaway",
+      "vectorizability": "direct_svg",
+      "contains_text": false,
+      "overlaps_protected_content": false,
+      "recommended_implementation": "registered_icon:vts-icon-takeaway",
+      "confidence": 0.78,
+      "inventory_order": 46
+    },
+    {
+      "component_id": "vts-background-dot-motif",
+      "component_type": "svg_pattern_or_gradient",
+      "detected_bbox": {
+        "coordinate_space": "registered_mockup_px_estimate",
+        "x": 44.1379,
+        "y": 160.7229,
+        "width": 1447.7241,
+        "height": 863.2771
+      },
+      "canonical_bbox": {
+        "x": 0.0,
+        "y": 132.0,
+        "width": 1189.0,
+        "height": 709.0
+      },
+      "bbox_ref": "flow_layout.json#/objects/canvas#body-dot-motif",
+      "parent_object_id": "canvas",
+      "z_index": 3,
+      "design_role": "geometric_decoration",
+      "vectorizability": "direct_svg",
+      "contains_text": false,
+      "overlaps_protected_content": true,
+      "recommended_implementation": "mockup_visual_analysis.geometric_decoration",
+      "confidence": 0.76,
+      "inventory_order": 47
+    }
+  ],
+  "counts": {
+    "deferred_layout_change": 0,
+    "raster_decoration": 0,
+    "registered_vector_icon": 12,
+    "svg_pattern_or_gradient": 7,
+    "svg_primitive": 28,
+    "unsupported": 0
+  }
+}

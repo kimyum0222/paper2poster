@@ -1,0 +1,54 @@
+{
+  "artifact_type": "paper2poster.experimental.visual_style_effectiveness_policy",
+  "schema_version": "2.0.0",
+  "policy_id": "blue_hierarchical_conservative_effectiveness_v2",
+  "pixel_difference_threshold": 1,
+  "significant_pixel_difference_threshold": 8,
+  "thresholds": {
+    "minimum_editable_coverage_ratio": 0.45,
+    "minimum_whole_canvas_changed_pixel_ratio": 0.08,
+    "minimum_editable_changed_pixel_ratio": 0.03,
+    "minimum_significant_changed_pixel_ratio": 0.04,
+    "minimum_major_regions_changed": 4,
+    "major_region_minimum_changed_pixel_ratio": 0.05,
+    "minimum_design_actions": 5,
+    "design_action_minimum_changed_pixel_ratio": 0.03,
+    "minimum_mask_retained_change_ratio": 0.2,
+    "maximum_protected_changed_pixel_ratio": 0.0,
+    "minimum_thumbnail_changed_pixel_ratio": 0.08,
+    "minimum_thumbnail_mean_absolute_difference": 4.0,
+    "maximum_near_copy_mean_absolute_difference": 4.0,
+    "minimum_non_color_action_categories": 2
+  },
+  "major_regions": [
+    "global_header",
+    "left_column",
+    "center_hero_panel",
+    "right_column",
+    "macro_header_bars",
+    "panel_surfaces",
+    "gutters_margins"
+  ],
+  "design_actions": [
+    "global_header_treatment",
+    "panel_hierarchy",
+    "macro_header_treatment",
+    "primitive_surfaces",
+    "divider_border_system",
+    "background_rhythm",
+    "hero_emphasis"
+  ],
+  "non_color_action_categories": [
+    "motif",
+    "accent_rule",
+    "border_system",
+    "hero_halo",
+    "divider"
+  ],
+  "terminal_statuses": [
+    "generated",
+    "insufficient_visual_change",
+    "mask_overconstrained",
+    "validation_failed"
+  ]
+}

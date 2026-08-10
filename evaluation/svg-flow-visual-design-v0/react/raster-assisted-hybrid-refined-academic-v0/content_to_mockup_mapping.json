@@ -1,0 +1,2065 @@
+{
+  "artifact_type": "paper2poster.experimental.hybrid.content_to_mockup_mapping",
+  "schema_version": "0.1.0",
+  "profile": "raster_assisted_hybrid_refined_academic_v0",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "source_policy": {
+    "formal_content_only": true,
+    "mockup_ocr_performed": false,
+    "mockup_text_or_numbers_used": false,
+    "old_flow_layout_used_for_object_identity_only": true,
+    "old_flow_layout_used_for_coordinates": false
+  },
+  "formal_object_mappings": [
+    {
+      "source_object_id": "poster_identity.display_title",
+      "source_kind": "title",
+      "target_region_id": "header-title",
+      "source_artifact": "poster_content.flow.json",
+      "parent_macro_lineage": null
+    },
+    {
+      "source_object_id": "poster_identity.authors[0]",
+      "source_kind": "author",
+      "target_region_id": "header-authors",
+      "source_artifact": "poster_content.flow.json",
+      "parent_macro_lineage": null
+    },
+    {
+      "source_object_id": "poster-sec-001",
+      "source_kind": "macro_section",
+      "target_region_id": "macro-header-background",
+      "source_artifact": "poster_content.flow.json",
+      "parent_macro_lineage": "poster-sec-001"
+    },
+    {
+      "source_object_id": "poster-sec-002",
+      "source_kind": "macro_section",
+      "target_region_id": "macro-header-method",
+      "source_artifact": "poster_content.flow.json",
+      "parent_macro_lineage": "poster-sec-002"
+    },
+    {
+      "source_object_id": "poster-sec-003",
+      "source_kind": "macro_section",
+      "target_region_id": "macro-header-results",
+      "source_artifact": "poster_content.flow.json",
+      "parent_macro_lineage": "poster-sec-003"
+    },
+    {
+      "source_object_id": "poster-sec-004",
+      "source_kind": "macro_section",
+      "target_region_id": "macro-header-discussion",
+      "source_artifact": "poster_content.flow.json",
+      "parent_macro_lineage": "poster-sec-004"
+    },
+    {
+      "source_object_id": "poster-subsec-001",
+      "source_kind": "subsection",
+      "target_region_id": "subsection-at-a-glance",
+      "source_artifact": "poster_content.flow.json",
+      "parent_macro_lineage": "poster-sec-001"
+    },
+    {
+      "source_object_id": "poster-subsec-002",
+      "source_kind": "subsection",
+      "target_region_id": "subsection-approaches",
+      "source_artifact": "poster_content.flow.json",
+      "parent_macro_lineage": "poster-sec-001"
+    },
+    {
+      "source_object_id": "poster-subsec-003",
+      "source_kind": "subsection",
+      "target_region_id": "subsection-core-challenge",
+      "source_artifact": "poster_content.flow.json",
+      "parent_macro_lineage": "poster-sec-001"
+    },
+    {
+      "source_object_id": "poster-subsec-004",
+      "source_kind": "subsection",
+      "target_region_id": "method-rao-title",
+      "source_artifact": "poster_content.flow.json",
+      "parent_macro_lineage": "poster-sec-002"
+    },
+    {
+      "source_object_id": "poster-subsec-005",
+      "source_kind": "subsection",
+      "target_region_id": "interaction-loop",
+      "source_artifact": "poster_content.flow.json",
+      "parent_macro_lineage": "poster-sec-002"
+    },
+    {
+      "source_object_id": "poster-subsec-006",
+      "source_kind": "subsection",
+      "target_region_id": "method-benefits",
+      "source_artifact": "poster_content.flow.json",
+      "parent_macro_lineage": "poster-sec-002"
+    },
+    {
+      "source_object_id": "poster-subsec-007",
+      "source_kind": "subsection",
+      "target_region_id": "hero-context",
+      "source_artifact": "poster_content.flow.json",
+      "parent_macro_lineage": "poster-sec-002"
+    },
+    {
+      "source_object_id": "poster-subsec-008",
+      "source_kind": "subsection",
+      "target_region_id": "results-knowledge-tasks",
+      "source_artifact": "poster_content.flow.json",
+      "parent_macro_lineage": "poster-sec-003"
+    },
+    {
+      "source_object_id": "poster-subsec-009",
+      "source_kind": "subsection",
+      "target_region_id": "baseline-comparison",
+      "source_artifact": "poster_content.flow.json",
+      "parent_macro_lineage": "poster-sec-003"
+    },
+    {
+      "source_object_id": "poster-subsec-010",
+      "source_kind": "subsection",
+      "target_region_id": "evidence-card",
+      "source_artifact": "poster_content.flow.json",
+      "parent_macro_lineage": "poster-sec-003"
+    },
+    {
+      "source_object_id": "poster-subsec-011",
+      "source_kind": "subsection",
+      "target_region_id": "subsection-failure-modes",
+      "source_artifact": "poster_content.flow.json",
+      "parent_macro_lineage": "poster-sec-004"
+    },
+    {
+      "source_object_id": "poster-subsec-012",
+      "source_kind": "subsection",
+      "target_region_id": "subsection-human-correction",
+      "source_artifact": "poster_content.flow.json",
+      "parent_macro_lineage": "poster-sec-004"
+    },
+    {
+      "source_object_id": "poster-subsec-013",
+      "source_kind": "subsection",
+      "target_region_id": "limitation-card",
+      "source_artifact": "poster_content.flow.json",
+      "parent_macro_lineage": "poster-sec-004"
+    },
+    {
+      "source_object_id": "poster-subsec-014",
+      "source_kind": "subsection",
+      "target_region_id": "takeaway-card",
+      "source_artifact": "poster_content.flow.json",
+      "parent_macro_lineage": "poster-sec-004"
+    },
+    {
+      "source_object_id": "primitive-0001",
+      "source_kind": "primitive",
+      "target_region_id": "subsection-at-a-glance",
+      "source_artifact": "poster_content.flow.json",
+      "parent_macro_lineage": "poster-sec-001",
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0006",
+          "sec-0002-p0007",
+          "sec-0010-p0001",
+          "tbl-0002"
+        ],
+        "claim_ids": [
+          "clm-0001",
+          "clm-0003"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ],
+        "contribution_ids": [
+          "con-0001",
+          "con-0002"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/problem/items/0",
+          "semantic_representation#/paper_story/solution/items/0",
+          "semantic_representation#/paper_story/impact/items/0",
+          "semantic_representation#/content_elements/13"
+        ]
+      }
+    },
+    {
+      "source_object_id": "primitive-0002",
+      "source_kind": "primitive",
+      "target_region_id": "subsection-approaches",
+      "source_artifact": "poster_content.flow.json",
+      "parent_macro_lineage": "poster-sec-001",
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0006"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/problem/items/0"
+        ]
+      }
+    },
+    {
+      "source_object_id": "primitive-0003",
+      "source_kind": "primitive",
+      "target_region_id": "subsection-core-challenge",
+      "source_artifact": "poster_content.flow.json",
+      "parent_macro_lineage": "poster-sec-001",
+      "grounding": {
+        "source_ids": [
+          "sec-0001-p0001",
+          "sec-0002-p0006"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/research_gap/items/0"
+        ]
+      }
+    },
+    {
+      "source_object_id": "primitive-0004",
+      "source_kind": "primitive",
+      "target_region_id": "method-rao-component",
+      "source_artifact": "poster_content.flow.json",
+      "parent_macro_lineage": "poster-sec-002",
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0007",
+          "fig-0001"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [],
+        "contribution_ids": [
+          "con-0001"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/solution/items/0",
+          "semantic_representation#/content_elements/7"
+        ]
+      }
+    },
+    {
+      "source_object_id": "primitive-0005",
+      "source_kind": "primitive",
+      "target_region_id": "interaction-loop",
+      "source_artifact": "poster_content.flow.json",
+      "parent_macro_lineage": "poster-sec-002",
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0007",
+          "fig-0001"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [],
+        "contribution_ids": [
+          "con-0001"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/solution/items/0",
+          "semantic_representation#/content_elements/7"
+        ]
+      }
+    },
+    {
+      "source_object_id": "primitive-0006",
+      "source_kind": "primitive",
+      "target_region_id": "method-benefits",
+      "source_artifact": "poster_content.flow.json",
+      "parent_macro_lineage": "poster-sec-002",
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0007",
+          "fig-0001"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ],
+        "contribution_ids": [
+          "con-0001"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/key_insight/items/0",
+          "semantic_representation#/content_elements/7"
+        ]
+      }
+    },
+    {
+      "source_object_id": "primitive-0007",
+      "source_kind": "primitive",
+      "target_region_id": "hero-context",
+      "source_artifact": "poster_content.flow.json",
+      "parent_macro_lineage": "poster-sec-002",
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0007",
+          "fig-0001"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ],
+        "contribution_ids": [
+          "con-0001"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/key_insight/items/0",
+          "semantic_representation#/content_elements/7"
+        ]
+      }
+    },
+    {
+      "source_object_id": "primitive-0015",
+      "source_kind": "primitive",
+      "target_region_id": "hero-figure",
+      "source_artifact": "poster_content.flow.json",
+      "parent_macro_lineage": "poster-sec-002",
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0007",
+          "fig-0001"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ],
+        "contribution_ids": [
+          "con-0001"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/key_insight/items/0",
+          "semantic_representation#/content_elements/7"
+        ]
+      }
+    },
+    {
+      "source_object_id": "primitive-0016",
+      "source_kind": "primitive",
+      "target_region_id": "hero-caption",
+      "source_artifact": "poster_content.flow.json",
+      "parent_macro_lineage": "poster-sec-002",
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0007",
+          "fig-0001"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ],
+        "contribution_ids": [
+          "con-0001"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/key_insight/items/0",
+          "semantic_representation#/content_elements/7"
+        ]
+      }
+    },
+    {
+      "source_object_id": "primitive-0017",
+      "source_kind": "primitive",
+      "target_region_id": "hero-annotation",
+      "source_artifact": "poster_content.flow.json",
+      "parent_macro_lineage": "poster-sec-002",
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0007",
+          "fig-0001"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ],
+        "contribution_ids": [
+          "con-0001"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/key_insight/items/0",
+          "semantic_representation#/content_elements/7"
+        ]
+      }
+    },
+    {
+      "source_object_id": "primitive-0008",
+      "source_kind": "primitive",
+      "target_region_id": "results-table",
+      "source_artifact": "poster_content.flow.json",
+      "parent_macro_lineage": "poster-sec-003",
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0008",
+          "tbl-0001"
+        ],
+        "claim_ids": [
+          "clm-0002"
+        ],
+        "evidence_ids": [
+          "evd-0001"
+        ],
+        "contribution_ids": [
+          "con-0002"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/evidence/items/0",
+          "semantic_representation#/content_elements/12",
+          "semantic_representation#/evidence_map/evidence/0"
+        ]
+      }
+    },
+    {
+      "source_object_id": "primitive-0018",
+      "source_kind": "primitive",
+      "target_region_id": "results-caption",
+      "source_artifact": "poster_content.flow.json",
+      "parent_macro_lineage": "poster-sec-003",
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0008",
+          "tbl-0001"
+        ],
+        "claim_ids": [
+          "clm-0002"
+        ],
+        "evidence_ids": [
+          "evd-0001"
+        ],
+        "contribution_ids": [
+          "con-0002"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/evidence/items/0",
+          "semantic_representation#/content_elements/12",
+          "semantic_representation#/evidence_map/evidence/0"
+        ]
+      }
+    },
+    {
+      "source_object_id": "primitive-0009",
+      "source_kind": "primitive",
+      "target_region_id": "baseline-comparison",
+      "source_artifact": "poster_content.flow.json",
+      "parent_macro_lineage": "poster-sec-003",
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0008",
+          "tbl-0001"
+        ],
+        "claim_ids": [
+          "clm-0002"
+        ],
+        "evidence_ids": [
+          "evd-0001"
+        ],
+        "contribution_ids": [
+          "con-0002"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/evidence/items/0",
+          "semantic_representation#/content_elements/12",
+          "semantic_representation#/evidence_map/evidence/0"
+        ]
+      }
+    },
+    {
+      "source_object_id": "primitive-0010",
+      "source_kind": "primitive",
+      "target_region_id": "evidence-card",
+      "source_artifact": "poster_content.flow.json",
+      "parent_macro_lineage": "poster-sec-003",
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0008",
+          "sec-0007-p0013",
+          "tbl-0001"
+        ],
+        "claim_ids": [
+          "clm-0002"
+        ],
+        "evidence_ids": [
+          "evd-0001",
+          "evd-0002"
+        ],
+        "contribution_ids": [
+          "con-0002"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/evidence/items/0",
+          "semantic_representation#/evidence_map/claims/1",
+          "semantic_representation#/content_elements/12"
+        ]
+      }
+    },
+    {
+      "source_object_id": "primitive-0011",
+      "source_kind": "primitive",
+      "target_region_id": "discussion-table",
+      "source_artifact": "poster_content.flow.json",
+      "parent_macro_lineage": "poster-sec-004",
+      "grounding": {
+        "source_ids": [
+          "sec-0010-p0001",
+          "tbl-0002"
+        ],
+        "claim_ids": [
+          "clm-0003"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ],
+        "contribution_ids": [
+          "con-0002"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/impact/items/0",
+          "semantic_representation#/content_elements/13",
+          "semantic_representation#/evidence_map/evidence/2"
+        ]
+      }
+    },
+    {
+      "source_object_id": "primitive-0019",
+      "source_kind": "primitive",
+      "target_region_id": "discussion-caption",
+      "source_artifact": "poster_content.flow.json",
+      "parent_macro_lineage": "poster-sec-004",
+      "grounding": {
+        "source_ids": [
+          "sec-0010-p0001",
+          "tbl-0002"
+        ],
+        "claim_ids": [
+          "clm-0003"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ],
+        "contribution_ids": [
+          "con-0002"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/impact/items/0",
+          "semantic_representation#/content_elements/13",
+          "semantic_representation#/evidence_map/evidence/2"
+        ]
+      }
+    },
+    {
+      "source_object_id": "primitive-0020",
+      "source_kind": "primitive",
+      "target_region_id": "discussion-annotation",
+      "source_artifact": "poster_content.flow.json",
+      "parent_macro_lineage": "poster-sec-004",
+      "grounding": {
+        "source_ids": [
+          "sec-0010-p0001",
+          "tbl-0002"
+        ],
+        "claim_ids": [
+          "clm-0003"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ],
+        "contribution_ids": [
+          "con-0002"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/impact/items/0",
+          "semantic_representation#/content_elements/13",
+          "semantic_representation#/evidence_map/evidence/2"
+        ]
+      }
+    },
+    {
+      "source_object_id": "primitive-0012",
+      "source_kind": "primitive",
+      "target_region_id": "subsection-human-correction",
+      "source_artifact": "poster_content.flow.json",
+      "parent_macro_lineage": "poster-sec-004",
+      "grounding": {
+        "source_ids": [
+          "sec-0010-p0001"
+        ],
+        "claim_ids": [
+          "clm-0003"
+        ],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/impact/items/0"
+        ]
+      }
+    },
+    {
+      "source_object_id": "primitive-0013",
+      "source_kind": "primitive",
+      "target_region_id": "limitation-card",
+      "source_artifact": "poster_content.flow.json",
+      "parent_macro_lineage": "poster-sec-004",
+      "grounding": {
+        "source_ids": [
+          "sec-0010-p0001",
+          "tbl-0002"
+        ],
+        "claim_ids": [
+          "clm-0003"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ],
+        "contribution_ids": [
+          "con-0002"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/impact/items/0",
+          "semantic_representation#/content_elements/13",
+          "semantic_representation#/evidence_map/evidence/2"
+        ]
+      }
+    },
+    {
+      "source_object_id": "primitive-0014",
+      "source_kind": "primitive",
+      "target_region_id": "takeaway-card",
+      "source_artifact": "poster_content.flow.json",
+      "parent_macro_lineage": "poster-sec-004",
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0007",
+          "sec-0010-p0001",
+          "tbl-0002"
+        ],
+        "claim_ids": [
+          "clm-0001",
+          "clm-0003"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ],
+        "contribution_ids": [
+          "con-0001"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/key_insight/items/0",
+          "semantic_representation#/paper_story/impact/items/0",
+          "semantic_representation#/content_elements/13"
+        ]
+      }
+    }
+  ],
+  "text_block_mappings": [
+    {
+      "source_object_id": "text-measure-header-title",
+      "source_kind": "rendered_text_block",
+      "target_region_id": "header-title",
+      "source_artifact": "flow_render_manifest.json",
+      "source_text_sha256": "2d348a9df744826e9c0c0179e4a68213525e2d548f90ccedb4861c7a3833d57f",
+      "text_role": "poster_title",
+      "parent_macro_lineage": null,
+      "reading_order": 1,
+      "grounding": {
+        "source_ids": [],
+        "claim_ids": [],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": []
+      }
+    },
+    {
+      "source_object_id": "text-measure-header-authors",
+      "source_kind": "rendered_text_block",
+      "target_region_id": "header-authors",
+      "source_artifact": "flow_render_manifest.json",
+      "source_text_sha256": "fbfab6508a2071ebe4eba32f36e527dd27d0e391d7635390bb634555ed8d11c7",
+      "text_role": "authors",
+      "parent_macro_lineage": null,
+      "reading_order": 2,
+      "grounding": {
+        "source_ids": [],
+        "claim_ids": [],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": []
+      }
+    },
+    {
+      "source_object_id": "text-measure-macro-poster-sec-001",
+      "source_kind": "rendered_text_block",
+      "target_region_id": "macro-header-background",
+      "source_artifact": "flow_render_manifest.json",
+      "source_text_sha256": "7d67b6c9f37716ad92890af3917606fbdc14a776e1a03b9e40c58171ca128af4",
+      "text_role": "macro_section_title",
+      "parent_macro_lineage": "poster-sec-001",
+      "reading_order": 3,
+      "grounding": {
+        "source_ids": [],
+        "claim_ids": [],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": []
+      }
+    },
+    {
+      "source_object_id": "text-measure-macro-poster-sec-002",
+      "source_kind": "rendered_text_block",
+      "target_region_id": "macro-header-method",
+      "source_artifact": "flow_render_manifest.json",
+      "source_text_sha256": "c97a90cafe7fe06669e6050f29926af7af452d767d37981606144364e17a5a78",
+      "text_role": "macro_section_title",
+      "parent_macro_lineage": "poster-sec-002",
+      "reading_order": 4,
+      "grounding": {
+        "source_ids": [],
+        "claim_ids": [],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": []
+      }
+    },
+    {
+      "source_object_id": "text-measure-macro-poster-sec-003",
+      "source_kind": "rendered_text_block",
+      "target_region_id": "macro-header-results",
+      "source_artifact": "flow_render_manifest.json",
+      "source_text_sha256": "2a613ad352c7b4747cb38333f260484db8a7db57a047736da56ddb918e8351cc",
+      "text_role": "macro_section_title",
+      "parent_macro_lineage": "poster-sec-003",
+      "reading_order": 5,
+      "grounding": {
+        "source_ids": [],
+        "claim_ids": [],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": []
+      }
+    },
+    {
+      "source_object_id": "text-measure-macro-poster-sec-004",
+      "source_kind": "rendered_text_block",
+      "target_region_id": "macro-header-discussion",
+      "source_artifact": "flow_render_manifest.json",
+      "source_text_sha256": "ebb1cc225c97a962558df6fbc539d6b16c11c4339f786f0c081f73d89840b7f6",
+      "text_role": "macro_section_title",
+      "parent_macro_lineage": "poster-sec-004",
+      "reading_order": 6,
+      "grounding": {
+        "source_ids": [],
+        "claim_ids": [],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": []
+      }
+    },
+    {
+      "source_object_id": "text-measure-subsection-poster-subsec-001",
+      "source_kind": "rendered_text_block",
+      "target_region_id": "subsection-at-a-glance",
+      "source_artifact": "flow_render_manifest.json",
+      "source_text_sha256": "98eddc7639e811941549b5e08697b7c665bcab5df47f840abe44eefbf7e847be",
+      "text_role": "subsection_title",
+      "parent_macro_lineage": "poster-sec-001",
+      "reading_order": 7,
+      "grounding": {
+        "source_ids": [],
+        "claim_ids": [],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": []
+      }
+    },
+    {
+      "source_object_id": "text-measure-primitive-0001-01",
+      "source_kind": "rendered_text_block",
+      "target_region_id": "subsection-at-a-glance",
+      "source_artifact": "flow_render_manifest.json",
+      "source_text_sha256": "74d347ec3dc1f97e8e73ab8ce8a93d0be9159cf0cc0ebeb1112367fff4a8605b",
+      "text_role": "bullet",
+      "parent_macro_lineage": "poster-sec-001",
+      "reading_order": 8,
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0006"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/problem/items/0"
+        ]
+      }
+    },
+    {
+      "source_object_id": "text-measure-primitive-0001-02",
+      "source_kind": "rendered_text_block",
+      "target_region_id": "subsection-at-a-glance",
+      "source_artifact": "flow_render_manifest.json",
+      "source_text_sha256": "823762f3e4fbde66ad43b56f3adee3094335b0ca257ef15e2326d016d3742d03",
+      "text_role": "bullet",
+      "parent_macro_lineage": "poster-sec-001",
+      "reading_order": 9,
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0007",
+          "fig-0001"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [],
+        "contribution_ids": [
+          "con-0001"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/solution/items/0",
+          "semantic_representation#/content_elements/7"
+        ]
+      }
+    },
+    {
+      "source_object_id": "text-measure-primitive-0001-03",
+      "source_kind": "rendered_text_block",
+      "target_region_id": "subsection-at-a-glance",
+      "source_artifact": "flow_render_manifest.json",
+      "source_text_sha256": "ac474a5daccd5c29c234e3f742238281e832cac7954a7606df66ecbaee723dd4",
+      "text_role": "bullet",
+      "parent_macro_lineage": "poster-sec-001",
+      "reading_order": 10,
+      "grounding": {
+        "source_ids": [
+          "sec-0010-p0001",
+          "tbl-0002"
+        ],
+        "claim_ids": [
+          "clm-0003"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ],
+        "contribution_ids": [
+          "con-0002"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/impact/items/0",
+          "semantic_representation#/content_elements/13",
+          "semantic_representation#/evidence_map/evidence/2"
+        ]
+      }
+    },
+    {
+      "source_object_id": "text-measure-subsection-poster-subsec-002",
+      "source_kind": "rendered_text_block",
+      "target_region_id": "subsection-approaches",
+      "source_artifact": "flow_render_manifest.json",
+      "source_text_sha256": "5c40a5f4e52421c6c480f25104dc2f77ef6c9c2263c6311df115f91477d1a07d",
+      "text_role": "subsection_title",
+      "parent_macro_lineage": "poster-sec-001",
+      "reading_order": 11,
+      "grounding": {
+        "source_ids": [],
+        "claim_ids": [],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": []
+      }
+    },
+    {
+      "source_object_id": "text-measure-primitive-0002-01",
+      "source_kind": "rendered_text_block",
+      "target_region_id": "comparison-reason-only",
+      "source_artifact": "flow_render_manifest.json",
+      "source_text_sha256": "84b073ce0074dfc899c91dea144bf951a82b397a7e03f95b1825baabe3d64944",
+      "text_role": "comparison_label",
+      "parent_macro_lineage": "poster-sec-001",
+      "reading_order": 12,
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0006"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/problem/items/0"
+        ]
+      }
+    },
+    {
+      "source_object_id": "text-measure-primitive-0002-02",
+      "source_kind": "rendered_text_block",
+      "target_region_id": "comparison-reason-only",
+      "source_artifact": "flow_render_manifest.json",
+      "source_text_sha256": "8fea97bb6ba178963c6f1ca3b2e0b9c9b8e63f90f16a3360e28e040584f8d1b7",
+      "text_role": "comparison_body",
+      "parent_macro_lineage": "poster-sec-001",
+      "reading_order": 13,
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0006"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/problem/items/0"
+        ]
+      }
+    },
+    {
+      "source_object_id": "text-measure-primitive-0002-03",
+      "source_kind": "rendered_text_block",
+      "target_region_id": "comparison-act-only",
+      "source_artifact": "flow_render_manifest.json",
+      "source_text_sha256": "70126e7866fa2e06c094877c9df96886064022dd189e21913e7b3966a812e6db",
+      "text_role": "comparison_label",
+      "parent_macro_lineage": "poster-sec-001",
+      "reading_order": 14,
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0006"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/problem/items/0"
+        ]
+      }
+    },
+    {
+      "source_object_id": "text-measure-primitive-0002-04",
+      "source_kind": "rendered_text_block",
+      "target_region_id": "comparison-act-only",
+      "source_artifact": "flow_render_manifest.json",
+      "source_text_sha256": "02290410018c87f9216a7c5b9cf4a127b740205ac865ab6f9fc3cf4f16a4592e",
+      "text_role": "comparison_body",
+      "parent_macro_lineage": "poster-sec-001",
+      "reading_order": 15,
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0006"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/problem/items/0"
+        ]
+      }
+    },
+    {
+      "source_object_id": "text-measure-subsection-poster-subsec-003",
+      "source_kind": "rendered_text_block",
+      "target_region_id": "subsection-core-challenge",
+      "source_artifact": "flow_render_manifest.json",
+      "source_text_sha256": "af7330a9d97ba1e6bd359443ec4ddc5ffbda466d855387ae5a79a360479440f4",
+      "text_role": "subsection_title",
+      "parent_macro_lineage": "poster-sec-001",
+      "reading_order": 16,
+      "grounding": {
+        "source_ids": [],
+        "claim_ids": [],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": []
+      }
+    },
+    {
+      "source_object_id": "text-measure-primitive-0003-01",
+      "source_kind": "rendered_text_block",
+      "target_region_id": "subsection-core-challenge",
+      "source_artifact": "flow_render_manifest.json",
+      "source_text_sha256": "d8262ab37dc85368304f560dafa53014cb8a4ebe082258359875e15b118ebbea",
+      "text_role": "bullet",
+      "parent_macro_lineage": "poster-sec-001",
+      "reading_order": 17,
+      "grounding": {
+        "source_ids": [
+          "sec-0001-p0001",
+          "sec-0002-p0006"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/research_gap/items/0"
+        ]
+      }
+    },
+    {
+      "source_object_id": "text-measure-primitive-0003-02",
+      "source_kind": "rendered_text_block",
+      "target_region_id": "subsection-core-challenge",
+      "source_artifact": "flow_render_manifest.json",
+      "source_text_sha256": "c191e9b6854f0caf07c3a59288c91a7b0c0b4d04e71f4100a80d1333e6939847",
+      "text_role": "bullet",
+      "parent_macro_lineage": "poster-sec-001",
+      "reading_order": 18,
+      "grounding": {
+        "source_ids": [
+          "sec-0001-p0001",
+          "sec-0002-p0006"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/research_gap/items/0"
+        ]
+      }
+    },
+    {
+      "source_object_id": "text-measure-subsection-poster-subsec-004",
+      "source_kind": "rendered_text_block",
+      "target_region_id": "method-rao-title",
+      "source_artifact": "flow_render_manifest.json",
+      "source_text_sha256": "54354d58d06dd248ea62b05f53e09e32096797d751f1b7def3328cd954c976e2",
+      "text_role": "subsection_title",
+      "parent_macro_lineage": "poster-sec-002",
+      "reading_order": 19,
+      "grounding": {
+        "source_ids": [],
+        "claim_ids": [],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": []
+      }
+    },
+    {
+      "source_object_id": "text-measure-primitive-0004-01",
+      "source_kind": "rendered_text_block",
+      "target_region_id": "method-rao-reason",
+      "source_artifact": "flow_render_manifest.json",
+      "source_text_sha256": "591262aaa7215b77f915c1fa706646c17688b94b4ed6637b0d0bd9003d6d59b0",
+      "text_role": "numbered_step",
+      "parent_macro_lineage": "poster-sec-002",
+      "reading_order": 20,
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0007",
+          "fig-0001"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [],
+        "contribution_ids": [
+          "con-0001"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/solution/items/0",
+          "semantic_representation#/content_elements/7"
+        ]
+      }
+    },
+    {
+      "source_object_id": "text-measure-primitive-0004-02",
+      "source_kind": "rendered_text_block",
+      "target_region_id": "method-rao-act",
+      "source_artifact": "flow_render_manifest.json",
+      "source_text_sha256": "5d8b8211b0372408b43a6bc50894c90ef2f07fe54b14358e2f6d2f17e15a9c70",
+      "text_role": "numbered_step",
+      "parent_macro_lineage": "poster-sec-002",
+      "reading_order": 21,
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0007",
+          "fig-0001"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [],
+        "contribution_ids": [
+          "con-0001"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/solution/items/0",
+          "semantic_representation#/content_elements/7"
+        ]
+      }
+    },
+    {
+      "source_object_id": "text-measure-primitive-0004-03",
+      "source_kind": "rendered_text_block",
+      "target_region_id": "method-rao-observe",
+      "source_artifact": "flow_render_manifest.json",
+      "source_text_sha256": "439a03f66352bcc91b703b2ec1491250a521130d321dbd16364d926baf94b3e5",
+      "text_role": "numbered_step",
+      "parent_macro_lineage": "poster-sec-002",
+      "reading_order": 22,
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0007",
+          "fig-0001"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ],
+        "contribution_ids": [
+          "con-0001"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/key_insight/items/0",
+          "semantic_representation#/content_elements/7"
+        ]
+      }
+    },
+    {
+      "source_object_id": "text-measure-subsection-poster-subsec-006",
+      "source_kind": "rendered_text_block",
+      "target_region_id": "method-benefits",
+      "source_artifact": "flow_render_manifest.json",
+      "source_text_sha256": "afaec8f8ad259e47f61769f6610fe77f5b14c17957f18d3c7b8ad2d813f7c7f1",
+      "text_role": "subsection_title",
+      "parent_macro_lineage": "poster-sec-002",
+      "reading_order": 23,
+      "grounding": {
+        "source_ids": [],
+        "claim_ids": [],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": []
+      }
+    },
+    {
+      "source_object_id": "text-measure-primitive-0006-01",
+      "source_kind": "rendered_text_block",
+      "target_region_id": "method-benefits",
+      "source_artifact": "flow_render_manifest.json",
+      "source_text_sha256": "fbfbc42288dedceaec7b25fab400ef8b05e6d86eba8884405db02fe5f25dd01c",
+      "text_role": "bullet",
+      "parent_macro_lineage": "poster-sec-002",
+      "reading_order": 24,
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0007",
+          "fig-0001"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ],
+        "contribution_ids": [
+          "con-0001"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/key_insight/items/0",
+          "semantic_representation#/content_elements/7"
+        ]
+      }
+    },
+    {
+      "source_object_id": "text-measure-primitive-0006-02",
+      "source_kind": "rendered_text_block",
+      "target_region_id": "method-benefits",
+      "source_artifact": "flow_render_manifest.json",
+      "source_text_sha256": "e3a04bd4f71b3a260be9252e0166ef9b1d0bec8fa79a3f4a569068403fb2dac6",
+      "text_role": "bullet",
+      "parent_macro_lineage": "poster-sec-002",
+      "reading_order": 25,
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0007",
+          "fig-0001"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ],
+        "contribution_ids": [
+          "con-0001"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/key_insight/items/0",
+          "semantic_representation#/content_elements/7"
+        ]
+      }
+    },
+    {
+      "source_object_id": "text-measure-subsection-poster-subsec-007",
+      "source_kind": "rendered_text_block",
+      "target_region_id": "hero-context",
+      "source_artifact": "flow_render_manifest.json",
+      "source_text_sha256": "7a9c0c2c748dd0ba171e69c8692186d853042e5094d5fbc454d519ec63a91559",
+      "text_role": "subsection_title",
+      "parent_macro_lineage": "poster-sec-002",
+      "reading_order": 26,
+      "grounding": {
+        "source_ids": [],
+        "claim_ids": [],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": []
+      }
+    },
+    {
+      "source_object_id": "text-measure-primitive-0007-01",
+      "source_kind": "rendered_text_block",
+      "target_region_id": "hero-context",
+      "source_artifact": "flow_render_manifest.json",
+      "source_text_sha256": "cccc62b78a9366129819e74225d54c65b7a260a64a09e212a64b6301adc1dcf8",
+      "text_role": "inline_label",
+      "parent_macro_lineage": "poster-sec-002",
+      "reading_order": 27,
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0007",
+          "fig-0001"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ],
+        "contribution_ids": [
+          "con-0001"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/key_insight/items/0",
+          "semantic_representation#/content_elements/7"
+        ]
+      }
+    },
+    {
+      "source_object_id": "text-measure-primitive-0007-02",
+      "source_kind": "rendered_text_block",
+      "target_region_id": "hero-context",
+      "source_artifact": "flow_render_manifest.json",
+      "source_text_sha256": "fbdc3c8d81ba33762968d784b1384b57971fad5610283d7fd32f0447065505c6",
+      "text_role": "example_box_body",
+      "parent_macro_lineage": "poster-sec-002",
+      "reading_order": 28,
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0007",
+          "fig-0001"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ],
+        "contribution_ids": [
+          "con-0001"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/key_insight/items/0",
+          "semantic_representation#/content_elements/7"
+        ]
+      }
+    },
+    {
+      "source_object_id": "text-measure-primitive-0007-03",
+      "source_kind": "rendered_text_block",
+      "target_region_id": "hero-context",
+      "source_artifact": "flow_render_manifest.json",
+      "source_text_sha256": "96b77dc59c83f8042c6a28b1afdc20a18f6bf145e6b4a3567f874539ec47abeb",
+      "text_role": "example_box_body",
+      "parent_macro_lineage": "poster-sec-002",
+      "reading_order": 29,
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0007",
+          "fig-0001"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [],
+        "contribution_ids": [
+          "con-0001"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/solution/items/0",
+          "semantic_representation#/content_elements/7"
+        ]
+      }
+    },
+    {
+      "source_object_id": "text-measure-primitive-0016-01",
+      "source_kind": "rendered_text_block",
+      "target_region_id": "hero-caption",
+      "source_artifact": "flow_render_manifest.json",
+      "source_text_sha256": "7b7dc6f252e6d0a359c4d92600a2dd89f4db2821d419de4863b5eac9f3656c11",
+      "text_role": "caption",
+      "parent_macro_lineage": "poster-sec-002",
+      "reading_order": 30,
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0007",
+          "fig-0001"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ],
+        "contribution_ids": [
+          "con-0001"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/key_insight/items/0",
+          "semantic_representation#/content_elements/7"
+        ]
+      }
+    },
+    {
+      "source_object_id": "text-measure-primitive-0017-01",
+      "source_kind": "rendered_text_block",
+      "target_region_id": "hero-annotation",
+      "source_artifact": "flow_render_manifest.json",
+      "source_text_sha256": "628ad4935e678dab8834eccb5bdd1aee162d1fe700f778f9a12220eeccd90be3",
+      "text_role": "annotation",
+      "parent_macro_lineage": "poster-sec-002",
+      "reading_order": 31,
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0007",
+          "fig-0001"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ],
+        "contribution_ids": [
+          "con-0001"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/key_insight/items/0",
+          "semantic_representation#/content_elements/7"
+        ]
+      }
+    },
+    {
+      "source_object_id": "text-measure-subsection-poster-subsec-005",
+      "source_kind": "rendered_text_block",
+      "target_region_id": "interaction-loop",
+      "source_artifact": "flow_render_manifest.json",
+      "source_text_sha256": "b371eacdae4f541e27cc35e3445712257955cccc2e6bdea92f15913b0a5ca03b",
+      "text_role": "subsection_title",
+      "parent_macro_lineage": "poster-sec-002",
+      "reading_order": 32,
+      "grounding": {
+        "source_ids": [],
+        "claim_ids": [],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": []
+      }
+    },
+    {
+      "source_object_id": "text-measure-primitive-0005-01",
+      "source_kind": "rendered_text_block",
+      "target_region_id": "interaction-loop",
+      "source_artifact": "flow_render_manifest.json",
+      "source_text_sha256": "66c0a1219583cb053ae2d964f39aa4733dcad3239bd84d2362386c8becb406b9",
+      "text_role": "bullet",
+      "parent_macro_lineage": "poster-sec-002",
+      "reading_order": 33,
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0007",
+          "fig-0001"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ],
+        "contribution_ids": [
+          "con-0001"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/key_insight/items/0",
+          "semantic_representation#/content_elements/7"
+        ]
+      }
+    },
+    {
+      "source_object_id": "text-measure-primitive-0005-02",
+      "source_kind": "rendered_text_block",
+      "target_region_id": "interaction-loop",
+      "source_artifact": "flow_render_manifest.json",
+      "source_text_sha256": "3c8ec176dfca4bf131a54d92af313bfc18f692b354a45ae30ca07520aac02bf4",
+      "text_role": "bullet",
+      "parent_macro_lineage": "poster-sec-002",
+      "reading_order": 34,
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0007",
+          "fig-0001"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [],
+        "contribution_ids": [
+          "con-0001"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/solution/items/0",
+          "semantic_representation#/content_elements/7"
+        ]
+      }
+    },
+    {
+      "source_object_id": "text-measure-subsection-poster-subsec-008",
+      "source_kind": "rendered_text_block",
+      "target_region_id": "results-knowledge-tasks",
+      "source_artifact": "flow_render_manifest.json",
+      "source_text_sha256": "3d20a5b848231eba32edf12b6726d8e03c41499f6dce6ca6c13b18661525dbe5",
+      "text_role": "subsection_title",
+      "parent_macro_lineage": "poster-sec-003",
+      "reading_order": 35,
+      "grounding": {
+        "source_ids": [],
+        "claim_ids": [],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": []
+      }
+    },
+    {
+      "source_object_id": "text-measure-primitive-0018-01",
+      "source_kind": "rendered_text_block",
+      "target_region_id": "results-caption",
+      "source_artifact": "flow_render_manifest.json",
+      "source_text_sha256": "51442148e5dbd055bf92a17500c3527364904cc3470b1f0c1dc061d0d9c4dcae",
+      "text_role": "caption",
+      "parent_macro_lineage": "poster-sec-003",
+      "reading_order": 36,
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0008",
+          "tbl-0001"
+        ],
+        "claim_ids": [
+          "clm-0002"
+        ],
+        "evidence_ids": [
+          "evd-0001"
+        ],
+        "contribution_ids": [
+          "con-0002"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/evidence/items/0",
+          "semantic_representation#/content_elements/12",
+          "semantic_representation#/evidence_map/evidence/0"
+        ]
+      }
+    },
+    {
+      "source_object_id": "text-measure-subsection-poster-subsec-009",
+      "source_kind": "rendered_text_block",
+      "target_region_id": "baseline-comparison",
+      "source_artifact": "flow_render_manifest.json",
+      "source_text_sha256": "238345ceb75c2ef323bfa8a9e71b3178fccbcf6cd7b7a8810c17105a98e0fc49",
+      "text_role": "subsection_title",
+      "parent_macro_lineage": "poster-sec-003",
+      "reading_order": 37,
+      "grounding": {
+        "source_ids": [],
+        "claim_ids": [],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": []
+      }
+    },
+    {
+      "source_object_id": "text-measure-primitive-0009-01",
+      "source_kind": "rendered_text_block",
+      "target_region_id": "baseline-single-mode",
+      "source_artifact": "flow_render_manifest.json",
+      "source_text_sha256": "4850f6f428219fdcb8932cd7a41c9b6c296c8d5cf5de07c4e1986e2df8576ecd",
+      "text_role": "comparison_label",
+      "parent_macro_lineage": "poster-sec-003",
+      "reading_order": 38,
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0008",
+          "tbl-0001"
+        ],
+        "claim_ids": [
+          "clm-0002"
+        ],
+        "evidence_ids": [
+          "evd-0001"
+        ],
+        "contribution_ids": [
+          "con-0002"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/evidence/items/0",
+          "semantic_representation#/content_elements/12",
+          "semantic_representation#/evidence_map/evidence/0"
+        ]
+      }
+    },
+    {
+      "source_object_id": "text-measure-primitive-0009-02",
+      "source_kind": "rendered_text_block",
+      "target_region_id": "baseline-single-mode",
+      "source_artifact": "flow_render_manifest.json",
+      "source_text_sha256": "fc0671f3e98bc3f648fc29d109975eda28ff8f7856e6132b7c7eac2e6e52a0a4",
+      "text_role": "comparison_body",
+      "parent_macro_lineage": "poster-sec-003",
+      "reading_order": 39,
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0008",
+          "tbl-0001"
+        ],
+        "claim_ids": [
+          "clm-0002"
+        ],
+        "evidence_ids": [
+          "evd-0001"
+        ],
+        "contribution_ids": [
+          "con-0002"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/evidence/items/0",
+          "semantic_representation#/content_elements/12",
+          "semantic_representation#/evidence_map/evidence/0"
+        ]
+      }
+    },
+    {
+      "source_object_id": "text-measure-primitive-0009-03",
+      "source_kind": "rendered_text_block",
+      "target_region_id": "baseline-hybrid",
+      "source_artifact": "flow_render_manifest.json",
+      "source_text_sha256": "033865e6d1c64d07768b3be4d9991c49cb47255a11a096b16f80326053961511",
+      "text_role": "comparison_label",
+      "parent_macro_lineage": "poster-sec-003",
+      "reading_order": 40,
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0008",
+          "tbl-0001"
+        ],
+        "claim_ids": [
+          "clm-0002"
+        ],
+        "evidence_ids": [
+          "evd-0001"
+        ],
+        "contribution_ids": [
+          "con-0002"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/evidence/items/0",
+          "semantic_representation#/content_elements/12",
+          "semantic_representation#/evidence_map/evidence/0"
+        ]
+      }
+    },
+    {
+      "source_object_id": "text-measure-primitive-0009-04",
+      "source_kind": "rendered_text_block",
+      "target_region_id": "baseline-hybrid",
+      "source_artifact": "flow_render_manifest.json",
+      "source_text_sha256": "76674e59621a2fa289c61ac07cc4ecec7c93ef6b60757b6f3721bf61f300bdfb",
+      "text_role": "comparison_body",
+      "parent_macro_lineage": "poster-sec-003",
+      "reading_order": 41,
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0008",
+          "tbl-0001"
+        ],
+        "claim_ids": [
+          "clm-0002"
+        ],
+        "evidence_ids": [
+          "evd-0001"
+        ],
+        "contribution_ids": [
+          "con-0002"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/evidence/items/0",
+          "semantic_representation#/content_elements/12",
+          "semantic_representation#/evidence_map/evidence/0"
+        ]
+      }
+    },
+    {
+      "source_object_id": "text-measure-subsection-poster-subsec-010",
+      "source_kind": "rendered_text_block",
+      "target_region_id": "evidence-card",
+      "source_artifact": "flow_render_manifest.json",
+      "source_text_sha256": "11bcfde8313ef38a1fe5a16af12903186bcd8ac183b0dfc466e8d12909eec920",
+      "text_role": "subsection_title",
+      "parent_macro_lineage": "poster-sec-003",
+      "reading_order": 42,
+      "grounding": {
+        "source_ids": [],
+        "claim_ids": [],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": []
+      }
+    },
+    {
+      "source_object_id": "text-measure-primitive-0010-01",
+      "source_kind": "rendered_text_block",
+      "target_region_id": "evidence-card",
+      "source_artifact": "flow_render_manifest.json",
+      "source_text_sha256": "67faf66bb87863518717505fb9d7de505108942daede6aac3a2c2645ef7f15cc",
+      "text_role": "evidence_interpretation",
+      "parent_macro_lineage": "poster-sec-003",
+      "reading_order": 43,
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0008",
+          "sec-0007-p0013",
+          "tbl-0001"
+        ],
+        "claim_ids": [
+          "clm-0002"
+        ],
+        "evidence_ids": [
+          "evd-0001",
+          "evd-0002"
+        ],
+        "contribution_ids": [
+          "con-0002"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/evidence/items/0",
+          "semantic_representation#/evidence_map/claims/1",
+          "semantic_representation#/content_elements/12"
+        ]
+      }
+    },
+    {
+      "source_object_id": "text-measure-primitive-0010-02",
+      "source_kind": "rendered_text_block",
+      "target_region_id": "evidence-card",
+      "source_artifact": "flow_render_manifest.json",
+      "source_text_sha256": "59c4e2e4510ca9bad7cafe62b1930f3ff5f6c33dd78a1d509d0037932101a913",
+      "text_role": "body",
+      "parent_macro_lineage": "poster-sec-003",
+      "reading_order": 44,
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0008",
+          "sec-0007-p0013",
+          "tbl-0001"
+        ],
+        "claim_ids": [
+          "clm-0002"
+        ],
+        "evidence_ids": [
+          "evd-0001",
+          "evd-0002"
+        ],
+        "contribution_ids": [
+          "con-0002"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/evidence/items/0",
+          "semantic_representation#/evidence_map/claims/1",
+          "semantic_representation#/content_elements/12"
+        ]
+      }
+    },
+    {
+      "source_object_id": "text-measure-primitive-0010-03",
+      "source_kind": "rendered_text_block",
+      "target_region_id": "evidence-card",
+      "source_artifact": "flow_render_manifest.json",
+      "source_text_sha256": "9bd950a8b235165a6488687232e8b1e2e7fceb9b555f578882fd83c2a035644d",
+      "text_role": "body",
+      "parent_macro_lineage": "poster-sec-003",
+      "reading_order": 45,
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0008",
+          "sec-0007-p0013",
+          "tbl-0001"
+        ],
+        "claim_ids": [
+          "clm-0002"
+        ],
+        "evidence_ids": [
+          "evd-0001",
+          "evd-0002"
+        ],
+        "contribution_ids": [
+          "con-0002"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/evidence/items/0",
+          "semantic_representation#/evidence_map/claims/1",
+          "semantic_representation#/content_elements/12"
+        ]
+      }
+    },
+    {
+      "source_object_id": "text-measure-subsection-poster-subsec-011",
+      "source_kind": "rendered_text_block",
+      "target_region_id": "subsection-failure-modes",
+      "source_artifact": "flow_render_manifest.json",
+      "source_text_sha256": "dd1ca042e1281ebe92a95a1b71054fc3a192c4b11bb9a8bba2005049998334ee",
+      "text_role": "subsection_title",
+      "parent_macro_lineage": "poster-sec-004",
+      "reading_order": 46,
+      "grounding": {
+        "source_ids": [],
+        "claim_ids": [],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": []
+      }
+    },
+    {
+      "source_object_id": "text-measure-primitive-0019-01",
+      "source_kind": "rendered_text_block",
+      "target_region_id": "discussion-caption",
+      "source_artifact": "flow_render_manifest.json",
+      "source_text_sha256": "79bfebb4a01f09c25699fbe992a7a65e0084fa29d0c5d049a90528de2a1252c8",
+      "text_role": "caption",
+      "parent_macro_lineage": "poster-sec-004",
+      "reading_order": 47,
+      "grounding": {
+        "source_ids": [
+          "sec-0010-p0001",
+          "tbl-0002"
+        ],
+        "claim_ids": [
+          "clm-0003"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ],
+        "contribution_ids": [
+          "con-0002"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/impact/items/0",
+          "semantic_representation#/content_elements/13",
+          "semantic_representation#/evidence_map/evidence/2"
+        ]
+      }
+    },
+    {
+      "source_object_id": "text-measure-primitive-0020-01",
+      "source_kind": "rendered_text_block",
+      "target_region_id": "discussion-annotation",
+      "source_artifact": "flow_render_manifest.json",
+      "source_text_sha256": "24637d3bd2eb9b4fc2390e3fcf9c8438e46fc46ffa685196780dac702b6ebd1a",
+      "text_role": "annotation",
+      "parent_macro_lineage": "poster-sec-004",
+      "reading_order": 48,
+      "grounding": {
+        "source_ids": [
+          "sec-0010-p0001",
+          "tbl-0002"
+        ],
+        "claim_ids": [
+          "clm-0003"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ],
+        "contribution_ids": [
+          "con-0002"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/impact/items/0",
+          "semantic_representation#/content_elements/13",
+          "semantic_representation#/evidence_map/evidence/2"
+        ]
+      }
+    },
+    {
+      "source_object_id": "text-measure-subsection-poster-subsec-012",
+      "source_kind": "rendered_text_block",
+      "target_region_id": "subsection-human-correction",
+      "source_artifact": "flow_render_manifest.json",
+      "source_text_sha256": "a9832e497dc9b611fbe3ed7adb377f58770da741f191cb66d405781d873c4105",
+      "text_role": "subsection_title",
+      "parent_macro_lineage": "poster-sec-004",
+      "reading_order": 49,
+      "grounding": {
+        "source_ids": [],
+        "claim_ids": [],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": []
+      }
+    },
+    {
+      "source_object_id": "text-measure-primitive-0012-01",
+      "source_kind": "rendered_text_block",
+      "target_region_id": "subsection-human-correction",
+      "source_artifact": "flow_render_manifest.json",
+      "source_text_sha256": "f174b439779362dedf4cd7b82b5fdbb0f655540224d909ced3aa132d476a80ea",
+      "text_role": "bullet",
+      "parent_macro_lineage": "poster-sec-004",
+      "reading_order": 50,
+      "grounding": {
+        "source_ids": [
+          "sec-0010-p0001"
+        ],
+        "claim_ids": [
+          "clm-0003"
+        ],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/impact/items/0"
+        ]
+      }
+    },
+    {
+      "source_object_id": "text-measure-primitive-0012-02",
+      "source_kind": "rendered_text_block",
+      "target_region_id": "subsection-human-correction",
+      "source_artifact": "flow_render_manifest.json",
+      "source_text_sha256": "ac51a136f7702569a60ff5695bb69ab58c99e6509e12a21ddac3e3cbd5620210",
+      "text_role": "bullet",
+      "parent_macro_lineage": "poster-sec-004",
+      "reading_order": 51,
+      "grounding": {
+        "source_ids": [
+          "sec-0010-p0001"
+        ],
+        "claim_ids": [
+          "clm-0003"
+        ],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/impact/items/0"
+        ]
+      }
+    },
+    {
+      "source_object_id": "text-measure-subsection-poster-subsec-013",
+      "source_kind": "rendered_text_block",
+      "target_region_id": "limitation-card",
+      "source_artifact": "flow_render_manifest.json",
+      "source_text_sha256": "377fcd0c68b62f4cfbe308f82eafea069b85259a689376d3bb1b91fc7399b6b7",
+      "text_role": "subsection_title",
+      "parent_macro_lineage": "poster-sec-004",
+      "reading_order": 52,
+      "grounding": {
+        "source_ids": [],
+        "claim_ids": [],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": []
+      }
+    },
+    {
+      "source_object_id": "text-measure-primitive-0013-01",
+      "source_kind": "rendered_text_block",
+      "target_region_id": "limitation-card",
+      "source_artifact": "flow_render_manifest.json",
+      "source_text_sha256": "980b860e144787a529554aaa1c3b82c6a83a0c8a003d91e65965e496982b3e88",
+      "text_role": "evidence_interpretation",
+      "parent_macro_lineage": "poster-sec-004",
+      "reading_order": 53,
+      "grounding": {
+        "source_ids": [
+          "sec-0010-p0001",
+          "tbl-0002"
+        ],
+        "claim_ids": [
+          "clm-0003"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ],
+        "contribution_ids": [
+          "con-0002"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/impact/items/0",
+          "semantic_representation#/content_elements/13",
+          "semantic_representation#/evidence_map/evidence/2"
+        ]
+      }
+    },
+    {
+      "source_object_id": "text-measure-primitive-0013-02",
+      "source_kind": "rendered_text_block",
+      "target_region_id": "limitation-card",
+      "source_artifact": "flow_render_manifest.json",
+      "source_text_sha256": "570390d84b5cba8dcea91d603c41e3fee99cc9957bd8ad48357c9fe3b3a6e58f",
+      "text_role": "body",
+      "parent_macro_lineage": "poster-sec-004",
+      "reading_order": 54,
+      "grounding": {
+        "source_ids": [
+          "sec-0010-p0001",
+          "tbl-0002"
+        ],
+        "claim_ids": [
+          "clm-0003"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ],
+        "contribution_ids": [
+          "con-0002"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/impact/items/0",
+          "semantic_representation#/content_elements/13",
+          "semantic_representation#/evidence_map/evidence/2"
+        ]
+      }
+    },
+    {
+      "source_object_id": "text-measure-subsection-poster-subsec-014",
+      "source_kind": "rendered_text_block",
+      "target_region_id": "takeaway-card",
+      "source_artifact": "flow_render_manifest.json",
+      "source_text_sha256": "77512c358e8c30e9dedc93eaf1d318598c565a3a8b35c6d8643e2cc00c353caf",
+      "text_role": "subsection_title",
+      "parent_macro_lineage": "poster-sec-004",
+      "reading_order": 55,
+      "grounding": {
+        "source_ids": [],
+        "claim_ids": [],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": []
+      }
+    },
+    {
+      "source_object_id": "text-measure-primitive-0014-01",
+      "source_kind": "rendered_text_block",
+      "target_region_id": "takeaway-card",
+      "source_artifact": "flow_render_manifest.json",
+      "source_text_sha256": "456fcb493f81a913e268b8697ed754c68a58eb11e249c506925062dd75a4d07a",
+      "text_role": "takeaway",
+      "parent_macro_lineage": "poster-sec-004",
+      "reading_order": 56,
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0007",
+          "sec-0010-p0001",
+          "tbl-0002"
+        ],
+        "claim_ids": [
+          "clm-0001",
+          "clm-0003"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ],
+        "contribution_ids": [
+          "con-0001"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/key_insight/items/0",
+          "semantic_representation#/paper_story/impact/items/0",
+          "semantic_representation#/content_elements/13"
+        ]
+      }
+    }
+  ],
+  "asset_mappings": [
+    {
+      "source_object_id": "fig-0001",
+      "source_kind": "figure",
+      "target_region_id": "hero-figure",
+      "source_artifact": "poster_assets.flow.json",
+      "asset_sha256": "9abdb52b02469e45361d55688aca78b629c1b41ffeaad9a01a54b13b54c3ff37",
+      "parent_macro_lineage": "poster-sec-002",
+      "subsection_id": "poster-subsec-007",
+      "fit": "contain",
+      "crop": false
+    },
+    {
+      "source_object_id": "tbl-0001",
+      "source_kind": "table",
+      "target_region_id": "results-table",
+      "source_artifact": "poster_assets.flow.json",
+      "asset_sha256": "b5abf8cb44fbc1c37eaf6916cce692b36749d3a7a535f7607b44d2d71e970a81",
+      "parent_macro_lineage": "poster-sec-003",
+      "subsection_id": "poster-subsec-008",
+      "fit": "contain",
+      "crop": false
+    },
+    {
+      "source_object_id": "tbl-0002",
+      "source_kind": "table",
+      "target_region_id": "discussion-table",
+      "source_artifact": "poster_assets.flow.json",
+      "asset_sha256": "52c27077adbe0abcc1df4930d30ad3137a21be557c9027b2d970542682ca9f27",
+      "parent_macro_lineage": "poster-sec-004",
+      "subsection_id": "poster-subsec-011",
+      "fit": "contain",
+      "crop": false
+    }
+  ],
+  "coverage": {
+    "expected_mapping_count": 99,
+    "actual_mapping_count": 99,
+    "all_formal_objects_mapped": true,
+    "missing_target_regions": [],
+    "macro_section_count": 4,
+    "subsection_count": 14,
+    "primitive_count": 20,
+    "text_block_count": 56,
+    "asset_count": 3
+  }
+}

@@ -1,0 +1,246 @@
+{
+  "artifact_type": "paper2poster.experimental.hybrid.svg_validation_report",
+  "schema_version": "0.1.0",
+  "profile": "raster_assisted_hybrid_refined_academic_v0",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "validator": "raster-assisted-hybrid-validator/0.1.0",
+  "status": "passed",
+  "valid": true,
+  "timestamp": "1970-01-01T00:00:00Z",
+  "hybrid_svg_sha256": "75459ebc24c410c57d427618da6aa1d59b2d26f455aee95a0dfe8a7fcd8c6cb5",
+  "checks": {
+    "clean_plate_dimensions_exact": {
+      "status": "passed"
+    },
+    "clean_plate_no_visible_paper_text_residual": {
+      "status": "passed",
+      "evidence": "human_visual_inspection"
+    },
+    "clean_plate_no_scientific_asset_residual": {
+      "status": "passed",
+      "evidence": "human_visual_inspection"
+    },
+    "title_exact": {
+      "status": "passed"
+    },
+    "authors_exact": {
+      "status": "passed"
+    },
+    "all_text_exact": {
+      "status": "passed",
+      "formal_text_block_count": 56,
+      "svg_text_block_count": 56
+    },
+    "all_numbers_exact": {
+      "status": "passed",
+      "decorative_section_ordinals_excluded": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "asset_hashes_exact": {
+      "status": "passed",
+      "expected": {
+        "fig-0001": "9abdb52b02469e45361d55688aca78b629c1b41ffeaad9a01a54b13b54c3ff37",
+        "tbl-0001": "b5abf8cb44fbc1c37eaf6916cce692b36749d3a7a535f7607b44d2d71e970a81",
+        "tbl-0002": "52c27077adbe0abcc1df4930d30ad3137a21be557c9027b2d970542682ca9f27"
+      },
+      "actual": {
+        "fig-0001": "9abdb52b02469e45361d55688aca78b629c1b41ffeaad9a01a54b13b54c3ff37",
+        "tbl-0001": "b5abf8cb44fbc1c37eaf6916cce692b36749d3a7a535f7607b44d2d71e970a81",
+        "tbl-0002": "52c27077adbe0abcc1df4930d30ad3137a21be557c9027b2d970542682ca9f27"
+      }
+    },
+    "asset_contain_no_crop": {
+      "status": "passed"
+    },
+    "region_bbox_from_mockup": {
+      "status": "passed",
+      "region_count": 45
+    },
+    "formal_content_mapping_complete": {
+      "status": "passed",
+      "coverage": {
+        "expected_mapping_count": 99,
+        "actual_mapping_count": 99,
+        "all_formal_objects_mapped": true,
+        "missing_target_regions": [],
+        "macro_section_count": 4,
+        "subsection_count": 14,
+        "primitive_count": 20,
+        "text_block_count": 56,
+        "asset_count": 3
+      }
+    },
+    "text_fit_passed": {
+      "status": "passed"
+    },
+    "no_overflow": {
+      "status": "passed"
+    },
+    "minimum_font_floor": {
+      "status": "passed"
+    },
+    "no_full_mockup_embedding": {
+      "status": "passed",
+      "embedded_full_canvas_source": "clean_design_plate.png"
+    },
+    "svg_safety": {
+      "status": "passed",
+      "issues": []
+    },
+    "deterministic_serialization": {
+      "status": "passed"
+    },
+    "direct_svg_preview": {
+      "status": "passed",
+      "preview": {
+        "path": "evaluation/svg-flow-visual-design-v0/react/raster-assisted-hybrid-refined-academic-v0/hybrid_svg_direct_preview.png",
+        "sha256": "0a068eba1a21b747d05ca424dd80d5e8262e75f3155f986e36c022ce10befea8",
+        "width_px": 1536,
+        "height_px": 1024,
+        "aspect_ratio": 1.5,
+        "mode": "RGB",
+        "renderer": "cairosvg.svg2png",
+        "source_svg": "evaluation/svg-flow-visual-design-v0/react/raster-assisted-hybrid-refined-academic-v0/poster_refined_academic_hybrid.svg"
+      }
+    },
+    "official_poster_flow_svg_unmodified": {
+      "status": "passed",
+      "path": "evaluation/svg-flow-hierarchical-v1/react/slot-capacity-v2-phase4a/poster_flow.svg",
+      "sha256": "c4daabbbab68808b8a8eb511f43b5a2e7fad4d94de24405cd467b6547505b22d"
+    },
+    "no_mockup_ocr_content": {
+      "status": "passed"
+    }
+  },
+  "regional_comparison": [
+    {
+      "region": "header",
+      "absolute_bbox": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1536.0,
+        "height": 115.0
+      },
+      "mean_absolute_rgb_difference": 31.834116,
+      "changed_pixel_ratio_threshold_4": 0.72706069,
+      "assessment": "Design band is retained; formal title/authors replace generated mockup wording."
+    },
+    {
+      "region": "left column",
+      "absolute_bbox": {
+        "x": 15.0,
+        "y": 115.0,
+        "width": 406.0,
+        "height": 851.0
+      },
+      "mean_absolute_rgb_difference": 21.022167,
+      "changed_pixel_ratio_threshold_4": 0.34831812,
+      "assessment": "Panel rhythm is retained; formal copy and the original failure table replace mockup content."
+    },
+    {
+      "region": "method",
+      "absolute_bbox": {
+        "x": 421.0,
+        "y": 115.0,
+        "width": 692.0,
+        "height": 293.0
+      },
+      "mean_absolute_rgb_difference": 15.952274,
+      "changed_pixel_ratio_threshold_4": 0.25503561,
+      "assessment": "Reason-Act-Observe and method summaries use exact formal copy inside mockup-derived slots."
+    },
+    {
+      "region": "hero",
+      "absolute_bbox": {
+        "x": 421.0,
+        "y": 408.0,
+        "width": 692.0,
+        "height": 401.0
+      },
+      "mean_absolute_rgb_difference": 20.075985,
+      "changed_pixel_ratio_threshold_4": 0.68378187,
+      "assessment": "Largest intentional difference: the original figure is contained at its source aspect ratio rather than using the mockup redraw."
+    },
+    {
+      "region": "results",
+      "absolute_bbox": {
+        "x": 1113.0,
+        "y": 115.0,
+        "width": 408.0,
+        "height": 643.0
+      },
+      "mean_absolute_rgb_difference": 23.705754,
+      "changed_pixel_ratio_threshold_4": 0.51999283,
+      "assessment": "The original results table replaces synthetic mockup cells; comparison and evidence grouping remain."
+    },
+    {
+      "region": "discussion",
+      "absolute_bbox": {
+        "x": 15.0,
+        "y": 549.0,
+        "width": 406.0,
+        "height": 417.0
+      },
+      "mean_absolute_rgb_difference": 20.746494,
+      "changed_pixel_ratio_threshold_4": 0.37860746,
+      "assessment": "Formal failure analysis, correction, and limitation copy replace generated text while preserving grouping."
+    },
+    {
+      "region": "takeaway",
+      "absolute_bbox": {
+        "x": 1113.0,
+        "y": 758.0,
+        "width": 408.0,
+        "height": 208.0
+      },
+      "mean_absolute_rgb_difference": 16.588522,
+      "changed_pixel_ratio_threshold_4": 0.25440705,
+      "assessment": "Interaction and takeaway cards retain their mockup positions with formal content."
+    },
+    {
+      "region": "footer",
+      "absolute_bbox": {
+        "x": 0.0,
+        "y": 966.0,
+        "width": 1536.0,
+        "height": 58.0
+      },
+      "mean_absolute_rgb_difference": 6.351824,
+      "changed_pixel_ratio_threshold_4": 0.14402613,
+      "assessment": "Footer band is retained without the mockup sentence because no formal footer copy exists."
+    }
+  ],
+  "clean_plate_quality": {
+    "dimensions_match": true,
+    "mean_absolute_rgb_difference": 12.30358,
+    "changed_pixel_ratio_threshold_4": 0.28906886,
+    "metric_role": "diagnostic_only_not_a_substitute_for_human_visual_inspection",
+    "human_visual_inspection": {
+      "status": "passed",
+      "inspection_basis": "full_canvas_and_region_level_visual_review_by_codex_agent",
+      "readable_paper_text_residual_observed": false,
+      "scientific_figure_or_table_residual_observed": false,
+      "geometry_drift_observed": false,
+      "generic_design_icons_retained": true,
+      "note": "Generic bullet/check and section-label icons are retained as design components; no readable glyph sequence remains."
+    }
+  },
+  "visual_comparison": {
+    "path": "evaluation/svg-flow-visual-design-v0/react/raster-assisted-hybrid-refined-academic-v0/original_vs_mockup_vs_hybrid_svg.png",
+    "sha256": "906694eac4f8bc6db605d071eb4b85f0b8ae14ce7c5f66597e78b159d764cd5e",
+    "width_px": 1864,
+    "height_px": 480,
+    "aspect_ratio": 3.8833333333,
+    "mode": "RGB",
+    "comparison_order": [
+      "original SVG direct preview",
+      "selected Mockup",
+      "Hybrid SVG direct preview"
+    ],
+    "pillow_scene_replay_used_as_hybrid_preview": false
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "artifact_type": "paper2poster.experimental.full_poster_design_capabilities",
+  "schema_version": "1.0.0",
+  "capability_profile": "full_poster_visual_exploration_v1",
+  "allowed": [
+    "visual_hierarchy",
+    "palette_rhythm",
+    "header_treatment",
+    "section_surface_system",
+    "subsection_treatment",
+    "spacing_rhythm",
+    "hero_emphasis",
+    "result_emphasis",
+    "comparison_treatment",
+    "divider_system",
+    "border_system",
+    "background_graphics",
+    "typographic_direction",
+    "reading_path_cues",
+    "whitespace_composition"
+  ],
+  "prohibited_as_final_source": [
+    "poster_text",
+    "numbers",
+    "authors",
+    "scientific_figures",
+    "scientific_tables",
+    "logos",
+    "citations",
+    "grounding",
+    "geometry",
+    "svg_elements"
+  ],
+  "mockup_rules": {
+    "full_poster_generation": true,
+    "source_preview_is_primary_visual_input": true,
+    "text_accuracy_required": false,
+    "scientific_figure_accuracy_required": false,
+    "mockup_is_design_reference_only": true,
+    "ocr_permitted": false,
+    "content_copy_permitted": false,
+    "final_svg_mutation_permitted": false
+  },
+  "variants": [
+    "refined_academic",
+    "editorial_scientific",
+    "modern_conference"
+  ]
+}

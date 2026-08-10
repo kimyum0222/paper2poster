@@ -1,0 +1,173 @@
+{
+  "artifact_type": "paper2poster.experimental.visual_style_request",
+  "schema_version": "2.0.0",
+  "profile": "visual_design_exploration_v0",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "paper": "react",
+  "variant": "conservative",
+  "source_bundle_sha256": "497588477eef8b9957246b7cf11274fabb1770cc45dac39729f84c2db4a3e902",
+  "source_artifacts": [
+    {
+      "role": "poster_flow_svg",
+      "path": "evaluation/svg-flow-hierarchical-v1/react/slot-capacity-v2-phase4a/poster_flow.svg",
+      "sha256": "c4daabbbab68808b8a8eb511f43b5a2e7fad4d94de24405cd467b6547505b22d"
+    },
+    {
+      "role": "flow_render_manifest",
+      "path": "evaluation/svg-flow-hierarchical-v1/react/slot-capacity-v2-phase4a/flow_render_manifest.json",
+      "sha256": "5ee4deb939262f548327fc2823508d13398cc644f528738b6ccf3e40b6d265b0"
+    },
+    {
+      "role": "flow_render_report",
+      "path": "evaluation/svg-flow-hierarchical-v1/react/slot-capacity-v2-phase4a/flow_render_report.json",
+      "sha256": "abe3eb76ae80d3765a46da85a6859e2ad527c103c0c31d7e83da0a680d9f3f3f"
+    },
+    {
+      "role": "flow_layout",
+      "path": "evaluation/svg-flow-hierarchical-v1/react/slot-capacity-v2-phase2/flow_layout.json",
+      "sha256": "f3411c395f2ac2adf439098b6cf6b3305d03502ecd14d924520f22c3c7b0180d"
+    },
+    {
+      "role": "flow_text_layout",
+      "path": "evaluation/svg-flow-hierarchical-v1/react/slot-capacity-v2-phase2/flow_text_layout.json",
+      "sha256": "00daf69a135dd01cadf50c82f8fe0da4ed4aaa9a4f01bc588578cf3690018b5f"
+    },
+    {
+      "role": "poster_content",
+      "path": "evaluation/svg-flow-hierarchical-v1/react/blue-contract-v2-copy-compact/poster_content.flow.json",
+      "sha256": "964b2eb5c496a2e175cad11b20efa8842717a7c3cb67ec235ab21dc2f2a0824c"
+    },
+    {
+      "role": "runtime_template",
+      "path": "evaluation/svg-flow-hierarchical-v1/react/slot-capacity-v2-phase3/runtime_template.svg",
+      "sha256": "f8c11ac0550b8c7e6aba3f0094e5c982bdfcf6f2bc7bc5c0497837dd90f855de"
+    },
+    {
+      "role": "design_freedom_map",
+      "path": "evaluation/svg-flow-visual-design-v0/react/conservative-v2/design_freedom_map.json",
+      "sha256": "071494404ded8bec78778c388721f0066c2930a1a4608271a19b0966da80dfd2"
+    },
+    {
+      "role": "effectiveness_policy",
+      "path": "module5/experimental/visual_design_exploration_v0/visual_style_effectiveness_policy.json",
+      "sha256": "3f7939e60ceec8f61baa6ad5e8ec745312ddebfb8f4a3f07327d7ae3e8db32a5"
+    },
+    {
+      "role": "image_style_provider_config",
+      "path": "module5/experimental/visual_design_exploration_v0/image_style_provider_config.json",
+      "sha256": "4fe3771413f7a5dcf95f92f1dc43fbd3b945c34019086c2ad46e323a31cc4bfc"
+    }
+  ],
+  "style_inputs": [
+    {
+      "role": "neutral_style_base",
+      "path": "evaluation/svg-flow-visual-design-v0/react/conservative-v2/neutral_style_base.png",
+      "sha256": "c6174378be03391480afe610c48cf56270789de5bba2dc39dcfeaf5221474dcd",
+      "width_px": 7022,
+      "height_px": 4967,
+      "mode": "RGB"
+    },
+    {
+      "role": "protected_content_mask_v2",
+      "path": "evaluation/svg-flow-visual-design-v0/react/conservative-v2/protected_content_mask_v2.png",
+      "sha256": "be6ff81d1bc9b1d7fb7db857ae7ff53239118be1395d394e55fb678cced3eb8f",
+      "width_px": 7022,
+      "height_px": 4967,
+      "mode": "L"
+    },
+    {
+      "role": "editable_style_mask_v2",
+      "path": "evaluation/svg-flow-visual-design-v0/react/conservative-v2/editable_style_mask_v2.png",
+      "sha256": "3fbc589ac78cb6ad64fe58cda284c7ced7fe249ce1f1e3979eefa0099af03eb2",
+      "width_px": 7022,
+      "height_px": 4967,
+      "mode": "L"
+    },
+    {
+      "role": "content_locked_reference",
+      "path": "evaluation/svg-flow-visual-design-v0/react/conservative-v2/content_locked_reference.png",
+      "sha256": "b5fd41768508d7d085d8452c7e72793269599e872359f4ec1395d55a9d8d71d0",
+      "width_px": 7022,
+      "height_px": 4967,
+      "mode": "RGBA"
+    },
+    {
+      "role": "exact_content_overlay_v2",
+      "path": "evaluation/svg-flow-visual-design-v0/react/conservative-v2/exact_content_overlay_v2.png",
+      "sha256": "50eb64f5eded89c16837eebb460225401eefd10f7fe952f46e9de60ebada75e8",
+      "width_px": 7022,
+      "height_px": 4967,
+      "mode": "RGBA"
+    }
+  ],
+  "canvas": {
+    "width_px": 7022,
+    "height_px": 4967,
+    "geometry_width": 1189.0,
+    "geometry_height": 841.0,
+    "geometry_unit": "mm"
+  },
+  "effectiveness_policy": {
+    "role": "visual_style_effectiveness_policy",
+    "path": "module5/experimental/visual_design_exploration_v0/visual_style_effectiveness_policy.json",
+    "sha256": "3f7939e60ceec8f61baa6ad5e8ec745312ddebfb8f4a3f07327d7ae3e8db32a5"
+  },
+  "design_request": {
+    "objective": "Produce a visibly distinct but restrained academic editorial style from neutral structure while preserving all formal content geometry.",
+    "required_design_actions": [
+      "global_header_treatment",
+      "panel_hierarchy",
+      "macro_header_treatment",
+      "primitive_surfaces",
+      "divider_border_system",
+      "background_rhythm",
+      "hero_emphasis"
+    ],
+    "minimum_required_actions": 5,
+    "allowed_capabilities": [
+      "accent_line",
+      "border",
+      "divider",
+      "hero_background_emphasis",
+      "linear_gradient",
+      "rounded_rectangle",
+      "simple_connector",
+      "simple_geometric_pattern",
+      "solid_fill",
+      "subtle_shadow"
+    ],
+    "prohibited_content": [
+      "text",
+      "pseudo_text",
+      "numbers",
+      "authors",
+      "logo",
+      "qr_code",
+      "scientific_figure",
+      "table",
+      "photograph",
+      "content_geometry_change"
+    ],
+    "geometry_rules": {
+      "preserve_all_bboxes": true,
+      "preserve_canvas": true,
+      "editable_pixels_only": true,
+      "no_content_generation": true
+    }
+  },
+  "provider_selection": {
+    "requested_provider": "local-conservative-v2",
+    "provider_id": "paper2poster.local_conservative_style_v2",
+    "provider_version": "2.0.0",
+    "model_id": "paper2poster.procedural_academic_editorial_v2",
+    "model_version": "2.0.0"
+  },
+  "phase_boundary": {
+    "design_reference_only": true,
+    "final_poster_eligible": false,
+    "final_svg_modified": false,
+    "mockup_interpreter_started": false,
+    "revision_plan_started": false,
+    "refinement_loop_started": false
+  }
+}

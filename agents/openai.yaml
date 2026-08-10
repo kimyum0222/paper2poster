@@ -1,4 +1,4 @@
 interface:
   display_name: "Paper to Poster"
-  short_description: "Plan, render, validate, preview, and critique posters"
-  default_prompt: "Use $paper2poster to build, render, validate, preview, or structurally critique a grounded research poster without external model APIs or unauthorized artifact edits."
+  short_description: "Plan, render, validate, and explore poster designs"
+  default_prompt: "Use $paper2poster to build, validate, preview, critique, or generate non-authoritative full-poster visual design references without changing the final SVG."

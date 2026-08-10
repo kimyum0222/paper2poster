@@ -1,0 +1,1276 @@
+{
+  "artifact_type": "paper2poster.experimental.vision_to_svg_scene_spec",
+  "schema_version": "0.1.0",
+  "profile": "vision_to_svg_refined_academic_v0",
+  "reconstruction_mode": "style_with_locked_content_geometry",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "canvas": {
+    "width": 1189.0,
+    "height": 841.0,
+    "unit": "mm",
+    "viewBox": [
+      0,
+      0,
+      1189.0,
+      841.0
+    ]
+  },
+  "design_tokens": {
+    "palette": {
+      "navy": "#062a4f",
+      "navy_mid": "#0e4578",
+      "blue": "#1f6fb4",
+      "blue_soft": "#6aa2d8",
+      "pale_blue": "#edf6fc",
+      "panel": "#fbfdff",
+      "ink": "#10243a",
+      "rule": "#8fb9dd"
+    },
+    "gradients": [
+      {
+        "id": "vts-header-gradient",
+        "role": "global_header"
+      },
+      {
+        "id": "vts-macro-header-gradient",
+        "role": "macro_header"
+      },
+      {
+        "id": "vts-panel-gradient",
+        "role": "panel_surface"
+      },
+      {
+        "id": "vts-background-radial",
+        "role": "canvas_background"
+      }
+    ],
+    "patterns": [
+      {
+        "id": "vts-dot-pattern",
+        "role": "geometric_motif"
+      }
+    ],
+    "filters": [
+      {
+        "id": "vts-soft-shadow",
+        "role": "panel_depth"
+      }
+    ]
+  },
+  "icon_registry": [
+    {
+      "icon_id": "vts-icon-idea",
+      "semantic_role": "Background / idea",
+      "implementation": "registered_svg_primitives",
+      "allowed_elements": [
+        "circle",
+        "line",
+        "path"
+      ]
+    },
+    {
+      "icon_id": "vts-icon-gear",
+      "semantic_role": "Method / gear",
+      "implementation": "registered_svg_primitives",
+      "allowed_elements": [
+        "circle",
+        "line"
+      ]
+    },
+    {
+      "icon_id": "vts-icon-flask",
+      "semantic_role": "Experiment / flask",
+      "implementation": "registered_svg_primitives",
+      "allowed_elements": [
+        "line",
+        "path"
+      ]
+    },
+    {
+      "icon_id": "vts-icon-discussion",
+      "semantic_role": "Discussion",
+      "implementation": "registered_svg_primitives",
+      "allowed_elements": [
+        "circle",
+        "path"
+      ]
+    },
+    {
+      "icon_id": "vts-icon-comparison",
+      "semantic_role": "Baseline comparison",
+      "implementation": "registered_svg_primitives",
+      "allowed_elements": [
+        "rect",
+        "line"
+      ]
+    },
+    {
+      "icon_id": "vts-icon-evidence",
+      "semantic_role": "Evidence",
+      "implementation": "registered_svg_primitives",
+      "allowed_elements": [
+        "rect",
+        "line",
+        "circle"
+      ]
+    },
+    {
+      "icon_id": "vts-icon-human-correction",
+      "semantic_role": "Human correction",
+      "implementation": "registered_svg_primitives",
+      "allowed_elements": [
+        "circle",
+        "line",
+        "path"
+      ]
+    },
+    {
+      "icon_id": "vts-icon-limitation",
+      "semantic_role": "Limitation",
+      "implementation": "registered_svg_primitives",
+      "allowed_elements": [
+        "polygon",
+        "line",
+        "circle"
+      ]
+    },
+    {
+      "icon_id": "vts-icon-takeaway",
+      "semantic_role": "Takeaway",
+      "implementation": "registered_svg_primitives",
+      "allowed_elements": [
+        "polygon"
+      ]
+    }
+  ],
+  "components": [
+    {
+      "component_id": "vts-canvas-background",
+      "component_type": "svg_pattern_or_gradient",
+      "parent_object_id": "canvas",
+      "bbox": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1189.0,
+        "height": 841.0
+      },
+      "bbox_ref": "flow_layout.json#/objects/canvas",
+      "layer": "underlay",
+      "z_index": 0,
+      "fill": "url(#vts-background-radial)",
+      "stroke": null,
+      "opacity": 1.0,
+      "corner_radius": 0.0,
+      "gradient_ref": "vts-background-radial",
+      "pattern_ref": null,
+      "clip_policy": "bbox",
+      "design_token_role": "canvas_background",
+      "implementation_source": "mockup_visual_analysis.palette",
+      "confidence": 0.9
+    },
+    {
+      "component_id": "vts-header-background",
+      "component_type": "svg_pattern_or_gradient",
+      "parent_object_id": "header-slot",
+      "bbox": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1189.0,
+        "height": 132.0
+      },
+      "bbox_ref": "flow_layout.json#/objects/header-slot",
+      "layer": "underlay",
+      "z_index": 5,
+      "fill": "url(#vts-header-gradient)",
+      "stroke": null,
+      "opacity": 1.0,
+      "corner_radius": 0.0,
+      "gradient_ref": "vts-header-gradient",
+      "pattern_ref": null,
+      "clip_policy": "bbox",
+      "design_token_role": "header_treatment",
+      "implementation_source": "mockup_registration.major_region_alignment.global_header",
+      "confidence": 0.9
+    },
+    {
+      "component_id": "vts-header-accent-left",
+      "component_type": "svg_primitive",
+      "parent_object_id": "header-slot",
+      "bbox": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 210.0,
+        "height": 132.0
+      },
+      "bbox_ref": "flow_layout.json#/objects/header-slot#controlled-left-accent",
+      "layer": "underlay",
+      "z_index": 6,
+      "fill": "#4f8fd0",
+      "stroke": null,
+      "opacity": 0.18,
+      "corner_radius": 0.0,
+      "gradient_ref": null,
+      "pattern_ref": null,
+      "clip_policy": "canvas",
+      "design_token_role": "angled_header_accent",
+      "implementation_source": "mockup_visual_analysis.geometric_decoration",
+      "confidence": 0.76
+    },
+    {
+      "component_id": "vts-header-accent-right",
+      "component_type": "svg_primitive",
+      "parent_object_id": "header-slot",
+      "bbox": {
+        "x": 939.0,
+        "y": 0.0,
+        "width": 250.0,
+        "height": 132.0
+      },
+      "bbox_ref": "flow_layout.json#/objects/header-slot#controlled-right-accent",
+      "layer": "underlay",
+      "z_index": 7,
+      "fill": "#7ab6e8",
+      "stroke": null,
+      "opacity": 0.16,
+      "corner_radius": 0.0,
+      "gradient_ref": null,
+      "pattern_ref": null,
+      "clip_policy": "canvas",
+      "design_token_role": "angled_header_accent",
+      "implementation_source": "mockup_visual_analysis.geometric_decoration",
+      "confidence": 0.75
+    },
+    {
+      "component_id": "vts-column-panel-column-left",
+      "component_type": "svg_primitive",
+      "parent_object_id": "column-left",
+      "bbox": {
+        "x": 20.0,
+        "y": 145.0,
+        "width": 300.0,
+        "height": 696.0
+      },
+      "bbox_ref": "flow_layout.json#/objects/column-left",
+      "layer": "underlay",
+      "z_index": 10,
+      "fill": "#fbfdff",
+      "stroke": "#8fb9dd",
+      "opacity": 1.0,
+      "corner_radius": 5.5,
+      "gradient_ref": null,
+      "pattern_ref": null,
+      "clip_policy": "bbox",
+      "design_token_role": "column_panel_surface",
+      "implementation_source": "flow_layout.column_bbox",
+      "confidence": 0.86
+    },
+    {
+      "component_id": "vts-column-panel-column-center",
+      "component_type": "svg_primitive",
+      "parent_object_id": "column-center",
+      "bbox": {
+        "x": 330.0,
+        "y": 145.0,
+        "width": 520.0,
+        "height": 696.0
+      },
+      "bbox_ref": "flow_layout.json#/objects/column-center",
+      "layer": "underlay",
+      "z_index": 10,
+      "fill": "#fbfdff",
+      "stroke": "#8fb9dd",
+      "opacity": 1.0,
+      "corner_radius": 5.5,
+      "gradient_ref": null,
+      "pattern_ref": null,
+      "clip_policy": "bbox",
+      "design_token_role": "column_panel_surface",
+      "implementation_source": "flow_layout.column_bbox",
+      "confidence": 0.86
+    },
+    {
+      "component_id": "vts-column-panel-column-right",
+      "component_type": "svg_primitive",
+      "parent_object_id": "column-right",
+      "bbox": {
+        "x": 860.0,
+        "y": 145.0,
+        "width": 309.0,
+        "height": 696.0
+      },
+      "bbox_ref": "flow_layout.json#/objects/column-right",
+      "layer": "underlay",
+      "z_index": 10,
+      "fill": "#fbfdff",
+      "stroke": "#8fb9dd",
+      "opacity": 1.0,
+      "corner_radius": 5.5,
+      "gradient_ref": null,
+      "pattern_ref": null,
+      "clip_policy": "bbox",
+      "design_token_role": "column_panel_surface",
+      "implementation_source": "flow_layout.column_bbox",
+      "confidence": 0.86
+    },
+    {
+      "component_id": "vts-slot-panel-overview-slot",
+      "component_type": "svg_primitive",
+      "parent_object_id": "overview-slot",
+      "bbox": {
+        "x": 20.0,
+        "y": 150.0,
+        "width": 300.0,
+        "height": 316.6444
+      },
+      "bbox_ref": "flow_layout.json#/objects/overview-slot",
+      "layer": "underlay",
+      "z_index": 15,
+      "fill": "#ffffff",
+      "stroke": "#72a5d4",
+      "opacity": 1.0,
+      "corner_radius": 5,
+      "gradient_ref": null,
+      "pattern_ref": null,
+      "clip_policy": "bbox",
+      "design_token_role": "slot_panel_home",
+      "implementation_source": "flow_layout.template_slot_bbox",
+      "confidence": 0.87
+    },
+    {
+      "component_id": "vts-accent-rule-overview-slot",
+      "component_type": "svg_primitive",
+      "parent_object_id": "overview-slot",
+      "bbox": {
+        "x": 28.0,
+        "y": 464.1444,
+        "width": 284.0,
+        "height": 0.8
+      },
+      "bbox_ref": "flow_layout.json#/objects/overview-slot#bottom-accent-rule",
+      "layer": "underlay",
+      "z_index": 18,
+      "fill": "#63a2d8",
+      "stroke": null,
+      "opacity": 0.35,
+      "corner_radius": 0.0,
+      "gradient_ref": null,
+      "pattern_ref": null,
+      "clip_policy": "bbox",
+      "design_token_role": "accent_rule",
+      "implementation_source": "mockup_visual_analysis.border_divider_system",
+      "confidence": 0.8
+    },
+    {
+      "component_id": "vts-slot-panel-limitation-slot",
+      "component_type": "svg_primitive",
+      "parent_object_id": "limitation-slot",
+      "bbox": {
+        "x": 20.0,
+        "y": 474.6444,
+        "width": 300.0,
+        "height": 343.1342
+      },
+      "bbox_ref": "flow_layout.json#/objects/limitation-slot",
+      "layer": "underlay",
+      "z_index": 15,
+      "fill": "#ffffff",
+      "stroke": "#72a5d4",
+      "opacity": 1.0,
+      "corner_radius": 5,
+      "gradient_ref": null,
+      "pattern_ref": null,
+      "clip_policy": "bbox",
+      "design_token_role": "slot_panel_home",
+      "implementation_source": "flow_layout.template_slot_bbox",
+      "confidence": 0.87
+    },
+    {
+      "component_id": "vts-accent-rule-limitation-slot",
+      "component_type": "svg_primitive",
+      "parent_object_id": "limitation-slot",
+      "bbox": {
+        "x": 28.0,
+        "y": 815.2786,
+        "width": 284.0,
+        "height": 0.8
+      },
+      "bbox_ref": "flow_layout.json#/objects/limitation-slot#bottom-accent-rule",
+      "layer": "underlay",
+      "z_index": 18,
+      "fill": "#63a2d8",
+      "stroke": null,
+      "opacity": 0.35,
+      "corner_radius": 0.0,
+      "gradient_ref": null,
+      "pattern_ref": null,
+      "clip_policy": "bbox",
+      "design_token_role": "accent_rule",
+      "implementation_source": "mockup_visual_analysis.border_divider_system",
+      "confidence": 0.8
+    },
+    {
+      "component_id": "vts-slot-panel-method-hero-slot",
+      "component_type": "svg_primitive",
+      "parent_object_id": "method-hero-slot",
+      "bbox": {
+        "x": 330.0,
+        "y": 150.0,
+        "width": 520.0,
+        "height": 674.4249
+      },
+      "bbox_ref": "flow_layout.json#/objects/method-hero-slot",
+      "layer": "underlay",
+      "z_index": 15,
+      "fill": "#ffffff",
+      "stroke": "#72a5d4",
+      "opacity": 1.0,
+      "corner_radius": 5,
+      "gradient_ref": null,
+      "pattern_ref": null,
+      "clip_policy": "bbox",
+      "design_token_role": "slot_panel_hero",
+      "implementation_source": "flow_layout.template_slot_bbox",
+      "confidence": 0.87
+    },
+    {
+      "component_id": "vts-accent-rule-method-hero-slot",
+      "component_type": "svg_primitive",
+      "parent_object_id": "method-hero-slot",
+      "bbox": {
+        "x": 338.0,
+        "y": 821.9249,
+        "width": 504.0,
+        "height": 0.8
+      },
+      "bbox_ref": "flow_layout.json#/objects/method-hero-slot#bottom-accent-rule",
+      "layer": "underlay",
+      "z_index": 18,
+      "fill": "#63a2d8",
+      "stroke": null,
+      "opacity": 0.35,
+      "corner_radius": 0.0,
+      "gradient_ref": null,
+      "pattern_ref": null,
+      "clip_policy": "bbox",
+      "design_token_role": "accent_rule",
+      "implementation_source": "mockup_visual_analysis.border_divider_system",
+      "confidence": 0.8
+    },
+    {
+      "component_id": "vts-slot-panel-evidence-interpretation-slot",
+      "component_type": "svg_primitive",
+      "parent_object_id": "evidence-interpretation-slot",
+      "bbox": {
+        "x": 860.0,
+        "y": 150.0,
+        "width": 309.0,
+        "height": 483.6149
+      },
+      "bbox_ref": "flow_layout.json#/objects/evidence-interpretation-slot",
+      "layer": "underlay",
+      "z_index": 15,
+      "fill": "#ffffff",
+      "stroke": "#72a5d4",
+      "opacity": 1.0,
+      "corner_radius": 5,
+      "gradient_ref": null,
+      "pattern_ref": null,
+      "clip_policy": "bbox",
+      "design_token_role": "slot_panel_evidence",
+      "implementation_source": "flow_layout.template_slot_bbox",
+      "confidence": 0.87
+    },
+    {
+      "component_id": "vts-accent-rule-evidence-interpretation-slot",
+      "component_type": "svg_primitive",
+      "parent_object_id": "evidence-interpretation-slot",
+      "bbox": {
+        "x": 868.0,
+        "y": 631.1149,
+        "width": 293.0,
+        "height": 0.8
+      },
+      "bbox_ref": "flow_layout.json#/objects/evidence-interpretation-slot#bottom-accent-rule",
+      "layer": "underlay",
+      "z_index": 18,
+      "fill": "#63a2d8",
+      "stroke": null,
+      "opacity": 0.35,
+      "corner_radius": 0.0,
+      "gradient_ref": null,
+      "pattern_ref": null,
+      "clip_policy": "bbox",
+      "design_token_role": "accent_rule",
+      "implementation_source": "mockup_visual_analysis.border_divider_system",
+      "confidence": 0.8
+    },
+    {
+      "component_id": "vts-slot-panel-implication-slot",
+      "component_type": "svg_primitive",
+      "parent_object_id": "implication-slot",
+      "bbox": {
+        "x": 860.0,
+        "y": 637.6149,
+        "width": 309.0,
+        "height": 93.1152
+      },
+      "bbox_ref": "flow_layout.json#/objects/implication-slot",
+      "layer": "underlay",
+      "z_index": 15,
+      "fill": "#ffffff",
+      "stroke": "#72a5d4",
+      "opacity": 1.0,
+      "corner_radius": 5,
+      "gradient_ref": null,
+      "pattern_ref": null,
+      "clip_policy": "bbox",
+      "design_token_role": "slot_panel_support",
+      "implementation_source": "flow_layout.template_slot_bbox",
+      "confidence": 0.87
+    },
+    {
+      "component_id": "vts-accent-rule-implication-slot",
+      "component_type": "svg_primitive",
+      "parent_object_id": "implication-slot",
+      "bbox": {
+        "x": 868.0,
+        "y": 728.2301,
+        "width": 293.0,
+        "height": 0.8
+      },
+      "bbox_ref": "flow_layout.json#/objects/implication-slot#bottom-accent-rule",
+      "layer": "underlay",
+      "z_index": 18,
+      "fill": "#63a2d8",
+      "stroke": null,
+      "opacity": 0.35,
+      "corner_radius": 0.0,
+      "gradient_ref": null,
+      "pattern_ref": null,
+      "clip_policy": "bbox",
+      "design_token_role": "accent_rule",
+      "implementation_source": "mockup_visual_analysis.border_divider_system",
+      "confidence": 0.8
+    },
+    {
+      "component_id": "vts-slot-panel-takeaway-slot",
+      "component_type": "svg_primitive",
+      "parent_object_id": "takeaway-slot",
+      "bbox": {
+        "x": 860.0,
+        "y": 734.7301,
+        "width": 309.0,
+        "height": 84.1987
+      },
+      "bbox_ref": "flow_layout.json#/objects/takeaway-slot",
+      "layer": "underlay",
+      "z_index": 15,
+      "fill": "#ffffff",
+      "stroke": "#72a5d4",
+      "opacity": 1.0,
+      "corner_radius": 5,
+      "gradient_ref": null,
+      "pattern_ref": null,
+      "clip_policy": "bbox",
+      "design_token_role": "slot_panel_support",
+      "implementation_source": "flow_layout.template_slot_bbox",
+      "confidence": 0.87
+    },
+    {
+      "component_id": "vts-accent-rule-takeaway-slot",
+      "component_type": "svg_primitive",
+      "parent_object_id": "takeaway-slot",
+      "bbox": {
+        "x": 868.0,
+        "y": 816.4288,
+        "width": 293.0,
+        "height": 0.8
+      },
+      "bbox_ref": "flow_layout.json#/objects/takeaway-slot#bottom-accent-rule",
+      "layer": "underlay",
+      "z_index": 18,
+      "fill": "#63a2d8",
+      "stroke": null,
+      "opacity": 0.35,
+      "corner_radius": 0.0,
+      "gradient_ref": null,
+      "pattern_ref": null,
+      "clip_policy": "bbox",
+      "design_token_role": "accent_rule",
+      "implementation_source": "mockup_visual_analysis.border_divider_system",
+      "confidence": 0.8
+    },
+    {
+      "component_id": "vts-macro-header-bar-poster-sec-001",
+      "component_type": "svg_pattern_or_gradient",
+      "parent_object_id": "macro-header-poster-sec-001",
+      "bbox": {
+        "x": 28.0,
+        "y": 158.0,
+        "width": 284.0,
+        "height": 27.9813
+      },
+      "bbox_ref": "flow_layout.json#/objects/macro-header-poster-sec-001",
+      "layer": "surface",
+      "z_index": 30,
+      "fill": "url(#vts-macro-header-gradient)",
+      "stroke": null,
+      "opacity": 1.0,
+      "corner_radius": 5,
+      "gradient_ref": "vts-macro-header-gradient",
+      "pattern_ref": null,
+      "clip_policy": "bbox",
+      "design_token_role": "macro_header_bar",
+      "implementation_source": "flow_layout.macro_header_bbox",
+      "confidence": 0.88
+    },
+    {
+      "component_id": "vts-badge-surface-poster-sec-001",
+      "component_type": "svg_primitive",
+      "parent_object_id": "macro-header-poster-sec-001",
+      "bbox": {
+        "x": 29.4,
+        "y": 169.3906,
+        "width": 5.2,
+        "height": 5.2
+      },
+      "bbox_ref": "flow_layout.json#/objects/macro-header-poster-sec-001#safe-left-badge",
+      "layer": "approved_decoration_overlay",
+      "z_index": 60,
+      "fill": "#0a2e55",
+      "stroke": "#9ec8ec",
+      "opacity": 1.0,
+      "corner_radius": 2.6,
+      "gradient_ref": null,
+      "pattern_ref": null,
+      "clip_policy": "bbox",
+      "design_token_role": "section_number_badge_surface",
+      "implementation_source": "formal_section_order_no_numeral_text",
+      "confidence": 0.78
+    },
+    {
+      "component_id": "vts-icon-idea-poster-sec-001",
+      "component_type": "registered_vector_icon",
+      "parent_object_id": "macro-header-poster-sec-001",
+      "bbox": {
+        "x": 305.0,
+        "y": 169.1907,
+        "width": 5.6,
+        "height": 5.6
+      },
+      "bbox_ref": "flow_layout.json#/objects/macro-header-poster-sec-001#safe-right-icon",
+      "layer": "approved_decoration_overlay",
+      "z_index": 62,
+      "fill": null,
+      "stroke": "#d9ecff",
+      "opacity": 0.95,
+      "corner_radius": 0.0,
+      "gradient_ref": null,
+      "pattern_ref": null,
+      "clip_policy": "bbox",
+      "design_token_role": "Background / idea",
+      "implementation_source": "registered_icon:vts-icon-idea",
+      "confidence": 0.83
+    },
+    {
+      "component_id": "vts-macro-header-bar-poster-sec-004",
+      "component_type": "svg_pattern_or_gradient",
+      "parent_object_id": "macro-header-poster-sec-004",
+      "bbox": {
+        "x": 28.0,
+        "y": 482.6444,
+        "width": 284.0,
+        "height": 27.9813
+      },
+      "bbox_ref": "flow_layout.json#/objects/macro-header-poster-sec-004",
+      "layer": "surface",
+      "z_index": 30,
+      "fill": "url(#vts-macro-header-gradient)",
+      "stroke": null,
+      "opacity": 1.0,
+      "corner_radius": 5,
+      "gradient_ref": "vts-macro-header-gradient",
+      "pattern_ref": null,
+      "clip_policy": "bbox",
+      "design_token_role": "macro_header_bar",
+      "implementation_source": "flow_layout.macro_header_bbox",
+      "confidence": 0.88
+    },
+    {
+      "component_id": "vts-badge-surface-poster-sec-004",
+      "component_type": "svg_primitive",
+      "parent_object_id": "macro-header-poster-sec-004",
+      "bbox": {
+        "x": 29.4,
+        "y": 494.0351,
+        "width": 5.2,
+        "height": 5.2
+      },
+      "bbox_ref": "flow_layout.json#/objects/macro-header-poster-sec-004#safe-left-badge",
+      "layer": "approved_decoration_overlay",
+      "z_index": 60,
+      "fill": "#0a2e55",
+      "stroke": "#9ec8ec",
+      "opacity": 1.0,
+      "corner_radius": 2.6,
+      "gradient_ref": null,
+      "pattern_ref": null,
+      "clip_policy": "bbox",
+      "design_token_role": "section_number_badge_surface",
+      "implementation_source": "formal_section_order_no_numeral_text",
+      "confidence": 0.78
+    },
+    {
+      "component_id": "vts-icon-discussion-poster-sec-004",
+      "component_type": "registered_vector_icon",
+      "parent_object_id": "macro-header-poster-sec-004",
+      "bbox": {
+        "x": 305.0,
+        "y": 493.8351,
+        "width": 5.6,
+        "height": 5.6
+      },
+      "bbox_ref": "flow_layout.json#/objects/macro-header-poster-sec-004#safe-right-icon",
+      "layer": "approved_decoration_overlay",
+      "z_index": 62,
+      "fill": null,
+      "stroke": "#d9ecff",
+      "opacity": 0.95,
+      "corner_radius": 0.0,
+      "gradient_ref": null,
+      "pattern_ref": null,
+      "clip_policy": "bbox",
+      "design_token_role": "Discussion",
+      "implementation_source": "registered_icon:vts-icon-discussion",
+      "confidence": 0.83
+    },
+    {
+      "component_id": "vts-macro-header-bar-poster-sec-002",
+      "component_type": "svg_pattern_or_gradient",
+      "parent_object_id": "macro-header-poster-sec-002",
+      "bbox": {
+        "x": 338.0,
+        "y": 158.0,
+        "width": 504.0,
+        "height": 23.9813
+      },
+      "bbox_ref": "flow_layout.json#/objects/macro-header-poster-sec-002",
+      "layer": "surface",
+      "z_index": 30,
+      "fill": "url(#vts-macro-header-gradient)",
+      "stroke": null,
+      "opacity": 1.0,
+      "corner_radius": 5,
+      "gradient_ref": "vts-macro-header-gradient",
+      "pattern_ref": null,
+      "clip_policy": "bbox",
+      "design_token_role": "macro_header_bar",
+      "implementation_source": "flow_layout.macro_header_bbox",
+      "confidence": 0.88
+    },
+    {
+      "component_id": "vts-badge-surface-poster-sec-002",
+      "component_type": "svg_primitive",
+      "parent_object_id": "macro-header-poster-sec-002",
+      "bbox": {
+        "x": 339.4,
+        "y": 167.3906,
+        "width": 5.2,
+        "height": 5.2
+      },
+      "bbox_ref": "flow_layout.json#/objects/macro-header-poster-sec-002#safe-left-badge",
+      "layer": "approved_decoration_overlay",
+      "z_index": 60,
+      "fill": "#0a2e55",
+      "stroke": "#9ec8ec",
+      "opacity": 1.0,
+      "corner_radius": 2.6,
+      "gradient_ref": null,
+      "pattern_ref": null,
+      "clip_policy": "bbox",
+      "design_token_role": "section_number_badge_surface",
+      "implementation_source": "formal_section_order_no_numeral_text",
+      "confidence": 0.78
+    },
+    {
+      "component_id": "vts-icon-gear-poster-sec-002",
+      "component_type": "registered_vector_icon",
+      "parent_object_id": "macro-header-poster-sec-002",
+      "bbox": {
+        "x": 835.0,
+        "y": 167.1907,
+        "width": 5.6,
+        "height": 5.6
+      },
+      "bbox_ref": "flow_layout.json#/objects/macro-header-poster-sec-002#safe-right-icon",
+      "layer": "approved_decoration_overlay",
+      "z_index": 62,
+      "fill": null,
+      "stroke": "#d9ecff",
+      "opacity": 0.95,
+      "corner_radius": 0.0,
+      "gradient_ref": null,
+      "pattern_ref": null,
+      "clip_policy": "bbox",
+      "design_token_role": "Method / gear",
+      "implementation_source": "registered_icon:vts-icon-gear",
+      "confidence": 0.83
+    },
+    {
+      "component_id": "vts-macro-header-bar-poster-sec-003",
+      "component_type": "svg_pattern_or_gradient",
+      "parent_object_id": "macro-header-poster-sec-003",
+      "bbox": {
+        "x": 868.0,
+        "y": 158.0,
+        "width": 293.0,
+        "height": 23.9813
+      },
+      "bbox_ref": "flow_layout.json#/objects/macro-header-poster-sec-003",
+      "layer": "surface",
+      "z_index": 30,
+      "fill": "url(#vts-macro-header-gradient)",
+      "stroke": null,
+      "opacity": 1.0,
+      "corner_radius": 5,
+      "gradient_ref": "vts-macro-header-gradient",
+      "pattern_ref": null,
+      "clip_policy": "bbox",
+      "design_token_role": "macro_header_bar",
+      "implementation_source": "flow_layout.macro_header_bbox",
+      "confidence": 0.88
+    },
+    {
+      "component_id": "vts-badge-surface-poster-sec-003",
+      "component_type": "svg_primitive",
+      "parent_object_id": "macro-header-poster-sec-003",
+      "bbox": {
+        "x": 869.4,
+        "y": 167.3906,
+        "width": 5.2,
+        "height": 5.2
+      },
+      "bbox_ref": "flow_layout.json#/objects/macro-header-poster-sec-003#safe-left-badge",
+      "layer": "approved_decoration_overlay",
+      "z_index": 60,
+      "fill": "#0a2e55",
+      "stroke": "#9ec8ec",
+      "opacity": 1.0,
+      "corner_radius": 2.6,
+      "gradient_ref": null,
+      "pattern_ref": null,
+      "clip_policy": "bbox",
+      "design_token_role": "section_number_badge_surface",
+      "implementation_source": "formal_section_order_no_numeral_text",
+      "confidence": 0.78
+    },
+    {
+      "component_id": "vts-icon-flask-poster-sec-003",
+      "component_type": "registered_vector_icon",
+      "parent_object_id": "macro-header-poster-sec-003",
+      "bbox": {
+        "x": 1154.0,
+        "y": 167.1907,
+        "width": 5.6,
+        "height": 5.6
+      },
+      "bbox_ref": "flow_layout.json#/objects/macro-header-poster-sec-003#safe-right-icon",
+      "layer": "approved_decoration_overlay",
+      "z_index": 62,
+      "fill": null,
+      "stroke": "#d9ecff",
+      "opacity": 0.95,
+      "corner_radius": 0.0,
+      "gradient_ref": null,
+      "pattern_ref": null,
+      "clip_policy": "bbox",
+      "design_token_role": "Experiment / evidence",
+      "implementation_source": "registered_icon:vts-icon-flask",
+      "confidence": 0.83
+    },
+    {
+      "component_id": "vts-comparison-cell-comparison-item-primitive-0002-01",
+      "component_type": "svg_primitive",
+      "parent_object_id": "comparison-item-primitive-0002-01",
+      "bbox": {
+        "x": 30.5,
+        "y": 320.2308,
+        "width": 137.5,
+        "height": 64.5389
+      },
+      "bbox_ref": "flow_layout.json#/objects/comparison-item-primitive-0002-01",
+      "layer": "surface",
+      "z_index": 34,
+      "fill": "#f7fbff",
+      "stroke": "#6d9fd0",
+      "opacity": 1.0,
+      "corner_radius": 4,
+      "gradient_ref": null,
+      "pattern_ref": null,
+      "clip_policy": "bbox",
+      "design_token_role": "comparison_cell_surface",
+      "implementation_source": "flow_layout.comparison_item_bbox",
+      "confidence": 0.84
+    },
+    {
+      "component_id": "vts-icon-comparison-comparison-item-primitive-0002-01",
+      "component_type": "registered_vector_icon",
+      "parent_object_id": "comparison-item-primitive-0002-01",
+      "bbox": {
+        "x": 164.5,
+        "y": 321.7308,
+        "width": 3.0,
+        "height": 3.0
+      },
+      "bbox_ref": "flow_layout.json#/objects/comparison-item-primitive-0002-01#safe-corner-icon",
+      "layer": "approved_decoration_overlay",
+      "z_index": 64,
+      "fill": null,
+      "stroke": "#1a5f9e",
+      "opacity": 0.8,
+      "corner_radius": 0.0,
+      "gradient_ref": null,
+      "pattern_ref": null,
+      "clip_policy": "bbox",
+      "design_token_role": "Baseline comparison",
+      "implementation_source": "registered_icon:vts-icon-comparison",
+      "confidence": 0.78
+    },
+    {
+      "component_id": "vts-comparison-cell-comparison-item-primitive-0002-02",
+      "component_type": "svg_primitive",
+      "parent_object_id": "comparison-item-primitive-0002-02",
+      "bbox": {
+        "x": 172.0,
+        "y": 320.2308,
+        "width": 137.5,
+        "height": 64.5389
+      },
+      "bbox_ref": "flow_layout.json#/objects/comparison-item-primitive-0002-02",
+      "layer": "surface",
+      "z_index": 34,
+      "fill": "#f7fbff",
+      "stroke": "#6d9fd0",
+      "opacity": 1.0,
+      "corner_radius": 4,
+      "gradient_ref": null,
+      "pattern_ref": null,
+      "clip_policy": "bbox",
+      "design_token_role": "comparison_cell_surface",
+      "implementation_source": "flow_layout.comparison_item_bbox",
+      "confidence": 0.84
+    },
+    {
+      "component_id": "vts-icon-comparison-comparison-item-primitive-0002-02",
+      "component_type": "registered_vector_icon",
+      "parent_object_id": "comparison-item-primitive-0002-02",
+      "bbox": {
+        "x": 306.0,
+        "y": 321.7308,
+        "width": 3.0,
+        "height": 3.0
+      },
+      "bbox_ref": "flow_layout.json#/objects/comparison-item-primitive-0002-02#safe-corner-icon",
+      "layer": "approved_decoration_overlay",
+      "z_index": 64,
+      "fill": null,
+      "stroke": "#1a5f9e",
+      "opacity": 0.8,
+      "corner_radius": 0.0,
+      "gradient_ref": null,
+      "pattern_ref": null,
+      "clip_policy": "bbox",
+      "design_token_role": "Baseline comparison",
+      "implementation_source": "registered_icon:vts-icon-comparison",
+      "confidence": 0.78
+    },
+    {
+      "component_id": "vts-comparison-cell-comparison-item-primitive-0009-01",
+      "component_type": "svg_primitive",
+      "parent_object_id": "comparison-item-primitive-0009-01",
+      "bbox": {
+        "x": 870.5,
+        "y": 459.5031,
+        "width": 142.0,
+        "height": 64.5389
+      },
+      "bbox_ref": "flow_layout.json#/objects/comparison-item-primitive-0009-01",
+      "layer": "surface",
+      "z_index": 34,
+      "fill": "#f7fbff",
+      "stroke": "#6d9fd0",
+      "opacity": 1.0,
+      "corner_radius": 4,
+      "gradient_ref": null,
+      "pattern_ref": null,
+      "clip_policy": "bbox",
+      "design_token_role": "comparison_cell_surface",
+      "implementation_source": "flow_layout.comparison_item_bbox",
+      "confidence": 0.84
+    },
+    {
+      "component_id": "vts-icon-comparison-comparison-item-primitive-0009-01",
+      "component_type": "registered_vector_icon",
+      "parent_object_id": "comparison-item-primitive-0009-01",
+      "bbox": {
+        "x": 1009.0,
+        "y": 461.0031,
+        "width": 3.0,
+        "height": 3.0
+      },
+      "bbox_ref": "flow_layout.json#/objects/comparison-item-primitive-0009-01#safe-corner-icon",
+      "layer": "approved_decoration_overlay",
+      "z_index": 64,
+      "fill": null,
+      "stroke": "#1a5f9e",
+      "opacity": 0.8,
+      "corner_radius": 0.0,
+      "gradient_ref": null,
+      "pattern_ref": null,
+      "clip_policy": "bbox",
+      "design_token_role": "Baseline comparison",
+      "implementation_source": "registered_icon:vts-icon-comparison",
+      "confidence": 0.78
+    },
+    {
+      "component_id": "vts-comparison-cell-comparison-item-primitive-0009-02",
+      "component_type": "svg_primitive",
+      "parent_object_id": "comparison-item-primitive-0009-02",
+      "bbox": {
+        "x": 1016.5,
+        "y": 459.5031,
+        "width": 142.0,
+        "height": 64.5389
+      },
+      "bbox_ref": "flow_layout.json#/objects/comparison-item-primitive-0009-02",
+      "layer": "surface",
+      "z_index": 34,
+      "fill": "#f7fbff",
+      "stroke": "#6d9fd0",
+      "opacity": 1.0,
+      "corner_radius": 4,
+      "gradient_ref": null,
+      "pattern_ref": null,
+      "clip_policy": "bbox",
+      "design_token_role": "comparison_cell_surface",
+      "implementation_source": "flow_layout.comparison_item_bbox",
+      "confidence": 0.84
+    },
+    {
+      "component_id": "vts-icon-comparison-comparison-item-primitive-0009-02",
+      "component_type": "registered_vector_icon",
+      "parent_object_id": "comparison-item-primitive-0009-02",
+      "bbox": {
+        "x": 1155.0,
+        "y": 461.0031,
+        "width": 3.0,
+        "height": 3.0
+      },
+      "bbox_ref": "flow_layout.json#/objects/comparison-item-primitive-0009-02#safe-corner-icon",
+      "layer": "approved_decoration_overlay",
+      "z_index": 64,
+      "fill": null,
+      "stroke": "#1a5f9e",
+      "opacity": 0.8,
+      "corner_radius": 0.0,
+      "gradient_ref": null,
+      "pattern_ref": null,
+      "clip_policy": "bbox",
+      "design_token_role": "Baseline comparison",
+      "implementation_source": "registered_icon:vts-icon-comparison",
+      "confidence": 0.78
+    },
+    {
+      "component_id": "vts-visual-frame-visual-primitive-0011",
+      "component_type": "svg_primitive",
+      "parent_object_id": "visual-primitive-0011",
+      "bbox": {
+        "x": 28.7,
+        "y": 533.9791,
+        "width": 282.6,
+        "height": 46.6653
+      },
+      "bbox_ref": "flow_layout.json#/objects/visual-primitive-0011#controlled-frame-inset",
+      "layer": "surface",
+      "z_index": 36,
+      "fill": "none",
+      "stroke": "#4f8fd0",
+      "opacity": 0.7,
+      "corner_radius": 4,
+      "gradient_ref": null,
+      "pattern_ref": null,
+      "clip_policy": "bbox",
+      "design_token_role": "evidence_frame",
+      "implementation_source": "flow_layout.visual_bbox_controlled_inset",
+      "confidence": 0.82
+    },
+    {
+      "component_id": "vts-visual-frame-visual-primitive-0015",
+      "component_type": "svg_primitive",
+      "parent_object_id": "visual-primitive-0015",
+      "bbox": {
+        "x": 338.7,
+        "y": 385.5445,
+        "width": 502.6,
+        "height": 391.6954
+      },
+      "bbox_ref": "flow_layout.json#/objects/visual-primitive-0015#controlled-frame-inset",
+      "layer": "surface",
+      "z_index": 36,
+      "fill": "none",
+      "stroke": "#4f8fd0",
+      "opacity": 0.7,
+      "corner_radius": 4,
+      "gradient_ref": null,
+      "pattern_ref": null,
+      "clip_policy": "bbox",
+      "design_token_role": "hero_frame",
+      "implementation_source": "flow_layout.visual_bbox_controlled_inset",
+      "confidence": 0.82
+    },
+    {
+      "component_id": "vts-visual-frame-visual-primitive-0008",
+      "component_type": "svg_primitive",
+      "parent_object_id": "visual-primitive-0008",
+      "bbox": {
+        "x": 868.7,
+        "y": 205.3347,
+        "width": 291.6,
+        "height": 196.1926
+      },
+      "bbox_ref": "flow_layout.json#/objects/visual-primitive-0008#controlled-frame-inset",
+      "layer": "surface",
+      "z_index": 36,
+      "fill": "none",
+      "stroke": "#4f8fd0",
+      "opacity": 0.7,
+      "corner_radius": 4,
+      "gradient_ref": null,
+      "pattern_ref": null,
+      "clip_policy": "bbox",
+      "design_token_role": "evidence_frame",
+      "implementation_source": "flow_layout.visual_bbox_controlled_inset",
+      "confidence": 0.82
+    },
+    {
+      "component_id": "vts-icon-evidence-poster-subsec-008",
+      "component_type": "registered_vector_icon",
+      "parent_object_id": "poster-subsec-008",
+      "bbox": {
+        "x": 1157.3,
+        "y": 184.1813,
+        "width": 3.2,
+        "height": 3.2
+      },
+      "bbox_ref": "flow_layout.json#/objects/poster-subsec-008#safe-right-icon",
+      "layer": "approved_decoration_overlay",
+      "z_index": 66,
+      "fill": null,
+      "stroke": "#1a5f9e",
+      "opacity": 0.82,
+      "corner_radius": 0.0,
+      "gradient_ref": null,
+      "pattern_ref": null,
+      "clip_policy": "bbox",
+      "design_token_role": "Evidence",
+      "implementation_source": "registered_icon:vts-icon-evidence",
+      "confidence": 0.78
+    },
+    {
+      "component_id": "vts-icon-human-correction-poster-subsec-012",
+      "component_type": "registered_vector_icon",
+      "parent_object_id": "poster-subsec-012",
+      "bbox": {
+        "x": 308.3,
+        "y": 647.7144,
+        "width": 3.2,
+        "height": 3.2
+      },
+      "bbox_ref": "flow_layout.json#/objects/poster-subsec-012#safe-right-icon",
+      "layer": "approved_decoration_overlay",
+      "z_index": 66,
+      "fill": null,
+      "stroke": "#1a5f9e",
+      "opacity": 0.82,
+      "corner_radius": 0.0,
+      "gradient_ref": null,
+      "pattern_ref": null,
+      "clip_policy": "bbox",
+      "design_token_role": "Human correction",
+      "implementation_source": "registered_icon:vts-icon-human-correction",
+      "confidence": 0.78
+    },
+    {
+      "component_id": "vts-icon-limitation-poster-subsec-013",
+      "component_type": "registered_vector_icon",
+      "parent_object_id": "poster-subsec-013",
+      "bbox": {
+        "x": 308.3,
+        "y": 730.8296,
+        "width": 3.2,
+        "height": 3.2
+      },
+      "bbox_ref": "flow_layout.json#/objects/poster-subsec-013#safe-right-icon",
+      "layer": "approved_decoration_overlay",
+      "z_index": 66,
+      "fill": null,
+      "stroke": "#1a5f9e",
+      "opacity": 0.82,
+      "corner_radius": 0.0,
+      "gradient_ref": null,
+      "pattern_ref": null,
+      "clip_policy": "bbox",
+      "design_token_role": "Limitation",
+      "implementation_source": "registered_icon:vts-icon-limitation",
+      "confidence": 0.78
+    },
+    {
+      "component_id": "vts-icon-takeaway-poster-subsec-014",
+      "component_type": "registered_vector_icon",
+      "parent_object_id": "poster-subsec-014",
+      "bbox": {
+        "x": 1157.3,
+        "y": 744.9301,
+        "width": 3.2,
+        "height": 3.2
+      },
+      "bbox_ref": "flow_layout.json#/objects/poster-subsec-014#safe-right-icon",
+      "layer": "approved_decoration_overlay",
+      "z_index": 66,
+      "fill": null,
+      "stroke": "#1a5f9e",
+      "opacity": 0.82,
+      "corner_radius": 0.0,
+      "gradient_ref": null,
+      "pattern_ref": null,
+      "clip_policy": "bbox",
+      "design_token_role": "Takeaway",
+      "implementation_source": "registered_icon:vts-icon-takeaway",
+      "confidence": 0.78
+    },
+    {
+      "component_id": "vts-background-dot-motif",
+      "component_type": "svg_pattern_or_gradient",
+      "parent_object_id": "canvas",
+      "bbox": {
+        "x": 0.0,
+        "y": 132.0,
+        "width": 1189.0,
+        "height": 709.0
+      },
+      "bbox_ref": "flow_layout.json#/objects/canvas#body-dot-motif",
+      "layer": "underlay",
+      "z_index": 3,
+      "fill": "url(#vts-dot-pattern)",
+      "stroke": null,
+      "opacity": 0.26,
+      "corner_radius": 0.0,
+      "gradient_ref": null,
+      "pattern_ref": "vts-dot-pattern",
+      "clip_policy": "canvas",
+      "design_token_role": "geometric_decoration",
+      "implementation_source": "mockup_visual_analysis.geometric_decoration",
+      "confidence": 0.76
+    }
+  ]
+}

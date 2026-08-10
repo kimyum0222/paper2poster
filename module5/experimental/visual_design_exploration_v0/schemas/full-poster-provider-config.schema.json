@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://paper2poster.local/schemas/experimental/visual-design-v0/full-poster-provider-config.schema.json",
+  "type": "object", "additionalProperties": false,
+  "required": ["schema_version", "default_provider", "providers"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"}, "default_provider": {"type": "string"},
+    "providers": {"type": "object", "minProperties": 3, "additionalProperties": {"$ref": "#/$defs/provider"}}
+  },
+  "$defs": {
+    "provider": {"type": "object", "additionalProperties": false, "required": ["provider_type", "provider_id", "provider_version", "model_id", "model_version", "invocation_mode"], "properties": {"provider_type": {"enum": ["generative_visual_design_provider", "deterministic_baseline"]}, "provider_id": {"type": "string"}, "provider_version": {"type": "string"}, "model_id": {"type": "string"}, "model_version": {"type": "string"}, "invocation_mode": {"enum": ["codex_builtin_tool", "configured_command", "local_procedural"]}, "command_environment_variable": {"const": "PAPER2POSTER_FULL_POSTER_IMAGE_COMMAND"}, "eligible_for_full_mockup_generation": {"const": false}}}
+  }
+}

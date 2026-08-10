@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://paper2poster.local/schemas/experimental/visual-design-v0/visual-style-request-v2.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["artifact_type", "schema_version", "profile", "document_id", "paper", "variant", "source_bundle_sha256", "source_artifacts", "style_inputs", "canvas", "effectiveness_policy", "design_request", "provider_selection", "phase_boundary"],
+  "properties": {
+    "artifact_type": {"const": "paper2poster.experimental.visual_style_request"},
+    "schema_version": {"const": "2.0.0"},
+    "profile": {"const": "visual_design_exploration_v0"},
+    "document_id": {"type": "string", "minLength": 1},
+    "paper": {"type": "string", "pattern": "^[a-z0-9][a-z0-9_-]*$"},
+    "variant": {"const": "conservative"},
+    "source_bundle_sha256": {"$ref": "#/$defs/hash"},
+    "source_artifacts": {"type": "array", "minItems": 8, "items": {"$ref": "#/$defs/file"}},
+    "style_inputs": {"type": "array", "minItems": 5, "items": {"$ref": "#/$defs/image"}},
+    "canvas": {"type": "object", "additionalProperties": false, "required": ["width_px", "height_px", "geometry_width", "geometry_height", "geometry_unit"], "properties": {"width_px": {"type": "integer", "minimum": 1}, "height_px": {"type": "integer", "minimum": 1}, "geometry_width": {"type": "number", "exclusiveMinimum": 0}, "geometry_height": {"type": "number", "exclusiveMinimum": 0}, "geometry_unit": {"const": "mm"}}},
+    "effectiveness_policy": {"$ref": "#/$defs/file"},
+    "design_request": {
+      "type": "object", "additionalProperties": false,
+      "required": ["objective", "required_design_actions", "minimum_required_actions", "allowed_capabilities", "prohibited_content", "geometry_rules"],
+      "properties": {
+        "objective": {"type": "string", "minLength": 1},
+        "required_design_actions": {"type": "array", "minItems": 5, "uniqueItems": true, "items": {"type": "string"}},
+        "minimum_required_actions": {"type": "integer", "minimum": 5},
+        "allowed_capabilities": {"type": "array", "minItems": 6, "uniqueItems": true, "items": {"type": "string"}},
+        "prohibited_content": {"type": "array", "minItems": 8, "uniqueItems": true, "items": {"type": "string"}},
+        "geometry_rules": {"type": "object", "additionalProperties": false, "required": ["preserve_all_bboxes", "preserve_canvas", "editable_pixels_only", "no_content_generation"], "properties": {"preserve_all_bboxes": {"const": true}, "preserve_canvas": {"const": true}, "editable_pixels_only": {"const": true}, "no_content_generation": {"const": true}}}
+      }
+    },
+    "provider_selection": {"type": "object", "additionalProperties": false, "required": ["requested_provider", "provider_id", "provider_version", "model_id", "model_version"], "properties": {"requested_provider": {"type": "string"}, "provider_id": {"type": "string"}, "provider_version": {"type": "string"}, "model_id": {"type": "string"}, "model_version": {"type": "string"}}},
+    "phase_boundary": {"$ref": "#/$defs/boundary"}
+  },
+  "$defs": {
+    "hash": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "safePath": {"type": "string", "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$)).+$"},
+    "file": {"type": "object", "additionalProperties": false, "required": ["role", "path", "sha256"], "properties": {"role": {"type": "string"}, "path": {"$ref": "#/$defs/safePath"}, "sha256": {"$ref": "#/$defs/hash"}}},
+    "image": {"type": "object", "additionalProperties": false, "required": ["role", "path", "sha256", "width_px", "height_px", "mode"], "properties": {"role": {"enum": ["neutral_style_base", "protected_content_mask_v2", "editable_style_mask_v2", "content_locked_reference", "exact_content_overlay_v2"]}, "path": {"$ref": "#/$defs/safePath"}, "sha256": {"$ref": "#/$defs/hash"}, "width_px": {"type": "integer", "minimum": 1}, "height_px": {"type": "integer", "minimum": 1}, "mode": {"enum": ["RGB", "RGBA", "L"]}}},
+    "boundary": {"type": "object", "additionalProperties": false, "required": ["design_reference_only", "final_poster_eligible", "final_svg_modified", "mockup_interpreter_started", "revision_plan_started", "refinement_loop_started"], "properties": {"design_reference_only": {"const": true}, "final_poster_eligible": {"const": false}, "final_svg_modified": {"const": false}, "mockup_interpreter_started": {"const": false}, "revision_plan_started": {"const": false}, "refinement_loop_started": {"const": false}}}
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "artifact_type": "paper2poster.experimental.visual_style_content_overlay_manifest",
+  "schema_version": "1.0.0",
+  "profile": "visual_design_exploration_v0",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "status": "generated",
+  "source_bundle_sha256": "497588477eef8b9957246b7cf11274fabb1770cc45dac39729f84c2db4a3e902",
+  "source_content_overlay_manifest": {
+    "path": "evaluation/svg-flow-visual-design-v0/react/content-locked-mockups/content_overlay_manifest.json",
+    "sha256": "30b99e6ed1d43bc4669c5b6ae4f9b4fe8d95240043c0e56bd99fc4bc3a02e5de"
+  },
+  "layers": [
+    {
+      "role": "style_base",
+      "path": "evaluation/svg-flow-visual-design-v0/react/content-locked-mockups/style_base.png",
+      "sha256": "73bc194129609b4b91cf13b1dc177857ca6edbabbd15108395adcbde1d0f30ee",
+      "width_px": 7022,
+      "height_px": 4967,
+      "mode": "RGBA"
+    },
+    {
+      "role": "editable_style_mask",
+      "path": "evaluation/svg-flow-visual-design-v0/react/content-locked-mockups/editable_style_mask.png",
+      "sha256": "78122d873cca64e5ed74b1223e67170a86361af072c5ee432aa4d64ede7a771a",
+      "width_px": 7022,
+      "height_px": 4967,
+      "mode": "L"
+    },
+    {
+      "role": "protected_content_mask",
+      "path": "evaluation/svg-flow-visual-design-v0/react/content-locked-mockups/protected_content_mask.png",
+      "sha256": "29bbb2d561cc8204879c7f129afd3206ac4c6d4445f705d94c894ce26495e48a",
+      "width_px": 7022,
+      "height_px": 4967,
+      "mode": "L"
+    },
+    {
+      "role": "content_locked_reference",
+      "path": "evaluation/svg-flow-visual-design-v0/react/content-locked-mockups/content_locked_reference.png",
+      "sha256": "b5fd41768508d7d085d8452c7e72793269599e872359f4ec1395d55a9d8d71d0",
+      "width_px": 7022,
+      "height_px": 4967,
+      "mode": "RGBA"
+    },
+    {
+      "role": "exact_content_overlay",
+      "path": "evaluation/svg-flow-visual-design-v0/react/content-locked-mockups/exact_content_overlay.png",
+      "sha256": "6b1c8825631939705fdd5a7a7ff5cafa23e0baafd5e3bb06953b5057fdff39d3",
+      "width_px": 7022,
+      "height_px": 4967,
+      "mode": "RGBA"
+    }
+  ],
+  "checks": {
+    "input_hashes_verified": true,
+    "canvas_dimensions_equal": true,
+    "overlay_alpha_equals_protected_mask": true,
+    "all_text_and_numbers_protected": true,
+    "all_scientific_assets_protected": true
+  },
+  "hash_chain_boundary": {
+    "design_reference_only": true,
+    "final_poster_eligible": false,
+    "scientific_content_hash_chain_member": false,
+    "module1_to_4_modified": false
+  }
+}

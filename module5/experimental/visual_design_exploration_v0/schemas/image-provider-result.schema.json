@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://paper2poster.local/schemas/experimental/visual-design-v0/image-provider-result.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["artifact_type", "schema_version", "profile", "document_id", "variant", "status", "provider", "model", "request_sha256", "raw_output", "validated_output", "mask_enforcement", "generation_metadata", "credentials_policy", "warnings", "errors"],
+  "properties": {
+    "artifact_type": {"const": "paper2poster.experimental.image_provider_result"},
+    "schema_version": {"const": "1.0.0"},
+    "profile": {"const": "visual_design_exploration_v0"},
+    "document_id": {"type": "string", "minLength": 1},
+    "variant": {"const": "conservative"},
+    "status": {"enum": ["generated", "provider_unavailable", "generation_failed", "validation_failed"]},
+    "provider": {"$ref": "#/$defs/identity"},
+    "model": {"$ref": "#/$defs/identity"},
+    "request_sha256": {"$ref": "#/$defs/hash"},
+    "raw_output": {"anyOf": [{"$ref": "#/$defs/file"}, {"type": "null"}]},
+    "validated_output": {"anyOf": [{"$ref": "#/$defs/file"}, {"type": "null"}]},
+    "mask_enforcement": {"enum": ["native_hard_mask_verified", "post_generation_composite", "not_applied"]},
+    "generation_metadata": {
+      "type": "object", "additionalProperties": false,
+      "required": ["used_design_capabilities", "content_safety_attestation", "geometry_preservation_attestation", "supports_hard_mask", "deterministic_generation", "generation_backend"],
+      "properties": {
+        "used_design_capabilities": {"type": "array", "uniqueItems": true, "items": {"type": "string"}},
+        "content_safety_attestation": {"type": "boolean"},
+        "geometry_preservation_attestation": {"type": "boolean"},
+        "supports_hard_mask": {"type": "boolean"},
+        "deterministic_generation": {"type": "boolean"},
+        "generation_backend": {"enum": ["local_procedural", "configured_command", "unavailable"]}
+      }
+    },
+    "credentials_policy": {
+      "type": "object", "additionalProperties": false,
+      "required": ["source", "persisted", "logged"],
+      "properties": {"source": {"enum": ["none", "environment_or_secure_config"]}, "persisted": {"const": false}, "logged": {"const": false}}
+    },
+    "warnings": {"type": "array", "items": {"$ref": "#/$defs/issue"}},
+    "errors": {"type": "array", "items": {"$ref": "#/$defs/issue"}}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"status": {"const": "generated"}}},
+      "then": {
+        "properties": {
+          "raw_output": {"$ref": "#/$defs/file"},
+          "validated_output": {"$ref": "#/$defs/file"},
+          "mask_enforcement": {"enum": ["native_hard_mask_verified", "post_generation_composite"]},
+          "errors": {"maxItems": 0}
+        }
+      },
+      "else": {
+        "properties": {"validated_output": {"type": "null"}, "mask_enforcement": {"const": "not_applied"}}
+      }
+    }
+  ],
+  "$defs": {
+    "hash": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "safePath": {"type": "string", "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$)).+$"},
+    "identity": {
+      "type": "object", "additionalProperties": false, "required": ["id", "version"],
+      "properties": {"id": {"type": "string", "minLength": 1}, "version": {"type": "string", "minLength": 1}}
+    },
+    "file": {
+      "type": "object", "additionalProperties": false,
+      "required": ["path", "sha256", "width_px", "height_px"],
+      "properties": {"path": {"$ref": "#/$defs/safePath"}, "sha256": {"$ref": "#/$defs/hash"}, "width_px": {"type": "integer", "minimum": 1}, "height_px": {"type": "integer", "minimum": 1}}
+    },
+    "issue": {
+      "type": "object", "additionalProperties": false, "required": ["code", "message"],
+      "properties": {"code": {"type": "string", "minLength": 1}, "message": {"type": "string", "minLength": 1}}
+    }
+  }
+}

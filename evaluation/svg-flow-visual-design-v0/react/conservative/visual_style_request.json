@@ -1,0 +1,795 @@
+{
+  "artifact_type": "paper2poster.experimental.visual_style_request",
+  "schema_version": "1.0.0",
+  "profile": "visual_design_exploration_v0",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "paper": "react",
+  "variant": "conservative",
+  "source_bundle_sha256": "497588477eef8b9957246b7cf11274fabb1770cc45dac39729f84c2db4a3e902",
+  "source_artifacts": [
+    {
+      "role": "poster_flow_svg",
+      "path": "evaluation/svg-flow-hierarchical-v1/react/slot-capacity-v2-phase4a/poster_flow.svg",
+      "sha256": "c4daabbbab68808b8a8eb511f43b5a2e7fad4d94de24405cd467b6547505b22d"
+    },
+    {
+      "role": "flow_render_manifest",
+      "path": "evaluation/svg-flow-hierarchical-v1/react/slot-capacity-v2-phase4a/flow_render_manifest.json",
+      "sha256": "5ee4deb939262f548327fc2823508d13398cc644f528738b6ccf3e40b6d265b0"
+    },
+    {
+      "role": "flow_render_report",
+      "path": "evaluation/svg-flow-hierarchical-v1/react/slot-capacity-v2-phase4a/flow_render_report.json",
+      "sha256": "abe3eb76ae80d3765a46da85a6859e2ad527c103c0c31d7e83da0a680d9f3f3f"
+    },
+    {
+      "role": "flow_layout",
+      "path": "evaluation/svg-flow-hierarchical-v1/react/slot-capacity-v2-phase2/flow_layout.json",
+      "sha256": "f3411c395f2ac2adf439098b6cf6b3305d03502ecd14d924520f22c3c7b0180d"
+    },
+    {
+      "role": "flow_text_layout",
+      "path": "evaluation/svg-flow-hierarchical-v1/react/slot-capacity-v2-phase2/flow_text_layout.json",
+      "sha256": "00daf69a135dd01cadf50c82f8fe0da4ed4aaa9a4f01bc588578cf3690018b5f"
+    },
+    {
+      "role": "resolved_design_tokens",
+      "path": "evaluation/svg-flow-hierarchical-v1/react/slot-capacity-v2-phase2/resolved_design_tokens.json",
+      "sha256": "6635736fea39e359dcd45836787582c4dfa2c96d54ef9fdfbd28e5ac2cd8056d"
+    },
+    {
+      "role": "content_overlay_manifest",
+      "path": "evaluation/svg-flow-visual-design-v0/react/content-locked-mockups/content_overlay_manifest.json",
+      "sha256": "30b99e6ed1d43bc4669c5b6ae4f9b4fe8d95240043c0e56bd99fc4bc3a02e5de"
+    },
+    {
+      "role": "visual_design_context",
+      "path": "evaluation/svg-flow-visual-design-v0/react/visual_design_context.json",
+      "sha256": "2ee4c299750d52b08e1f1f27a78c49a5cbd5f58ba45a276846d977f645973c2d"
+    },
+    {
+      "role": "protected_regions",
+      "path": "evaluation/svg-flow-visual-design-v0/react/protected_regions.json",
+      "sha256": "37a3e27f2e33c532993311f23a148e64da637db771e4c945d143e0d31ff9ecbc"
+    },
+    {
+      "role": "image_style_provider_config",
+      "path": "module5/experimental/visual_design_exploration_v0/image_style_provider_config.json",
+      "sha256": "5dcc1c15cd3de4327af047c9489fea5414a269476b4a79d60d95d6d1fa436289"
+    }
+  ],
+  "inputs": [
+    {
+      "role": "style_base",
+      "path": "evaluation/svg-flow-visual-design-v0/react/content-locked-mockups/style_base.png",
+      "sha256": "73bc194129609b4b91cf13b1dc177857ca6edbabbd15108395adcbde1d0f30ee",
+      "width_px": 7022,
+      "height_px": 4967,
+      "mode": "RGBA"
+    },
+    {
+      "role": "editable_style_mask",
+      "path": "evaluation/svg-flow-visual-design-v0/react/content-locked-mockups/editable_style_mask.png",
+      "sha256": "78122d873cca64e5ed74b1223e67170a86361af072c5ee432aa4d64ede7a771a",
+      "width_px": 7022,
+      "height_px": 4967,
+      "mode": "L"
+    },
+    {
+      "role": "protected_content_mask",
+      "path": "evaluation/svg-flow-visual-design-v0/react/content-locked-mockups/protected_content_mask.png",
+      "sha256": "29bbb2d561cc8204879c7f129afd3206ac4c6d4445f705d94c894ce26495e48a",
+      "width_px": 7022,
+      "height_px": 4967,
+      "mode": "L"
+    },
+    {
+      "role": "content_locked_reference",
+      "path": "evaluation/svg-flow-visual-design-v0/react/content-locked-mockups/content_locked_reference.png",
+      "sha256": "b5fd41768508d7d085d8452c7e72793269599e872359f4ec1395d55a9d8d71d0",
+      "width_px": 7022,
+      "height_px": 4967,
+      "mode": "RGBA"
+    },
+    {
+      "role": "exact_content_overlay",
+      "path": "evaluation/svg-flow-visual-design-v0/react/content-locked-mockups/exact_content_overlay.png",
+      "sha256": "6b1c8825631939705fdd5a7a7ff5cafa23e0baafd5e3bb06953b5057fdff39d3",
+      "width_px": 7022,
+      "height_px": 4967,
+      "mode": "RGBA"
+    }
+  ],
+  "canvas": {
+    "width_px": 7022,
+    "height_px": 4967,
+    "aspect_ratio": 1.4137306221,
+    "geometry_width": 1189.0,
+    "geometry_height": 841.0,
+    "geometry_unit": "mm"
+  },
+  "design_request": {
+    "objective": "Professional academic editorial styling with restrained blue rhythm, central hero emphasis, refined surfaces, and reduced dashboard repetition.",
+    "aesthetic": [
+      "professional_academic_editorial",
+      "restrained_blue_palette",
+      "clear_content_readability",
+      "purposeful_whitespace",
+      "central_hero_emphasis",
+      "refined_section_hierarchy"
+    ],
+    "allowed_design_capabilities": [
+      "accent_line",
+      "border",
+      "divider",
+      "hero_background_emphasis",
+      "linear_gradient",
+      "rounded_rectangle",
+      "simple_connector",
+      "simple_geometric_pattern",
+      "solid_fill",
+      "subtle_shadow"
+    ],
+    "prohibited_content_rules": [
+      "text",
+      "pseudo_text",
+      "numbers",
+      "scientific_figure",
+      "table",
+      "logo",
+      "qr_code",
+      "complex_texture",
+      "three_dimensional_effect",
+      "photograph",
+      "hand_drawn_effect",
+      "content_geometry_change",
+      "protected_region_decoration"
+    ],
+    "geometry_rules": {
+      "preserve_canvas": true,
+      "preserve_content_bboxes": true,
+      "preserve_panel_bboxes": true,
+      "editable_pixels_only": true
+    }
+  },
+  "style_regions": [
+    {
+      "component_id": "column-left",
+      "component_kind": "Column",
+      "bbox": {
+        "x": 20.0,
+        "y": 145.0,
+        "width": 300.0,
+        "height": 696.0
+      },
+      "emphasis_role": "structural"
+    },
+    {
+      "component_id": "column-center",
+      "component_kind": "Column",
+      "bbox": {
+        "x": 330.0,
+        "y": 145.0,
+        "width": 520.0,
+        "height": 696.0
+      },
+      "emphasis_role": "structural"
+    },
+    {
+      "component_id": "column-right",
+      "component_kind": "Column",
+      "bbox": {
+        "x": 860.0,
+        "y": 145.0,
+        "width": 309.0,
+        "height": 696.0
+      },
+      "emphasis_role": "structural"
+    },
+    {
+      "component_id": "header",
+      "component_kind": "Header",
+      "bbox": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1189.0,
+        "height": 132.0
+      },
+      "emphasis_role": "structural"
+    },
+    {
+      "component_id": "poster-sec-001",
+      "component_kind": "MacroSection",
+      "bbox": {
+        "x": 28.0,
+        "y": 158.0,
+        "width": 284.0,
+        "height": 300.6444
+      },
+      "emphasis_role": "structural"
+    },
+    {
+      "component_id": "macro-header-poster-sec-001",
+      "component_kind": "MacroHeader",
+      "bbox": {
+        "x": 28.0,
+        "y": 158.0,
+        "width": 284.0,
+        "height": 27.9813
+      },
+      "emphasis_role": "structural"
+    },
+    {
+      "component_id": "poster-subsec-001",
+      "component_kind": "Subsection",
+      "bbox": {
+        "x": 28.0,
+        "y": 185.9813,
+        "width": 284.0,
+        "height": 103.0961
+      },
+      "emphasis_role": "neutral"
+    },
+    {
+      "component_id": "primitive-0001",
+      "component_kind": "Primitive",
+      "bbox": {
+        "x": 28.0,
+        "y": 208.6347,
+        "width": 284.0,
+        "height": 80.4427
+      },
+      "emphasis_role": "neutral"
+    },
+    {
+      "component_id": "poster-subsec-002",
+      "component_kind": "Subsection",
+      "bbox": {
+        "x": 28.0,
+        "y": 295.0774,
+        "width": 284.0,
+        "height": 92.1923
+      },
+      "emphasis_role": "neutral"
+    },
+    {
+      "component_id": "primitive-0002",
+      "component_kind": "Primitive",
+      "bbox": {
+        "x": 28.0,
+        "y": 317.7308,
+        "width": 284.0,
+        "height": 69.5389
+      },
+      "emphasis_role": "neutral"
+    },
+    {
+      "component_id": "comparison-item-primitive-0002-01",
+      "component_kind": "ComparisonItem",
+      "bbox": {
+        "x": 30.5,
+        "y": 320.2308,
+        "width": 137.5,
+        "height": 64.5389
+      },
+      "emphasis_role": "neutral"
+    },
+    {
+      "component_id": "comparison-item-primitive-0002-02",
+      "component_kind": "ComparisonItem",
+      "bbox": {
+        "x": 172.0,
+        "y": 320.2308,
+        "width": 137.5,
+        "height": 64.5389
+      },
+      "emphasis_role": "neutral"
+    },
+    {
+      "component_id": "poster-subsec-003",
+      "component_kind": "Subsection",
+      "bbox": {
+        "x": 28.0,
+        "y": 393.2697,
+        "width": 284.0,
+        "height": 65.3747
+      },
+      "emphasis_role": "neutral"
+    },
+    {
+      "component_id": "primitive-0003",
+      "component_kind": "Primitive",
+      "bbox": {
+        "x": 28.0,
+        "y": 415.9231,
+        "width": 284.0,
+        "height": 42.7213
+      },
+      "emphasis_role": "neutral"
+    },
+    {
+      "component_id": "poster-sec-004",
+      "component_kind": "MacroSection",
+      "bbox": {
+        "x": 28.0,
+        "y": 482.6444,
+        "width": 284.0,
+        "height": 327.1342
+      },
+      "emphasis_role": "structural"
+    },
+    {
+      "component_id": "macro-header-poster-sec-004",
+      "component_kind": "MacroHeader",
+      "bbox": {
+        "x": 28.0,
+        "y": 482.6444,
+        "width": 284.0,
+        "height": 27.9813
+      },
+      "emphasis_role": "structural"
+    },
+    {
+      "component_id": "poster-subsec-011",
+      "component_kind": "Subsection",
+      "bbox": {
+        "x": 28.0,
+        "y": 510.6257,
+        "width": 284.0,
+        "height": 128.8887
+      },
+      "emphasis_role": "neutral"
+    },
+    {
+      "component_id": "primitive-0011",
+      "component_kind": "Primitive",
+      "bbox": {
+        "x": 28.0,
+        "y": 533.2791,
+        "width": 284.0,
+        "height": 48.0653
+      },
+      "emphasis_role": "neutral"
+    },
+    {
+      "component_id": "visual-primitive-0011",
+      "component_kind": "Visual",
+      "bbox": {
+        "x": 30.5,
+        "y": 535.7791,
+        "width": 279.0,
+        "height": 43.0653
+      },
+      "emphasis_role": "neutral"
+    },
+    {
+      "component_id": "primitive-0019",
+      "component_kind": "Primitive",
+      "bbox": {
+        "x": 28.0,
+        "y": 585.3444,
+        "width": 284.0,
+        "height": 24.1224
+      },
+      "emphasis_role": "neutral"
+    },
+    {
+      "component_id": "primitive-0020",
+      "component_kind": "Primitive",
+      "bbox": {
+        "x": 28.0,
+        "y": 613.4668,
+        "width": 284.0,
+        "height": 26.0476
+      },
+      "emphasis_role": "neutral"
+    },
+    {
+      "component_id": "figure-bundle-tbl-0002-poster-subsec-011",
+      "component_kind": "FigureBundle",
+      "bbox": {
+        "x": 28.0,
+        "y": 533.2791,
+        "width": 284.0,
+        "height": 106.2353
+      },
+      "emphasis_role": "neutral"
+    },
+    {
+      "component_id": "poster-subsec-012",
+      "component_kind": "Subsection",
+      "bbox": {
+        "x": 28.0,
+        "y": 645.5144,
+        "width": 284.0,
+        "height": 77.1152
+      },
+      "emphasis_role": "neutral"
+    },
+    {
+      "component_id": "primitive-0012",
+      "component_kind": "Primitive",
+      "bbox": {
+        "x": 28.0,
+        "y": 668.1678,
+        "width": 284.0,
+        "height": 54.4618
+      },
+      "emphasis_role": "neutral"
+    },
+    {
+      "component_id": "poster-subsec-013",
+      "component_kind": "Subsection",
+      "bbox": {
+        "x": 28.0,
+        "y": 728.6296,
+        "width": 284.0,
+        "height": 81.149
+      },
+      "emphasis_role": "neutral"
+    },
+    {
+      "component_id": "primitive-0013",
+      "component_kind": "Primitive",
+      "bbox": {
+        "x": 28.0,
+        "y": 751.283,
+        "width": 284.0,
+        "height": 58.4956
+      },
+      "emphasis_role": "neutral"
+    },
+    {
+      "component_id": "poster-sec-002",
+      "component_kind": "MacroSection",
+      "bbox": {
+        "x": 338.0,
+        "y": 158.0,
+        "width": 504.0,
+        "height": 658.4249
+      },
+      "emphasis_role": "structural"
+    },
+    {
+      "component_id": "macro-header-poster-sec-002",
+      "component_kind": "MacroHeader",
+      "bbox": {
+        "x": 338.0,
+        "y": 158.0,
+        "width": 504.0,
+        "height": 23.9813
+      },
+      "emphasis_role": "structural"
+    },
+    {
+      "component_id": "poster-subsec-004",
+      "component_kind": "Subsection",
+      "bbox": {
+        "x": 338.0,
+        "y": 181.9813,
+        "width": 504.0,
+        "height": 67.8746
+      },
+      "emphasis_role": "neutral"
+    },
+    {
+      "component_id": "primitive-0004",
+      "component_kind": "Primitive",
+      "bbox": {
+        "x": 338.0,
+        "y": 204.6347,
+        "width": 504.0,
+        "height": 45.2212
+      },
+      "emphasis_role": "neutral"
+    },
+    {
+      "component_id": "poster-subsec-006",
+      "component_kind": "Subsection",
+      "bbox": {
+        "x": 338.0,
+        "y": 253.8559,
+        "width": 504.0,
+        "height": 53.6342
+      },
+      "emphasis_role": "neutral"
+    },
+    {
+      "component_id": "primitive-0006",
+      "component_kind": "Primitive",
+      "bbox": {
+        "x": 338.0,
+        "y": 276.5093,
+        "width": 504.0,
+        "height": 30.9808
+      },
+      "emphasis_role": "neutral"
+    },
+    {
+      "component_id": "poster-subsec-007",
+      "component_kind": "Subsection",
+      "bbox": {
+        "x": 338.0,
+        "y": 311.4901,
+        "width": 504.0,
+        "height": 504.9348
+      },
+      "emphasis_role": "neutral"
+    },
+    {
+      "component_id": "primitive-0007",
+      "component_kind": "Primitive",
+      "bbox": {
+        "x": 338.0,
+        "y": 334.1435,
+        "width": 504.0,
+        "height": 46.701
+      },
+      "emphasis_role": "neutral"
+    },
+    {
+      "component_id": "example-box-primitive-0007",
+      "component_kind": "ExampleBox",
+      "bbox": {
+        "x": 338.0,
+        "y": 334.1435,
+        "width": 504.0,
+        "height": 46.701
+      },
+      "emphasis_role": "neutral"
+    },
+    {
+      "component_id": "primitive-0015",
+      "component_kind": "Primitive",
+      "bbox": {
+        "x": 338.0,
+        "y": 384.8445,
+        "width": 504.0,
+        "height": 393.0954
+      },
+      "emphasis_role": "neutral"
+    },
+    {
+      "component_id": "visual-primitive-0015",
+      "component_kind": "Visual",
+      "bbox": {
+        "x": 340.5,
+        "y": 387.3445,
+        "width": 499.0,
+        "height": 388.0954
+      },
+      "emphasis_role": "hero"
+    },
+    {
+      "component_id": "primitive-0016",
+      "component_kind": "Primitive",
+      "bbox": {
+        "x": 338.0,
+        "y": 781.9399,
+        "width": 504.0,
+        "height": 14.0612
+      },
+      "emphasis_role": "neutral"
+    },
+    {
+      "component_id": "primitive-0017",
+      "component_kind": "Primitive",
+      "bbox": {
+        "x": 338.0,
+        "y": 800.0011,
+        "width": 504.0,
+        "height": 16.4238
+      },
+      "emphasis_role": "neutral"
+    },
+    {
+      "component_id": "figure-bundle-fig-0001-poster-subsec-007",
+      "component_kind": "FigureBundle",
+      "bbox": {
+        "x": 338.0,
+        "y": 384.8445,
+        "width": 504.0,
+        "height": 431.5804
+      },
+      "emphasis_role": "hero"
+    },
+    {
+      "component_id": "poster-sec-003",
+      "component_kind": "MacroSection",
+      "bbox": {
+        "x": 868.0,
+        "y": 158.0,
+        "width": 293.0,
+        "height": 467.6149
+      },
+      "emphasis_role": "structural"
+    },
+    {
+      "component_id": "macro-header-poster-sec-003",
+      "component_kind": "MacroHeader",
+      "bbox": {
+        "x": 868.0,
+        "y": 158.0,
+        "width": 293.0,
+        "height": 23.9813
+      },
+      "emphasis_role": "structural"
+    },
+    {
+      "component_id": "poster-subsec-008",
+      "component_kind": "Subsection",
+      "bbox": {
+        "x": 868.0,
+        "y": 181.9813,
+        "width": 293.0,
+        "height": 248.3684
+      },
+      "emphasis_role": "neutral"
+    },
+    {
+      "component_id": "primitive-0008",
+      "component_kind": "Primitive",
+      "bbox": {
+        "x": 868.0,
+        "y": 204.6347,
+        "width": 293.0,
+        "height": 197.5926
+      },
+      "emphasis_role": "neutral"
+    },
+    {
+      "component_id": "visual-primitive-0008",
+      "component_kind": "Visual",
+      "bbox": {
+        "x": 870.5,
+        "y": 207.1347,
+        "width": 288.0,
+        "height": 192.5926
+      },
+      "emphasis_role": "evidence"
+    },
+    {
+      "component_id": "primitive-0018",
+      "component_kind": "Primitive",
+      "bbox": {
+        "x": 868.0,
+        "y": 406.2273,
+        "width": 293.0,
+        "height": 24.1224
+      },
+      "emphasis_role": "neutral"
+    },
+    {
+      "component_id": "figure-bundle-tbl-0001-poster-subsec-008",
+      "component_kind": "FigureBundle",
+      "bbox": {
+        "x": 868.0,
+        "y": 204.6347,
+        "width": 293.0,
+        "height": 225.715
+      },
+      "emphasis_role": "evidence"
+    },
+    {
+      "component_id": "poster-subsec-009",
+      "component_kind": "Subsection",
+      "bbox": {
+        "x": 868.0,
+        "y": 434.3497,
+        "width": 293.0,
+        "height": 92.1923
+      },
+      "emphasis_role": "neutral"
+    },
+    {
+      "component_id": "primitive-0009",
+      "component_kind": "Primitive",
+      "bbox": {
+        "x": 868.0,
+        "y": 457.0031,
+        "width": 293.0,
+        "height": 69.5389
+      },
+      "emphasis_role": "neutral"
+    },
+    {
+      "component_id": "comparison-item-primitive-0009-01",
+      "component_kind": "ComparisonItem",
+      "bbox": {
+        "x": 870.5,
+        "y": 459.5031,
+        "width": 142.0,
+        "height": 64.5389
+      },
+      "emphasis_role": "neutral"
+    },
+    {
+      "component_id": "comparison-item-primitive-0009-02",
+      "component_kind": "ComparisonItem",
+      "bbox": {
+        "x": 1016.5,
+        "y": 459.5031,
+        "width": 142.0,
+        "height": 64.5389
+      },
+      "emphasis_role": "neutral"
+    },
+    {
+      "component_id": "poster-subsec-010",
+      "component_kind": "Subsection",
+      "bbox": {
+        "x": 868.0,
+        "y": 530.542,
+        "width": 293.0,
+        "height": 95.0729
+      },
+      "emphasis_role": "neutral"
+    },
+    {
+      "component_id": "primitive-0010",
+      "component_kind": "Primitive",
+      "bbox": {
+        "x": 868.0,
+        "y": 553.1954,
+        "width": 293.0,
+        "height": 72.4195
+      },
+      "emphasis_role": "evidence"
+    },
+    {
+      "component_id": "poster-subsec-005",
+      "component_kind": "Subsection",
+      "bbox": {
+        "x": 868.0,
+        "y": 645.6149,
+        "width": 293.0,
+        "height": 77.1152
+      },
+      "emphasis_role": "neutral"
+    },
+    {
+      "component_id": "primitive-0005",
+      "component_kind": "Primitive",
+      "bbox": {
+        "x": 868.0,
+        "y": 668.2683,
+        "width": 293.0,
+        "height": 54.4618
+      },
+      "emphasis_role": "neutral"
+    },
+    {
+      "component_id": "poster-subsec-014",
+      "component_kind": "Subsection",
+      "bbox": {
+        "x": 868.0,
+        "y": 742.7301,
+        "width": 293.0,
+        "height": 68.1987
+      },
+      "emphasis_role": "neutral"
+    },
+    {
+      "component_id": "primitive-0014",
+      "component_kind": "Primitive",
+      "bbox": {
+        "x": 868.0,
+        "y": 765.3835,
+        "width": 293.0,
+        "height": 45.5453
+      },
+      "emphasis_role": "evidence"
+    }
+  ],
+  "provider_selection": {
+    "requested_provider": "configured",
+    "resolved_provider_id": "paper2poster.local_conservative_style"
+  },
+  "phase_boundary": {
+    "design_reference_only": true,
+    "final_poster_eligible": false,
+    "module1_to_4_modified": false,
+    "mockup_interpreter_started": false,
+    "refinement_loop_started": false
+  }
+}

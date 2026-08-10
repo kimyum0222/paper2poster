@@ -1,0 +1,54 @@
+{
+  "artifact_type": "paper2poster.experimental.image_provider_result",
+  "schema_version": "1.0.0",
+  "profile": "visual_design_exploration_v0",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "variant": "conservative",
+  "status": "generated",
+  "provider": {
+    "id": "paper2poster.local_conservative_style",
+    "version": "1.0.0"
+  },
+  "model": {
+    "id": "paper2poster.procedural_academic_editorial",
+    "version": "1.0.0"
+  },
+  "request_sha256": "7405bc9942c2222181306170a0fe28424589706291e1065efce178516d61be88",
+  "raw_output": {
+    "path": "evaluation/svg-flow-visual-design-v0/react/conservative/provider_raw_background_conservative.png",
+    "sha256": "e71d5c5f4f4834e1f25b53a47cbf4ef5b0aefd1d4247cc27b9b7a85efde55401",
+    "width_px": 7022,
+    "height_px": 4967
+  },
+  "validated_output": {
+    "path": "evaluation/svg-flow-visual-design-v0/react/conservative/styled_background_conservative.png",
+    "sha256": "e71d5c5f4f4834e1f25b53a47cbf4ef5b0aefd1d4247cc27b9b7a85efde55401",
+    "width_px": 7022,
+    "height_px": 4967
+  },
+  "mask_enforcement": "native_hard_mask_verified",
+  "generation_metadata": {
+    "used_design_capabilities": [
+      "solid_fill",
+      "linear_gradient",
+      "rounded_rectangle",
+      "border",
+      "accent_line",
+      "divider",
+      "subtle_shadow",
+      "hero_background_emphasis"
+    ],
+    "content_safety_attestation": true,
+    "geometry_preservation_attestation": true,
+    "supports_hard_mask": true,
+    "deterministic_generation": true,
+    "generation_backend": "local_procedural"
+  },
+  "credentials_policy": {
+    "source": "none",
+    "persisted": false,
+    "logged": false
+  },
+  "warnings": [],
+  "errors": []
+}

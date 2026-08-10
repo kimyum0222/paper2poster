@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0.0",
+  "default_provider": "codex-image-tool",
+  "providers": {
+    "codex-image-tool": {
+      "provider_type": "generative_visual_design_provider",
+      "provider_id": "openai.codex.builtin_image_gen",
+      "provider_version": "1.0.0",
+      "model_id": "codex_builtin_image_generation",
+      "model_version": "host_managed",
+      "invocation_mode": "codex_builtin_tool"
+    },
+    "configured-command": {
+      "provider_type": "generative_visual_design_provider",
+      "provider_id": "paper2poster.configured_full_poster_generator",
+      "provider_version": "1.0.0",
+      "model_id": "configured-by-provider",
+      "model_version": "configured-by-provider",
+      "invocation_mode": "configured_command",
+      "command_environment_variable": "PAPER2POSTER_FULL_POSTER_IMAGE_COMMAND"
+    },
+    "local-conservative-v2": {
+      "provider_type": "deterministic_baseline",
+      "provider_id": "paper2poster.local_conservative_style_v2",
+      "provider_version": "2.0.0",
+      "model_id": "paper2poster.procedural_academic_editorial_v2",
+      "model_version": "2.0.0",
+      "invocation_mode": "local_procedural",
+      "eligible_for_full_mockup_generation": false
+    }
+  }
+}

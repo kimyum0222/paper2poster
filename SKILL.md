@@ -1,6 +1,6 @@
 ---
 name: paper2poster
-description: Parse research-paper PDFs into structured poster artifacts, calculate layout.json and text_layout.json geometry, render and validate template-aware poster.svg, rasterize PNG previews, and run a structured Visual Critic over a validated render. Use for paper extraction, poster planning, templates, typography, deterministic SVG rendering, asset embedding, bounds/overlap, render validation, preview export, or local Agent visual critique. Never call an external LLM/Vision API or let Module 5 edit poster artifacts.
+description: Parse research-paper PDFs into structured poster artifacts, calculate layout.json and text_layout.json geometry, render and validate template-aware poster.svg, rasterize PNG previews, run structured Visual Critic, and generate non-authoritative full-poster visual-design mockups. Use for paper extraction, poster planning, templates, typography, deterministic SVG rendering, asset embedding, bounds/overlap, render validation, preview export, visual critique, or provider-backed design exploration. Never let Module 5 edit poster artifacts; only an eligible Module 5 generative provider adapter may invoke image generation.
 ---
 
 # Paper2Poster
@@ -41,6 +41,12 @@ Module 5 V1 lets the Codex Agent inspect the validated local `preview.png` and
 author a structured visual critique. Its Python workflow only prepares,
 hash-locks, saves, and validates artifacts; it never performs visual reasoning
 or modifies the poster.
+Experimental Module 5 Visual Design Exploration V0 uses the accepted full
+high-resolution poster preview as the primary input to an eligible generative
+provider. It creates three non-authoritative full-poster design references and
+stops for human selection. Optional scaffold, mask, and exact-overlay tools are
+validation aids, not mandatory creative inputs. No mockup is a final poster or
+a scientific hash-chain member.
 
 ## Pipeline and routing
 
@@ -924,6 +930,58 @@ context, write a response conforming to the embedded Schema, then run
 single catalog recommendation separate. Cite only IDs in the component
 catalog. Do not assess scientific truth, invent content/assets, emit markup or
 coordinate patches, execute a route, or change any source artifact.
+
+For full-poster generative design exploration, validate the accepted ReAct
+bundle and prepare the request:
+
+```bash
+python -m module5.experimental.visual_design_exploration_v0.full_poster_visual_design \
+  prepare --provider codex-image-tool
+```
+
+The accepted high-resolution preview is the primary visual input. Include its
+paper type, narrative summary, hierarchy, hero/evidence roles, and the closed
+design capability catalog. Generate exactly `refined_academic`,
+`editorial_scientific`, and `modern_conference` through a provider whose type is
+`generative_visual_design_provider`. If that provider is unavailable, emit
+`provider_unavailable`, publish no mockups, and stop. Never fall back to a local
+procedural provider.
+
+When `codex-image-tool` is selected, the Agent must read the validated request,
+invoke the built-in image-generation tool once per listed variant with the
+same `primary_visual_input`, then import the three returned PNGs:
+
+```bash
+python -m module5.experimental.visual_design_exploration_v0.full_poster_visual_design \
+  import-codex-results \
+  --refined-academic <generated-png> \
+  --editorial-scientific <generated-png> \
+  --modern-conference <generated-png>
+```
+
+Do not claim `generated` before the import command passes the closed provider
+result and mockup validation Schemas. The Python CLI deliberately cannot call
+the host-owned built-in image tool itself.
+
+The configured command adapter may run through Python:
+
+```bash
+python -m module5.experimental.visual_design_exploration_v0.full_poster_visual_design \
+  generate --provider configured-command
+```
+
+Treat all generated words, authors, numbers, figures, and tables as disposable
+visual texture: do not OCR, copy, or use them as scientific inputs. On success,
+validate three distinct PNGs, mark them as design references, write the human
+selection handoff, and stop. Mockup Interpreter may run only after explicit
+human selection; it may propose finite Module 3/4 contract actions, never SVG
+patches. Module 4 remains the only path to a deterministic final SVG.
+
+The legacy `paper2poster.local_conservative_style_v2` adapter is
+`provider_type: deterministic_baseline`. Neutral bases, protected/editable
+masks, and exact overlays remain optional content-lock preview and validation
+tools, not the creative main path. A deterministic baseline must never be
+reported as completed generative design.
 
 Read `README.md` for installation, all CLI commands, output contracts,
 limitations, and the backend extension interface.

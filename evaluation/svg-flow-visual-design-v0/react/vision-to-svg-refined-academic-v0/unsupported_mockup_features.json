@@ -1,0 +1,28 @@
+{
+  "artifact_type": "paper2poster.experimental.unsupported_mockup_features",
+  "schema_version": "0.1.0",
+  "profile": "vision_to_svg_refined_academic_v0",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "features": [
+    {
+      "feature_id": "mockup_scientific_table_redraw",
+      "reason": "Mockup table pixels are non-authoritative visual texture.",
+      "disposition": "use poster_assets.flow.json table assets only"
+    },
+    {
+      "feature_id": "mockup_body_text_or_numbers",
+      "reason": "OCR or copying generated mockup text is prohibited.",
+      "disposition": "use flow_text_layout.json text only"
+    },
+    {
+      "feature_id": "full_poster_png_background",
+      "reason": "The selected PNG may not be embedded as the poster body.",
+      "disposition": "vector style layer only"
+    },
+    {
+      "feature_id": "unrestricted_bitmap_icon_crops",
+      "reason": "Crops could contain generated text or background.",
+      "disposition": "registered SVG primitive icon system"
+    }
+  ]
+}

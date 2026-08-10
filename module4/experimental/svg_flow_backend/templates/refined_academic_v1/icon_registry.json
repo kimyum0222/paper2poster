@@ -1,0 +1,118 @@
+{
+  "artifact_type": "paper2poster.experimental.refined_academic_v1.icon_registry",
+  "schema_version": "0.1.0",
+  "profile": "vision_to_template_refined_academic_v1",
+  "template_id": "refined_academic_v1",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "content_boundary": {
+    "icons_are_semantic_role_markers": true,
+    "mockup_icon_bitmap_crops_allowed": false,
+    "mockup_ocr_used": false
+  },
+  "icons": [
+    {
+      "icon_id": "ra-v1-icon-idea",
+      "semantic_role": "Background / idea",
+      "implementation": "registered_svg_primitives",
+      "allowed_svg_elements": [
+        "circle",
+        "line",
+        "path"
+      ],
+      "stroke_linecap": "round",
+      "stroke_linejoin": "round"
+    },
+    {
+      "icon_id": "ra-v1-icon-gear",
+      "semantic_role": "Method / gear",
+      "implementation": "registered_svg_primitives",
+      "allowed_svg_elements": [
+        "circle",
+        "line"
+      ],
+      "stroke_linecap": "round",
+      "stroke_linejoin": "round"
+    },
+    {
+      "icon_id": "ra-v1-icon-flask",
+      "semantic_role": "Experiment / flask",
+      "implementation": "registered_svg_primitives",
+      "allowed_svg_elements": [
+        "path",
+        "line",
+        "circle"
+      ],
+      "stroke_linecap": "round",
+      "stroke_linejoin": "round"
+    },
+    {
+      "icon_id": "ra-v1-icon-discussion",
+      "semantic_role": "Discussion",
+      "implementation": "registered_svg_primitives",
+      "allowed_svg_elements": [
+        "circle",
+        "path",
+        "line"
+      ],
+      "stroke_linecap": "round",
+      "stroke_linejoin": "round"
+    },
+    {
+      "icon_id": "ra-v1-icon-comparison",
+      "semantic_role": "Baseline comparison",
+      "implementation": "registered_svg_primitives",
+      "allowed_svg_elements": [
+        "rect",
+        "line"
+      ],
+      "stroke_linecap": "round",
+      "stroke_linejoin": "round"
+    },
+    {
+      "icon_id": "ra-v1-icon-evidence",
+      "semantic_role": "Evidence",
+      "implementation": "registered_svg_primitives",
+      "allowed_svg_elements": [
+        "rect",
+        "line",
+        "circle"
+      ],
+      "stroke_linecap": "round",
+      "stroke_linejoin": "round"
+    },
+    {
+      "icon_id": "ra-v1-icon-human-correction",
+      "semantic_role": "Human correction",
+      "implementation": "registered_svg_primitives",
+      "allowed_svg_elements": [
+        "circle",
+        "line",
+        "path"
+      ],
+      "stroke_linecap": "round",
+      "stroke_linejoin": "round"
+    },
+    {
+      "icon_id": "ra-v1-icon-limitation",
+      "semantic_role": "Limitation",
+      "implementation": "registered_svg_primitives",
+      "allowed_svg_elements": [
+        "polygon",
+        "line"
+      ],
+      "stroke_linecap": "round",
+      "stroke_linejoin": "round"
+    },
+    {
+      "icon_id": "ra-v1-icon-takeaway",
+      "semantic_role": "Takeaway",
+      "implementation": "registered_svg_primitives",
+      "allowed_svg_elements": [
+        "polygon",
+        "line"
+      ],
+      "stroke_linecap": "round",
+      "stroke_linejoin": "round"
+    }
+  ]
+}

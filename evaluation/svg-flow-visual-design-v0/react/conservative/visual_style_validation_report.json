@@ -1,0 +1,65 @@
+{
+  "artifact_type": "paper2poster.experimental.visual_style_validation_report",
+  "schema_version": "1.0.0",
+  "profile": "visual_design_exploration_v0",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "variant": "conservative",
+  "status": "generated",
+  "valid": true,
+  "source_bundle_sha256": "497588477eef8b9957246b7cf11274fabb1770cc45dac39729f84c2db4a3e902",
+  "visual_style_request_sha256": "7405bc9942c2222181306170a0fe28424589706291e1065efce178516d61be88",
+  "image_provider_result_sha256": "c781fb694a374acef95d83b73a4c1a89e6a1de3d1b603e1366d833eafe305068",
+  "composition_manifest_sha256": "97c9839725418bb3f7ca65eecfe587351832ecca0d1788517915ac786a8b84ec",
+  "checks": {
+    "source_bundle_hash_verified": true,
+    "module4_validation_passed": true,
+    "prepared_layer_hashes_verified": true,
+    "request_schema_valid": true,
+    "provider_generated": true,
+    "provider_content_safety_attested": true,
+    "provider_geometry_preservation_attested": true,
+    "provider_capabilities_allowlisted": true,
+    "png_signature_and_dimensions_valid": true,
+    "fake_scaffold_rejected": true,
+    "hard_mask_enforced": true,
+    "protected_style_pixels_restored": true,
+    "exact_content_overlay_unchanged": true,
+    "all_protected_pixels_from_formal_artifact": true,
+    "all_scientific_asset_regions_exact": true,
+    "deterministic_composition": true,
+    "credentials_not_persisted_or_logged": true,
+    "content_locked_mockup_is_design_reference_only": true,
+    "final_svg_unchanged": true
+  },
+  "scientific_asset_region_checks": [
+    {
+      "source_id": "fig-0001",
+      "reference_region_sha256": "5d1b5b1bb57d364268a0fe554882192130e37169c45cd0f3b5a72dc5b3efc5cc",
+      "mockup_region_sha256": "5d1b5b1bb57d364268a0fe554882192130e37169c45cd0f3b5a72dc5b3efc5cc",
+      "exact": true
+    },
+    {
+      "source_id": "tbl-0001",
+      "reference_region_sha256": "5238a4e43db2cd5077c467eec23910b9a521ea40bb41034da76e8cf086315d27",
+      "mockup_region_sha256": "5238a4e43db2cd5077c467eec23910b9a521ea40bb41034da76e8cf086315d27",
+      "exact": true
+    },
+    {
+      "source_id": "tbl-0002",
+      "reference_region_sha256": "0e9cbc83bf59cbde17a39b770b7d6d8e9289d1e778da6a5b9727e041e510ccf0",
+      "mockup_region_sha256": "0e9cbc83bf59cbde17a39b770b7d6d8e9289d1e778da6a5b9727e041e510ccf0",
+      "exact": true
+    }
+  ],
+  "warnings": [],
+  "errors": [],
+  "phase_boundary": {
+    "design_reference_only": true,
+    "final_poster_eligible": false,
+    "scientific_content_hash_chain_member": false,
+    "final_svg_modified": false,
+    "mockup_interpreter_started": false,
+    "revision_plan_started": false,
+    "refinement_loop_started": false
+  }
+}

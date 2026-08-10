@@ -1,0 +1,14 @@
+{
+  "artifact_type": "paper2poster.experimental.raster_decorations",
+  "schema_version": "0.1.0",
+  "profile": "vision_to_svg_refined_academic_v0",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "assets": [],
+  "policy": {
+    "pure_decoration_only": true,
+    "transparent_png_only": true,
+    "text_containing_crop_rejected": true,
+    "protected_overlap_rejected": true,
+    "full_mockup_embedding_rejected": true
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "artifact_type": "paper2poster.experimental.full_poster_visual_design_request",
+  "schema_version": "1.0.0",
+  "profile": "visual_design_exploration_v0",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "source_bundle_sha256": "497588477eef8b9957246b7cf11274fabb1770cc45dac39729f84c2db4a3e902",
+  "primary_visual_input": {
+    "path": "evaluation/svg-flow-hierarchical-v1/react/slot-capacity-v2-phase4b/poster_flow_preview_highres.png",
+    "sha256": "b5fd41768508d7d085d8452c7e72793269599e872359f4ec1395d55a9d8d71d0",
+    "width_px": 7022,
+    "height_px": 4967,
+    "aspect_ratio": 1.4137306221
+  },
+  "context": {
+    "paper_type": "agent_method_interactive_reasoning_system",
+    "story_archetype": "problem_solution",
+    "narrative_summary": "ReAct interleaves reasoning, actions, and observations so language-model agents can plan, gather feedback, and revise a visible trajectory; evaluated results show gains while retaining identifiable reasoning and search failures.",
+    "template_id": "central_hero_v2",
+    "visual_hierarchy": {
+      "macro_section_count": 4,
+      "macro_sections": [
+        {
+          "display_title": "Background",
+          "subsection_titles": [
+            "At a Glance",
+            "Why Existing Approaches Fail",
+            "Core Challenge"
+          ]
+        },
+        {
+          "display_title": "Method",
+          "subsection_titles": [
+            "Reason–Act–Observe",
+            "Interaction Loop",
+            "Why Interleaving Helps",
+            "ReAct Trajectory"
+          ]
+        },
+        {
+          "display_title": "Experiments & Results",
+          "subsection_titles": [
+            "Knowledge Tasks",
+            "Baseline Comparison",
+            "What Evidence Shows"
+          ]
+        },
+        {
+          "display_title": "Discussion",
+          "subsection_titles": [
+            "Failure Modes",
+            "Human Correction",
+            "Scope & Limitations",
+            "Takeaway"
+          ]
+        }
+      ],
+      "hierarchy_levels": [
+        "poster_title",
+        "authors",
+        "macro_section",
+        "subsection",
+        "primitive"
+      ],
+      "reading_direction": "left_to_right",
+      "central_hero_required": true
+    },
+    "hero_and_evidence_roles": {
+      "hero": [
+        {
+          "fragment_id": "fragment-poster-sec-002-hero-method-hero-slot",
+          "section_id": "poster-sec-002",
+          "visual_source_ids": [
+            "fig-0001"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "fragment_id": "fragment-poster-sec-003-evidence-evidence-interpretation-slot",
+          "section_id": "poster-sec-003",
+          "visual_source_ids": [
+            "tbl-0001"
+          ]
+        }
+      ]
+    }
+  },
+  "design_capabilities": {
+    "path": "evaluation/svg-flow-visual-design-v0/react/generative-mockups-v1/design_capabilities.json",
+    "sha256": "1e638136765c0a898eb8742c708e6217d83d041618c636536d8482b3312fad8e"
+  },
+  "provider": {
+    "requested_name": "codex-image-tool",
+    "provider_type": "generative_visual_design_provider",
+    "provider_id": "openai.codex.builtin_image_gen",
+    "provider_version": "1.0.0",
+    "model_id": "codex_builtin_image_generation",
+    "model_version": "host_managed",
+    "invocation_mode": "codex_builtin_tool"
+  },
+  "variants": [
+    {
+      "variant": "refined_academic",
+      "design_direction": [
+        "restrained scholarly blue palette",
+        "precise typographic hierarchy",
+        "calm white-space rhythm",
+        "subtle surfaces and rules",
+        "central method emphasis"
+      ],
+      "prompt": "Use case: productivity-visual\nAsset type: full academic conference poster visual-design mockup\nPrimary request: Redesign the complete supplied poster preview as a coherent visual mockup for an Agent / method / interactive reasoning system paper.\nReference role: The supplied high-resolution poster preview is the primary visual and density reference. Preserve its A0 landscape intent, broad left-to-right reading flow, section coverage, and central method-figure prominence, but explore a materially new visual design.\nStory context: ReAct interleaves reasoning, actions, and observations so language-model agents can plan, gather feedback, and revise a visible trajectory; evaluated results show gains while retaining identifiable reasoning and search failures.\nContent policy: This is a design reference, not a scientific source. Text, numbers, authors, citations, and figure internals do not need to be correct. Do not spend effort reproducing readable copy or scientifically accurate figures. Use the reference only to understand density, hierarchy, and content roles.\nDesign goals: strong academic hierarchy, clear reading path, intentional whitespace, prominent central method story, visible evidence/results, coherent comparison and takeaway treatments, and fewer repetitive dashboard-like boxes.\nConstraints: full-poster composition; no photographic scene; no 3D poster mockup in a room; no hands, walls, frames, or perspective distortion; no watermark; no unrelated illustrations; no corporate dashboard aesthetic. Keep the output flat and front-facing so its visual ideas can later be interpreted into SVG contracts.\nDesign direction: restrained scholarly blue palette; precise typographic hierarchy; calm white-space rhythm; subtle surfaces and rules; central method emphasis.\n"
+    },
+    {
+      "variant": "editorial_scientific",
+      "design_direction": [
+        "scientific magazine editorial rhythm",
+        "asymmetric but legible emphasis",
+        "strong section pacing",
+        "selective color fields",
+        "evidence-led visual storytelling"
+      ],
+      "prompt": "Use case: productivity-visual\nAsset type: full academic conference poster visual-design mockup\nPrimary request: Redesign the complete supplied poster preview as a coherent visual mockup for an Agent / method / interactive reasoning system paper.\nReference role: The supplied high-resolution poster preview is the primary visual and density reference. Preserve its A0 landscape intent, broad left-to-right reading flow, section coverage, and central method-figure prominence, but explore a materially new visual design.\nStory context: ReAct interleaves reasoning, actions, and observations so language-model agents can plan, gather feedback, and revise a visible trajectory; evaluated results show gains while retaining identifiable reasoning and search failures.\nContent policy: This is a design reference, not a scientific source. Text, numbers, authors, citations, and figure internals do not need to be correct. Do not spend effort reproducing readable copy or scientifically accurate figures. Use the reference only to understand density, hierarchy, and content roles.\nDesign goals: strong academic hierarchy, clear reading path, intentional whitespace, prominent central method story, visible evidence/results, coherent comparison and takeaway treatments, and fewer repetitive dashboard-like boxes.\nConstraints: full-poster composition; no photographic scene; no 3D poster mockup in a room; no hands, walls, frames, or perspective distortion; no watermark; no unrelated illustrations; no corporate dashboard aesthetic. Keep the output flat and front-facing so its visual ideas can later be interpreted into SVG contracts.\nDesign direction: scientific magazine editorial rhythm; asymmetric but legible emphasis; strong section pacing; selective color fields; evidence-led visual storytelling.\n"
+    },
+    {
+      "variant": "modern_conference",
+      "design_direction": [
+        "contemporary conference identity",
+        "confident blue-to-cyan accent system",
+        "bold hero framing",
+        "clean modular grouping without dashboard repetition",
+        "subtle geometric navigation cues"
+      ],
+      "prompt": "Use case: productivity-visual\nAsset type: full academic conference poster visual-design mockup\nPrimary request: Redesign the complete supplied poster preview as a coherent visual mockup for an Agent / method / interactive reasoning system paper.\nReference role: The supplied high-resolution poster preview is the primary visual and density reference. Preserve its A0 landscape intent, broad left-to-right reading flow, section coverage, and central method-figure prominence, but explore a materially new visual design.\nStory context: ReAct interleaves reasoning, actions, and observations so language-model agents can plan, gather feedback, and revise a visible trajectory; evaluated results show gains while retaining identifiable reasoning and search failures.\nContent policy: This is a design reference, not a scientific source. Text, numbers, authors, citations, and figure internals do not need to be correct. Do not spend effort reproducing readable copy or scientifically accurate figures. Use the reference only to understand density, hierarchy, and content roles.\nDesign goals: strong academic hierarchy, clear reading path, intentional whitespace, prominent central method story, visible evidence/results, coherent comparison and takeaway treatments, and fewer repetitive dashboard-like boxes.\nConstraints: full-poster composition; no photographic scene; no 3D poster mockup in a room; no hands, walls, frames, or perspective distortion; no watermark; no unrelated illustrations; no corporate dashboard aesthetic. Keep the output flat and front-facing so its visual ideas can later be interpreted into SVG contracts.\nDesign direction: contemporary conference identity; confident blue-to-cyan accent system; bold hero framing; clean modular grouping without dashboard repetition; subtle geometric navigation cues.\n"
+    }
+  ],
+  "content_boundary": {
+    "text_accuracy_required": false,
+    "figure_accuracy_required": false,
+    "ocr_mockup": false,
+    "copy_mockup_content": false,
+    "mockup_is_content_source": false
+  },
+  "workflow_boundary": {
+    "human_selection_required": true,
+    "mockup_interpreter_started": false,
+    "revision_plan_started": false,
+    "final_svg_modified": false,
+    "refinement_loop_started": false
+  }
+}

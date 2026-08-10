@@ -1,0 +1,139 @@
+{
+  "artifact_type": "paper2poster.experimental.supported_mockup_features",
+  "schema_version": "0.1.0",
+  "profile": "vision_to_svg_refined_academic_v0",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "features": [
+    {
+      "feature_id": "header_gradient",
+      "status": "implemented",
+      "component_ids": [
+        "vts-header-background"
+      ]
+    },
+    {
+      "feature_id": "angled_header_accents",
+      "status": "implemented",
+      "component_ids": [
+        "vts-header-accent-left",
+        "vts-header-accent-right"
+      ]
+    },
+    {
+      "feature_id": "dot_line_geometric_motifs",
+      "status": "implemented",
+      "component_ids": [
+        "vts-background-dot-motif"
+      ]
+    },
+    {
+      "feature_id": "rounded_panels",
+      "status": "implemented",
+      "component_ids": [
+        "vts-column-panel-column-center",
+        "vts-column-panel-column-left",
+        "vts-column-panel-column-right",
+        "vts-slot-panel-evidence-interpretation-slot",
+        "vts-slot-panel-implication-slot",
+        "vts-slot-panel-limitation-slot",
+        "vts-slot-panel-method-hero-slot",
+        "vts-slot-panel-overview-slot",
+        "vts-slot-panel-takeaway-slot"
+      ]
+    },
+    {
+      "feature_id": "macro_header_bars",
+      "status": "implemented",
+      "component_ids": [
+        "vts-macro-header-bar-poster-sec-001",
+        "vts-macro-header-bar-poster-sec-002",
+        "vts-macro-header-bar-poster-sec-003",
+        "vts-macro-header-bar-poster-sec-004"
+      ]
+    },
+    {
+      "feature_id": "accent_rules",
+      "status": "implemented",
+      "component_ids": [
+        "vts-accent-rule-evidence-interpretation-slot",
+        "vts-accent-rule-implication-slot",
+        "vts-accent-rule-limitation-slot",
+        "vts-accent-rule-method-hero-slot",
+        "vts-accent-rule-overview-slot",
+        "vts-accent-rule-takeaway-slot"
+      ]
+    },
+    {
+      "feature_id": "subtle_shadows",
+      "status": "implemented",
+      "component_ids": [
+        "vts-column-panel-column-center",
+        "vts-column-panel-column-left",
+        "vts-column-panel-column-right",
+        "vts-slot-panel-evidence-interpretation-slot",
+        "vts-slot-panel-implication-slot",
+        "vts-slot-panel-limitation-slot",
+        "vts-slot-panel-method-hero-slot",
+        "vts-slot-panel-overview-slot",
+        "vts-slot-panel-takeaway-slot"
+      ]
+    },
+    {
+      "feature_id": "callout_surfaces",
+      "status": "implemented",
+      "component_ids": [
+        "vts-slot-panel-evidence-interpretation-slot",
+        "vts-slot-panel-implication-slot",
+        "vts-slot-panel-limitation-slot",
+        "vts-slot-panel-method-hero-slot",
+        "vts-slot-panel-overview-slot",
+        "vts-slot-panel-takeaway-slot"
+      ]
+    },
+    {
+      "feature_id": "circular_number_badge_surfaces",
+      "status": "implemented",
+      "component_ids": [
+        "vts-badge-surface-poster-sec-001",
+        "vts-badge-surface-poster-sec-002",
+        "vts-badge-surface-poster-sec-003",
+        "vts-badge-surface-poster-sec-004"
+      ]
+    },
+    {
+      "feature_id": "registered_section_icons",
+      "status": "implemented",
+      "component_ids": [
+        "vts-icon-comparison-comparison-item-primitive-0002-01",
+        "vts-icon-comparison-comparison-item-primitive-0002-02",
+        "vts-icon-comparison-comparison-item-primitive-0009-01",
+        "vts-icon-comparison-comparison-item-primitive-0009-02",
+        "vts-icon-discussion-poster-sec-004",
+        "vts-icon-evidence-poster-subsec-008",
+        "vts-icon-flask-poster-sec-003",
+        "vts-icon-gear-poster-sec-002",
+        "vts-icon-human-correction-poster-subsec-012",
+        "vts-icon-idea-poster-sec-001",
+        "vts-icon-limitation-poster-subsec-013",
+        "vts-icon-takeaway-poster-subsec-014"
+      ]
+    },
+    {
+      "feature_id": "hero_frame_emphasis",
+      "status": "implemented",
+      "component_ids": [
+        "vts-visual-frame-visual-primitive-0015"
+      ]
+    },
+    {
+      "feature_id": "comparison_cell_styling",
+      "status": "implemented",
+      "component_ids": [
+        "vts-comparison-cell-comparison-item-primitive-0002-01",
+        "vts-comparison-cell-comparison-item-primitive-0002-02",
+        "vts-comparison-cell-comparison-item-primitive-0009-01",
+        "vts-comparison-cell-comparison-item-primitive-0009-02"
+      ]
+    }
+  ]
+}

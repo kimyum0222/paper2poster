@@ -1,0 +1,846 @@
+{
+  "artifact_type": "paper2poster.experimental.visual_style_effectiveness_report",
+  "schema_version": "2.0.0",
+  "profile": "visual_design_exploration_v0",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "status": "generated",
+  "source_bundle_sha256": "497588477eef8b9957246b7cf11274fabb1770cc45dac39729f84c2db4a3e902",
+  "policy": {
+    "role": "visual_style_effectiveness_policy",
+    "path": "module5/experimental/visual_design_exploration_v0/visual_style_effectiveness_policy.json",
+    "sha256": "3f7939e60ceec8f61baa6ad5e8ec745312ddebfb8f4a3f07327d7ae3e8db32a5"
+  },
+  "v1_diagnosis": {
+    "files": [
+      {
+        "role": "v1_style_base",
+        "path": "evaluation/svg-flow-visual-design-v0/react/content-locked-mockups/style_base.png",
+        "sha256": "73bc194129609b4b91cf13b1dc177857ca6edbabbd15108395adcbde1d0f30ee"
+      },
+      {
+        "role": "v1_styled_background",
+        "path": "evaluation/svg-flow-visual-design-v0/react/conservative/styled_background_conservative.png",
+        "sha256": "e71d5c5f4f4834e1f25b53a47cbf4ef5b0aefd1d4247cc27b9b7a85efde55401"
+      },
+      {
+        "role": "v1_content_locked_mockup",
+        "path": "evaluation/svg-flow-visual-design-v0/react/conservative/conservative_content_locked_mockup.png",
+        "sha256": "bf6ddbc44df0ee868bb279d12f8060067d4aab75f689a9e5990f0d6cfc4bcd49"
+      },
+      {
+        "role": "content_locked_reference",
+        "path": "evaluation/svg-flow-visual-design-v0/react/content-locked-mockups/content_locked_reference.png",
+        "sha256": "b5fd41768508d7d085d8452c7e72793269599e872359f4ec1395d55a9d8d71d0"
+      },
+      {
+        "role": "v1_editable_mask",
+        "path": "evaluation/svg-flow-visual-design-v0/react/content-locked-mockups/editable_style_mask.png",
+        "sha256": "78122d873cca64e5ed74b1223e67170a86361af072c5ee432aa4d64ede7a771a"
+      },
+      {
+        "role": "v1_protected_mask",
+        "path": "evaluation/svg-flow-visual-design-v0/react/content-locked-mockups/protected_content_mask.png",
+        "sha256": "29bbb2d561cc8204879c7f129afd3206ac4c6d4445f705d94c894ce26495e48a"
+      }
+    ],
+    "comparisons": [
+      {
+        "comparison_id": "v1_style_base_to_styled",
+        "first": {
+          "role": "first",
+          "path": "evaluation/svg-flow-visual-design-v0/react/content-locked-mockups/style_base.png",
+          "sha256": "73bc194129609b4b91cf13b1dc177857ca6edbabbd15108395adcbde1d0f30ee"
+        },
+        "second": {
+          "role": "second",
+          "path": "evaluation/svg-flow-visual-design-v0/react/conservative/styled_background_conservative.png",
+          "sha256": "e71d5c5f4f4834e1f25b53a47cbf4ef5b0aefd1d4247cc27b9b7a85efde55401"
+        },
+        "whole_canvas": {
+          "byte_identical": false,
+          "changed_pixel_ratio": 0.101267081,
+          "significant_changed_pixel_ratio": 0.0529342421,
+          "mean_absolute_difference": 3.360515,
+          "maximum_pixel_difference": 219,
+          "difference_bbox_px": {
+            "x": 0,
+            "y": 0,
+            "width": 7022,
+            "height": 4967
+          }
+        },
+        "editable_region": {
+          "byte_identical": false,
+          "changed_pixel_ratio": 0.3954165317,
+          "significant_changed_pixel_ratio": 0.2066917917,
+          "mean_absolute_difference": 13.12177,
+          "maximum_pixel_difference": 219,
+          "difference_bbox_px": {
+            "x": 0,
+            "y": 0,
+            "width": 7022,
+            "height": 4967
+          }
+        },
+        "protected_region": {
+          "byte_identical": true,
+          "changed_pixel_ratio": 0.0,
+          "significant_changed_pixel_ratio": 0.0,
+          "mean_absolute_difference": 0.0,
+          "maximum_pixel_difference": 0,
+          "difference_bbox_px": null
+        }
+      },
+      {
+        "comparison_id": "original_reference_to_v1_mockup",
+        "first": {
+          "role": "first",
+          "path": "evaluation/svg-flow-visual-design-v0/react/content-locked-mockups/content_locked_reference.png",
+          "sha256": "b5fd41768508d7d085d8452c7e72793269599e872359f4ec1395d55a9d8d71d0"
+        },
+        "second": {
+          "role": "second",
+          "path": "evaluation/svg-flow-visual-design-v0/react/conservative/conservative_content_locked_mockup.png",
+          "sha256": "bf6ddbc44df0ee868bb279d12f8060067d4aab75f689a9e5990f0d6cfc4bcd49"
+        },
+        "whole_canvas": {
+          "byte_identical": false,
+          "changed_pixel_ratio": 0.101267081,
+          "significant_changed_pixel_ratio": 0.0529342421,
+          "mean_absolute_difference": 3.360515,
+          "maximum_pixel_difference": 219,
+          "difference_bbox_px": {
+            "x": 0,
+            "y": 0,
+            "width": 7022,
+            "height": 4967
+          }
+        },
+        "editable_region": {
+          "byte_identical": false,
+          "changed_pixel_ratio": 0.3954165317,
+          "significant_changed_pixel_ratio": 0.2066917917,
+          "mean_absolute_difference": 13.12177,
+          "maximum_pixel_difference": 219,
+          "difference_bbox_px": {
+            "x": 0,
+            "y": 0,
+            "width": 7022,
+            "height": 4967
+          }
+        },
+        "protected_region": {
+          "byte_identical": true,
+          "changed_pixel_ratio": 0.0,
+          "significant_changed_pixel_ratio": 0.0,
+          "mean_absolute_difference": 0.0,
+          "maximum_pixel_difference": 0,
+          "difference_bbox_px": null
+        }
+      }
+    ],
+    "major_region_stats": [
+      {
+        "region_id": "global_header",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 7022,
+          "height": 780
+        },
+        "stats": {
+          "byte_identical": false,
+          "changed_pixel_ratio": 0.008974359,
+          "significant_changed_pixel_ratio": 0.0076923077,
+          "mean_absolute_difference": 0.250855,
+          "maximum_pixel_difference": 37,
+          "difference_bbox_px": {
+            "x": 0,
+            "y": 0,
+            "width": 7022,
+            "height": 780
+          }
+        },
+        "passes_region_threshold": false
+      },
+      {
+        "region_id": "left_column",
+        "bbox": {
+          "x": 118,
+          "y": 856,
+          "width": 1772,
+          "height": 4111
+        },
+        "stats": {
+          "byte_identical": false,
+          "changed_pixel_ratio": 0.0380919331,
+          "significant_changed_pixel_ratio": 0.0380853439,
+          "mean_absolute_difference": 3.308207,
+          "maximum_pixel_difference": 219,
+          "difference_bbox_px": {
+            "x": 118,
+            "y": 856,
+            "width": 1772,
+            "height": 4111
+          }
+        },
+        "passes_region_threshold": false
+      },
+      {
+        "region_id": "center_hero_panel",
+        "bbox": {
+          "x": 1948,
+          "y": 856,
+          "width": 3072,
+          "height": 4111
+        },
+        "stats": {
+          "byte_identical": false,
+          "changed_pixel_ratio": 0.054204326,
+          "significant_changed_pixel_ratio": 0.0542020297,
+          "mean_absolute_difference": 2.664491,
+          "maximum_pixel_difference": 219,
+          "difference_bbox_px": {
+            "x": 1948,
+            "y": 856,
+            "width": 3072,
+            "height": 4111
+          }
+        },
+        "passes_region_threshold": true
+      },
+      {
+        "region_id": "right_column",
+        "bbox": {
+          "x": 5078,
+          "y": 856,
+          "width": 1826,
+          "height": 4111
+        },
+        "stats": {
+          "byte_identical": false,
+          "changed_pixel_ratio": 0.0776450487,
+          "significant_changed_pixel_ratio": 0.0776361233,
+          "mean_absolute_difference": 4.28073,
+          "maximum_pixel_difference": 219,
+          "difference_bbox_px": {
+            "x": 5078,
+            "y": 856,
+            "width": 1826,
+            "height": 4111
+          }
+        },
+        "passes_region_threshold": true
+      },
+      {
+        "region_id": "macro_header_bars",
+        "bbox": {
+          "x": 165,
+          "y": 933,
+          "width": 6692,
+          "height": 2083
+        },
+        "stats": {
+          "byte_identical": false,
+          "changed_pixel_ratio": 0.0225752918,
+          "significant_changed_pixel_ratio": 0.0225516305,
+          "mean_absolute_difference": 1.013619,
+          "maximum_pixel_difference": 219,
+          "difference_bbox_px": {
+            "x": 165,
+            "y": 933,
+            "width": 6692,
+            "height": 2083
+          }
+        },
+        "passes_region_threshold": false
+      },
+      {
+        "region_id": "panel_surfaces",
+        "bbox": {
+          "x": 165,
+          "y": 933,
+          "width": 6692,
+          "height": 3889
+        },
+        "stats": {
+          "byte_identical": false,
+          "changed_pixel_ratio": 0.0305067111,
+          "significant_changed_pixel_ratio": 0.0305050283,
+          "mean_absolute_difference": 1.224657,
+          "maximum_pixel_difference": 219,
+          "difference_bbox_px": {
+            "x": 165,
+            "y": 933,
+            "width": 6692,
+            "height": 3889
+          }
+        },
+        "passes_region_threshold": false
+      },
+      {
+        "region_id": "gutters_margins",
+        "bbox": {
+          "x": 0,
+          "y": 779,
+          "width": 7022,
+          "height": 4188
+        },
+        "stats": {
+          "byte_identical": false,
+          "changed_pixel_ratio": 0.9892095039,
+          "significant_changed_pixel_ratio": 0.2111716988,
+          "mean_absolute_difference": 20.791447,
+          "maximum_pixel_difference": 208,
+          "difference_bbox_px": {
+            "x": 0,
+            "y": 779,
+            "width": 7022,
+            "height": 4188
+          }
+        },
+        "passes_region_threshold": true
+      }
+    ],
+    "mask_coverage": {
+      "protected_ratio": 0.7438977055,
+      "editable_ratio": 0.2561022945
+    },
+    "mask_enforcement_loss": {
+      "raw_changed_pixels": 3532021,
+      "enforced_changed_pixels": 3532021,
+      "discarded_changed_pixels": 0,
+      "retained_change_ratio": 1.0,
+      "observable": false
+    },
+    "near_copy": true,
+    "provider_passthrough": false,
+    "classifications": [
+      "STYLE_BASE_OVERCONSTRAINED",
+      "EDITABLE_MASK_TOO_RESTRICTIVE",
+      "PROMPT_UNDERPOWERED",
+      "COMPOSITION_OVERWROTE_STYLE",
+      "INSUFFICIENT_VISUAL_CHANGE"
+    ],
+    "causes": [
+      "The V1 style base already contained the complete blue template treatment, leaving little stylistic distance to explore.",
+      "The V1 protected mask covered full content rectangles plus 2 mm margins, protecting most panel surfaces rather than content pixels.",
+      "The V1 exact overlay restored full protected rectangles, including their original backgrounds, during composition.",
+      "Observable V1 changes were concentrated in gutters and sparse editable space; the header and core panels changed weakly.",
+      "The provider output hash differs from the base, so this was not a byte passthrough; the failure was effectiveness, not invocation."
+    ]
+  },
+  "v2_effectiveness": {
+    "files": [
+      {
+        "role": "neutral_style_base",
+        "path": "evaluation/svg-flow-visual-design-v0/react/conservative-v2/neutral_style_base.png",
+        "sha256": "c6174378be03391480afe610c48cf56270789de5bba2dc39dcfeaf5221474dcd"
+      },
+      {
+        "role": "protected_content_mask_v2",
+        "path": "evaluation/svg-flow-visual-design-v0/react/conservative-v2/protected_content_mask_v2.png",
+        "sha256": "be6ff81d1bc9b1d7fb7db857ae7ff53239118be1395d394e55fb678cced3eb8f"
+      },
+      {
+        "role": "editable_style_mask_v2",
+        "path": "evaluation/svg-flow-visual-design-v0/react/conservative-v2/editable_style_mask_v2.png",
+        "sha256": "3fbc589ac78cb6ad64fe58cda284c7ced7fe249ce1f1e3979eefa0099af03eb2"
+      },
+      {
+        "role": "exact_content_overlay_v2",
+        "path": "evaluation/svg-flow-visual-design-v0/react/conservative-v2/exact_content_overlay_v2.png",
+        "sha256": "50eb64f5eded89c16837eebb460225401eefd10f7fe952f46e9de60ebada75e8"
+      },
+      {
+        "role": "content_locked_reference",
+        "path": "evaluation/svg-flow-visual-design-v0/react/conservative-v2/content_locked_reference.png",
+        "sha256": "b5fd41768508d7d085d8452c7e72793269599e872359f4ec1395d55a9d8d71d0"
+      },
+      {
+        "role": "design_freedom_map",
+        "path": "evaluation/svg-flow-visual-design-v0/react/conservative-v2/design_freedom_map.json",
+        "sha256": "071494404ded8bec78778c388721f0066c2930a1a4608271a19b0966da80dfd2"
+      },
+      {
+        "role": "visual_style_request_v2",
+        "path": "evaluation/svg-flow-visual-design-v0/react/conservative-v2/visual_style_request_v2.json",
+        "sha256": "6a7b919d8b2505e7b51c42186bea0a454cebc35e2303f27aeb27462940d17f40"
+      },
+      {
+        "role": "provider_raw_background_v2",
+        "path": "evaluation/svg-flow-visual-design-v0/react/conservative-v2/provider_raw_background_conservative_v2.png",
+        "sha256": "becaf1f3653e9c2e32fae9d55fb6e4d06d74dd927957b2432c3b256324107dd3"
+      },
+      {
+        "role": "styled_background_v2",
+        "path": "evaluation/svg-flow-visual-design-v0/react/conservative-v2/styled_background_conservative_v2.png",
+        "sha256": "87323e75acf5ee71ec3c74ea16dff3664fbb2876d007fce3b78c08b2bae8778d"
+      }
+    ],
+    "comparisons": [
+      {
+        "comparison_id": "v2_neutral_base_to_styled",
+        "first": {
+          "role": "first",
+          "path": "evaluation/svg-flow-visual-design-v0/react/conservative-v2/neutral_style_base.png",
+          "sha256": "c6174378be03391480afe610c48cf56270789de5bba2dc39dcfeaf5221474dcd"
+        },
+        "second": {
+          "role": "second",
+          "path": "evaluation/svg-flow-visual-design-v0/react/conservative-v2/styled_background_conservative_v2.png",
+          "sha256": "87323e75acf5ee71ec3c74ea16dff3664fbb2876d007fce3b78c08b2bae8778d"
+        },
+        "whole_canvas": {
+          "byte_identical": false,
+          "changed_pixel_ratio": 0.437997964,
+          "significant_changed_pixel_ratio": 0.2048998182,
+          "mean_absolute_difference": 10.056586,
+          "maximum_pixel_difference": 186,
+          "difference_bbox_px": {
+            "x": 0,
+            "y": 0,
+            "width": 7022,
+            "height": 4967
+          }
+        },
+        "editable_region": {
+          "byte_identical": false,
+          "changed_pixel_ratio": 0.6748481134,
+          "significant_changed_pixel_ratio": 0.3157006814,
+          "mean_absolute_difference": 15.494748,
+          "maximum_pixel_difference": 186,
+          "difference_bbox_px": {
+            "x": 0,
+            "y": 0,
+            "width": 7022,
+            "height": 4967
+          }
+        },
+        "protected_region": {
+          "byte_identical": true,
+          "changed_pixel_ratio": 0.0,
+          "significant_changed_pixel_ratio": 0.0,
+          "mean_absolute_difference": 0.0,
+          "maximum_pixel_difference": 0,
+          "difference_bbox_px": null
+        }
+      },
+      {
+        "comparison_id": "v2_neutral_base_to_provider_raw",
+        "first": {
+          "role": "first",
+          "path": "evaluation/svg-flow-visual-design-v0/react/conservative-v2/neutral_style_base.png",
+          "sha256": "c6174378be03391480afe610c48cf56270789de5bba2dc39dcfeaf5221474dcd"
+        },
+        "second": {
+          "role": "second",
+          "path": "evaluation/svg-flow-visual-design-v0/react/conservative-v2/provider_raw_background_conservative_v2.png",
+          "sha256": "becaf1f3653e9c2e32fae9d55fb6e4d06d74dd927957b2432c3b256324107dd3"
+        },
+        "whole_canvas": {
+          "byte_identical": false,
+          "changed_pixel_ratio": 0.7531799309,
+          "significant_changed_pixel_ratio": 0.5003184504,
+          "mean_absolute_difference": 13.628259,
+          "maximum_pixel_difference": 186,
+          "difference_bbox_px": {
+            "x": 0,
+            "y": 0,
+            "width": 7022,
+            "height": 4967
+          }
+        },
+        "editable_region": {
+          "byte_identical": false,
+          "changed_pixel_ratio": 0.6748481134,
+          "significant_changed_pixel_ratio": 0.3157006814,
+          "mean_absolute_difference": 15.494748,
+          "maximum_pixel_difference": 186,
+          "difference_bbox_px": {
+            "x": 0,
+            "y": 0,
+            "width": 7022,
+            "height": 4967
+          }
+        },
+        "protected_region": {
+          "byte_identical": false,
+          "changed_pixel_ratio": 0.8980359788,
+          "significant_changed_pixel_ratio": 0.8417250619,
+          "mean_absolute_difference": 10.176631,
+          "maximum_pixel_difference": 180,
+          "difference_bbox_px": {
+            "x": 163,
+            "y": 83,
+            "width": 6680,
+            "height": 4680
+          }
+        }
+      },
+      {
+        "comparison_id": "original_reference_to_v2_content_locked_mockup",
+        "first": {
+          "role": "first",
+          "path": "evaluation/svg-flow-visual-design-v0/react/conservative-v2/content_locked_reference.png",
+          "sha256": "b5fd41768508d7d085d8452c7e72793269599e872359f4ec1395d55a9d8d71d0"
+        },
+        "second": {
+          "role": "second",
+          "path": "evaluation/svg-flow-visual-design-v0/react/conservative-v2/conservative_content_locked_mockup_v2.png",
+          "sha256": "f5337d2adcd99cf577a69cafcadbb9435095be7e3bf6859e264afaa4811c2d98"
+        },
+        "whole_canvas": {
+          "byte_identical": false,
+          "changed_pixel_ratio": 0.3775550648,
+          "significant_changed_pixel_ratio": 0.25522361,
+          "mean_absolute_difference": 6.169296,
+          "maximum_pixel_difference": 219,
+          "difference_bbox_px": {
+            "x": 0,
+            "y": 0,
+            "width": 7022,
+            "height": 4967
+          }
+        },
+        "editable_region": {
+          "byte_identical": false,
+          "changed_pixel_ratio": 0.5468613423,
+          "significant_changed_pixel_ratio": 0.3647770367,
+          "mean_absolute_difference": 8.67856,
+          "maximum_pixel_difference": 219,
+          "difference_bbox_px": {
+            "x": 0,
+            "y": 0,
+            "width": 7022,
+            "height": 4967
+          }
+        },
+        "protected_region": {
+          "byte_identical": false,
+          "changed_pixel_ratio": 0.0644634116,
+          "significant_changed_pixel_ratio": 0.0526306287,
+          "mean_absolute_difference": 1.52901,
+          "maximum_pixel_difference": 181,
+          "difference_bbox_px": {
+            "x": 163,
+            "y": 83,
+            "width": 6507,
+            "height": 4680
+          }
+        }
+      }
+    ],
+    "major_region_stats": [
+      {
+        "region_id": "global_header",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 7022,
+          "height": 780
+        },
+        "stats": {
+          "byte_identical": false,
+          "changed_pixel_ratio": 0.8631219464,
+          "significant_changed_pixel_ratio": 0.8631219464,
+          "mean_absolute_difference": 29.731462,
+          "maximum_pixel_difference": 85,
+          "difference_bbox_px": {
+            "x": 0,
+            "y": 0,
+            "width": 7022,
+            "height": 780
+          }
+        },
+        "passes_region_threshold": true
+      },
+      {
+        "region_id": "left_column",
+        "bbox": {
+          "x": 118,
+          "y": 856,
+          "width": 1772,
+          "height": 4111
+        },
+        "stats": {
+          "byte_identical": false,
+          "changed_pixel_ratio": 0.3462687235,
+          "significant_changed_pixel_ratio": 0.0737622126,
+          "mean_absolute_difference": 10.02108,
+          "maximum_pixel_difference": 186,
+          "difference_bbox_px": {
+            "x": 118,
+            "y": 856,
+            "width": 1772,
+            "height": 4111
+          }
+        },
+        "passes_region_threshold": true
+      },
+      {
+        "region_id": "center_hero_panel",
+        "bbox": {
+          "x": 1948,
+          "y": 856,
+          "width": 3072,
+          "height": 4111
+        },
+        "stats": {
+          "byte_identical": false,
+          "changed_pixel_ratio": 0.1822718709,
+          "significant_changed_pixel_ratio": 0.0490235484,
+          "mean_absolute_difference": 4.946997,
+          "maximum_pixel_difference": 186,
+          "difference_bbox_px": {
+            "x": 1948,
+            "y": 856,
+            "width": 3072,
+            "height": 4111
+          }
+        },
+        "passes_region_threshold": true
+      },
+      {
+        "region_id": "right_column",
+        "bbox": {
+          "x": 5078,
+          "y": 856,
+          "width": 1826,
+          "height": 4111
+        },
+        "stats": {
+          "byte_identical": false,
+          "changed_pixel_ratio": 0.498760838,
+          "significant_changed_pixel_ratio": 0.152747564,
+          "mean_absolute_difference": 5.713353,
+          "maximum_pixel_difference": 186,
+          "difference_bbox_px": {
+            "x": 5078,
+            "y": 856,
+            "width": 1826,
+            "height": 4111
+          }
+        },
+        "passes_region_threshold": true
+      },
+      {
+        "region_id": "macro_header_bars",
+        "bbox": {
+          "x": 165,
+          "y": 933,
+          "width": 6692,
+          "height": 2083
+        },
+        "stats": {
+          "byte_identical": false,
+          "changed_pixel_ratio": 0.9096482468,
+          "significant_changed_pixel_ratio": 0.9090028655,
+          "mean_absolute_difference": 114.385585,
+          "maximum_pixel_difference": 186,
+          "difference_bbox_px": {
+            "x": 165,
+            "y": 933,
+            "width": 6692,
+            "height": 2083
+          }
+        },
+        "passes_region_threshold": true
+      },
+      {
+        "region_id": "panel_surfaces",
+        "bbox": {
+          "x": 165,
+          "y": 933,
+          "width": 6692,
+          "height": 3889
+        },
+        "stats": {
+          "byte_identical": false,
+          "changed_pixel_ratio": 0.1762130542,
+          "significant_changed_pixel_ratio": 0.0833199416,
+          "mean_absolute_difference": 6.970363,
+          "maximum_pixel_difference": 186,
+          "difference_bbox_px": {
+            "x": 165,
+            "y": 933,
+            "width": 6692,
+            "height": 3889
+          }
+        },
+        "passes_region_threshold": true
+      },
+      {
+        "region_id": "gutters_margins",
+        "bbox": {
+          "x": 0,
+          "y": 779,
+          "width": 7022,
+          "height": 4188
+        },
+        "stats": {
+          "byte_identical": false,
+          "changed_pixel_ratio": 1.0,
+          "significant_changed_pixel_ratio": 0.1054388635,
+          "mean_absolute_difference": 7.156861,
+          "maximum_pixel_difference": 150,
+          "difference_bbox_px": {
+            "x": 0,
+            "y": 779,
+            "width": 7022,
+            "height": 4188
+          }
+        },
+        "passes_region_threshold": true
+      }
+    ],
+    "mask_coverage": {
+      "protected_ratio": 0.350968084,
+      "editable_ratio": 0.649031916
+    },
+    "mask_enforcement_loss": {
+      "raw_changed_pixels": 26269616,
+      "enforced_changed_pixels": 15276613,
+      "discarded_changed_pixels": 10993003,
+      "retained_change_ratio": 0.5815316448,
+      "observable": true
+    },
+    "design_actions": [
+      {
+        "action_id": "global_header_treatment",
+        "declared": true,
+        "observed_changed_pixel_ratio": 0.8631219464,
+        "non_color_categories": [
+          "motif",
+          "accent_rule"
+        ],
+        "passed": true
+      },
+      {
+        "action_id": "panel_hierarchy",
+        "declared": true,
+        "observed_changed_pixel_ratio": 0.3124834566,
+        "non_color_categories": [
+          "border_system"
+        ],
+        "passed": true
+      },
+      {
+        "action_id": "macro_header_treatment",
+        "declared": true,
+        "observed_changed_pixel_ratio": 0.9096482468,
+        "non_color_categories": [
+          "accent_rule"
+        ],
+        "passed": true
+      },
+      {
+        "action_id": "primitive_surfaces",
+        "declared": true,
+        "observed_changed_pixel_ratio": 0.7834007048,
+        "non_color_categories": [
+          "border_system",
+          "accent_rule"
+        ],
+        "passed": true
+      },
+      {
+        "action_id": "divider_border_system",
+        "declared": true,
+        "observed_changed_pixel_ratio": 0.3370897627,
+        "non_color_categories": [
+          "border_system",
+          "divider"
+        ],
+        "passed": true
+      },
+      {
+        "action_id": "background_rhythm",
+        "declared": true,
+        "observed_changed_pixel_ratio": 0.437997964,
+        "non_color_categories": [
+          "motif",
+          "divider"
+        ],
+        "passed": true
+      },
+      {
+        "action_id": "hero_emphasis",
+        "declared": true,
+        "observed_changed_pixel_ratio": 0.0,
+        "non_color_categories": [
+          "hero_halo",
+          "border_system"
+        ],
+        "passed": false
+      }
+    ],
+    "implemented_design_action_count": 6,
+    "non_color_action_categories": [
+      "accent_rule",
+      "border_system",
+      "divider",
+      "hero_halo",
+      "motif"
+    ],
+    "thumbnail_proxy": {
+      "width_px": 256,
+      "changed_pixel_ratio": 0.5120208909,
+      "mean_absolute_difference": 5.754899,
+      "passed": true
+    },
+    "geometry_integrity": {
+      "panel_bbox_hash_unchanged": true,
+      "slot_bbox_hash_unchanged": true,
+      "visual_bbox_hash_unchanged": true,
+      "content_moved": false,
+      "content_scaled": false,
+      "content_cropped": false
+    },
+    "content_safety": {
+      "provider_generated_text": false,
+      "provider_generated_numbers": false,
+      "provider_generated_logo": false,
+      "provider_generated_scientific_asset": false,
+      "exact_overlay_source": "validated_formal_svg_and_preview",
+      "scientific_asset_regions_exact": true
+    }
+  },
+  "gate": {
+    "passed": true,
+    "status": "generated",
+    "checks": {
+      "styled_hash_differs_from_neutral": true,
+      "editable_coverage_sufficient": true,
+      "whole_canvas_change_sufficient": true,
+      "editable_change_sufficient": true,
+      "significant_change_sufficient": true,
+      "major_region_coverage_sufficient": true,
+      "design_action_count_sufficient": true,
+      "non_color_action_categories_sufficient": true,
+      "mask_retained_change_sufficient": true,
+      "protected_region_unchanged": true,
+      "thumbnail_proxy_distinguishable": true,
+      "provider_generated_no_content": true,
+      "panel_slot_visual_geometry_unchanged": true,
+      "actual_content_pixels_exact": true,
+      "scientific_asset_regions_exact": true
+    }
+  },
+  "warnings": [
+    {
+      "code": "HUMAN_VISUAL_JUDGMENT_REQUIRED",
+      "message": "The thumbnail proxy checks distinguishability only; it does not determine aesthetic quality."
+    }
+  ],
+  "errors": [],
+  "phase_boundary": {
+    "design_reference_only": true,
+    "final_poster_eligible": false,
+    "scientific_content_hash_chain_member": false,
+    "final_svg_modified": false,
+    "mockup_interpreter_started": false,
+    "revision_plan_started": false,
+    "refinement_loop_started": false
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://paper2poster.local/schemas/experimental/visual-design-v0/visual-style-request.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "artifact_type", "schema_version", "profile", "document_id", "paper",
+    "variant", "source_bundle_sha256", "source_artifacts", "inputs", "canvas", "design_request",
+    "style_regions", "provider_selection", "phase_boundary"
+  ],
+  "properties": {
+    "artifact_type": {"const": "paper2poster.experimental.visual_style_request"},
+    "schema_version": {"const": "1.0.0"},
+    "profile": {"const": "visual_design_exploration_v0"},
+    "document_id": {"type": "string", "minLength": 1},
+    "paper": {"type": "string", "pattern": "^[a-z0-9][a-z0-9_-]*$"},
+    "variant": {"const": "conservative"},
+    "source_bundle_sha256": {"$ref": "#/$defs/hash"},
+    "source_artifacts": {
+      "type": "array",
+      "minItems": 6,
+      "items": {"$ref": "#/$defs/file"}
+    },
+    "inputs": {
+      "type": "array",
+      "minItems": 5,
+      "items": {"$ref": "#/$defs/imageInput"}
+    },
+    "canvas": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["width_px", "height_px", "aspect_ratio", "geometry_width", "geometry_height", "geometry_unit"],
+      "properties": {
+        "width_px": {"type": "integer", "minimum": 1},
+        "height_px": {"type": "integer", "minimum": 1},
+        "aspect_ratio": {"type": "number", "exclusiveMinimum": 0},
+        "geometry_width": {"type": "number", "exclusiveMinimum": 0},
+        "geometry_height": {"type": "number", "exclusiveMinimum": 0},
+        "geometry_unit": {"const": "mm"}
+      }
+    },
+    "design_request": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["objective", "aesthetic", "allowed_design_capabilities", "prohibited_content_rules", "geometry_rules"],
+      "properties": {
+        "objective": {"type": "string", "minLength": 1},
+        "aesthetic": {"type": "array", "minItems": 4, "items": {"type": "string", "minLength": 1}, "uniqueItems": true},
+        "allowed_design_capabilities": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {"enum": ["solid_fill", "linear_gradient", "rounded_rectangle", "border", "accent_line", "divider", "simple_geometric_pattern", "subtle_shadow", "simple_connector", "hero_background_emphasis"]}
+        },
+        "prohibited_content_rules": {
+          "type": "array",
+          "minItems": 8,
+          "uniqueItems": true,
+          "items": {"enum": ["text", "pseudo_text", "numbers", "scientific_figure", "table", "logo", "qr_code", "complex_texture", "three_dimensional_effect", "photograph", "hand_drawn_effect", "content_geometry_change", "protected_region_decoration"]}
+        },
+        "geometry_rules": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["preserve_canvas", "preserve_content_bboxes", "preserve_panel_bboxes", "editable_pixels_only"],
+          "properties": {
+            "preserve_canvas": {"const": true},
+            "preserve_content_bboxes": {"const": true},
+            "preserve_panel_bboxes": {"const": true},
+            "editable_pixels_only": {"const": true}
+          }
+        }
+      }
+    },
+    "style_regions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["component_id", "component_kind", "bbox", "emphasis_role"],
+        "properties": {
+          "component_id": {"type": "string", "minLength": 1},
+          "component_kind": {"type": "string", "minLength": 1},
+          "bbox": {"$ref": "#/$defs/bbox"},
+          "emphasis_role": {"enum": ["structural", "hero", "evidence", "neutral"]}
+        }
+      }
+    },
+    "provider_selection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["requested_provider", "resolved_provider_id"],
+      "properties": {
+        "requested_provider": {"type": "string", "minLength": 1},
+        "resolved_provider_id": {"type": ["string", "null"]}
+      }
+    },
+    "phase_boundary": {"$ref": "#/$defs/boundary"}
+  },
+  "$defs": {
+    "hash": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "safePath": {"type": "string", "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$)).+$"},
+    "bbox": {
+      "type": "object", "additionalProperties": false,
+      "required": ["x", "y", "width", "height"],
+      "properties": {"x": {"type": "number"}, "y": {"type": "number"}, "width": {"type": "number", "exclusiveMinimum": 0}, "height": {"type": "number", "exclusiveMinimum": 0}}
+    },
+    "imageInput": {
+      "type": "object", "additionalProperties": false,
+      "required": ["role", "path", "sha256", "width_px", "height_px", "mode"],
+      "properties": {
+        "role": {"enum": ["style_base", "editable_style_mask", "protected_content_mask", "content_locked_reference", "exact_content_overlay"]},
+        "path": {"$ref": "#/$defs/safePath"}, "sha256": {"$ref": "#/$defs/hash"},
+        "width_px": {"type": "integer", "minimum": 1}, "height_px": {"type": "integer", "minimum": 1},
+        "mode": {"enum": ["RGB", "RGBA", "L"]}
+      }
+    },
+    "file": {
+      "type": "object", "additionalProperties": false,
+      "required": ["role", "path", "sha256"],
+      "properties": {"role": {"type": "string", "minLength": 1}, "path": {"$ref": "#/$defs/safePath"}, "sha256": {"$ref": "#/$defs/hash"}}
+    },
+    "boundary": {
+      "type": "object", "additionalProperties": false,
+      "required": ["design_reference_only", "final_poster_eligible", "module1_to_4_modified", "mockup_interpreter_started", "refinement_loop_started"],
+      "properties": {
+        "design_reference_only": {"const": true}, "final_poster_eligible": {"const": false},
+        "module1_to_4_modified": {"const": false}, "mockup_interpreter_started": {"const": false},
+        "refinement_loop_started": {"const": false}
+      }
+    }
+  }
+}

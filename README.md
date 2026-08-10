@@ -29,7 +29,8 @@ Module 5 V1 prepares a hash-locked inspection context for the Codex Agent,
 validates its structured visual evaluation, and writes `visual_critique.json`
 plus `visual_critique_validation_report.json` without changing the poster.
 
-No Python component calls an LLM. Python handles deterministic PDF work,
+Modules 1–4 and the formal Module 5 Visual Critic do not call an LLM or visual
+model. Python handles deterministic PDF work,
 prompt/context preparation, Agent-response validation, and artifact assembly.
 The Agent running this Skill is responsible for semantic and narrative
 reasoning and final poster copy. Module 3.1 does not generate copy, while
@@ -42,9 +43,16 @@ design-system roles within the template's existing Header band, draws only
 from validated contracts, and performs complete deterministic validation.
 Module 4.5
 rasterizes the unchanged SVG without making layout, typography, component, or
-visual-quality decisions. Module 5 Python only prepares, saves, hashes, and
+visual-quality decisions. Module 5 V1 only prepares, saves, hashes, and
 validates; visual reasoning is performed by the Codex Agent running this
-Skill. No Python stage calls an LLM or visual model.
+Skill. Experimental Module 5 V0 may send the accepted full high-resolution
+preview and locked narrative/hierarchy context only through an eligible
+generative visual-design provider. It returns three non-authoritative
+full-poster design references and stops for human selection. Generated copy and
+scientific graphics are never read back as content. Legacy neutral bases,
+masks, and exact overlays remain optional validation tools, and deterministic
+local style providers are explicitly classified as baselines. Module 5 never
+edits the final SVG or Module 1–4 artifacts.
 
 ## Requirements
 
@@ -60,7 +68,9 @@ python -m pip install -r requirements.txt
 ```
 
 No LLM API key, external service, model download, or network connection is
-required at runtime.
+required at runtime. The default experimental Visual Style Provider is local
+and deterministic; an optional command provider may use environment-owned
+credentials without serializing them.
 
 CairoSVG is the preview backend. Install the platform Cairo library before
 installing Python requirements when it is not already present (for example,
@@ -113,6 +123,11 @@ poster.svg → preview.png + preview_manifest.json
 Module 5 V1 — Visual Critic
 validated preview/render bundle → visual_critique.json
     + visual_critique_validation_report.json
+    ↓
+Experimental Module 5 V0 — Full-poster Visual Design Exploration
+accepted high-resolution preview + locked design context
+    → refined_academic + editorial_scientific + modern_conference mockups
+    → human selection (stop)
 ```
 
 The modules communicate only through validated JSON contracts:

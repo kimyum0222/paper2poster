@@ -1,0 +1,40 @@
+{
+  "artifact_type": "paper2poster.experimental.content_overlay_validation_report",
+  "schema_version": "0.1.0",
+  "profile": "visual_design_exploration_v0",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "status": "passed",
+  "valid": true,
+  "content_overlay_manifest_sha256": "30b99e6ed1d43bc4669c5b6ae4f9b4fe8d95240043c0e56bd99fc4bc3a02e5de",
+  "checks": {
+    "source_bundle_hash_verified": true,
+    "phase4a_full_validation_passed": true,
+    "phase4b_preview_validation_passed": true,
+    "canvas_dimensions_exact": true,
+    "reference_byte_identical": true,
+    "style_base_has_no_text": true,
+    "style_base_has_no_images": true,
+    "style_base_same_environment_deterministic": true,
+    "mask_complement_exact": true,
+    "all_text_regions_protected": true,
+    "all_numeric_tokens_protected": true,
+    "all_scientific_assets_protected": true,
+    "all_renderer_difference_pixels_protected": true,
+    "overlay_alpha_equals_protected_mask": true,
+    "visual_region_pixels_exact": true,
+    "mockup_is_design_reference_only": true,
+    "scientific_hash_chain_excluded": true
+  },
+  "style_extraction": {
+    "removed_rendered_content_groups": 59,
+    "remaining_text_elements": 0,
+    "remaining_image_elements": 0
+  },
+  "warnings": [
+    {
+      "code": "MOCKUP_GENERATION_PROMPT_PACKAGE_ONLY",
+      "message": "No compliant mask-aware image generation was invoked; no content-locked mockup exists yet."
+    }
+  ],
+  "errors": []
+}

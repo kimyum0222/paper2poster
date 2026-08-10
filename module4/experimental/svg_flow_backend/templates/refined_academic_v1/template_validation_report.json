@@ -1,0 +1,76 @@
+{
+  "artifact_type": "paper2poster.experimental.refined_academic_v1.template_validation_report",
+  "schema_version": "0.1.0",
+  "profile": "vision_to_template_refined_academic_v1",
+  "template_id": "refined_academic_v1",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "status": "passed",
+  "valid": true,
+  "checks": {
+    "required_template_files_declared": {
+      "status": "passed",
+      "files": [
+        "template.svg",
+        "template_manifest.json",
+        "design_contract.json",
+        "primitive_style_policy.json",
+        "icon_registry.json",
+        "template_validation_report.json"
+      ]
+    },
+    "region_contract_fields_complete": {
+      "status": "passed",
+      "region_count": 33
+    },
+    "mockup_structure_coverage": {
+      "status": "passed",
+      "covered": [
+        "background-challenge-card",
+        "background-comparison-card",
+        "background-overview-card",
+        "baseline-comparison-card",
+        "canvas",
+        "central-hero-figure",
+        "column-center",
+        "column-left",
+        "column-right",
+        "discussion-card",
+        "evidence-card",
+        "experiments-table-card",
+        "figure-labels-legend-caption-area",
+        "footer",
+        "header",
+        "human-correction-card",
+        "limitation-card",
+        "macro-header-background",
+        "macro-header-discussion",
+        "macro-header-method",
+        "macro-header-results",
+        "macro-section-background",
+        "macro-section-discussion",
+        "macro-section-method",
+        "macro-section-results",
+        "method-summary-card",
+        "reason-act-observe-component",
+        "takeaway-card"
+      ],
+      "missing": []
+    },
+    "central_hero_v2_dependency_absent": {
+      "status": "passed"
+    },
+    "design_contract_boundary": {
+      "status": "passed"
+    },
+    "icon_registry_complete": {
+      "status": "passed"
+    },
+    "template_svg_parseable": {
+      "status": "passed",
+      "template_svg_sha256": "6caa3424c59decb855b15c55a59295d8c8d3d0c0223c17799f0ef2dfc51b37d3"
+    },
+    "primitive_policy_complete": {
+      "status": "passed"
+    }
+  }
+}

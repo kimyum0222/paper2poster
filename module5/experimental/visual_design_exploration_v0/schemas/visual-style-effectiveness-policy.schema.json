@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://paper2poster.local/schemas/experimental/visual-design-v0/visual-style-effectiveness-policy.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["artifact_type", "schema_version", "policy_id", "pixel_difference_threshold", "significant_pixel_difference_threshold", "thresholds", "major_regions", "design_actions", "non_color_action_categories", "terminal_statuses"],
+  "properties": {
+    "artifact_type": {"const": "paper2poster.experimental.visual_style_effectiveness_policy"},
+    "schema_version": {"const": "2.0.0"},
+    "policy_id": {"type": "string", "minLength": 1},
+    "pixel_difference_threshold": {"type": "integer", "minimum": 1, "maximum": 255},
+    "significant_pixel_difference_threshold": {"type": "integer", "minimum": 1, "maximum": 255},
+    "thresholds": {
+      "type": "object", "additionalProperties": false,
+      "required": ["minimum_editable_coverage_ratio", "minimum_whole_canvas_changed_pixel_ratio", "minimum_editable_changed_pixel_ratio", "minimum_significant_changed_pixel_ratio", "minimum_major_regions_changed", "major_region_minimum_changed_pixel_ratio", "minimum_design_actions", "design_action_minimum_changed_pixel_ratio", "minimum_mask_retained_change_ratio", "maximum_protected_changed_pixel_ratio", "minimum_thumbnail_changed_pixel_ratio", "minimum_thumbnail_mean_absolute_difference", "maximum_near_copy_mean_absolute_difference", "minimum_non_color_action_categories"],
+      "properties": {
+        "minimum_editable_coverage_ratio": {"$ref": "#/$defs/ratio"},
+        "minimum_whole_canvas_changed_pixel_ratio": {"$ref": "#/$defs/ratio"},
+        "minimum_editable_changed_pixel_ratio": {"$ref": "#/$defs/ratio"},
+        "minimum_significant_changed_pixel_ratio": {"$ref": "#/$defs/ratio"},
+        "minimum_major_regions_changed": {"type": "integer", "minimum": 1},
+        "major_region_minimum_changed_pixel_ratio": {"$ref": "#/$defs/ratio"},
+        "minimum_design_actions": {"type": "integer", "minimum": 1},
+        "design_action_minimum_changed_pixel_ratio": {"$ref": "#/$defs/ratio"},
+        "minimum_mask_retained_change_ratio": {"$ref": "#/$defs/ratio"},
+        "maximum_protected_changed_pixel_ratio": {"$ref": "#/$defs/ratio"},
+        "minimum_thumbnail_changed_pixel_ratio": {"$ref": "#/$defs/ratio"},
+        "minimum_thumbnail_mean_absolute_difference": {"type": "number", "minimum": 0, "maximum": 255},
+        "maximum_near_copy_mean_absolute_difference": {"type": "number", "minimum": 0, "maximum": 255},
+        "minimum_non_color_action_categories": {"type": "integer", "minimum": 1}
+      }
+    },
+    "major_regions": {"type": "array", "minItems": 4, "uniqueItems": true, "items": {"type": "string"}},
+    "design_actions": {"type": "array", "minItems": 5, "uniqueItems": true, "items": {"type": "string"}},
+    "non_color_action_categories": {"type": "array", "minItems": 2, "uniqueItems": true, "items": {"type": "string"}},
+    "terminal_statuses": {"const": ["generated", "insufficient_visual_change", "mask_overconstrained", "validation_failed"]}
+  },
+  "$defs": {"ratio": {"type": "number", "minimum": 0, "maximum": 1}}
+}

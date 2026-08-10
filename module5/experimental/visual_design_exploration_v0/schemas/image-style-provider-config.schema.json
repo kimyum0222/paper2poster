@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://paper2poster.local/schemas/experimental/visual-design-v0/image-style-provider-config.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "default_provider", "providers"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "default_provider": {"enum": ["local-conservative", "local-conservative-v2", "command"]},
+    "providers": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["local-conservative", "local-conservative-v2", "command"],
+      "properties": {
+        "local-conservative": {
+          "type": "object", "additionalProperties": false,
+          "required": ["provider_type", "provider_id", "provider_version", "model_id", "model_version"],
+          "properties": {
+            "provider_type": {"const": "deterministic_baseline"},
+            "provider_id": {"type": "string", "minLength": 1}, "provider_version": {"type": "string", "minLength": 1},
+            "model_id": {"type": "string", "minLength": 1}, "model_version": {"type": "string", "minLength": 1}
+          }
+        },
+        "local-conservative-v2": {
+          "type": "object", "additionalProperties": false,
+          "required": ["provider_type", "provider_id", "provider_version", "model_id", "model_version"],
+          "properties": {
+            "provider_type": {"const": "deterministic_baseline"},
+            "provider_id": {"type": "string", "minLength": 1}, "provider_version": {"type": "string", "minLength": 1},
+            "model_id": {"type": "string", "minLength": 1}, "model_version": {"type": "string", "minLength": 1}
+          }
+        },
+        "command": {
+          "type": "object", "additionalProperties": false,
+          "required": ["provider_type", "provider_id", "provider_version", "command_environment_variable"],
+          "properties": {
+            "provider_type": {"const": "legacy_style_background_provider"},
+            "provider_id": {"type": "string", "minLength": 1}, "provider_version": {"type": "string", "minLength": 1},
+            "command_environment_variable": {"const": "PAPER2POSTER_IMAGE_STYLE_COMMAND"}
+          }
+        }
+      }
+    }
+  }
+}

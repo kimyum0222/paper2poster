@@ -1,0 +1,236 @@
+{
+  "artifact_type": "paper2poster.experimental.vision_to_svg_manifest",
+  "schema_version": "0.1.0",
+  "profile": "vision_to_svg_refined_academic_v0",
+  "reconstruction_mode": "style_with_locked_content_geometry",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "created_at": "1970-01-01T00:00:00Z",
+  "interpreter_version": "vision-to-svg-interpreter/0.1.0",
+  "compiler_version": "vision-to-svg-style-layer-compiler/0.1.0",
+  "validator_version": "vision-to-svg-validator/0.1.0",
+  "mockup": {
+    "path": "evaluation/svg-flow-visual-design-v0/react/generative-mockups-v1/mockup_refined_academic.png",
+    "sha256": "96936d93657e5f2478371631f0914cac78a52399370abf55f108a87676acbf11",
+    "width_px": 1536,
+    "height_px": 1024,
+    "aspect_ratio": 1.5,
+    "mode": "RGB"
+  },
+  "locked_inputs": [
+    {
+      "role": "preview",
+      "path": "evaluation/svg-flow-hierarchical-v1/react/slot-capacity-v2-phase4b/poster_flow_preview.png",
+      "sha256": "09bfd1c71edf5b291934f05291b550cb212ba4c631d9cb513f7d9bcd76b6fb5c"
+    },
+    {
+      "role": "highres_preview",
+      "path": "evaluation/svg-flow-hierarchical-v1/react/slot-capacity-v2-phase4b/poster_flow_preview_highres.png",
+      "sha256": "b5fd41768508d7d085d8452c7e72793269599e872359f4ec1395d55a9d8d71d0"
+    },
+    {
+      "role": "preview_manifest",
+      "path": "evaluation/svg-flow-hierarchical-v1/react/slot-capacity-v2-phase4b/preview_manifest.json",
+      "sha256": "15fcae0b2eb3189f710b9aaf3921311ec16d5e6afb18e21df9dffa0a98092d7d",
+      "artifact_type": "paper2poster.experimental.svg_flow.hierarchical_preview_manifest",
+      "schema_version": "1.0.0",
+      "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69"
+    },
+    {
+      "role": "preview_validation",
+      "path": "evaluation/svg-flow-hierarchical-v1/react/slot-capacity-v2-phase4b/preview_validation_report.json",
+      "sha256": "1827fad7532c251c253a33b953ed00f8ba0b02524acf7052c9d4a39fce5bdbdb",
+      "artifact_type": "paper2poster.experimental.svg_flow.hierarchical_preview_validation_report",
+      "schema_version": "1.0.0",
+      "document_id": null
+    },
+    {
+      "role": "poster_svg",
+      "path": "evaluation/svg-flow-hierarchical-v1/react/slot-capacity-v2-phase4a/poster_flow.svg",
+      "sha256": "c4daabbbab68808b8a8eb511f43b5a2e7fad4d94de24405cd467b6547505b22d"
+    },
+    {
+      "role": "render_manifest",
+      "path": "evaluation/svg-flow-hierarchical-v1/react/slot-capacity-v2-phase4a/flow_render_manifest.json",
+      "sha256": "5ee4deb939262f548327fc2823508d13398cc644f528738b6ccf3e40b6d265b0",
+      "artifact_type": "paper2poster.experimental.svg_flow.fragment_hierarchical_render_manifest",
+      "schema_version": "3.0.0",
+      "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69"
+    },
+    {
+      "role": "render_report",
+      "path": "evaluation/svg-flow-hierarchical-v1/react/slot-capacity-v2-phase4a/flow_render_report.json",
+      "sha256": "abe3eb76ae80d3765a46da85a6859e2ad527c103c0c31d7e83da0a680d9f3f3f",
+      "artifact_type": "paper2poster.experimental.svg_flow.fragment_hierarchical_render_report",
+      "schema_version": "3.0.0",
+      "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69"
+    },
+    {
+      "role": "semantic",
+      "path": "evaluation/full-pipeline/react/output/semantic_representation.eval.json",
+      "sha256": "de66a5b8f50645cfe7093cfe1a093ceba94da11bee21feef48cc906d80726ced",
+      "artifact_type": "paper2poster.semantic_representation",
+      "schema_version": "4.0.0",
+      "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69"
+    },
+    {
+      "role": "narrative",
+      "path": "evaluation/svg-flow-hierarchical-v1/react/blue-contract-v2-copy-compact/poster_narrative.flow.json",
+      "sha256": "54a9b8d539bee889260b2007cb405124aa670bca14558297bea1a9025aa70269",
+      "artifact_type": "paper2poster.poster_narrative",
+      "schema_version": "4.0.0",
+      "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69"
+    },
+    {
+      "role": "content",
+      "path": "evaluation/svg-flow-hierarchical-v1/react/blue-contract-v2-copy-compact/poster_content.flow.json",
+      "sha256": "964b2eb5c496a2e175cad11b20efa8842717a7c3cb67ec235ab21dc2f2a0824c",
+      "artifact_type": "paper2poster.poster_content",
+      "schema_version": "5.0.0",
+      "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69"
+    },
+    {
+      "role": "spec",
+      "path": "evaluation/svg-flow-hierarchical-v1/react/blue-contract-v2-copy-compact/poster_spec.flow.json",
+      "sha256": "30c75835f43f7131e3e8bf4b89de2a032ccab08ddf1a652e69fbc156f8c71241",
+      "artifact_type": "paper2poster.poster_spec",
+      "schema_version": "3.0.0",
+      "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69"
+    },
+    {
+      "role": "assets",
+      "path": "evaluation/svg-flow-hierarchical-v1/react/blue-contract-v2-copy-compact/poster_assets.flow.json",
+      "sha256": "1f0a0fff7d7a41cbe31aaaed1bf0833eec161171e4491d42cdb03768dd3a3711",
+      "artifact_type": "paper2poster.poster_assets",
+      "schema_version": "1.1.0",
+      "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69"
+    },
+    {
+      "role": "assignment",
+      "path": "evaluation/svg-flow-hierarchical-v1/react/slot-capacity-v2-phase2/resolved_fragment_assignment.json",
+      "sha256": "8b85f764c8760e29b76d500df65f2be92d4946ab08ee187d1a037cbdb7952ebe",
+      "artifact_type": "paper2poster.experimental.svg_flow.resolved_fragment_assignment",
+      "schema_version": "3.0.0",
+      "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69"
+    },
+    {
+      "role": "layout",
+      "path": "evaluation/svg-flow-hierarchical-v1/react/slot-capacity-v2-phase2/flow_layout.json",
+      "sha256": "f3411c395f2ac2adf439098b6cf6b3305d03502ecd14d924520f22c3c7b0180d",
+      "artifact_type": "paper2poster.experimental.svg_flow.hierarchical_layout",
+      "schema_version": "4.0.0",
+      "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69"
+    },
+    {
+      "role": "text_layout",
+      "path": "evaluation/svg-flow-hierarchical-v1/react/slot-capacity-v2-phase2/flow_text_layout.json",
+      "sha256": "00daf69a135dd01cadf50c82f8fe0da4ed4aaa9a4f01bc588578cf3690018b5f",
+      "artifact_type": "paper2poster.experimental.svg_flow.hierarchical_text_layout",
+      "schema_version": "4.0.0",
+      "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69"
+    },
+    {
+      "role": "runtime_template",
+      "path": "evaluation/svg-flow-hierarchical-v1/react/slot-capacity-v2-phase3/runtime_template.svg",
+      "sha256": "f8c11ac0550b8c7e6aba3f0094e5c982bdfcf6f2bc7bc5c0497837dd90f855de"
+    },
+    {
+      "role": "runtime_record",
+      "path": "evaluation/svg-flow-hierarchical-v1/react/slot-capacity-v2-phase3/runtime_template_record.json",
+      "sha256": "4a008ccb986fa6c34fd90410668842def009dc0b04ead1122ef38dc96381f81e",
+      "artifact_type": "paper2poster.experimental.svg_flow.fragment_runtime_template_record",
+      "schema_version": "3.0.0",
+      "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69"
+    },
+    {
+      "role": "runtime_validation",
+      "path": "evaluation/svg-flow-hierarchical-v1/react/slot-capacity-v2-phase3/runtime_template_validation_report.json",
+      "sha256": "d17092f95a25cdf5071f796530d1b03d4a1254db657c172a2f145b901fcf2f6f",
+      "artifact_type": "paper2poster.experimental.svg_flow.fragment_runtime_template_validation_report",
+      "schema_version": "3.0.0",
+      "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69"
+    },
+    {
+      "role": "baseline_manifest",
+      "path": "evaluation/baselines/react-visual-design-baseline-v0/baseline_manifest.json",
+      "sha256": "7011c3648d87d24dce2ccb841209d6b14417588dd728ea25fc2060bbce0b7abc",
+      "artifact_type": "paper2poster.experimental.svg_flow.visual_design_baseline",
+      "schema_version": "1.0.0",
+      "document_id": null
+    }
+  ],
+  "outputs": [
+    {
+      "path": "evaluation/svg-flow-visual-design-v0/react/vision-to-svg-refined-academic-v0/mockup_registration.json",
+      "sha256": "c941d1fffe3c84d40f57ee5a15367e648acd7618d6e9e1b1954c93fabf51158a"
+    },
+    {
+      "path": "evaluation/svg-flow-visual-design-v0/react/vision-to-svg-refined-academic-v0/mockup_visual_analysis.json",
+      "sha256": "9e550eb9aaedb969b0dcf1b5ade929c79c646594a2992c5d1cc39904990dea8f"
+    },
+    {
+      "path": "evaluation/svg-flow-visual-design-v0/react/vision-to-svg-refined-academic-v0/mockup_component_inventory.json",
+      "sha256": "1a7c41dbd5ca0ad13cb9692a6d3517de0eff1097b95401cf9677b0d282d44e31"
+    },
+    {
+      "path": "evaluation/svg-flow-visual-design-v0/react/vision-to-svg-refined-academic-v0/supported_mockup_features.json",
+      "sha256": "7f8370e4991176d77c68455202f9b0b32be79b960148e757989222b6b8c0c0c4"
+    },
+    {
+      "path": "evaluation/svg-flow-visual-design-v0/react/vision-to-svg-refined-academic-v0/raster_decorations.json",
+      "sha256": "f1c7488d559b69b298e0525c5725730c9db15212d181ebf4a6ded4ef179259d5"
+    },
+    {
+      "path": "evaluation/svg-flow-visual-design-v0/react/vision-to-svg-refined-academic-v0/deferred_layout_changes.json",
+      "sha256": "963d7c0c44cad267d43d3b48b473442aa27b4d8a640553538173b5aa3b55b02f"
+    },
+    {
+      "path": "evaluation/svg-flow-visual-design-v0/react/vision-to-svg-refined-academic-v0/unsupported_mockup_features.json",
+      "sha256": "fbdc3f884ceb5c81efe4e1ecb0803bf1479ab644ea9b40f15e10c254fed51f13"
+    },
+    {
+      "path": "evaluation/svg-flow-visual-design-v0/react/vision-to-svg-refined-academic-v0/mockup_scene_spec.json",
+      "sha256": "cf23ff247597df7efc5e0ea4ecb8df7a0ba5beccc945a7b565bf6083c8347759"
+    },
+    {
+      "path": "evaluation/svg-flow-visual-design-v0/react/vision-to-svg-refined-academic-v0/refined_academic_style_layer.svg",
+      "sha256": "0c95847f0383ccab2b20938e264a72ad7bbc1ad3690107905fd5ad2ba1eb15c2"
+    },
+    {
+      "path": "evaluation/svg-flow-visual-design-v0/react/vision-to-svg-refined-academic-v0/poster_refined_academic.svg",
+      "sha256": "4fb0475275dceb022b3fc02961801ac7df56b8063e60446f9b2105909d558f01"
+    },
+    {
+      "path": "evaluation/svg-flow-visual-design-v0/react/vision-to-svg-refined-academic-v0/refined_academic_preview.png",
+      "sha256": "5411fd5fce26c72ee472d18119a605c67f551230866dba38802b536fe7bd2d58"
+    },
+    {
+      "path": "evaluation/svg-flow-visual-design-v0/react/vision-to-svg-refined-academic-v0/original_vs_mockup_vs_svg.png",
+      "sha256": "34bfaf58b584e597ae0844cb0d6bf35f591378a6d3a56055c56320ec86c63474"
+    },
+    {
+      "path": "evaluation/svg-flow-visual-design-v0/react/vision-to-svg-refined-academic-v0/vision_to_svg_summary.md",
+      "sha256": "cdadf0adfea000724373b490450c199e7b74fbbbf2b956b6b47bbe5d6073a5a4"
+    }
+  ],
+  "preview": {
+    "renderer": "pillow_scene_replay_exact_content_overlay",
+    "preview_is_svg_rasterization": false,
+    "content_overlay_used": true,
+    "preview_path": "evaluation/svg-flow-visual-design-v0/react/vision-to-svg-refined-academic-v0/refined_academic_preview.png",
+    "preview_png_sha256": "5411fd5fce26c72ee472d18119a605c67f551230866dba38802b536fe7bd2d58",
+    "comparison_path": "evaluation/svg-flow-visual-design-v0/react/vision-to-svg-refined-academic-v0/original_vs_mockup_vs_svg.png",
+    "comparison_png_sha256": "34bfaf58b584e597ae0844cb0d6bf35f591378a6d3a56055c56320ec86c63474",
+    "width_px": 7022,
+    "height_px": 4967
+  },
+  "validation_status": "passed",
+  "validation_valid": true,
+  "style_layer_sha256": "0c95847f0383ccab2b20938e264a72ad7bbc1ad3690107905fd5ad2ba1eb15c2",
+  "final_svg_sha256": "4fb0475275dceb022b3fc02961801ac7df56b8063e60446f9b2105909d558f01",
+  "source_artifact_integrity": {
+    "poster_flow_svg_unmodified": true,
+    "mockup_used_as_design_reference_only": true,
+    "mockup_ocr_used": false,
+    "full_mockup_png_embedded": false
+  }
+}

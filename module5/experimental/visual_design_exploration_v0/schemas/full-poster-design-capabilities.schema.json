@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://paper2poster.local/schemas/experimental/visual-design-v0/full-poster-design-capabilities.schema.json",
+  "type": "object", "additionalProperties": false,
+  "required": ["artifact_type", "schema_version", "capability_profile", "allowed", "prohibited_as_final_source", "mockup_rules", "variants"],
+  "properties": {
+    "artifact_type": {"const": "paper2poster.experimental.full_poster_design_capabilities"},
+    "schema_version": {"const": "1.0.0"}, "capability_profile": {"const": "full_poster_visual_exploration_v1"},
+    "allowed": {"type": "array", "minItems": 10, "uniqueItems": true, "items": {"type": "string"}},
+    "prohibited_as_final_source": {"type": "array", "minItems": 8, "uniqueItems": true, "items": {"type": "string"}},
+    "mockup_rules": {"type": "object", "additionalProperties": false, "required": ["full_poster_generation", "source_preview_is_primary_visual_input", "text_accuracy_required", "scientific_figure_accuracy_required", "mockup_is_design_reference_only", "ocr_permitted", "content_copy_permitted", "final_svg_mutation_permitted"], "properties": {"full_poster_generation": {"const": true}, "source_preview_is_primary_visual_input": {"const": true}, "text_accuracy_required": {"const": false}, "scientific_figure_accuracy_required": {"const": false}, "mockup_is_design_reference_only": {"const": true}, "ocr_permitted": {"const": false}, "content_copy_permitted": {"const": false}, "final_svg_mutation_permitted": {"const": false}}},
+    "variants": {"const": ["refined_academic", "editorial_scientific", "modern_conference"]}
+  }
+}

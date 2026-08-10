@@ -1,0 +1,61 @@
+{
+  "artifact_type": "paper2poster.experimental.mockup_validation_report",
+  "schema_version": "2.0.0",
+  "profile": "visual_design_exploration_v0",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "status": "passed",
+  "valid": true,
+  "source_bundle_sha256": "497588477eef8b9957246b7cf11274fabb1770cc45dac39729f84c2db4a3e902",
+  "composition_manifest_sha256": "f5f6be12c37373eb6d74b1ee8b49fc9234275903673bbf5be1123c9ef533cc3c",
+  "effectiveness_report_sha256": "eda1af15ff1739764b038d71f826e7dae1f2fbe8e12f8ad9594eeba28308cf9f",
+  "checks": {
+    "effectiveness_gate_passed": true,
+    "input_hashes_verified": true,
+    "canvas_dimensions_equal": true,
+    "editable_mask_enforced": true,
+    "protected_geometry_unchanged": true,
+    "actual_content_pixels_exact": true,
+    "scientific_asset_regions_exact": true,
+    "content_not_moved": true,
+    "content_not_scaled": true,
+    "content_not_cropped": true,
+    "composition_deterministic": true,
+    "design_reference_only": true,
+    "final_svg_unchanged": true
+  },
+  "scientific_asset_region_checks": [
+    {
+      "source_id": "fig-0001",
+      "reference_region_sha256": "5d1b5b1bb57d364268a0fe554882192130e37169c45cd0f3b5a72dc5b3efc5cc",
+      "mockup_region_sha256": "5d1b5b1bb57d364268a0fe554882192130e37169c45cd0f3b5a72dc5b3efc5cc",
+      "exact": true
+    },
+    {
+      "source_id": "tbl-0001",
+      "reference_region_sha256": "5238a4e43db2cd5077c467eec23910b9a521ea40bb41034da76e8cf086315d27",
+      "mockup_region_sha256": "5238a4e43db2cd5077c467eec23910b9a521ea40bb41034da76e8cf086315d27",
+      "exact": true
+    },
+    {
+      "source_id": "tbl-0002",
+      "reference_region_sha256": "0e9cbc83bf59cbde17a39b770b7d6d8e9289d1e778da6a5b9727e041e510ccf0",
+      "mockup_region_sha256": "0e9cbc83bf59cbde17a39b770b7d6d8e9289d1e778da6a5b9727e041e510ccf0",
+      "exact": true
+    }
+  ],
+  "warnings": [
+    {
+      "code": "HUMAN_VISUAL_JUDGMENT_REQUIRED",
+      "message": "The thumbnail proxy checks distinguishability only; it does not determine aesthetic quality."
+    }
+  ],
+  "errors": [],
+  "phase_boundary": {
+    "design_reference_only": true,
+    "final_poster_eligible": false,
+    "final_svg_modified": false,
+    "mockup_interpreter_started": false,
+    "revision_plan_started": false,
+    "refinement_loop_started": false
+  }
+}

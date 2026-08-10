@@ -1,0 +1,65 @@
+{
+  "artifact_type": "paper2poster.experimental.full_poster_mockup_validation",
+  "schema_version": "1.0.0",
+  "profile": "visual_design_exploration_v0",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "status": "passed",
+  "valid": true,
+  "provider_result_sha256": "124d512ce620c247abd80eb96b46ba9931dc7b072d8da0c462d4bf9e880c65c3",
+  "checks": {
+    "source_preview_hash_verified": true,
+    "provider_is_generative": true,
+    "three_variants_present": true,
+    "variant_hashes_distinct": true,
+    "all_png_valid": true,
+    "all_dimensions_valid": true,
+    "all_aspect_ratios_compatible": true,
+    "no_source_copy": true,
+    "no_mockup_ocr": true,
+    "mockups_not_content_source": true,
+    "human_selection_pending": true,
+    "final_svg_unchanged": true
+  },
+  "variant_checks": [
+    {
+      "variant": "refined_academic",
+      "png_valid": true,
+      "dimensions_valid": true,
+      "aspect_ratio_compatible": true,
+      "not_source_copy": true,
+      "not_deterministic_baseline": true
+    },
+    {
+      "variant": "editorial_scientific",
+      "png_valid": true,
+      "dimensions_valid": true,
+      "aspect_ratio_compatible": true,
+      "not_source_copy": true,
+      "not_deterministic_baseline": true
+    },
+    {
+      "variant": "modern_conference",
+      "png_valid": true,
+      "dimensions_valid": true,
+      "aspect_ratio_compatible": true,
+      "not_source_copy": true,
+      "not_deterministic_baseline": true
+    }
+  ],
+  "warnings": [
+    {
+      "code": "MOCKUP_CONTENT_NOT_AUTHORITATIVE",
+      "message": "Text and scientific figure details in generated mockups are intentionally non-authoritative."
+    }
+  ],
+  "errors": [],
+  "boundary": {
+    "design_reference_only": true,
+    "scientific_content_source": false,
+    "human_selection_required": true,
+    "final_svg_modified": false,
+    "mockup_interpreter_started": false,
+    "revision_plan_started": false,
+    "refinement_loop_started": false
+  }
+}

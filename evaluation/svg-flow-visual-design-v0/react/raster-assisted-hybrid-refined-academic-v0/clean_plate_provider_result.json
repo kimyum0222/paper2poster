@@ -1,0 +1,65 @@
+{
+  "artifact_type": "paper2poster.experimental.hybrid.clean_plate_provider_result",
+  "schema_version": "0.1.0",
+  "profile": "raster_assisted_hybrid_refined_academic_v0",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "status": "generated_and_human_reviewed",
+  "provider": {
+    "provider_type": "generative_visual_design_provider",
+    "provider_id": "openai.codex.builtin_image_gen",
+    "provider_version": "1.0.0",
+    "model_id": "codex_builtin_image_generation",
+    "model_version": "host_managed",
+    "invocation_mode": "codex_builtin_tool"
+  },
+  "request": {
+    "use_case": "precise-object-edit",
+    "input_role": "selected_mockup_edit_target",
+    "preserve": [
+      "canvas",
+      "header",
+      "panels",
+      "surfaces",
+      "icons",
+      "badges",
+      "dividers",
+      "decorations",
+      "footer"
+    ],
+    "remove": [
+      "all visible text",
+      "authors",
+      "numbers",
+      "table content",
+      "captions",
+      "annotations",
+      "scientific figures"
+    ],
+    "new_components_allowed": false
+  },
+  "input": {
+    "path": "evaluation/svg-flow-visual-design-v0/react/generative-mockups-v1/mockup_refined_academic.png",
+    "sha256": "96936d93657e5f2478371631f0914cac78a52399370abf55f108a87676acbf11",
+    "width_px": 1536,
+    "height_px": 1024,
+    "aspect_ratio": 1.5,
+    "mode": "RGB"
+  },
+  "output": {
+    "path": "evaluation/svg-flow-visual-design-v0/react/raster-assisted-hybrid-refined-academic-v0/clean_design_plate.png",
+    "sha256": "b2212f48efef430a75a9797dccd26a5d160156717e77528138036f3f8d4846b5",
+    "width_px": 1536,
+    "height_px": 1024,
+    "aspect_ratio": 1.5,
+    "mode": "RGB"
+  },
+  "human_visual_inspection": {
+    "status": "passed",
+    "inspection_basis": "full_canvas_and_region_level_visual_review_by_codex_agent",
+    "readable_paper_text_residual_observed": false,
+    "scientific_figure_or_table_residual_observed": false,
+    "geometry_drift_observed": false,
+    "generic_design_icons_retained": true,
+    "note": "Generic bullet/check and section-label icons are retained as design components; no readable glyph sequence remains."
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "artifact_type": "paper2poster.experimental.mockup_composition_manifest",
+  "schema_version": "0.1.0",
+  "profile": "visual_design_exploration_v0",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "status": "composed",
+  "source_bundle_sha256": "497588477eef8b9957246b7cf11274fabb1770cc45dac39729f84c2db4a3e902",
+  "content_overlay_manifest_sha256": "c33432cd673062cca9ed27f1eaf6eb28acd5034e0b1cbdbaa22d605e11e5fc69",
+  "compositions": [
+    {
+      "variant": "conservative",
+      "inputs": [
+        {
+          "path": "evaluation/svg-flow-visual-design-v0/react/conservative/styled_background_conservative.png",
+          "sha256": "e71d5c5f4f4834e1f25b53a47cbf4ef5b0aefd1d4247cc27b9b7a85efde55401",
+          "width_px": 7022,
+          "height_px": 4967,
+          "role": "styled_background"
+        },
+        {
+          "path": "evaluation/svg-flow-visual-design-v0/react/content-locked-mockups/style_base.png",
+          "sha256": "73bc194129609b4b91cf13b1dc177857ca6edbabbd15108395adcbde1d0f30ee",
+          "width_px": 7022,
+          "height_px": 4967,
+          "role": "style_base"
+        },
+        {
+          "path": "evaluation/svg-flow-visual-design-v0/react/content-locked-mockups/editable_style_mask.png",
+          "sha256": "78122d873cca64e5ed74b1223e67170a86361af072c5ee432aa4d64ede7a771a",
+          "width_px": 7022,
+          "height_px": 4967,
+          "role": "editable_style_mask"
+        },
+        {
+          "path": "evaluation/svg-flow-visual-design-v0/react/content-locked-mockups/exact_content_overlay.png",
+          "sha256": "6b1c8825631939705fdd5a7a7ff5cafa23e0baafd5e3bb06953b5057fdff39d3",
+          "width_px": 7022,
+          "height_px": 4967,
+          "role": "exact_content_overlay"
+        },
+        {
+          "path": "evaluation/svg-flow-visual-design-v0/react/content-locked-mockups/content_locked_reference.png",
+          "sha256": "b5fd41768508d7d085d8452c7e72793269599e872359f4ec1395d55a9d8d71d0",
+          "width_px": 7022,
+          "height_px": 4967,
+          "role": "content_locked_reference"
+        }
+      ],
+      "output": {
+        "path": "evaluation/svg-flow-visual-design-v0/react/conservative/conservative_content_locked_mockup.png",
+        "sha256": "bf6ddbc44df0ee868bb279d12f8060067d4aab75f689a9e5990f0d6cfc4bcd49",
+        "width_px": 7022,
+        "height_px": 4967,
+        "role": "content_locked_mockup"
+      },
+      "rules": {
+        "background_clipped_to_editable_mask": true,
+        "protected_base_restored": true,
+        "overlay_position_changed": false,
+        "overlay_scaled": false,
+        "overlay_filtered": false,
+        "overlay_alpha_changed": false
+      },
+      "warnings": []
+    }
+  ],
+  "hash_chain_boundary": {
+    "design_reference_only": true,
+    "final_poster_eligible": false,
+    "scientific_content_hash_chain_member": false
+  }
+}

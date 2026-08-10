@@ -1,0 +1,3830 @@
+{
+  "artifact_type": "paper2poster.experimental.hybrid.mockup_text_layout",
+  "schema_version": "0.1.0",
+  "profile": "raster_assisted_hybrid_refined_academic_v0",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "layout_engine": "mockup-text-fit/0.1.0",
+  "source": {
+    "text_truth": "flow_render_manifest.rendered_text",
+    "region_geometry": "mockup_region_map.json",
+    "typography": "mockup_typography_spec.json",
+    "old_text_bboxes_reused": false,
+    "mockup_ocr_used": false
+  },
+  "canvas": {
+    "width": 1536,
+    "height": 1024,
+    "unit": "mockup_px"
+  },
+  "text_block_count": 56,
+  "text_blocks": [
+    {
+      "text_block_id": "text-measure-header-title",
+      "source_layout_object_id": "text-region-measure-header-title",
+      "text_role": "poster_title",
+      "text": "REACT: SYNERGIZING REASONING AND ACTING IN LANGUAGE MODELS",
+      "source_text_sha256": "2d348a9df744826e9c0c0179e4a68213525e2d548f90ccedb4861c7a3833d57f",
+      "target_region_id": "header-title",
+      "parent_macro_lineage": null,
+      "subsection_id": null,
+      "primitive_id": null,
+      "lines": [
+        "REACT: SYNERGIZING REASONING AND ACTING IN LANGUAGE MODELS"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "REACT: SYNERGIZING REASONING AND ACTING IN LANGUAGE MODELS",
+          "bbox": {
+            "x": 168.5,
+            "y": 12.0,
+            "width": 1199.0,
+            "height": 37.1124
+          },
+          "anchor_x": 768.0,
+          "baseline_y": 40.1779,
+          "text_anchor": "middle"
+        }
+      ],
+      "bbox": {
+        "x": 120.0,
+        "y": 12.0,
+        "width": 1199.0,
+        "height": 37.1124
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_size_pt": 80.0,
+        "font_size_px": 34.3633,
+        "minimum_font_size_pt": 80.0,
+        "font_weight": 800,
+        "line_height_px": 37.1124,
+        "fill": "#ffffff",
+        "alignment": "center"
+      },
+      "overflow": false,
+      "grounding": {
+        "source_ids": [],
+        "claim_ids": [],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": []
+      }
+    },
+    {
+      "text_block_id": "text-measure-header-authors",
+      "source_layout_object_id": "text-region-measure-header-authors",
+      "text_role": "authors",
+      "text": "Shunyu Yao∗*,1, Jeffrey Zhao2, Dian Yu2, Nan Du2, Izhak Shafran2, Karthik Narasimhan1, Yuan Cao2",
+      "source_text_sha256": "fbfab6508a2071ebe4eba32f36e527dd27d0e391d7635390bb634555ed8d11c7",
+      "target_region_id": "header-authors",
+      "parent_macro_lineage": null,
+      "subsection_id": null,
+      "primitive_id": null,
+      "lines": [
+        "Shunyu Yao∗*,1, Jeffrey Zhao2, Dian Yu2, Nan Du2, Izhak Shafran2, Karthik Narasimhan1, Yuan Cao2"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Shunyu Yao∗*,1, Jeffrey Zhao2, Dian Yu2, Nan Du2, Izhak Shafran2, Karthik Narasimhan1, Yuan Cao2",
+          "bbox": {
+            "x": 326.5,
+            "y": 58.0,
+            "width": 883.0,
+            "height": 22.3018
+          },
+          "anchor_x": 768.0,
+          "baseline_y": 73.4979,
+          "text_anchor": "middle"
+        }
+      ],
+      "bbox": {
+        "x": 210.0,
+        "y": 58.0,
+        "width": 883.0,
+        "height": 22.3018
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_size_pt": 44.0,
+        "font_size_px": 18.8998,
+        "minimum_font_size_pt": 44.0,
+        "font_weight": 600,
+        "line_height_px": 22.3018,
+        "fill": "#ffffff",
+        "alignment": "center"
+      },
+      "overflow": false,
+      "grounding": {
+        "source_ids": [],
+        "claim_ids": [],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": []
+      }
+    },
+    {
+      "text_block_id": "text-measure-macro-poster-sec-001",
+      "source_layout_object_id": "text-region-measure-macro-poster-sec-001",
+      "text_role": "macro_section_title",
+      "text": "Background",
+      "source_text_sha256": "7d67b6c9f37716ad92890af3917606fbdc14a776e1a03b9e40c58171ca128af4",
+      "target_region_id": "macro-header-background",
+      "parent_macro_lineage": "poster-sec-001",
+      "subsection_id": null,
+      "primitive_id": null,
+      "lines": [
+        "Background"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Background",
+          "bbox": {
+            "x": 69.0,
+            "y": 132.0,
+            "width": 115.0,
+            "height": 23.9169
+          },
+          "anchor_x": 69.0,
+          "baseline_y": 148.9068,
+          "text_anchor": "start"
+        }
+      ],
+      "bbox": {
+        "x": 69.0,
+        "y": 132.0,
+        "width": 115.0,
+        "height": 23.9169
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_size_pt": 48.0,
+        "font_size_px": 20.618,
+        "minimum_font_size_pt": 48.0,
+        "font_weight": 800,
+        "line_height_px": 23.9169,
+        "fill": "#0a3265",
+        "alignment": "left"
+      },
+      "overflow": false,
+      "grounding": {
+        "source_ids": [],
+        "claim_ids": [],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": []
+      }
+    },
+    {
+      "text_block_id": "text-measure-macro-poster-sec-002",
+      "source_layout_object_id": "text-region-measure-macro-poster-sec-002",
+      "text_role": "macro_section_title",
+      "text": "Method",
+      "source_text_sha256": "c97a90cafe7fe06669e6050f29926af7af452d767d37981606144364e17a5a78",
+      "target_region_id": "macro-header-method",
+      "parent_macro_lineage": "poster-sec-002",
+      "subsection_id": null,
+      "primitive_id": null,
+      "lines": [
+        "Method"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Method",
+          "bbox": {
+            "x": 482.0,
+            "y": 132.0,
+            "width": 72.0,
+            "height": 23.9169
+          },
+          "anchor_x": 482.0,
+          "baseline_y": 148.9068,
+          "text_anchor": "start"
+        }
+      ],
+      "bbox": {
+        "x": 482.0,
+        "y": 132.0,
+        "width": 72.0,
+        "height": 23.9169
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_size_pt": 48.0,
+        "font_size_px": 20.618,
+        "minimum_font_size_pt": 48.0,
+        "font_weight": 800,
+        "line_height_px": 23.9169,
+        "fill": "#0a3265",
+        "alignment": "left"
+      },
+      "overflow": false,
+      "grounding": {
+        "source_ids": [],
+        "claim_ids": [],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": []
+      }
+    },
+    {
+      "text_block_id": "text-measure-macro-poster-sec-003",
+      "source_layout_object_id": "text-region-measure-macro-poster-sec-003",
+      "text_role": "macro_section_title",
+      "text": "Experiments & Results",
+      "source_text_sha256": "2a613ad352c7b4747cb38333f260484db8a7db57a047736da56ddb918e8351cc",
+      "target_region_id": "macro-header-results",
+      "parent_macro_lineage": "poster-sec-003",
+      "subsection_id": null,
+      "primitive_id": null,
+      "lines": [
+        "Experiments & Results"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Experiments & Results",
+          "bbox": {
+            "x": 1171.0,
+            "y": 132.0,
+            "width": 218.0,
+            "height": 23.9169
+          },
+          "anchor_x": 1171.0,
+          "baseline_y": 148.9068,
+          "text_anchor": "start"
+        }
+      ],
+      "bbox": {
+        "x": 1171.0,
+        "y": 132.0,
+        "width": 218.0,
+        "height": 23.9169
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_size_pt": 48.0,
+        "font_size_px": 20.618,
+        "minimum_font_size_pt": 48.0,
+        "font_weight": 800,
+        "line_height_px": 23.9169,
+        "fill": "#0a3265",
+        "alignment": "left"
+      },
+      "overflow": false,
+      "grounding": {
+        "source_ids": [],
+        "claim_ids": [],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": []
+      }
+    },
+    {
+      "text_block_id": "text-measure-macro-poster-sec-004",
+      "source_layout_object_id": "text-region-measure-macro-poster-sec-004",
+      "text_role": "macro_section_title",
+      "text": "Discussion",
+      "source_text_sha256": "ebb1cc225c97a962558df6fbc539d6b16c11c4339f786f0c081f73d89840b7f6",
+      "target_region_id": "macro-header-discussion",
+      "parent_macro_lineage": "poster-sec-004",
+      "subsection_id": null,
+      "primitive_id": null,
+      "lines": [
+        "Discussion"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Discussion",
+          "bbox": {
+            "x": 69.0,
+            "y": 553.0,
+            "width": 105.0,
+            "height": 23.9169
+          },
+          "anchor_x": 69.0,
+          "baseline_y": 569.9068,
+          "text_anchor": "start"
+        }
+      ],
+      "bbox": {
+        "x": 69.0,
+        "y": 553.0,
+        "width": 105.0,
+        "height": 23.9169
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_size_pt": 48.0,
+        "font_size_px": 20.618,
+        "minimum_font_size_pt": 48.0,
+        "font_weight": 800,
+        "line_height_px": 23.9169,
+        "fill": "#0a3265",
+        "alignment": "left"
+      },
+      "overflow": false,
+      "grounding": {
+        "source_ids": [],
+        "claim_ids": [],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": []
+      }
+    },
+    {
+      "text_block_id": "text-measure-subsection-poster-subsec-001",
+      "source_layout_object_id": "text-region-measure-subsection-poster-subsec-001",
+      "text_role": "subsection_title",
+      "text": "At a Glance",
+      "source_text_sha256": "98eddc7639e811941549b5e08697b7c665bcab5df47f840abe44eefbf7e847be",
+      "target_region_id": "subsection-at-a-glance",
+      "parent_macro_lineage": "poster-sec-001",
+      "subsection_id": "poster-subsec-001",
+      "primitive_id": null,
+      "lines": [
+        "At a Glance"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "At a Glance",
+          "bbox": {
+            "x": 60.0,
+            "y": 169.0,
+            "width": 74.0,
+            "height": 16.2195
+          },
+          "anchor_x": 60.0,
+          "baseline_y": 180.2712,
+          "text_anchor": "start"
+        }
+      ],
+      "bbox": {
+        "x": 60.0,
+        "y": 169.0,
+        "width": 74.0,
+        "height": 16.2195
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_size_pt": 32.0,
+        "font_size_px": 13.7453,
+        "minimum_font_size_pt": 32.0,
+        "font_weight": 700,
+        "line_height_px": 16.2195,
+        "fill": "#123c76",
+        "alignment": "left"
+      },
+      "overflow": false,
+      "grounding": {
+        "source_ids": [],
+        "claim_ids": [],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": []
+      }
+    },
+    {
+      "text_block_id": "text-measure-primitive-0001-01",
+      "source_layout_object_id": "text-region-measure-primitive-0001-01",
+      "text_role": "bullet",
+      "text": "Challenge: isolated reasoning can hallucinate; action-only agents lack planning and recovery.",
+      "source_text_sha256": "74d347ec3dc1f97e8e73ab8ce8a93d0be9159cf0cc0ebeb1112367fff4a8605b",
+      "target_region_id": "subsection-at-a-glance",
+      "parent_macro_lineage": "poster-sec-001",
+      "subsection_id": "poster-subsec-001",
+      "primitive_id": "primitive-0001",
+      "lines": [
+        "Challenge: isolated reasoning can hallucinate; action-only agents",
+        "lack planning and recovery."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Challenge: isolated reasoning can hallucinate; action-only agents",
+          "bbox": {
+            "x": 72.0,
+            "y": 188.2195,
+            "width": 312.0,
+            "height": 13.9601
+          },
+          "anchor_x": 72.0,
+          "baseline_y": 197.0251,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 2,
+          "text": "lack planning and recovery.",
+          "bbox": {
+            "x": 72.0,
+            "y": 202.1796,
+            "width": 134.0,
+            "height": 13.9601
+          },
+          "anchor_x": 72.0,
+          "baseline_y": 210.9852,
+          "text_anchor": "start"
+        }
+      ],
+      "bbox": {
+        "x": 72.0,
+        "y": 188.2195,
+        "width": 312.0,
+        "height": 27.9202
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_size_pt": 25.0,
+        "font_size_px": 10.7385,
+        "minimum_font_size_pt": 25.0,
+        "font_weight": 400,
+        "line_height_px": 13.9601,
+        "fill": "#1b2939",
+        "alignment": "left"
+      },
+      "overflow": false,
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0006"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/problem/items/0"
+        ]
+      }
+    },
+    {
+      "text_block_id": "text-measure-primitive-0001-02",
+      "source_layout_object_id": "text-region-measure-primitive-0001-02",
+      "text_role": "bullet",
+      "text": "Core Idea: interleave thoughts, actions, and observations in one evolving trajectory.",
+      "source_text_sha256": "823762f3e4fbde66ad43b56f3adee3094335b0ca257ef15e2326d016d3742d03",
+      "target_region_id": "subsection-at-a-glance",
+      "parent_macro_lineage": "poster-sec-001",
+      "subsection_id": "poster-subsec-001",
+      "primitive_id": "primitive-0001",
+      "lines": [
+        "Core Idea: interleave thoughts, actions, and observations in one",
+        "evolving trajectory."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Core Idea: interleave thoughts, actions, and observations in one",
+          "bbox": {
+            "x": 72.0,
+            "y": 219.1397,
+            "width": 309.0,
+            "height": 13.9601
+          },
+          "anchor_x": 72.0,
+          "baseline_y": 227.9453,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 2,
+          "text": "evolving trajectory.",
+          "bbox": {
+            "x": 72.0,
+            "y": 233.0998,
+            "width": 92.0,
+            "height": 13.9601
+          },
+          "anchor_x": 72.0,
+          "baseline_y": 241.9054,
+          "text_anchor": "start"
+        }
+      ],
+      "bbox": {
+        "x": 72.0,
+        "y": 219.1397,
+        "width": 309.0,
+        "height": 27.9202
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_size_pt": 25.0,
+        "font_size_px": 10.7385,
+        "minimum_font_size_pt": 25.0,
+        "font_weight": 400,
+        "line_height_px": 13.9601,
+        "fill": "#1b2939",
+        "alignment": "left"
+      },
+      "overflow": false,
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0007",
+          "fig-0001"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [],
+        "contribution_ids": [
+          "con-0001"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/solution/items/0",
+          "semantic_representation#/content_elements/7"
+        ]
+      }
+    },
+    {
+      "text_block_id": "text-measure-primitive-0001-03",
+      "source_layout_object_id": "text-region-measure-primitive-0001-03",
+      "text_role": "bullet",
+      "text": "Evidence: benchmarks and failure analyses show gains plus identifiable reasoning and search errors.",
+      "source_text_sha256": "ac474a5daccd5c29c234e3f742238281e832cac7954a7606df66ecbaee723dd4",
+      "target_region_id": "subsection-at-a-glance",
+      "parent_macro_lineage": "poster-sec-001",
+      "subsection_id": "poster-subsec-001",
+      "primitive_id": "primitive-0001",
+      "lines": [
+        "Evidence: benchmarks and failure analyses show gains plus",
+        "identifiable reasoning and search errors."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Evidence: benchmarks and failure analyses show gains plus",
+          "bbox": {
+            "x": 72.0,
+            "y": 250.0599,
+            "width": 293.0,
+            "height": 13.9601
+          },
+          "anchor_x": 72.0,
+          "baseline_y": 258.8655,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 2,
+          "text": "identifiable reasoning and search errors.",
+          "bbox": {
+            "x": 72.0,
+            "y": 264.02,
+            "width": 195.0,
+            "height": 13.9601
+          },
+          "anchor_x": 72.0,
+          "baseline_y": 272.8256,
+          "text_anchor": "start"
+        }
+      ],
+      "bbox": {
+        "x": 72.0,
+        "y": 250.0599,
+        "width": 293.0,
+        "height": 27.9202
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_size_pt": 25.0,
+        "font_size_px": 10.7385,
+        "minimum_font_size_pt": 25.0,
+        "font_weight": 400,
+        "line_height_px": 13.9601,
+        "fill": "#1b2939",
+        "alignment": "left"
+      },
+      "overflow": false,
+      "grounding": {
+        "source_ids": [
+          "sec-0010-p0001",
+          "tbl-0002"
+        ],
+        "claim_ids": [
+          "clm-0003"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ],
+        "contribution_ids": [
+          "con-0002"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/impact/items/0",
+          "semantic_representation#/content_elements/13",
+          "semantic_representation#/evidence_map/evidence/2"
+        ]
+      }
+    },
+    {
+      "text_block_id": "text-measure-subsection-poster-subsec-002",
+      "source_layout_object_id": "text-region-measure-subsection-poster-subsec-002",
+      "text_role": "subsection_title",
+      "text": "Why Existing Approaches Fail",
+      "source_text_sha256": "5c40a5f4e52421c6c480f25104dc2f77ef6c9c2263c6311df115f91477d1a07d",
+      "target_region_id": "subsection-approaches",
+      "parent_macro_lineage": "poster-sec-001",
+      "subsection_id": "poster-subsec-002",
+      "primitive_id": null,
+      "lines": [
+        "Why Existing Approaches Fail"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Why Existing Approaches Fail",
+          "bbox": {
+            "x": 60.0,
+            "y": 300.0,
+            "width": 188.0,
+            "height": 16.2195
+          },
+          "anchor_x": 60.0,
+          "baseline_y": 311.2712,
+          "text_anchor": "start"
+        }
+      ],
+      "bbox": {
+        "x": 60.0,
+        "y": 300.0,
+        "width": 188.0,
+        "height": 16.2195
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_size_pt": 32.0,
+        "font_size_px": 13.7453,
+        "minimum_font_size_pt": 32.0,
+        "font_weight": 700,
+        "line_height_px": 16.2195,
+        "fill": "#123c76",
+        "alignment": "left"
+      },
+      "overflow": false,
+      "grounding": {
+        "source_ids": [],
+        "claim_ids": [],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": []
+      }
+    },
+    {
+      "text_block_id": "text-measure-primitive-0002-01",
+      "source_layout_object_id": "text-region-measure-primitive-0002-01",
+      "text_role": "comparison_label",
+      "text": "Reason Only",
+      "source_text_sha256": "84b073ce0074dfc899c91dea144bf951a82b397a7e03f95b1825baabe3d64944",
+      "target_region_id": "comparison-reason-only",
+      "parent_macro_lineage": "poster-sec-001",
+      "subsection_id": "poster-subsec-002",
+      "primitive_id": "primitive-0002",
+      "lines": [
+        "Reason Only"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Reason Only",
+          "bbox": {
+            "x": 94.5,
+            "y": 336.0,
+            "width": 60.0,
+            "height": 12.7832
+          },
+          "anchor_x": 124.5,
+          "baseline_y": 344.4534,
+          "text_anchor": "middle"
+        }
+      ],
+      "bbox": {
+        "x": 42.0,
+        "y": 336.0,
+        "width": 60.0,
+        "height": 12.7832
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_size_pt": 24.0,
+        "font_size_px": 10.309,
+        "minimum_font_size_pt": 24.0,
+        "font_weight": 700,
+        "line_height_px": 12.7832,
+        "fill": "#123c76",
+        "alignment": "center"
+      },
+      "overflow": false,
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0006"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/problem/items/0"
+        ]
+      }
+    },
+    {
+      "text_block_id": "text-measure-primitive-0002-02",
+      "source_layout_object_id": "text-region-measure-primitive-0002-02",
+      "text_role": "comparison_body",
+      "text": "Ungrounded reasoning can hallucinate facts and propagate errors to later steps.",
+      "source_text_sha256": "8fea97bb6ba178963c6f1ca3b2e0b9c9b8e63f90f16a3360e28e040584f8d1b7",
+      "target_region_id": "comparison-reason-only",
+      "parent_macro_lineage": "poster-sec-001",
+      "subsection_id": "poster-subsec-002",
+      "primitive_id": "primitive-0002",
+      "lines": [
+        "Ungrounded reasoning can",
+        "hallucinate facts and propagate",
+        "errors to later steps."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Ungrounded reasoning can",
+          "bbox": {
+            "x": 42.0,
+            "y": 351.7832,
+            "width": 127.0,
+            "height": 13.4017
+          },
+          "anchor_x": 42.0,
+          "baseline_y": 360.2366,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 2,
+          "text": "hallucinate facts and propagate",
+          "bbox": {
+            "x": 42.0,
+            "y": 365.1849,
+            "width": 147.0,
+            "height": 13.4017
+          },
+          "anchor_x": 42.0,
+          "baseline_y": 373.6383,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 3,
+          "text": "errors to later steps.",
+          "bbox": {
+            "x": 42.0,
+            "y": 378.5866,
+            "width": 92.0,
+            "height": 13.4017
+          },
+          "anchor_x": 42.0,
+          "baseline_y": 387.04,
+          "text_anchor": "start"
+        }
+      ],
+      "bbox": {
+        "x": 42.0,
+        "y": 351.7832,
+        "width": 147.0,
+        "height": 40.2051
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_size_pt": 24.0,
+        "font_size_px": 10.309,
+        "minimum_font_size_pt": 24.0,
+        "font_weight": 400,
+        "line_height_px": 13.4017,
+        "fill": "#1b2939",
+        "alignment": "left"
+      },
+      "overflow": false,
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0006"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/problem/items/0"
+        ]
+      }
+    },
+    {
+      "text_block_id": "text-measure-primitive-0002-03",
+      "source_layout_object_id": "text-region-measure-primitive-0002-03",
+      "text_role": "comparison_label",
+      "text": "Act Only",
+      "source_text_sha256": "70126e7866fa2e06c094877c9df96886064022dd189e21913e7b3966a812e6db",
+      "target_region_id": "comparison-act-only",
+      "parent_macro_lineage": "poster-sec-001",
+      "subsection_id": "poster-subsec-002",
+      "primitive_id": "primitive-0002",
+      "lines": [
+        "Act Only"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Act Only",
+          "bbox": {
+            "x": 297.5,
+            "y": 336.0,
+            "width": 39.0,
+            "height": 12.7832
+          },
+          "anchor_x": 317.0,
+          "baseline_y": 344.4534,
+          "text_anchor": "middle"
+        }
+      ],
+      "bbox": {
+        "x": 237.0,
+        "y": 336.0,
+        "width": 39.0,
+        "height": 12.7832
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_size_pt": 24.0,
+        "font_size_px": 10.309,
+        "minimum_font_size_pt": 24.0,
+        "font_weight": 700,
+        "line_height_px": 12.7832,
+        "fill": "#123c76",
+        "alignment": "center"
+      },
+      "overflow": false,
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0006"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/problem/items/0"
+        ]
+      }
+    },
+    {
+      "text_block_id": "text-measure-primitive-0002-04",
+      "source_layout_object_id": "text-region-measure-primitive-0002-04",
+      "text_role": "comparison_body",
+      "text": "Action-only trajectories lack planning, working memory, and recovery from unexpected outcomes.",
+      "source_text_sha256": "02290410018c87f9216a7c5b9cf4a127b740205ac865ab6f9fc3cf4f16a4592e",
+      "target_region_id": "comparison-act-only",
+      "parent_macro_lineage": "poster-sec-001",
+      "subsection_id": "poster-subsec-002",
+      "primitive_id": "primitive-0002",
+      "lines": [
+        "Action-only trajectories lack",
+        "planning, working memory, and",
+        "recovery from unexpected",
+        "outcomes."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Action-only trajectories lack",
+          "bbox": {
+            "x": 237.0,
+            "y": 351.7832,
+            "width": 125.0,
+            "height": 13.4017
+          },
+          "anchor_x": 237.0,
+          "baseline_y": 360.2366,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 2,
+          "text": "planning, working memory, and",
+          "bbox": {
+            "x": 237.0,
+            "y": 365.1849,
+            "width": 144.0,
+            "height": 13.4017
+          },
+          "anchor_x": 237.0,
+          "baseline_y": 373.6383,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 3,
+          "text": "recovery from unexpected",
+          "bbox": {
+            "x": 237.0,
+            "y": 378.5866,
+            "width": 120.0,
+            "height": 13.4017
+          },
+          "anchor_x": 237.0,
+          "baseline_y": 387.04,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 4,
+          "text": "outcomes.",
+          "bbox": {
+            "x": 237.0,
+            "y": 391.9883,
+            "width": 48.0,
+            "height": 13.4017
+          },
+          "anchor_x": 237.0,
+          "baseline_y": 400.4417,
+          "text_anchor": "start"
+        }
+      ],
+      "bbox": {
+        "x": 237.0,
+        "y": 351.7832,
+        "width": 144.0,
+        "height": 53.6068
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_size_pt": 24.0,
+        "font_size_px": 10.309,
+        "minimum_font_size_pt": 24.0,
+        "font_weight": 400,
+        "line_height_px": 13.4017,
+        "fill": "#1b2939",
+        "alignment": "left"
+      },
+      "overflow": false,
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0006"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/problem/items/0"
+        ]
+      }
+    },
+    {
+      "text_block_id": "text-measure-subsection-poster-subsec-003",
+      "source_layout_object_id": "text-region-measure-subsection-poster-subsec-003",
+      "text_role": "subsection_title",
+      "text": "Core Challenge",
+      "source_text_sha256": "af7330a9d97ba1e6bd359443ec4ddc5ffbda466d855387ae5a79a360479440f4",
+      "target_region_id": "subsection-core-challenge",
+      "parent_macro_lineage": "poster-sec-001",
+      "subsection_id": "poster-subsec-003",
+      "primitive_id": null,
+      "lines": [
+        "Core Challenge"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Core Challenge",
+          "bbox": {
+            "x": 60.0,
+            "y": 446.0,
+            "width": 99.0,
+            "height": 16.2195
+          },
+          "anchor_x": 60.0,
+          "baseline_y": 457.2712,
+          "text_anchor": "start"
+        }
+      ],
+      "bbox": {
+        "x": 60.0,
+        "y": 446.0,
+        "width": 99.0,
+        "height": 16.2195
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_size_pt": 32.0,
+        "font_size_px": 13.7453,
+        "minimum_font_size_pt": 32.0,
+        "font_weight": 700,
+        "line_height_px": 16.2195,
+        "fill": "#123c76",
+        "alignment": "left"
+      },
+      "overflow": false,
+      "grounding": {
+        "source_ids": [],
+        "claim_ids": [],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": []
+      }
+    },
+    {
+      "text_block_id": "text-measure-primitive-0003-01",
+      "source_layout_object_id": "text-region-measure-primitive-0003-01",
+      "text_role": "bullet",
+      "text": "Prior work studies reasoning traces and action generation separately.",
+      "source_text_sha256": "d8262ab37dc85368304f560dafa53014cb8a4ebe082258359875e15b118ebbea",
+      "target_region_id": "subsection-core-challenge",
+      "parent_macro_lineage": "poster-sec-001",
+      "subsection_id": "poster-subsec-003",
+      "primitive_id": "primitive-0003",
+      "lines": [
+        "Prior work studies reasoning traces and action generation",
+        "separately."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Prior work studies reasoning traces and action generation",
+          "bbox": {
+            "x": 72.0,
+            "y": 465.2195,
+            "width": 280.0,
+            "height": 13.9601
+          },
+          "anchor_x": 72.0,
+          "baseline_y": 474.0251,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 2,
+          "text": "separately.",
+          "bbox": {
+            "x": 72.0,
+            "y": 479.1796,
+            "width": 54.0,
+            "height": 13.9601
+          },
+          "anchor_x": 72.0,
+          "baseline_y": 487.9852,
+          "text_anchor": "start"
+        }
+      ],
+      "bbox": {
+        "x": 72.0,
+        "y": 465.2195,
+        "width": 280.0,
+        "height": 27.9202
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_size_pt": 25.0,
+        "font_size_px": 10.7385,
+        "minimum_font_size_pt": 25.0,
+        "font_weight": 400,
+        "line_height_px": 13.9601,
+        "fill": "#1b2939",
+        "alignment": "left"
+      },
+      "overflow": false,
+      "grounding": {
+        "source_ids": [
+          "sec-0001-p0001",
+          "sec-0002-p0006"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/research_gap/items/0"
+        ]
+      }
+    },
+    {
+      "text_block_id": "text-measure-primitive-0003-02",
+      "source_layout_object_id": "text-region-measure-primitive-0003-02",
+      "text_role": "bullet",
+      "text": "In a closed loop, feedback can update later reasoning.",
+      "source_text_sha256": "c191e9b6854f0caf07c3a59288c91a7b0c0b4d04e71f4100a80d1333e6939847",
+      "target_region_id": "subsection-core-challenge",
+      "parent_macro_lineage": "poster-sec-001",
+      "subsection_id": "poster-subsec-003",
+      "primitive_id": "primitive-0003",
+      "lines": [
+        "In a closed loop, feedback can update later reasoning."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "In a closed loop, feedback can update later reasoning.",
+          "bbox": {
+            "x": 72.0,
+            "y": 496.1397,
+            "width": 262.0,
+            "height": 13.9601
+          },
+          "anchor_x": 72.0,
+          "baseline_y": 504.9453,
+          "text_anchor": "start"
+        }
+      ],
+      "bbox": {
+        "x": 72.0,
+        "y": 496.1397,
+        "width": 262.0,
+        "height": 13.9601
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_size_pt": 25.0,
+        "font_size_px": 10.7385,
+        "minimum_font_size_pt": 25.0,
+        "font_weight": 400,
+        "line_height_px": 13.9601,
+        "fill": "#1b2939",
+        "alignment": "left"
+      },
+      "overflow": false,
+      "grounding": {
+        "source_ids": [
+          "sec-0001-p0001",
+          "sec-0002-p0006"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/research_gap/items/0"
+        ]
+      }
+    },
+    {
+      "text_block_id": "text-measure-subsection-poster-subsec-004",
+      "source_layout_object_id": "text-region-measure-subsection-poster-subsec-004",
+      "text_role": "subsection_title",
+      "text": "Reason–Act–Observe",
+      "source_text_sha256": "54354d58d06dd248ea62b05f53e09e32096797d751f1b7def3328cd954c976e2",
+      "target_region_id": "method-rao-title",
+      "parent_macro_lineage": "poster-sec-002",
+      "subsection_id": "poster-subsec-004",
+      "primitive_id": null,
+      "lines": [
+        "Reason–Act–Observe"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Reason–Act–Observe",
+          "bbox": {
+            "x": 507.0,
+            "y": 168.0,
+            "width": 137.0,
+            "height": 16.2195
+          },
+          "anchor_x": 507.0,
+          "baseline_y": 179.2712,
+          "text_anchor": "start"
+        }
+      ],
+      "bbox": {
+        "x": 507.0,
+        "y": 168.0,
+        "width": 137.0,
+        "height": 16.2195
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_size_pt": 32.0,
+        "font_size_px": 13.7453,
+        "minimum_font_size_pt": 32.0,
+        "font_weight": 700,
+        "line_height_px": 16.2195,
+        "fill": "#123c76",
+        "alignment": "left"
+      },
+      "overflow": false,
+      "grounding": {
+        "source_ids": [],
+        "claim_ids": [],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": []
+      }
+    },
+    {
+      "text_block_id": "text-measure-primitive-0004-01",
+      "source_layout_object_id": "text-region-measure-primitive-0004-01",
+      "text_role": "numbered_step",
+      "text": "1. Reason — Track goals, plan the next move, or handle exceptions.",
+      "source_text_sha256": "591262aaa7215b77f915c1fa706646c17688b94b4ed6637b0d0bd9003d6d59b0",
+      "target_region_id": "method-rao-reason",
+      "parent_macro_lineage": "poster-sec-002",
+      "subsection_id": "poster-subsec-004",
+      "primitive_id": "primitive-0004",
+      "lines": [
+        "1. Reason — Track goals,",
+        "plan the next move, or handle",
+        "exceptions."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "1. Reason — Track goals,",
+          "bbox": {
+            "x": 510.0,
+            "y": 187.0,
+            "width": 128.0,
+            "height": 13.7453
+          },
+          "anchor_x": 510.0,
+          "baseline_y": 195.8056,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 2,
+          "text": "plan the next move, or handle",
+          "bbox": {
+            "x": 510.0,
+            "y": 200.7453,
+            "width": 143.0,
+            "height": 13.7453
+          },
+          "anchor_x": 510.0,
+          "baseline_y": 209.5509,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 3,
+          "text": "exceptions.",
+          "bbox": {
+            "x": 510.0,
+            "y": 214.4906,
+            "width": 56.0,
+            "height": 13.7453
+          },
+          "anchor_x": 510.0,
+          "baseline_y": 223.2962,
+          "text_anchor": "start"
+        }
+      ],
+      "bbox": {
+        "x": 510.0,
+        "y": 187.0,
+        "width": 143.0,
+        "height": 41.2359
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_size_pt": 25.0,
+        "font_size_px": 10.7385,
+        "minimum_font_size_pt": 25.0,
+        "font_weight": 400,
+        "line_height_px": 13.7453,
+        "fill": "#1b2939",
+        "alignment": "left"
+      },
+      "overflow": false,
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0007",
+          "fig-0001"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [],
+        "contribution_ids": [
+          "con-0001"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/solution/items/0",
+          "semantic_representation#/content_elements/7"
+        ]
+      }
+    },
+    {
+      "text_block_id": "text-measure-primitive-0004-02",
+      "source_layout_object_id": "text-region-measure-primitive-0004-02",
+      "text_role": "numbered_step",
+      "text": "2. Act — Query a source or change the environment with task-specific actions.",
+      "source_text_sha256": "5d8b8211b0372408b43a6bc50894c90ef2f07fe54b14358e2f6d2f17e15a9c70",
+      "target_region_id": "method-rao-act",
+      "parent_macro_lineage": "poster-sec-002",
+      "subsection_id": "poster-subsec-004",
+      "primitive_id": "primitive-0004",
+      "lines": [
+        "2. Act — Query a source or",
+        "change the environment with",
+        "task-specific actions."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "2. Act — Query a source or",
+          "bbox": {
+            "x": 724.0,
+            "y": 187.0,
+            "width": 135.0,
+            "height": 13.7453
+          },
+          "anchor_x": 724.0,
+          "baseline_y": 195.8056,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 2,
+          "text": "change the environment with",
+          "bbox": {
+            "x": 724.0,
+            "y": 200.7453,
+            "width": 139.0,
+            "height": 13.7453
+          },
+          "anchor_x": 724.0,
+          "baseline_y": 209.5509,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 3,
+          "text": "task-specific actions.",
+          "bbox": {
+            "x": 724.0,
+            "y": 214.4906,
+            "width": 103.0,
+            "height": 13.7453
+          },
+          "anchor_x": 724.0,
+          "baseline_y": 223.2962,
+          "text_anchor": "start"
+        }
+      ],
+      "bbox": {
+        "x": 724.0,
+        "y": 187.0,
+        "width": 139.0,
+        "height": 41.2359
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_size_pt": 25.0,
+        "font_size_px": 10.7385,
+        "minimum_font_size_pt": 25.0,
+        "font_weight": 400,
+        "line_height_px": 13.7453,
+        "fill": "#1b2939",
+        "alignment": "left"
+      },
+      "overflow": false,
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0007",
+          "fig-0001"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [],
+        "contribution_ids": [
+          "con-0001"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/solution/items/0",
+          "semantic_representation#/content_elements/7"
+        ]
+      }
+    },
+    {
+      "text_block_id": "text-measure-primitive-0004-03",
+      "source_layout_object_id": "text-region-measure-primitive-0004-03",
+      "text_role": "numbered_step",
+      "text": "3. Observe — Append feedback before the next thought or action.",
+      "source_text_sha256": "439a03f66352bcc91b703b2ec1491250a521130d321dbd16364d926baf94b3e5",
+      "target_region_id": "method-rao-observe",
+      "parent_macro_lineage": "poster-sec-002",
+      "subsection_id": "poster-subsec-004",
+      "primitive_id": "primitive-0004",
+      "lines": [
+        "3. Observe — Append",
+        "feedback before the next",
+        "thought or action."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "3. Observe — Append",
+          "bbox": {
+            "x": 933.0,
+            "y": 187.0,
+            "width": 109.0,
+            "height": 13.7453
+          },
+          "anchor_x": 933.0,
+          "baseline_y": 195.8056,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 2,
+          "text": "feedback before the next",
+          "bbox": {
+            "x": 933.0,
+            "y": 200.7453,
+            "width": 121.0,
+            "height": 13.7453
+          },
+          "anchor_x": 933.0,
+          "baseline_y": 209.5509,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 3,
+          "text": "thought or action.",
+          "bbox": {
+            "x": 933.0,
+            "y": 214.4906,
+            "width": 84.0,
+            "height": 13.7453
+          },
+          "anchor_x": 933.0,
+          "baseline_y": 223.2962,
+          "text_anchor": "start"
+        }
+      ],
+      "bbox": {
+        "x": 933.0,
+        "y": 187.0,
+        "width": 121.0,
+        "height": 41.2359
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_size_pt": 25.0,
+        "font_size_px": 10.7385,
+        "minimum_font_size_pt": 25.0,
+        "font_weight": 400,
+        "line_height_px": 13.7453,
+        "fill": "#1b2939",
+        "alignment": "left"
+      },
+      "overflow": false,
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0007",
+          "fig-0001"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ],
+        "contribution_ids": [
+          "con-0001"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/key_insight/items/0",
+          "semantic_representation#/content_elements/7"
+        ]
+      }
+    },
+    {
+      "text_block_id": "text-measure-subsection-poster-subsec-006",
+      "source_layout_object_id": "text-region-measure-subsection-poster-subsec-006",
+      "text_role": "subsection_title",
+      "text": "Why Interleaving Helps",
+      "source_text_sha256": "afaec8f8ad259e47f61769f6610fe77f5b14c17957f18d3c7b8ad2d813f7c7f1",
+      "target_region_id": "method-benefits",
+      "parent_macro_lineage": "poster-sec-002",
+      "subsection_id": "poster-subsec-006",
+      "primitive_id": null,
+      "lines": [
+        "Why Interleaving Helps"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Why Interleaving Helps",
+          "bbox": {
+            "x": 456.0,
+            "y": 251.0,
+            "width": 146.0,
+            "height": 16.2195
+          },
+          "anchor_x": 456.0,
+          "baseline_y": 262.2712,
+          "text_anchor": "start"
+        }
+      ],
+      "bbox": {
+        "x": 456.0,
+        "y": 251.0,
+        "width": 146.0,
+        "height": 16.2195
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_size_pt": 32.0,
+        "font_size_px": 13.7453,
+        "minimum_font_size_pt": 32.0,
+        "font_weight": 700,
+        "line_height_px": 16.2195,
+        "fill": "#123c76",
+        "alignment": "left"
+      },
+      "overflow": false,
+      "grounding": {
+        "source_ids": [],
+        "claim_ids": [],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": []
+      }
+    },
+    {
+      "text_block_id": "text-measure-primitive-0006-01",
+      "source_layout_object_id": "text-region-measure-primitive-0006-01",
+      "text_role": "bullet",
+      "text": "Reasoning selects external actions and identifies needed evidence.",
+      "source_text_sha256": "fbfbc42288dedceaec7b25fab400ef8b05e6d86eba8884405db02fe5f25dd01c",
+      "target_region_id": "method-benefits",
+      "parent_macro_lineage": "poster-sec-002",
+      "subsection_id": "poster-subsec-006",
+      "primitive_id": "primitive-0006",
+      "lines": [
+        "Reasoning selects external actions and identifies needed evidence."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Reasoning selects external actions and identifies needed evidence.",
+          "bbox": {
+            "x": 468.0,
+            "y": 270.2195,
+            "width": 325.0,
+            "height": 13.9601
+          },
+          "anchor_x": 468.0,
+          "baseline_y": 279.0251,
+          "text_anchor": "start"
+        }
+      ],
+      "bbox": {
+        "x": 468.0,
+        "y": 270.2195,
+        "width": 325.0,
+        "height": 13.9601
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_size_pt": 25.0,
+        "font_size_px": 10.7385,
+        "minimum_font_size_pt": 25.0,
+        "font_weight": 400,
+        "line_height_px": 13.9601,
+        "fill": "#1b2939",
+        "alignment": "left"
+      },
+      "overflow": false,
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0007",
+          "fig-0001"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ],
+        "contribution_ids": [
+          "con-0001"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/key_insight/items/0",
+          "semantic_representation#/content_elements/7"
+        ]
+      }
+    },
+    {
+      "text_block_id": "text-measure-primitive-0006-02",
+      "source_layout_object_id": "text-region-measure-primitive-0006-02",
+      "text_role": "bullet",
+      "text": "Observations ground later reasoning and support plan revision.",
+      "source_text_sha256": "e3a04bd4f71b3a260be9252e0166ef9b1d0bec8fa79a3f4a569068403fb2dac6",
+      "target_region_id": "method-benefits",
+      "parent_macro_lineage": "poster-sec-002",
+      "subsection_id": "poster-subsec-006",
+      "primitive_id": "primitive-0006",
+      "lines": [
+        "Observations ground later reasoning and support plan revision."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Observations ground later reasoning and support plan revision.",
+          "bbox": {
+            "x": 468.0,
+            "y": 287.1796,
+            "width": 306.0,
+            "height": 13.9601
+          },
+          "anchor_x": 468.0,
+          "baseline_y": 295.9852,
+          "text_anchor": "start"
+        }
+      ],
+      "bbox": {
+        "x": 468.0,
+        "y": 287.1796,
+        "width": 306.0,
+        "height": 13.9601
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_size_pt": 25.0,
+        "font_size_px": 10.7385,
+        "minimum_font_size_pt": 25.0,
+        "font_weight": 400,
+        "line_height_px": 13.9601,
+        "fill": "#1b2939",
+        "alignment": "left"
+      },
+      "overflow": false,
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0007",
+          "fig-0001"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ],
+        "contribution_ids": [
+          "con-0001"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/key_insight/items/0",
+          "semantic_representation#/content_elements/7"
+        ]
+      }
+    },
+    {
+      "text_block_id": "text-measure-subsection-poster-subsec-007",
+      "source_layout_object_id": "text-region-measure-subsection-poster-subsec-007",
+      "text_role": "subsection_title",
+      "text": "ReAct Trajectory",
+      "source_text_sha256": "7a9c0c2c748dd0ba171e69c8692186d853042e5094d5fbc454d519ec63a91559",
+      "target_region_id": "hero-context",
+      "parent_macro_lineage": "poster-sec-002",
+      "subsection_id": "poster-subsec-007",
+      "primitive_id": null,
+      "lines": [
+        "ReAct Trajectory"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "ReAct Trajectory",
+          "bbox": {
+            "x": 441.0,
+            "y": 332.0,
+            "width": 106.0,
+            "height": 16.2195
+          },
+          "anchor_x": 441.0,
+          "baseline_y": 343.2712,
+          "text_anchor": "start"
+        }
+      ],
+      "bbox": {
+        "x": 441.0,
+        "y": 332.0,
+        "width": 106.0,
+        "height": 16.2195
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_size_pt": 32.0,
+        "font_size_px": 13.7453,
+        "minimum_font_size_pt": 32.0,
+        "font_weight": 700,
+        "line_height_px": 16.2195,
+        "fill": "#123c76",
+        "alignment": "left"
+      },
+      "overflow": false,
+      "grounding": {
+        "source_ids": [],
+        "claim_ids": [],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": []
+      }
+    },
+    {
+      "text_block_id": "text-measure-primitive-0007-01",
+      "source_layout_object_id": "text-region-measure-primitive-0007-01",
+      "text_role": "inline_label",
+      "text": "Two Domains, One Loop",
+      "source_text_sha256": "cccc62b78a9366129819e74225d54c65b7a260a64a09e212a64b6301adc1dcf8",
+      "target_region_id": "hero-context",
+      "parent_macro_lineage": "poster-sec-002",
+      "subsection_id": "poster-subsec-007",
+      "primitive_id": "primitive-0007",
+      "lines": [
+        "Two Domains, One Loop"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Two Domains, One Loop",
+          "bbox": {
+            "x": 441.0,
+            "y": 351.2195,
+            "width": 115.0,
+            "height": 12.7832
+          },
+          "anchor_x": 441.0,
+          "baseline_y": 359.6729,
+          "text_anchor": "start"
+        }
+      ],
+      "bbox": {
+        "x": 441.0,
+        "y": 351.2195,
+        "width": 115.0,
+        "height": 12.7832
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_size_pt": 24.0,
+        "font_size_px": 10.309,
+        "minimum_font_size_pt": 24.0,
+        "font_weight": 700,
+        "line_height_px": 12.7832,
+        "fill": "#123c76",
+        "alignment": "left"
+      },
+      "overflow": false,
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0007",
+          "fig-0001"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ],
+        "contribution_ids": [
+          "con-0001"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/key_insight/items/0",
+          "semantic_representation#/content_elements/7"
+        ]
+      }
+    },
+    {
+      "text_block_id": "text-measure-primitive-0007-02",
+      "source_layout_object_id": "text-region-measure-primitive-0007-02",
+      "text_role": "example_box_body",
+      "text": "The figure compares four prompting strategies on HotpotQA and ALFWorld.",
+      "source_text_sha256": "fbdc3c8d81ba33762968d784b1384b57971fad5610283d7fd32f0447065505c6",
+      "target_region_id": "hero-context",
+      "parent_macro_lineage": "poster-sec-002",
+      "subsection_id": "poster-subsec-007",
+      "primitive_id": "primitive-0007",
+      "lines": [
+        "The figure compares four prompting strategies on HotpotQA and ALFWorld."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "The figure compares four prompting strategies on HotpotQA and ALFWorld.",
+          "bbox": {
+            "x": 441.0,
+            "y": 366.0027,
+            "width": 349.0,
+            "height": 13.1955
+          },
+          "anchor_x": 441.0,
+          "baseline_y": 374.4561,
+          "text_anchor": "start"
+        }
+      ],
+      "bbox": {
+        "x": 441.0,
+        "y": 366.0027,
+        "width": 349.0,
+        "height": 13.1955
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_size_pt": 24.0,
+        "font_size_px": 10.309,
+        "minimum_font_size_pt": 24.0,
+        "font_weight": 400,
+        "line_height_px": 13.1955,
+        "fill": "#26384d",
+        "alignment": "left"
+      },
+      "overflow": false,
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0007",
+          "fig-0001"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ],
+        "contribution_ids": [
+          "con-0001"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/key_insight/items/0",
+          "semantic_representation#/content_elements/7"
+        ]
+      }
+    },
+    {
+      "text_block_id": "text-measure-primitive-0007-03",
+      "source_layout_object_id": "text-region-measure-primitive-0007-03",
+      "text_role": "example_box_body",
+      "text": "ReAct alternates thoughts and actions, using observations to continue the visible trajectory.",
+      "source_text_sha256": "96b77dc59c83f8042c6a28b1afdc20a18f6bf145e6b4a3567f874539ec47abeb",
+      "target_region_id": "hero-context",
+      "parent_macro_lineage": "poster-sec-002",
+      "subsection_id": "poster-subsec-007",
+      "primitive_id": "primitive-0007",
+      "lines": [
+        "ReAct alternates thoughts and actions, using observations to continue the visible trajectory."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "ReAct alternates thoughts and actions, using observations to continue the visible trajectory.",
+          "bbox": {
+            "x": 441.0,
+            "y": 381.1982,
+            "width": 423.0,
+            "height": 13.1955
+          },
+          "anchor_x": 441.0,
+          "baseline_y": 389.6516,
+          "text_anchor": "start"
+        }
+      ],
+      "bbox": {
+        "x": 441.0,
+        "y": 381.1982,
+        "width": 423.0,
+        "height": 13.1955
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_size_pt": 24.0,
+        "font_size_px": 10.309,
+        "minimum_font_size_pt": 24.0,
+        "font_weight": 400,
+        "line_height_px": 13.1955,
+        "fill": "#26384d",
+        "alignment": "left"
+      },
+      "overflow": false,
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0007",
+          "fig-0001"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [],
+        "contribution_ids": [
+          "con-0001"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/solution/items/0",
+          "semantic_representation#/content_elements/7"
+        ]
+      }
+    },
+    {
+      "text_block_id": "text-measure-primitive-0016-01",
+      "source_layout_object_id": "text-region-measure-primitive-0016-01",
+      "text_role": "caption",
+      "text": "Generated task-solving trajectories for HotpotQA and ALFWorld under four prompting strategies.",
+      "source_text_sha256": "7b7dc6f252e6d0a359c4d92600a2dd89f4db2821d419de4863b5eac9f3656c11",
+      "target_region_id": "hero-caption",
+      "parent_macro_lineage": "poster-sec-002",
+      "subsection_id": "poster-subsec-007",
+      "primitive_id": "primitive-0016",
+      "lines": [
+        "Generated task-solving trajectories for HotpotQA and ALFWorld under four prompting strategies."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Generated task-solving trajectories for HotpotQA and ALFWorld under four prompting strategies.",
+          "bbox": {
+            "x": 511.0,
+            "y": 866.0,
+            "width": 401.0,
+            "height": 10.7385
+          },
+          "anchor_x": 511.0,
+          "baseline_y": 873.0445,
+          "text_anchor": "start"
+        }
+      ],
+      "bbox": {
+        "x": 511.0,
+        "y": 866.0,
+        "width": 401.0,
+        "height": 10.7385
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_size_pt": 20.0,
+        "font_size_px": 8.5908,
+        "minimum_font_size_pt": 20.0,
+        "font_weight": 400,
+        "line_height_px": 10.7385,
+        "fill": "#526579",
+        "alignment": "left"
+      },
+      "overflow": false,
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0007",
+          "fig-0001"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ],
+        "contribution_ids": [
+          "con-0001"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/key_insight/items/0",
+          "semantic_representation#/content_elements/7"
+        ]
+      }
+    },
+    {
+      "text_block_id": "text-measure-primitive-0017-01",
+      "source_layout_object_id": "text-region-measure-primitive-0017-01",
+      "text_role": "annotation",
+      "text": "ReAct panels: Thoughts plan; actions interact; observations ground the next step.",
+      "source_text_sha256": "628ad4935e678dab8834eccb5bdd1aee162d1fe700f778f9a12220eeccd90be3",
+      "target_region_id": "hero-annotation",
+      "parent_macro_lineage": "poster-sec-002",
+      "subsection_id": "poster-subsec-007",
+      "primitive_id": "primitive-0017",
+      "lines": [
+        "ReAct panels: Thoughts plan; actions interact; observations ground the next step."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "ReAct panels: Thoughts plan; actions interact; observations ground the next step.",
+          "bbox": {
+            "x": 511.0,
+            "y": 889.0,
+            "width": 342.0,
+            "height": 10.7385
+          },
+          "anchor_x": 511.0,
+          "baseline_y": 896.0445,
+          "text_anchor": "start"
+        }
+      ],
+      "bbox": {
+        "x": 511.0,
+        "y": 889.0,
+        "width": 342.0,
+        "height": 10.7385
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_size_pt": 20.0,
+        "font_size_px": 8.5908,
+        "minimum_font_size_pt": 20.0,
+        "font_weight": 400,
+        "line_height_px": 10.7385,
+        "fill": "#526579",
+        "alignment": "left"
+      },
+      "overflow": false,
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0007",
+          "fig-0001"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ],
+        "contribution_ids": [
+          "con-0001"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/key_insight/items/0",
+          "semantic_representation#/content_elements/7"
+        ]
+      }
+    },
+    {
+      "text_block_id": "text-measure-subsection-poster-subsec-005",
+      "source_layout_object_id": "text-region-measure-subsection-poster-subsec-005",
+      "text_role": "subsection_title",
+      "text": "Interaction Loop",
+      "source_text_sha256": "b371eacdae4f541e27cc35e3445712257955cccc2e6bdea92f15913b0a5ca03b",
+      "target_region_id": "interaction-loop",
+      "parent_macro_lineage": "poster-sec-002",
+      "subsection_id": "poster-subsec-005",
+      "primitive_id": null,
+      "lines": [
+        "Interaction Loop"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Interaction Loop",
+          "bbox": {
+            "x": 1160.0,
+            "y": 762.0,
+            "width": 103.0,
+            "height": 16.2195
+          },
+          "anchor_x": 1160.0,
+          "baseline_y": 773.2712,
+          "text_anchor": "start"
+        }
+      ],
+      "bbox": {
+        "x": 1160.0,
+        "y": 762.0,
+        "width": 103.0,
+        "height": 16.2195
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_size_pt": 32.0,
+        "font_size_px": 13.7453,
+        "minimum_font_size_pt": 32.0,
+        "font_weight": 700,
+        "line_height_px": 16.2195,
+        "fill": "#123c76",
+        "alignment": "left"
+      },
+      "overflow": false,
+      "grounding": {
+        "source_ids": [],
+        "claim_ids": [],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": []
+      }
+    },
+    {
+      "text_block_id": "text-measure-primitive-0005-01",
+      "source_layout_object_id": "text-region-measure-primitive-0005-01",
+      "text_role": "bullet",
+      "text": "Thoughts update context without changing the external environment.",
+      "source_text_sha256": "66c0a1219583cb053ae2d964f39aa4733dcad3239bd84d2362386c8becb406b9",
+      "target_region_id": "interaction-loop",
+      "parent_macro_lineage": "poster-sec-002",
+      "subsection_id": "poster-subsec-005",
+      "primitive_id": "primitive-0005",
+      "lines": [
+        "Thoughts update context without changing the external",
+        "environment."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Thoughts update context without changing the external",
+          "bbox": {
+            "x": 1172.0,
+            "y": 780.2195,
+            "width": 265.0,
+            "height": 13.9601
+          },
+          "anchor_x": 1172.0,
+          "baseline_y": 789.0251,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 2,
+          "text": "environment.",
+          "bbox": {
+            "x": 1172.0,
+            "y": 794.1796,
+            "width": 63.0,
+            "height": 13.9601
+          },
+          "anchor_x": 1172.0,
+          "baseline_y": 802.9852,
+          "text_anchor": "start"
+        }
+      ],
+      "bbox": {
+        "x": 1172.0,
+        "y": 780.2195,
+        "width": 265.0,
+        "height": 27.9202
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_size_pt": 25.0,
+        "font_size_px": 10.7385,
+        "minimum_font_size_pt": 25.0,
+        "font_weight": 400,
+        "line_height_px": 13.9601,
+        "fill": "#1b2939",
+        "alignment": "left"
+      },
+      "overflow": false,
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0007",
+          "fig-0001"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ],
+        "contribution_ids": [
+          "con-0001"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/key_insight/items/0",
+          "semantic_representation#/content_elements/7"
+        ]
+      }
+    },
+    {
+      "text_block_id": "text-measure-primitive-0005-02",
+      "source_layout_object_id": "text-region-measure-primitive-0005-02",
+      "text_role": "bullet",
+      "text": "Actions change state or gather information; observations return feedback.",
+      "source_text_sha256": "3c8ec176dfca4bf131a54d92af313bfc18f692b354a45ae30ca07520aac02bf4",
+      "target_region_id": "interaction-loop",
+      "parent_macro_lineage": "poster-sec-002",
+      "subsection_id": "poster-subsec-005",
+      "primitive_id": "primitive-0005",
+      "lines": [
+        "Actions change state or gather information; observations return",
+        "feedback."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Actions change state or gather information; observations return",
+          "bbox": {
+            "x": 1172.0,
+            "y": 810.1397,
+            "width": 306.0,
+            "height": 13.9601
+          },
+          "anchor_x": 1172.0,
+          "baseline_y": 818.9453,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 2,
+          "text": "feedback.",
+          "bbox": {
+            "x": 1172.0,
+            "y": 824.0998,
+            "width": 48.0,
+            "height": 13.9601
+          },
+          "anchor_x": 1172.0,
+          "baseline_y": 832.9054,
+          "text_anchor": "start"
+        }
+      ],
+      "bbox": {
+        "x": 1172.0,
+        "y": 810.1397,
+        "width": 306.0,
+        "height": 27.9202
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_size_pt": 25.0,
+        "font_size_px": 10.7385,
+        "minimum_font_size_pt": 25.0,
+        "font_weight": 400,
+        "line_height_px": 13.9601,
+        "fill": "#1b2939",
+        "alignment": "left"
+      },
+      "overflow": false,
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0007",
+          "fig-0001"
+        ],
+        "claim_ids": [
+          "clm-0001"
+        ],
+        "evidence_ids": [],
+        "contribution_ids": [
+          "con-0001"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/solution/items/0",
+          "semantic_representation#/content_elements/7"
+        ]
+      }
+    },
+    {
+      "text_block_id": "text-measure-subsection-poster-subsec-008",
+      "source_layout_object_id": "text-region-measure-subsection-poster-subsec-008",
+      "text_role": "subsection_title",
+      "text": "Knowledge Tasks",
+      "source_text_sha256": "3d20a5b848231eba32edf12b6726d8e03c41499f6dce6ca6c13b18661525dbe5",
+      "target_region_id": "results-knowledge-tasks",
+      "parent_macro_lineage": "poster-sec-003",
+      "subsection_id": "poster-subsec-008",
+      "primitive_id": null,
+      "lines": [
+        "Knowledge Tasks"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Knowledge Tasks",
+          "bbox": {
+            "x": 1160.0,
+            "y": 169.0,
+            "width": 112.0,
+            "height": 16.2195
+          },
+          "anchor_x": 1160.0,
+          "baseline_y": 180.2712,
+          "text_anchor": "start"
+        }
+      ],
+      "bbox": {
+        "x": 1160.0,
+        "y": 169.0,
+        "width": 112.0,
+        "height": 16.2195
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_size_pt": 32.0,
+        "font_size_px": 13.7453,
+        "minimum_font_size_pt": 32.0,
+        "font_weight": 700,
+        "line_height_px": 16.2195,
+        "fill": "#123c76",
+        "alignment": "left"
+      },
+      "overflow": false,
+      "grounding": {
+        "source_ids": [],
+        "claim_ids": [],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": []
+      }
+    },
+    {
+      "text_block_id": "text-measure-primitive-0018-01",
+      "source_layout_object_id": "text-region-measure-primitive-0018-01",
+      "text_role": "caption",
+      "text": "PaLM-540B prompting results on HotpotQA exact match and FEVER accuracy.",
+      "source_text_sha256": "51442148e5dbd055bf92a17500c3527364904cc3470b1f0c1dc061d0d9c4dcae",
+      "target_region_id": "results-caption",
+      "parent_macro_lineage": "poster-sec-003",
+      "subsection_id": "poster-subsec-008",
+      "primitive_id": "primitive-0018",
+      "lines": [
+        "PaLM-540B prompting results on HotpotQA exact match and FEVER accuracy."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "PaLM-540B prompting results on HotpotQA exact match and FEVER accuracy.",
+          "bbox": {
+            "x": 1136.0,
+            "y": 455.0,
+            "width": 331.0,
+            "height": 10.7385
+          },
+          "anchor_x": 1136.0,
+          "baseline_y": 462.0445,
+          "text_anchor": "start"
+        }
+      ],
+      "bbox": {
+        "x": 1136.0,
+        "y": 455.0,
+        "width": 331.0,
+        "height": 10.7385
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_size_pt": 20.0,
+        "font_size_px": 8.5908,
+        "minimum_font_size_pt": 20.0,
+        "font_weight": 400,
+        "line_height_px": 10.7385,
+        "fill": "#526579",
+        "alignment": "left"
+      },
+      "overflow": false,
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0008",
+          "tbl-0001"
+        ],
+        "claim_ids": [
+          "clm-0002"
+        ],
+        "evidence_ids": [
+          "evd-0001"
+        ],
+        "contribution_ids": [
+          "con-0002"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/evidence/items/0",
+          "semantic_representation#/content_elements/12",
+          "semantic_representation#/evidence_map/evidence/0"
+        ]
+      }
+    },
+    {
+      "text_block_id": "text-measure-subsection-poster-subsec-009",
+      "source_layout_object_id": "text-region-measure-subsection-poster-subsec-009",
+      "text_role": "subsection_title",
+      "text": "Baseline Comparison",
+      "source_text_sha256": "238345ceb75c2ef323bfa8a9e71b3178fccbcf6cd7b7a8810c17105a98e0fc49",
+      "target_region_id": "baseline-comparison",
+      "parent_macro_lineage": "poster-sec-003",
+      "subsection_id": "poster-subsec-009",
+      "primitive_id": null,
+      "lines": [
+        "Baseline Comparison"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Baseline Comparison",
+          "bbox": {
+            "x": 1160.0,
+            "y": 495.0,
+            "width": 135.0,
+            "height": 16.2195
+          },
+          "anchor_x": 1160.0,
+          "baseline_y": 506.2712,
+          "text_anchor": "start"
+        }
+      ],
+      "bbox": {
+        "x": 1160.0,
+        "y": 495.0,
+        "width": 135.0,
+        "height": 16.2195
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_size_pt": 32.0,
+        "font_size_px": 13.7453,
+        "minimum_font_size_pt": 32.0,
+        "font_weight": 700,
+        "line_height_px": 16.2195,
+        "fill": "#123c76",
+        "alignment": "left"
+      },
+      "overflow": false,
+      "grounding": {
+        "source_ids": [],
+        "claim_ids": [],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": []
+      }
+    },
+    {
+      "text_block_id": "text-measure-primitive-0009-01",
+      "source_layout_object_id": "text-region-measure-primitive-0009-01",
+      "text_role": "comparison_label",
+      "text": "Single Mode",
+      "source_text_sha256": "4850f6f428219fdcb8932cd7a41c9b6c296c8d5cf5de07c4e1986e2df8576ecd",
+      "target_region_id": "baseline-single-mode",
+      "parent_macro_lineage": "poster-sec-003",
+      "subsection_id": "poster-subsec-009",
+      "primitive_id": "primitive-0009",
+      "lines": [
+        "Single Mode"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Single Mode",
+          "bbox": {
+            "x": 1188.0,
+            "y": 530.0,
+            "width": 58.0,
+            "height": 12.7832
+          },
+          "anchor_x": 1217.0,
+          "baseline_y": 538.4534,
+          "text_anchor": "middle"
+        }
+      ],
+      "bbox": {
+        "x": 1138.0,
+        "y": 530.0,
+        "width": 58.0,
+        "height": 12.7832
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_size_pt": 24.0,
+        "font_size_px": 10.309,
+        "minimum_font_size_pt": 24.0,
+        "font_weight": 700,
+        "line_height_px": 12.7832,
+        "fill": "#123c76",
+        "alignment": "center"
+      },
+      "overflow": false,
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0008",
+          "tbl-0001"
+        ],
+        "claim_ids": [
+          "clm-0002"
+        ],
+        "evidence_ids": [
+          "evd-0001"
+        ],
+        "contribution_ids": [
+          "con-0002"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/evidence/items/0",
+          "semantic_representation#/content_elements/12",
+          "semantic_representation#/evidence_map/evidence/0"
+        ]
+      }
+    },
+    {
+      "text_block_id": "text-measure-primitive-0009-02",
+      "source_layout_object_id": "text-region-measure-primitive-0009-02",
+      "text_role": "comparison_body",
+      "text": "Reasoning-only and action-only baselines show complementary weaknesses.",
+      "source_text_sha256": "fc0671f3e98bc3f648fc29d109975eda28ff8f7856e6132b7c7eac2e6e52a0a4",
+      "target_region_id": "baseline-single-mode",
+      "parent_macro_lineage": "poster-sec-003",
+      "subsection_id": "poster-subsec-009",
+      "primitive_id": "primitive-0009",
+      "lines": [
+        "Reasoning-only and action-only",
+        "baselines show complementary",
+        "weaknesses."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Reasoning-only and action-only",
+          "bbox": {
+            "x": 1138.0,
+            "y": 545.7832,
+            "width": 146.0,
+            "height": 13.4017
+          },
+          "anchor_x": 1138.0,
+          "baseline_y": 554.2366,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 2,
+          "text": "baselines show complementary",
+          "bbox": {
+            "x": 1138.0,
+            "y": 559.1849,
+            "width": 144.0,
+            "height": 13.4017
+          },
+          "anchor_x": 1138.0,
+          "baseline_y": 567.6383,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 3,
+          "text": "weaknesses.",
+          "bbox": {
+            "x": 1138.0,
+            "y": 572.5866,
+            "width": 60.0,
+            "height": 13.4017
+          },
+          "anchor_x": 1138.0,
+          "baseline_y": 581.04,
+          "text_anchor": "start"
+        }
+      ],
+      "bbox": {
+        "x": 1138.0,
+        "y": 545.7832,
+        "width": 146.0,
+        "height": 40.2051
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_size_pt": 24.0,
+        "font_size_px": 10.309,
+        "minimum_font_size_pt": 24.0,
+        "font_weight": 400,
+        "line_height_px": 13.4017,
+        "fill": "#1b2939",
+        "alignment": "left"
+      },
+      "overflow": false,
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0008",
+          "tbl-0001"
+        ],
+        "claim_ids": [
+          "clm-0002"
+        ],
+        "evidence_ids": [
+          "evd-0001"
+        ],
+        "contribution_ids": [
+          "con-0002"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/evidence/items/0",
+          "semantic_representation#/content_elements/12",
+          "semantic_representation#/evidence_map/evidence/0"
+        ]
+      }
+    },
+    {
+      "text_block_id": "text-measure-primitive-0009-03",
+      "source_layout_object_id": "text-region-measure-primitive-0009-03",
+      "text_role": "comparison_label",
+      "text": "Hybrid",
+      "source_text_sha256": "033865e6d1c64d07768b3be4d9991c49cb47255a11a096b16f80326053961511",
+      "target_region_id": "baseline-hybrid",
+      "parent_macro_lineage": "poster-sec-003",
+      "subsection_id": "poster-subsec-009",
+      "primitive_id": "primitive-0009",
+      "lines": [
+        "Hybrid"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Hybrid",
+          "bbox": {
+            "x": 1388.5,
+            "y": 530.0,
+            "width": 29.0,
+            "height": 12.7832
+          },
+          "anchor_x": 1403.0,
+          "baseline_y": 538.4534,
+          "text_anchor": "middle"
+        }
+      ],
+      "bbox": {
+        "x": 1323.0,
+        "y": 530.0,
+        "width": 29.0,
+        "height": 12.7832
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_size_pt": 24.0,
+        "font_size_px": 10.309,
+        "minimum_font_size_pt": 24.0,
+        "font_weight": 700,
+        "line_height_px": 12.7832,
+        "fill": "#123c76",
+        "alignment": "center"
+      },
+      "overflow": false,
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0008",
+          "tbl-0001"
+        ],
+        "claim_ids": [
+          "clm-0002"
+        ],
+        "evidence_ids": [
+          "evd-0001"
+        ],
+        "contribution_ids": [
+          "con-0002"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/evidence/items/0",
+          "semantic_representation#/content_elements/12",
+          "semantic_representation#/evidence_map/evidence/0"
+        ]
+      }
+    },
+    {
+      "text_block_id": "text-measure-primitive-0009-04",
+      "source_layout_object_id": "text-region-measure-primitive-0009-04",
+      "text_role": "comparison_body",
+      "text": "ReAct hybrids improve over compared single-mode baselines under evaluated tasks and budgets.",
+      "source_text_sha256": "76674e59621a2fa289c61ac07cc4ecec7c93ef6b60757b6f3721bf61f300bdfb",
+      "target_region_id": "baseline-hybrid",
+      "parent_macro_lineage": "poster-sec-003",
+      "subsection_id": "poster-subsec-009",
+      "primitive_id": "primitive-0009",
+      "lines": [
+        "ReAct hybrids improve over",
+        "compared single-mode baselines",
+        "under evaluated tasks and",
+        "budgets."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "ReAct hybrids improve over",
+          "bbox": {
+            "x": 1323.0,
+            "y": 545.7832,
+            "width": 126.0,
+            "height": 13.4017
+          },
+          "anchor_x": 1323.0,
+          "baseline_y": 554.2366,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 2,
+          "text": "compared single-mode baselines",
+          "bbox": {
+            "x": 1323.0,
+            "y": 559.1849,
+            "width": 152.0,
+            "height": 13.4017
+          },
+          "anchor_x": 1323.0,
+          "baseline_y": 567.6383,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 3,
+          "text": "under evaluated tasks and",
+          "bbox": {
+            "x": 1323.0,
+            "y": 572.5866,
+            "width": 124.0,
+            "height": 13.4017
+          },
+          "anchor_x": 1323.0,
+          "baseline_y": 581.04,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 4,
+          "text": "budgets.",
+          "bbox": {
+            "x": 1323.0,
+            "y": 585.9883,
+            "width": 41.0,
+            "height": 13.4017
+          },
+          "anchor_x": 1323.0,
+          "baseline_y": 594.4417,
+          "text_anchor": "start"
+        }
+      ],
+      "bbox": {
+        "x": 1323.0,
+        "y": 545.7832,
+        "width": 152.0,
+        "height": 53.6068
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_size_pt": 24.0,
+        "font_size_px": 10.309,
+        "minimum_font_size_pt": 24.0,
+        "font_weight": 400,
+        "line_height_px": 13.4017,
+        "fill": "#1b2939",
+        "alignment": "left"
+      },
+      "overflow": false,
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0008",
+          "tbl-0001"
+        ],
+        "claim_ids": [
+          "clm-0002"
+        ],
+        "evidence_ids": [
+          "evd-0001"
+        ],
+        "contribution_ids": [
+          "con-0002"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/evidence/items/0",
+          "semantic_representation#/content_elements/12",
+          "semantic_representation#/evidence_map/evidence/0"
+        ]
+      }
+    },
+    {
+      "text_block_id": "text-measure-subsection-poster-subsec-010",
+      "source_layout_object_id": "text-region-measure-subsection-poster-subsec-010",
+      "text_role": "subsection_title",
+      "text": "What Evidence Shows",
+      "source_text_sha256": "11bcfde8313ef38a1fe5a16af12903186bcd8ac183b0dfc466e8d12909eec920",
+      "target_region_id": "evidence-card",
+      "parent_macro_lineage": "poster-sec-003",
+      "subsection_id": "poster-subsec-010",
+      "primitive_id": null,
+      "lines": [
+        "What Evidence Shows"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "What Evidence Shows",
+          "bbox": {
+            "x": 1160.0,
+            "y": 641.0,
+            "width": 141.0,
+            "height": 16.2195
+          },
+          "anchor_x": 1160.0,
+          "baseline_y": 652.2712,
+          "text_anchor": "start"
+        }
+      ],
+      "bbox": {
+        "x": 1160.0,
+        "y": 641.0,
+        "width": 141.0,
+        "height": 16.2195
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_size_pt": 32.0,
+        "font_size_px": 13.7453,
+        "minimum_font_size_pt": 32.0,
+        "font_weight": 700,
+        "line_height_px": 16.2195,
+        "fill": "#123c76",
+        "alignment": "left"
+      },
+      "overflow": false,
+      "grounding": {
+        "source_ids": [],
+        "claim_ids": [],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": []
+      }
+    },
+    {
+      "text_block_id": "text-measure-primitive-0010-01",
+      "source_layout_object_id": "text-region-measure-primitive-0010-01",
+      "text_role": "evidence_interpretation",
+      "text": "Reported results support interleaving reasoning and action on evaluated knowledge and interactive tasks, not universal superiority.",
+      "source_text_sha256": "67faf66bb87863518717505fb9d7de505108942daede6aac3a2c2645ef7f15cc",
+      "target_region_id": "evidence-card",
+      "parent_macro_lineage": "poster-sec-003",
+      "subsection_id": "poster-subsec-010",
+      "primitive_id": "primitive-0010",
+      "lines": [
+        "Reported results support interleaving reasoning and action on",
+        "evaluated knowledge and interactive tasks, not universal",
+        "superiority."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Reported results support interleaving reasoning and action on",
+          "bbox": {
+            "x": 1172.0,
+            "y": 660.2195,
+            "width": 298.0,
+            "height": 13.9601
+          },
+          "anchor_x": 1172.0,
+          "baseline_y": 669.0251,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 2,
+          "text": "evaluated knowledge and interactive tasks, not universal",
+          "bbox": {
+            "x": 1172.0,
+            "y": 674.1796,
+            "width": 274.0,
+            "height": 13.9601
+          },
+          "anchor_x": 1172.0,
+          "baseline_y": 682.9852,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 3,
+          "text": "superiority.",
+          "bbox": {
+            "x": 1172.0,
+            "y": 688.1397,
+            "width": 54.0,
+            "height": 13.9601
+          },
+          "anchor_x": 1172.0,
+          "baseline_y": 696.9453,
+          "text_anchor": "start"
+        }
+      ],
+      "bbox": {
+        "x": 1172.0,
+        "y": 660.2195,
+        "width": 298.0,
+        "height": 41.8803
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_size_pt": 25.0,
+        "font_size_px": 10.7385,
+        "minimum_font_size_pt": 25.0,
+        "font_weight": 400,
+        "line_height_px": 13.9601,
+        "fill": "#1b2939",
+        "alignment": "left"
+      },
+      "overflow": false,
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0008",
+          "sec-0007-p0013",
+          "tbl-0001"
+        ],
+        "claim_ids": [
+          "clm-0002"
+        ],
+        "evidence_ids": [
+          "evd-0001",
+          "evd-0002"
+        ],
+        "contribution_ids": [
+          "con-0002"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/evidence/items/0",
+          "semantic_representation#/evidence_map/claims/1",
+          "semantic_representation#/content_elements/12"
+        ]
+      }
+    },
+    {
+      "text_block_id": "text-measure-primitive-0010-02",
+      "source_layout_object_id": "text-region-measure-primitive-0010-02",
+      "text_role": "body",
+      "text": "HotpotQA, FEVER, ALFWorld, and WebShop evaluations",
+      "source_text_sha256": "59c4e2e4510ca9bad7cafe62b1930f3ff5f6c33dd78a1d509d0037932101a913",
+      "target_region_id": "evidence-card",
+      "parent_macro_lineage": "poster-sec-003",
+      "subsection_id": "poster-subsec-010",
+      "primitive_id": "primitive-0010",
+      "lines": [
+        "HotpotQA, FEVER, ALFWorld, and WebShop evaluations"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "HotpotQA, FEVER, ALFWorld, and WebShop evaluations",
+          "bbox": {
+            "x": 1172.0,
+            "y": 705.0998,
+            "width": 276.0,
+            "height": 13.9601
+          },
+          "anchor_x": 1172.0,
+          "baseline_y": 713.9054,
+          "text_anchor": "start"
+        }
+      ],
+      "bbox": {
+        "x": 1172.0,
+        "y": 705.0998,
+        "width": 276.0,
+        "height": 13.9601
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_size_pt": 25.0,
+        "font_size_px": 10.7385,
+        "minimum_font_size_pt": 25.0,
+        "font_weight": 400,
+        "line_height_px": 13.9601,
+        "fill": "#1b2939",
+        "alignment": "left"
+      },
+      "overflow": false,
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0008",
+          "sec-0007-p0013",
+          "tbl-0001"
+        ],
+        "claim_ids": [
+          "clm-0002"
+        ],
+        "evidence_ids": [
+          "evd-0001",
+          "evd-0002"
+        ],
+        "contribution_ids": [
+          "con-0002"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/evidence/items/0",
+          "semantic_representation#/evidence_map/claims/1",
+          "semantic_representation#/content_elements/12"
+        ]
+      }
+    },
+    {
+      "text_block_id": "text-measure-primitive-0010-03",
+      "source_layout_object_id": "text-region-measure-primitive-0010-03",
+      "text_role": "body",
+      "text": "Reported prompting and sample-budget settings",
+      "source_text_sha256": "9bd950a8b235165a6488687232e8b1e2e7fceb9b555f578882fd83c2a035644d",
+      "target_region_id": "evidence-card",
+      "parent_macro_lineage": "poster-sec-003",
+      "subsection_id": "poster-subsec-010",
+      "primitive_id": "primitive-0010",
+      "lines": [
+        "Reported prompting and sample-budget settings"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Reported prompting and sample-budget settings",
+          "bbox": {
+            "x": 1172.0,
+            "y": 722.0599,
+            "width": 233.0,
+            "height": 13.9601
+          },
+          "anchor_x": 1172.0,
+          "baseline_y": 730.8655,
+          "text_anchor": "start"
+        }
+      ],
+      "bbox": {
+        "x": 1172.0,
+        "y": 722.0599,
+        "width": 233.0,
+        "height": 13.9601
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_size_pt": 25.0,
+        "font_size_px": 10.7385,
+        "minimum_font_size_pt": 25.0,
+        "font_weight": 400,
+        "line_height_px": 13.9601,
+        "fill": "#1b2939",
+        "alignment": "left"
+      },
+      "overflow": false,
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0008",
+          "sec-0007-p0013",
+          "tbl-0001"
+        ],
+        "claim_ids": [
+          "clm-0002"
+        ],
+        "evidence_ids": [
+          "evd-0001",
+          "evd-0002"
+        ],
+        "contribution_ids": [
+          "con-0002"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/evidence/items/0",
+          "semantic_representation#/evidence_map/claims/1",
+          "semantic_representation#/content_elements/12"
+        ]
+      }
+    },
+    {
+      "text_block_id": "text-measure-subsection-poster-subsec-011",
+      "source_layout_object_id": "text-region-measure-subsection-poster-subsec-011",
+      "text_role": "subsection_title",
+      "text": "Failure Modes",
+      "source_text_sha256": "dd1ca042e1281ebe92a95a1b71054fc3a192c4b11bb9a8bba2005049998334ee",
+      "target_region_id": "subsection-failure-modes",
+      "parent_macro_lineage": "poster-sec-004",
+      "subsection_id": "poster-subsec-011",
+      "primitive_id": null,
+      "lines": [
+        "Failure Modes"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Failure Modes",
+          "bbox": {
+            "x": 60.0,
+            "y": 586.0,
+            "width": 91.0,
+            "height": 16.2195
+          },
+          "anchor_x": 60.0,
+          "baseline_y": 597.2712,
+          "text_anchor": "start"
+        }
+      ],
+      "bbox": {
+        "x": 60.0,
+        "y": 586.0,
+        "width": 91.0,
+        "height": 16.2195
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_size_pt": 32.0,
+        "font_size_px": 13.7453,
+        "minimum_font_size_pt": 32.0,
+        "font_weight": 700,
+        "line_height_px": 16.2195,
+        "fill": "#123c76",
+        "alignment": "left"
+      },
+      "overflow": false,
+      "grounding": {
+        "source_ids": [],
+        "claim_ids": [],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": []
+      }
+    },
+    {
+      "text_block_id": "text-measure-primitive-0019-01",
+      "source_layout_object_id": "text-region-measure-primitive-0019-01",
+      "text_role": "caption",
+      "text": "Human-coded success and failure categories for ReAct and CoT on HotpotQA.",
+      "source_text_sha256": "79bfebb4a01f09c25699fbe992a7a65e0084fa29d0c5d049a90528de2a1252c8",
+      "target_region_id": "discussion-caption",
+      "parent_macro_lineage": "poster-sec-004",
+      "subsection_id": "poster-subsec-011",
+      "primitive_id": "primitive-0019",
+      "lines": [
+        "Human-coded success and failure categories for ReAct and CoT on HotpotQA."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Human-coded success and failure categories for ReAct and CoT on HotpotQA.",
+          "bbox": {
+            "x": 35.0,
+            "y": 671.0,
+            "width": 330.0,
+            "height": 10.7385
+          },
+          "anchor_x": 35.0,
+          "baseline_y": 678.0445,
+          "text_anchor": "start"
+        }
+      ],
+      "bbox": {
+        "x": 35.0,
+        "y": 671.0,
+        "width": 330.0,
+        "height": 10.7385
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_size_pt": 20.0,
+        "font_size_px": 8.5908,
+        "minimum_font_size_pt": 20.0,
+        "font_weight": 400,
+        "line_height_px": 10.7385,
+        "fill": "#526579",
+        "alignment": "left"
+      },
+      "overflow": false,
+      "grounding": {
+        "source_ids": [
+          "sec-0010-p0001",
+          "tbl-0002"
+        ],
+        "claim_ids": [
+          "clm-0003"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ],
+        "contribution_ids": [
+          "con-0002"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/impact/items/0",
+          "semantic_representation#/content_elements/13",
+          "semantic_representation#/evidence_map/evidence/2"
+        ]
+      }
+    },
+    {
+      "text_block_id": "text-measure-primitive-0020-01",
+      "source_layout_object_id": "text-region-measure-primitive-0020-01",
+      "text_role": "annotation",
+      "text": "Failure rows: ReAct retains reasoning and search errors despite different hallucination behavior from CoT.",
+      "source_text_sha256": "24637d3bd2eb9b4fc2390e3fcf9c8438e46fc46ffa685196780dac702b6ebd1a",
+      "target_region_id": "discussion-annotation",
+      "parent_macro_lineage": "poster-sec-004",
+      "subsection_id": "poster-subsec-011",
+      "primitive_id": "primitive-0020",
+      "lines": [
+        "Failure rows: ReAct retains reasoning and search errors despite different hallucination",
+        "behavior from CoT."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Failure rows: ReAct retains reasoning and search errors despite different hallucination",
+          "bbox": {
+            "x": 35.0,
+            "y": 700.0,
+            "width": 357.0,
+            "height": 10.7385
+          },
+          "anchor_x": 35.0,
+          "baseline_y": 707.0445,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 2,
+          "text": "behavior from CoT.",
+          "bbox": {
+            "x": 35.0,
+            "y": 710.7385,
+            "width": 81.0,
+            "height": 10.7385
+          },
+          "anchor_x": 35.0,
+          "baseline_y": 717.783,
+          "text_anchor": "start"
+        }
+      ],
+      "bbox": {
+        "x": 35.0,
+        "y": 700.0,
+        "width": 357.0,
+        "height": 21.477
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_size_pt": 20.0,
+        "font_size_px": 8.5908,
+        "minimum_font_size_pt": 20.0,
+        "font_weight": 400,
+        "line_height_px": 10.7385,
+        "fill": "#526579",
+        "alignment": "left"
+      },
+      "overflow": false,
+      "grounding": {
+        "source_ids": [
+          "sec-0010-p0001",
+          "tbl-0002"
+        ],
+        "claim_ids": [
+          "clm-0003"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ],
+        "contribution_ids": [
+          "con-0002"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/impact/items/0",
+          "semantic_representation#/content_elements/13",
+          "semantic_representation#/evidence_map/evidence/2"
+        ]
+      }
+    },
+    {
+      "text_block_id": "text-measure-subsection-poster-subsec-012",
+      "source_layout_object_id": "text-region-measure-subsection-poster-subsec-012",
+      "text_role": "subsection_title",
+      "text": "Human Correction",
+      "source_text_sha256": "a9832e497dc9b611fbe3ed7adb377f58770da741f191cb66d405781d873c4105",
+      "target_region_id": "subsection-human-correction",
+      "parent_macro_lineage": "poster-sec-004",
+      "subsection_id": "poster-subsec-012",
+      "primitive_id": null,
+      "lines": [
+        "Human Correction"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Human Correction",
+          "bbox": {
+            "x": 60.0,
+            "y": 742.0,
+            "width": 116.0,
+            "height": 16.2195
+          },
+          "anchor_x": 60.0,
+          "baseline_y": 753.2712,
+          "text_anchor": "start"
+        }
+      ],
+      "bbox": {
+        "x": 60.0,
+        "y": 742.0,
+        "width": 116.0,
+        "height": 16.2195
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_size_pt": 32.0,
+        "font_size_px": 13.7453,
+        "minimum_font_size_pt": 32.0,
+        "font_weight": 700,
+        "line_height_px": 16.2195,
+        "fill": "#123c76",
+        "alignment": "left"
+      },
+      "overflow": false,
+      "grounding": {
+        "source_ids": [],
+        "claim_ids": [],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": []
+      }
+    },
+    {
+      "text_block_id": "text-measure-primitive-0012-01",
+      "source_layout_object_id": "text-region-measure-primitive-0012-01",
+      "text_role": "bullet",
+      "text": "Visible trajectories expose where agent reasoning or action failed.",
+      "source_text_sha256": "f174b439779362dedf4cd7b82b5fdbb0f655540224d909ced3aa132d476a80ea",
+      "target_region_id": "subsection-human-correction",
+      "parent_macro_lineage": "poster-sec-004",
+      "subsection_id": "poster-subsec-012",
+      "primitive_id": "primitive-0012",
+      "lines": [
+        "Visible trajectories expose where agent reasoning or action failed."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Visible trajectories expose where agent reasoning or action failed.",
+          "bbox": {
+            "x": 72.0,
+            "y": 761.2195,
+            "width": 317.0,
+            "height": 13.9601
+          },
+          "anchor_x": 72.0,
+          "baseline_y": 770.0251,
+          "text_anchor": "start"
+        }
+      ],
+      "bbox": {
+        "x": 72.0,
+        "y": 761.2195,
+        "width": 317.0,
+        "height": 13.9601
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_size_pt": 25.0,
+        "font_size_px": 10.7385,
+        "minimum_font_size_pt": 25.0,
+        "font_weight": 400,
+        "line_height_px": 13.9601,
+        "fill": "#1b2939",
+        "alignment": "left"
+      },
+      "overflow": false,
+      "grounding": {
+        "source_ids": [
+          "sec-0010-p0001"
+        ],
+        "claim_ids": [
+          "clm-0003"
+        ],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/impact/items/0"
+        ]
+      }
+    },
+    {
+      "text_block_id": "text-measure-primitive-0012-02",
+      "source_layout_object_id": "text-region-measure-primitive-0012-02",
+      "text_role": "bullet",
+      "text": "Inspectable steps support human correction and grounded tool use.",
+      "source_text_sha256": "ac51a136f7702569a60ff5695bb69ab58c99e6509e12a21ddac3e3cbd5620210",
+      "target_region_id": "subsection-human-correction",
+      "parent_macro_lineage": "poster-sec-004",
+      "subsection_id": "poster-subsec-012",
+      "primitive_id": "primitive-0012",
+      "lines": [
+        "Inspectable steps support human correction and grounded tool use."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Inspectable steps support human correction and grounded tool use.",
+          "bbox": {
+            "x": 72.0,
+            "y": 778.1796,
+            "width": 328.0,
+            "height": 13.9601
+          },
+          "anchor_x": 72.0,
+          "baseline_y": 786.9852,
+          "text_anchor": "start"
+        }
+      ],
+      "bbox": {
+        "x": 72.0,
+        "y": 778.1796,
+        "width": 328.0,
+        "height": 13.9601
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_size_pt": 25.0,
+        "font_size_px": 10.7385,
+        "minimum_font_size_pt": 25.0,
+        "font_weight": 400,
+        "line_height_px": 13.9601,
+        "fill": "#1b2939",
+        "alignment": "left"
+      },
+      "overflow": false,
+      "grounding": {
+        "source_ids": [
+          "sec-0010-p0001"
+        ],
+        "claim_ids": [
+          "clm-0003"
+        ],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/impact/items/0"
+        ]
+      }
+    },
+    {
+      "text_block_id": "text-measure-subsection-poster-subsec-013",
+      "source_layout_object_id": "text-region-measure-subsection-poster-subsec-013",
+      "text_role": "subsection_title",
+      "text": "Scope & Limitations",
+      "source_text_sha256": "377fcd0c68b62f4cfbe308f82eafea069b85259a689376d3bb1b91fc7399b6b7",
+      "target_region_id": "limitation-card",
+      "parent_macro_lineage": "poster-sec-004",
+      "subsection_id": "poster-subsec-013",
+      "primitive_id": null,
+      "lines": [
+        "Scope & Limitations"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Scope & Limitations",
+          "bbox": {
+            "x": 60.0,
+            "y": 834.0,
+            "width": 125.0,
+            "height": 16.2195
+          },
+          "anchor_x": 60.0,
+          "baseline_y": 845.2712,
+          "text_anchor": "start"
+        }
+      ],
+      "bbox": {
+        "x": 60.0,
+        "y": 834.0,
+        "width": 125.0,
+        "height": 16.2195
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_size_pt": 32.0,
+        "font_size_px": 13.7453,
+        "minimum_font_size_pt": 32.0,
+        "font_weight": 700,
+        "line_height_px": 16.2195,
+        "fill": "#123c76",
+        "alignment": "left"
+      },
+      "overflow": false,
+      "grounding": {
+        "source_ids": [],
+        "claim_ids": [],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": []
+      }
+    },
+    {
+      "text_block_id": "text-measure-primitive-0013-01",
+      "source_layout_object_id": "text-region-measure-primitive-0013-01",
+      "text_role": "evidence_interpretation",
+      "text": "ReAct retains reasoning and retrieval failures; interleaving does not eliminate errors.",
+      "source_text_sha256": "980b860e144787a529554aaa1c3b82c6a83a0c8a003d91e65965e496982b3e88",
+      "target_region_id": "limitation-card",
+      "parent_macro_lineage": "poster-sec-004",
+      "subsection_id": "poster-subsec-013",
+      "primitive_id": "primitive-0013",
+      "lines": [
+        "ReAct retains reasoning and retrieval failures; interleaving does not",
+        "eliminate errors."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "ReAct retains reasoning and retrieval failures; interleaving does not",
+          "bbox": {
+            "x": 72.0,
+            "y": 853.2195,
+            "width": 324.0,
+            "height": 13.9601
+          },
+          "anchor_x": 72.0,
+          "baseline_y": 862.0251,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 2,
+          "text": "eliminate errors.",
+          "bbox": {
+            "x": 72.0,
+            "y": 867.1796,
+            "width": 78.0,
+            "height": 13.9601
+          },
+          "anchor_x": 72.0,
+          "baseline_y": 875.9852,
+          "text_anchor": "start"
+        }
+      ],
+      "bbox": {
+        "x": 72.0,
+        "y": 853.2195,
+        "width": 324.0,
+        "height": 27.9202
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_size_pt": 25.0,
+        "font_size_px": 10.7385,
+        "minimum_font_size_pt": 25.0,
+        "font_weight": 400,
+        "line_height_px": 13.9601,
+        "fill": "#1b2939",
+        "alignment": "left"
+      },
+      "overflow": false,
+      "grounding": {
+        "source_ids": [
+          "sec-0010-p0001",
+          "tbl-0002"
+        ],
+        "claim_ids": [
+          "clm-0003"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ],
+        "contribution_ids": [
+          "con-0002"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/impact/items/0",
+          "semantic_representation#/content_elements/13",
+          "semantic_representation#/evidence_map/evidence/2"
+        ]
+      }
+    },
+    {
+      "text_block_id": "text-measure-primitive-0013-02",
+      "source_layout_object_id": "text-region-measure-primitive-0013-02",
+      "text_role": "body",
+      "text": "Claims cover only evaluated tasks, prompting setups, and sample budgets.",
+      "source_text_sha256": "570390d84b5cba8dcea91d603c41e3fee99cc9957bd8ad48357c9fe3b3a6e58f",
+      "target_region_id": "limitation-card",
+      "parent_macro_lineage": "poster-sec-004",
+      "subsection_id": "poster-subsec-013",
+      "primitive_id": "primitive-0013",
+      "lines": [
+        "Claims cover only evaluated tasks, prompting setups, and sample",
+        "budgets."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Claims cover only evaluated tasks, prompting setups, and sample",
+          "bbox": {
+            "x": 72.0,
+            "y": 884.1397,
+            "width": 319.0,
+            "height": 13.9601
+          },
+          "anchor_x": 72.0,
+          "baseline_y": 892.9453,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 2,
+          "text": "budgets.",
+          "bbox": {
+            "x": 72.0,
+            "y": 898.0998,
+            "width": 42.0,
+            "height": 13.9601
+          },
+          "anchor_x": 72.0,
+          "baseline_y": 906.9054,
+          "text_anchor": "start"
+        }
+      ],
+      "bbox": {
+        "x": 72.0,
+        "y": 884.1397,
+        "width": 319.0,
+        "height": 27.9202
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_size_pt": 25.0,
+        "font_size_px": 10.7385,
+        "minimum_font_size_pt": 25.0,
+        "font_weight": 400,
+        "line_height_px": 13.9601,
+        "fill": "#1b2939",
+        "alignment": "left"
+      },
+      "overflow": false,
+      "grounding": {
+        "source_ids": [
+          "sec-0010-p0001",
+          "tbl-0002"
+        ],
+        "claim_ids": [
+          "clm-0003"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ],
+        "contribution_ids": [
+          "con-0002"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/impact/items/0",
+          "semantic_representation#/content_elements/13",
+          "semantic_representation#/evidence_map/evidence/2"
+        ]
+      }
+    },
+    {
+      "text_block_id": "text-measure-subsection-poster-subsec-014",
+      "source_layout_object_id": "text-region-measure-subsection-poster-subsec-014",
+      "text_role": "subsection_title",
+      "text": "Takeaway",
+      "source_text_sha256": "77512c358e8c30e9dedc93eaf1d318598c565a3a8b35c6d8643e2cc00c353caf",
+      "target_region_id": "takeaway-card",
+      "parent_macro_lineage": "poster-sec-004",
+      "subsection_id": "poster-subsec-014",
+      "primitive_id": null,
+      "lines": [
+        "Takeaway"
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "Takeaway",
+          "bbox": {
+            "x": 1158.0,
+            "y": 849.0,
+            "width": 65.0,
+            "height": 16.2195
+          },
+          "anchor_x": 1158.0,
+          "baseline_y": 860.2712,
+          "text_anchor": "start"
+        }
+      ],
+      "bbox": {
+        "x": 1158.0,
+        "y": 849.0,
+        "width": 65.0,
+        "height": 16.2195
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_size_pt": 32.0,
+        "font_size_px": 13.7453,
+        "minimum_font_size_pt": 32.0,
+        "font_weight": 700,
+        "line_height_px": 16.2195,
+        "fill": "#123c76",
+        "alignment": "left"
+      },
+      "overflow": false,
+      "grounding": {
+        "source_ids": [],
+        "claim_ids": [],
+        "evidence_ids": [],
+        "contribution_ids": [],
+        "semantic_field_lineage": []
+      }
+    },
+    {
+      "text_block_id": "text-measure-primitive-0014-01",
+      "source_layout_object_id": "text-region-measure-primitive-0014-01",
+      "text_role": "takeaway",
+      "text": "ReAct grounds reasoning in environment interaction, improving evaluated performance while preserving inspectable failures.",
+      "source_text_sha256": "456fcb493f81a913e268b8697ed754c68a58eb11e249c506925062dd75a4d07a",
+      "target_region_id": "takeaway-card",
+      "parent_macro_lineage": "poster-sec-004",
+      "subsection_id": "poster-subsec-014",
+      "primitive_id": "primitive-0014",
+      "lines": [
+        "ReAct grounds reasoning in environment interaction, improving",
+        "evaluated performance while preserving inspectable failures."
+      ],
+      "line_boxes": [
+        {
+          "line_index": 1,
+          "text": "ReAct grounds reasoning in environment interaction, improving",
+          "bbox": {
+            "x": 1158.0,
+            "y": 868.2195,
+            "width": 304.0,
+            "height": 14.2951
+          },
+          "anchor_x": 1158.0,
+          "baseline_y": 877.3773,
+          "text_anchor": "start"
+        },
+        {
+          "line_index": 2,
+          "text": "evaluated performance while preserving inspectable failures.",
+          "bbox": {
+            "x": 1158.0,
+            "y": 882.5146,
+            "width": 293.0,
+            "height": 14.2951
+          },
+          "anchor_x": 1158.0,
+          "baseline_y": 891.6724,
+          "text_anchor": "start"
+        }
+      ],
+      "bbox": {
+        "x": 1158.0,
+        "y": 868.2195,
+        "width": 304.0,
+        "height": 28.5902
+      },
+      "typography": {
+        "font_family": "Arial Unicode MS",
+        "font_family_css": "'Arial Unicode MS', 'Noto Sans', 'Noto Sans CJK', 'DejaVu Sans', 'Arial', sans-serif",
+        "font_size_pt": 26.0,
+        "font_size_px": 11.1681,
+        "minimum_font_size_pt": 26.0,
+        "font_weight": 700,
+        "line_height_px": 14.2951,
+        "fill": "#17314e",
+        "alignment": "left"
+      },
+      "overflow": false,
+      "grounding": {
+        "source_ids": [
+          "sec-0002-p0007",
+          "sec-0010-p0001",
+          "tbl-0002"
+        ],
+        "claim_ids": [
+          "clm-0001",
+          "clm-0003"
+        ],
+        "evidence_ids": [
+          "evd-0003"
+        ],
+        "contribution_ids": [
+          "con-0001"
+        ],
+        "semantic_field_lineage": [
+          "semantic_representation#/paper_story/key_insight/items/0",
+          "semantic_representation#/paper_story/impact/items/0",
+          "semantic_representation#/content_elements/13"
+        ]
+      }
+    }
+  ]
+}

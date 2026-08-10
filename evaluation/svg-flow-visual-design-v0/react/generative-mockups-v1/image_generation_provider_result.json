@@ -1,0 +1,54 @@
+{
+  "artifact_type": "paper2poster.experimental.full_poster_provider_result",
+  "schema_version": "1.0.0",
+  "profile": "visual_design_exploration_v0",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "status": "generated",
+  "request_sha256": "c6d0bdd3f6e67291f83ac1eca4afeec64686b89ce35d14d4886ae6e950cd8ee0",
+  "provider": {
+    "provider_type": "generative_visual_design_provider",
+    "provider_id": "openai.codex.builtin_image_gen",
+    "provider_version": "1.0.0",
+    "model_id": "codex_builtin_image_generation",
+    "model_version": "host_managed",
+    "invocation_mode": "codex_builtin_tool"
+  },
+  "outputs": [
+    {
+      "variant": "refined_academic",
+      "path": "evaluation/svg-flow-visual-design-v0/react/generative-mockups-v1/mockup_refined_academic.png",
+      "sha256": "96936d93657e5f2478371631f0914cac78a52399370abf55f108a87676acbf11",
+      "width_px": 1536,
+      "height_px": 1024,
+      "aspect_ratio": 1.5,
+      "source_preview_hash_unchanged": true
+    },
+    {
+      "variant": "editorial_scientific",
+      "path": "evaluation/svg-flow-visual-design-v0/react/generative-mockups-v1/mockup_editorial_scientific.png",
+      "sha256": "be3fd81a7a691a81b7f09b06c48c804d6267a010ebf7d5797e3ed5bee97c3671",
+      "width_px": 1536,
+      "height_px": 1024,
+      "aspect_ratio": 1.5,
+      "source_preview_hash_unchanged": true
+    },
+    {
+      "variant": "modern_conference",
+      "path": "evaluation/svg-flow-visual-design-v0/react/generative-mockups-v1/mockup_modern_conference.png",
+      "sha256": "750ed96b81b73fbe82d4378836cfae05232f75276c46a1a5594578689742f0d6",
+      "width_px": 1536,
+      "height_px": 1024,
+      "aspect_ratio": 1.5,
+      "source_preview_hash_unchanged": true
+    }
+  ],
+  "warnings": [],
+  "errors": [],
+  "boundary": {
+    "design_reference_only": true,
+    "human_selection_required": true,
+    "final_svg_modified": false,
+    "mockup_interpreter_started": false,
+    "refinement_loop_started": false
+  }
+}

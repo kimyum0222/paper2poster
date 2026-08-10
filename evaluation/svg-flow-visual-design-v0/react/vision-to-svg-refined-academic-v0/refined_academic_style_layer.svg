@@ -1,0 +1,134 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1189mm" height="841mm" viewBox="0 0 1189 841" role="img" aria-label="Paper2Poster refined academic style layer" data-p2p-artifact-type="paper2poster.experimental.refined_academic_style_layer" data-p2p-compiler-version="vision-to-svg-style-layer-compiler/0.1.0" data-p2p-reconstruction-mode="style_with_locked_content_geometry">
+  <defs id="vts-defs">
+    <linearGradient id="vts-header-gradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#041f3e" />
+      <stop offset="0.55" stop-color="#063864" />
+      <stop offset="1" stop-color="#0a4f86" />
+    </linearGradient>
+    <linearGradient id="vts-macro-header-gradient" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#082f57" />
+      <stop offset="1" stop-color="#1f6fb4" />
+    </linearGradient>
+    <linearGradient id="vts-panel-gradient" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset="1" stop-color="#edf6fc" />
+    </linearGradient>
+    <radialGradient id="vts-background-radial" cx="0.5" cy="0.2" r="0.9">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset="1" stop-color="#eaf3f9" />
+    </radialGradient>
+    <pattern id="vts-dot-pattern" patternUnits="userSpaceOnUse" width="18" height="18">
+      <circle cx="2" cy="2" r="0.75" fill="#8fb9dd" opacity="0.45" />
+    </pattern>
+    <filter id="vts-soft-shadow" x="-4%" y="-4%" width="108%" height="108%">
+      <feDropShadow dx="0" dy="1.1" stdDeviation="1.6" flood-color="#0a2e55" flood-opacity="0.18" />
+    </filter>
+  </defs>
+  <g id="vts-style-underlay" data-p2p-vision-style-layer="underlay" data-p2p-compiler-version="vision-to-svg-style-layer-compiler/0.1.0">
+    <rect id="vts-canvas-background" data-p2p-vision-style="true" data-p2p-component-id="vts-canvas-background" data-p2p-style-layer="underlay" data-p2p-z-index="0" data-p2p-bbox-ref="flow_layout.json#/objects/canvas" x="0" y="0" width="1189" height="841" opacity="1" fill="url(#vts-background-radial)" />
+    <rect id="vts-background-dot-motif" data-p2p-vision-style="true" data-p2p-component-id="vts-background-dot-motif" data-p2p-style-layer="underlay" data-p2p-z-index="3" data-p2p-bbox-ref="flow_layout.json#/objects/canvas#body-dot-motif" x="0" y="132" width="1189" height="709" opacity="0.26" fill="url(#vts-dot-pattern)" />
+    <rect id="vts-header-background" data-p2p-vision-style="true" data-p2p-component-id="vts-header-background" data-p2p-style-layer="underlay" data-p2p-z-index="5" data-p2p-bbox-ref="flow_layout.json#/objects/header-slot" x="0" y="0" width="1189" height="132" opacity="1" fill="url(#vts-header-gradient)" />
+    <polygon id="vts-header-accent-left" data-p2p-vision-style="true" data-p2p-component-id="vts-header-accent-left" data-p2p-style-layer="underlay" data-p2p-z-index="6" data-p2p-bbox-ref="flow_layout.json#/objects/header-slot#controlled-left-accent" points="0,0 210,0 156,132 0,132" opacity="0.18" fill="#4f8fd0" />
+    <polygon id="vts-header-accent-right" data-p2p-vision-style="true" data-p2p-component-id="vts-header-accent-right" data-p2p-style-layer="underlay" data-p2p-z-index="7" data-p2p-bbox-ref="flow_layout.json#/objects/header-slot#controlled-right-accent" points="1189,0 1189,132 939,132 1029,0" opacity="0.16" fill="#7ab6e8" />
+    <rect id="vts-column-panel-column-center" data-p2p-vision-style="true" data-p2p-component-id="vts-column-panel-column-center" data-p2p-style-layer="underlay" data-p2p-z-index="10" data-p2p-bbox-ref="flow_layout.json#/objects/column-center" x="330" y="145" width="520" height="696" opacity="1" fill="#fbfdff" stroke="#8fb9dd" rx="5.5" filter="url(#vts-soft-shadow)" />
+    <rect id="vts-column-panel-column-left" data-p2p-vision-style="true" data-p2p-component-id="vts-column-panel-column-left" data-p2p-style-layer="underlay" data-p2p-z-index="10" data-p2p-bbox-ref="flow_layout.json#/objects/column-left" x="20" y="145" width="300" height="696" opacity="1" fill="#fbfdff" stroke="#8fb9dd" rx="5.5" filter="url(#vts-soft-shadow)" />
+    <rect id="vts-column-panel-column-right" data-p2p-vision-style="true" data-p2p-component-id="vts-column-panel-column-right" data-p2p-style-layer="underlay" data-p2p-z-index="10" data-p2p-bbox-ref="flow_layout.json#/objects/column-right" x="860" y="145" width="309" height="696" opacity="1" fill="#fbfdff" stroke="#8fb9dd" rx="5.5" filter="url(#vts-soft-shadow)" />
+    <rect id="vts-slot-panel-evidence-interpretation-slot" data-p2p-vision-style="true" data-p2p-component-id="vts-slot-panel-evidence-interpretation-slot" data-p2p-style-layer="underlay" data-p2p-z-index="15" data-p2p-bbox-ref="flow_layout.json#/objects/evidence-interpretation-slot" x="860" y="150" width="309" height="483.6149" opacity="1" fill="#ffffff" stroke="#72a5d4" rx="5" filter="url(#vts-soft-shadow)" />
+    <rect id="vts-slot-panel-implication-slot" data-p2p-vision-style="true" data-p2p-component-id="vts-slot-panel-implication-slot" data-p2p-style-layer="underlay" data-p2p-z-index="15" data-p2p-bbox-ref="flow_layout.json#/objects/implication-slot" x="860" y="637.6149" width="309" height="93.1152" opacity="1" fill="#ffffff" stroke="#72a5d4" rx="5" filter="url(#vts-soft-shadow)" />
+    <rect id="vts-slot-panel-limitation-slot" data-p2p-vision-style="true" data-p2p-component-id="vts-slot-panel-limitation-slot" data-p2p-style-layer="underlay" data-p2p-z-index="15" data-p2p-bbox-ref="flow_layout.json#/objects/limitation-slot" x="20" y="474.6444" width="300" height="343.1342" opacity="1" fill="#ffffff" stroke="#72a5d4" rx="5" filter="url(#vts-soft-shadow)" />
+    <rect id="vts-slot-panel-method-hero-slot" data-p2p-vision-style="true" data-p2p-component-id="vts-slot-panel-method-hero-slot" data-p2p-style-layer="underlay" data-p2p-z-index="15" data-p2p-bbox-ref="flow_layout.json#/objects/method-hero-slot" x="330" y="150" width="520" height="674.4249" opacity="1" fill="#ffffff" stroke="#72a5d4" rx="5" filter="url(#vts-soft-shadow)" />
+    <rect id="vts-slot-panel-overview-slot" data-p2p-vision-style="true" data-p2p-component-id="vts-slot-panel-overview-slot" data-p2p-style-layer="underlay" data-p2p-z-index="15" data-p2p-bbox-ref="flow_layout.json#/objects/overview-slot" x="20" y="150" width="300" height="316.6444" opacity="1" fill="#ffffff" stroke="#72a5d4" rx="5" filter="url(#vts-soft-shadow)" />
+    <rect id="vts-slot-panel-takeaway-slot" data-p2p-vision-style="true" data-p2p-component-id="vts-slot-panel-takeaway-slot" data-p2p-style-layer="underlay" data-p2p-z-index="15" data-p2p-bbox-ref="flow_layout.json#/objects/takeaway-slot" x="860" y="734.7301" width="309" height="84.1987" opacity="1" fill="#ffffff" stroke="#72a5d4" rx="5" filter="url(#vts-soft-shadow)" />
+    <rect id="vts-accent-rule-evidence-interpretation-slot" data-p2p-vision-style="true" data-p2p-component-id="vts-accent-rule-evidence-interpretation-slot" data-p2p-style-layer="underlay" data-p2p-z-index="18" data-p2p-bbox-ref="flow_layout.json#/objects/evidence-interpretation-slot#bottom-accent-rule" x="868" y="631.1149" width="293" height="0.8" opacity="0.35" fill="#63a2d8" />
+    <rect id="vts-accent-rule-implication-slot" data-p2p-vision-style="true" data-p2p-component-id="vts-accent-rule-implication-slot" data-p2p-style-layer="underlay" data-p2p-z-index="18" data-p2p-bbox-ref="flow_layout.json#/objects/implication-slot#bottom-accent-rule" x="868" y="728.2301" width="293" height="0.8" opacity="0.35" fill="#63a2d8" />
+    <rect id="vts-accent-rule-limitation-slot" data-p2p-vision-style="true" data-p2p-component-id="vts-accent-rule-limitation-slot" data-p2p-style-layer="underlay" data-p2p-z-index="18" data-p2p-bbox-ref="flow_layout.json#/objects/limitation-slot#bottom-accent-rule" x="28" y="815.2786" width="284" height="0.8" opacity="0.35" fill="#63a2d8" />
+    <rect id="vts-accent-rule-method-hero-slot" data-p2p-vision-style="true" data-p2p-component-id="vts-accent-rule-method-hero-slot" data-p2p-style-layer="underlay" data-p2p-z-index="18" data-p2p-bbox-ref="flow_layout.json#/objects/method-hero-slot#bottom-accent-rule" x="338" y="821.9249" width="504" height="0.8" opacity="0.35" fill="#63a2d8" />
+    <rect id="vts-accent-rule-overview-slot" data-p2p-vision-style="true" data-p2p-component-id="vts-accent-rule-overview-slot" data-p2p-style-layer="underlay" data-p2p-z-index="18" data-p2p-bbox-ref="flow_layout.json#/objects/overview-slot#bottom-accent-rule" x="28" y="464.1444" width="284" height="0.8" opacity="0.35" fill="#63a2d8" />
+    <rect id="vts-accent-rule-takeaway-slot" data-p2p-vision-style="true" data-p2p-component-id="vts-accent-rule-takeaway-slot" data-p2p-style-layer="underlay" data-p2p-z-index="18" data-p2p-bbox-ref="flow_layout.json#/objects/takeaway-slot#bottom-accent-rule" x="868" y="816.4288" width="293" height="0.8" opacity="0.35" fill="#63a2d8" />
+    <rect id="vts-macro-header-bar-poster-sec-001" data-p2p-vision-style="true" data-p2p-component-id="vts-macro-header-bar-poster-sec-001" data-p2p-style-layer="surface" data-p2p-z-index="30" data-p2p-bbox-ref="flow_layout.json#/objects/macro-header-poster-sec-001" x="28" y="158" width="284" height="27.9813" opacity="1" fill="url(#vts-macro-header-gradient)" rx="5" />
+    <rect id="vts-macro-header-bar-poster-sec-002" data-p2p-vision-style="true" data-p2p-component-id="vts-macro-header-bar-poster-sec-002" data-p2p-style-layer="surface" data-p2p-z-index="30" data-p2p-bbox-ref="flow_layout.json#/objects/macro-header-poster-sec-002" x="338" y="158" width="504" height="23.9813" opacity="1" fill="url(#vts-macro-header-gradient)" rx="5" />
+    <rect id="vts-macro-header-bar-poster-sec-003" data-p2p-vision-style="true" data-p2p-component-id="vts-macro-header-bar-poster-sec-003" data-p2p-style-layer="surface" data-p2p-z-index="30" data-p2p-bbox-ref="flow_layout.json#/objects/macro-header-poster-sec-003" x="868" y="158" width="293" height="23.9813" opacity="1" fill="url(#vts-macro-header-gradient)" rx="5" />
+    <rect id="vts-macro-header-bar-poster-sec-004" data-p2p-vision-style="true" data-p2p-component-id="vts-macro-header-bar-poster-sec-004" data-p2p-style-layer="surface" data-p2p-z-index="30" data-p2p-bbox-ref="flow_layout.json#/objects/macro-header-poster-sec-004" x="28" y="482.6444" width="284" height="27.9813" opacity="1" fill="url(#vts-macro-header-gradient)" rx="5" />
+    <rect id="vts-comparison-cell-comparison-item-primitive-0002-01" data-p2p-vision-style="true" data-p2p-component-id="vts-comparison-cell-comparison-item-primitive-0002-01" data-p2p-style-layer="surface" data-p2p-z-index="34" data-p2p-bbox-ref="flow_layout.json#/objects/comparison-item-primitive-0002-01" x="30.5" y="320.2308" width="137.5" height="64.5389" opacity="1" fill="#f7fbff" stroke="#6d9fd0" rx="4" filter="url(#vts-soft-shadow)" />
+    <rect id="vts-comparison-cell-comparison-item-primitive-0002-02" data-p2p-vision-style="true" data-p2p-component-id="vts-comparison-cell-comparison-item-primitive-0002-02" data-p2p-style-layer="surface" data-p2p-z-index="34" data-p2p-bbox-ref="flow_layout.json#/objects/comparison-item-primitive-0002-02" x="172" y="320.2308" width="137.5" height="64.5389" opacity="1" fill="#f7fbff" stroke="#6d9fd0" rx="4" filter="url(#vts-soft-shadow)" />
+    <rect id="vts-comparison-cell-comparison-item-primitive-0009-01" data-p2p-vision-style="true" data-p2p-component-id="vts-comparison-cell-comparison-item-primitive-0009-01" data-p2p-style-layer="surface" data-p2p-z-index="34" data-p2p-bbox-ref="flow_layout.json#/objects/comparison-item-primitive-0009-01" x="870.5" y="459.5031" width="142" height="64.5389" opacity="1" fill="#f7fbff" stroke="#6d9fd0" rx="4" filter="url(#vts-soft-shadow)" />
+    <rect id="vts-comparison-cell-comparison-item-primitive-0009-02" data-p2p-vision-style="true" data-p2p-component-id="vts-comparison-cell-comparison-item-primitive-0009-02" data-p2p-style-layer="surface" data-p2p-z-index="34" data-p2p-bbox-ref="flow_layout.json#/objects/comparison-item-primitive-0009-02" x="1016.5" y="459.5031" width="142" height="64.5389" opacity="1" fill="#f7fbff" stroke="#6d9fd0" rx="4" filter="url(#vts-soft-shadow)" />
+    <rect id="vts-visual-frame-visual-primitive-0008" data-p2p-vision-style="true" data-p2p-component-id="vts-visual-frame-visual-primitive-0008" data-p2p-style-layer="surface" data-p2p-z-index="36" data-p2p-bbox-ref="flow_layout.json#/objects/visual-primitive-0008#controlled-frame-inset" x="868.7" y="205.3347" width="291.6" height="196.1926" opacity="0.7" fill="none" stroke="#4f8fd0" rx="4" />
+    <rect id="vts-visual-frame-visual-primitive-0011" data-p2p-vision-style="true" data-p2p-component-id="vts-visual-frame-visual-primitive-0011" data-p2p-style-layer="surface" data-p2p-z-index="36" data-p2p-bbox-ref="flow_layout.json#/objects/visual-primitive-0011#controlled-frame-inset" x="28.7" y="533.9791" width="282.6" height="46.6653" opacity="0.7" fill="none" stroke="#4f8fd0" rx="4" />
+    <rect id="vts-visual-frame-visual-primitive-0015" data-p2p-vision-style="true" data-p2p-component-id="vts-visual-frame-visual-primitive-0015" data-p2p-style-layer="surface" data-p2p-z-index="36" data-p2p-bbox-ref="flow_layout.json#/objects/visual-primitive-0015#controlled-frame-inset" x="338.7" y="385.5445" width="502.6" height="391.6954" opacity="0.7" fill="none" stroke="#4f8fd0" rx="4" />
+  </g>
+  <g id="vts-decoration-overlay" data-p2p-vision-style-layer="approved_decoration_overlay" data-p2p-compiler-version="vision-to-svg-style-layer-compiler/0.1.0">
+    <rect id="vts-badge-surface-poster-sec-001" data-p2p-vision-style="true" data-p2p-component-id="vts-badge-surface-poster-sec-001" data-p2p-style-layer="approved_decoration_overlay" data-p2p-z-index="60" data-p2p-bbox-ref="flow_layout.json#/objects/macro-header-poster-sec-001#safe-left-badge" x="29.4" y="169.3906" width="5.2" height="5.2" opacity="1" fill="#0a2e55" stroke="#9ec8ec" rx="2.6" />
+    <rect id="vts-badge-surface-poster-sec-002" data-p2p-vision-style="true" data-p2p-component-id="vts-badge-surface-poster-sec-002" data-p2p-style-layer="approved_decoration_overlay" data-p2p-z-index="60" data-p2p-bbox-ref="flow_layout.json#/objects/macro-header-poster-sec-002#safe-left-badge" x="339.4" y="167.3906" width="5.2" height="5.2" opacity="1" fill="#0a2e55" stroke="#9ec8ec" rx="2.6" />
+    <rect id="vts-badge-surface-poster-sec-003" data-p2p-vision-style="true" data-p2p-component-id="vts-badge-surface-poster-sec-003" data-p2p-style-layer="approved_decoration_overlay" data-p2p-z-index="60" data-p2p-bbox-ref="flow_layout.json#/objects/macro-header-poster-sec-003#safe-left-badge" x="869.4" y="167.3906" width="5.2" height="5.2" opacity="1" fill="#0a2e55" stroke="#9ec8ec" rx="2.6" />
+    <rect id="vts-badge-surface-poster-sec-004" data-p2p-vision-style="true" data-p2p-component-id="vts-badge-surface-poster-sec-004" data-p2p-style-layer="approved_decoration_overlay" data-p2p-z-index="60" data-p2p-bbox-ref="flow_layout.json#/objects/macro-header-poster-sec-004#safe-left-badge" x="29.4" y="494.0351" width="5.2" height="5.2" opacity="1" fill="#0a2e55" stroke="#9ec8ec" rx="2.6" />
+    <g id="vts-icon-discussion-poster-sec-004" data-p2p-vision-style="true" data-p2p-component-id="vts-icon-discussion-poster-sec-004" data-p2p-style-layer="approved_decoration_overlay" data-p2p-z-index="62" data-p2p-bbox-ref="flow_layout.json#/objects/macro-header-poster-sec-004#safe-right-icon" data-p2p-bbox-x="305" data-p2p-bbox-y="493.8351" data-p2p-bbox-width="5.6" data-p2p-bbox-height="5.6" fill="none" stroke="#d9ecff" stroke-width="0.672" stroke-linecap="round" stroke-linejoin="round" opacity="0.95">
+      <path d="M 306.008 495.2351 H 309.368 V 497.3071 H 307.576 L 306.68 498.3151 V 497.3071 H 306.008 Z" />
+      <line x1="306.68" y1="495.9631" x2="308.696" y2="495.9631" />
+    </g>
+    <g id="vts-icon-flask-poster-sec-003" data-p2p-vision-style="true" data-p2p-component-id="vts-icon-flask-poster-sec-003" data-p2p-style-layer="approved_decoration_overlay" data-p2p-z-index="62" data-p2p-bbox-ref="flow_layout.json#/objects/macro-header-poster-sec-003#safe-right-icon" data-p2p-bbox-x="1154" data-p2p-bbox-y="167.1907" data-p2p-bbox-width="5.6" data-p2p-bbox-height="5.6" fill="none" stroke="#d9ecff" stroke-width="0.672" stroke-linecap="round" stroke-linejoin="round" opacity="0.95">
+      <path d="M 1156.128 168.0307 L 1157.472 168.0307 L 1157.08 169.7107 L 1158.368 172.0067 L 1155.232 172.0067 L 1156.52 169.7107 Z" />
+      <line x1="1155.904" y1="170.8307" x2="1157.696" y2="170.8307" />
+    </g>
+    <g id="vts-icon-gear-poster-sec-002" data-p2p-vision-style="true" data-p2p-component-id="vts-icon-gear-poster-sec-002" data-p2p-style-layer="approved_decoration_overlay" data-p2p-z-index="62" data-p2p-bbox-ref="flow_layout.json#/objects/macro-header-poster-sec-002#safe-right-icon" data-p2p-bbox-x="835" data-p2p-bbox-y="167.1907" data-p2p-bbox-width="5.6" data-p2p-bbox-height="5.6" fill="none" stroke="#d9ecff" stroke-width="0.672" stroke-linecap="round" stroke-linejoin="round" opacity="0.95">
+      <circle cx="837.8" cy="169.9907" r="1.4" />
+      <line x1="839.704" y1="169.9907" x2="840.376" y2="169.9907" />
+      <line x1="838.752" y1="171.6396" x2="839.088" y2="172.2216" />
+      <line x1="836.848" y1="171.6396" x2="836.512" y2="172.2216" />
+      <line x1="835.896" y1="169.9907" x2="835.224" y2="169.9907" />
+      <line x1="836.848" y1="168.3418" x2="836.512" y2="167.7598" />
+      <line x1="838.752" y1="168.3418" x2="839.088" y2="167.7598" />
+    </g>
+    <g id="vts-icon-idea-poster-sec-001" data-p2p-vision-style="true" data-p2p-component-id="vts-icon-idea-poster-sec-001" data-p2p-style-layer="approved_decoration_overlay" data-p2p-z-index="62" data-p2p-bbox-ref="flow_layout.json#/objects/macro-header-poster-sec-001#safe-right-icon" data-p2p-bbox-x="305" data-p2p-bbox-y="169.1907" data-p2p-bbox-width="5.6" data-p2p-bbox-height="5.6" fill="none" stroke="#d9ecff" stroke-width="0.672" stroke-linecap="round" stroke-linejoin="round" opacity="0.95">
+      <path d="M 306.792 173.4467 C 305.672 172.2147 306.344 170.1987 307.8 170.1987 C 309.368 170.1987 310.04 172.2147 308.808 173.4467" />
+      <line x1="307.8" y1="173.4467" x2="307.8" y2="174.2307" />
+    </g>
+    <g id="vts-icon-comparison-comparison-item-primitive-0002-01" data-p2p-vision-style="true" data-p2p-component-id="vts-icon-comparison-comparison-item-primitive-0002-01" data-p2p-style-layer="approved_decoration_overlay" data-p2p-z-index="64" data-p2p-bbox-ref="flow_layout.json#/objects/comparison-item-primitive-0002-01#safe-corner-icon" data-p2p-bbox-x="164.5" data-p2p-bbox-y="321.7308" data-p2p-bbox-width="3" data-p2p-bbox-height="3" fill="none" stroke="#1a5f9e" stroke-width="0.36" stroke-linecap="round" stroke-linejoin="round" opacity="0.8">
+      <rect x="165.04" y="322.9308" width="0.36" height="1.26" />
+      <rect x="165.7" y="322.3308" width="0.36" height="1.86" />
+      <rect x="166.36" y="323.2908" width="0.36" height="0.9" />
+      <line x1="164.92" y1="324.2508" x2="167.08" y2="324.2508" />
+    </g>
+    <g id="vts-icon-comparison-comparison-item-primitive-0002-02" data-p2p-vision-style="true" data-p2p-component-id="vts-icon-comparison-comparison-item-primitive-0002-02" data-p2p-style-layer="approved_decoration_overlay" data-p2p-z-index="64" data-p2p-bbox-ref="flow_layout.json#/objects/comparison-item-primitive-0002-02#safe-corner-icon" data-p2p-bbox-x="306" data-p2p-bbox-y="321.7308" data-p2p-bbox-width="3" data-p2p-bbox-height="3" fill="none" stroke="#1a5f9e" stroke-width="0.36" stroke-linecap="round" stroke-linejoin="round" opacity="0.8">
+      <rect x="306.54" y="322.9308" width="0.36" height="1.26" />
+      <rect x="307.2" y="322.3308" width="0.36" height="1.86" />
+      <rect x="307.86" y="323.2908" width="0.36" height="0.9" />
+      <line x1="306.42" y1="324.2508" x2="308.58" y2="324.2508" />
+    </g>
+    <g id="vts-icon-comparison-comparison-item-primitive-0009-01" data-p2p-vision-style="true" data-p2p-component-id="vts-icon-comparison-comparison-item-primitive-0009-01" data-p2p-style-layer="approved_decoration_overlay" data-p2p-z-index="64" data-p2p-bbox-ref="flow_layout.json#/objects/comparison-item-primitive-0009-01#safe-corner-icon" data-p2p-bbox-x="1009" data-p2p-bbox-y="461.0031" data-p2p-bbox-width="3" data-p2p-bbox-height="3" fill="none" stroke="#1a5f9e" stroke-width="0.36" stroke-linecap="round" stroke-linejoin="round" opacity="0.8">
+      <rect x="1009.54" y="462.2031" width="0.36" height="1.26" />
+      <rect x="1010.2" y="461.6031" width="0.36" height="1.86" />
+      <rect x="1010.86" y="462.5631" width="0.36" height="0.9" />
+      <line x1="1009.42" y1="463.5231" x2="1011.58" y2="463.5231" />
+    </g>
+    <g id="vts-icon-comparison-comparison-item-primitive-0009-02" data-p2p-vision-style="true" data-p2p-component-id="vts-icon-comparison-comparison-item-primitive-0009-02" data-p2p-style-layer="approved_decoration_overlay" data-p2p-z-index="64" data-p2p-bbox-ref="flow_layout.json#/objects/comparison-item-primitive-0009-02#safe-corner-icon" data-p2p-bbox-x="1155" data-p2p-bbox-y="461.0031" data-p2p-bbox-width="3" data-p2p-bbox-height="3" fill="none" stroke="#1a5f9e" stroke-width="0.36" stroke-linecap="round" stroke-linejoin="round" opacity="0.8">
+      <rect x="1155.54" y="462.2031" width="0.36" height="1.26" />
+      <rect x="1156.2" y="461.6031" width="0.36" height="1.86" />
+      <rect x="1156.86" y="462.5631" width="0.36" height="0.9" />
+      <line x1="1155.42" y1="463.5231" x2="1157.58" y2="463.5231" />
+    </g>
+    <g id="vts-icon-evidence-poster-subsec-008" data-p2p-vision-style="true" data-p2p-component-id="vts-icon-evidence-poster-subsec-008" data-p2p-style-layer="approved_decoration_overlay" data-p2p-z-index="66" data-p2p-bbox-ref="flow_layout.json#/objects/poster-subsec-008#safe-right-icon" data-p2p-bbox-x="1157.3" data-p2p-bbox-y="184.1813" data-p2p-bbox-width="3.2" data-p2p-bbox-height="3.2" fill="none" stroke="#1a5f9e" stroke-width="0.384" stroke-linecap="round" stroke-linejoin="round" opacity="0.82">
+      <rect x="1158.004" y="184.6933" width="1.792" height="2.176" rx="0.256" />
+      <line x1="1158.452" y1="185.2693" x2="1159.412" y2="185.2693" />
+      <circle cx="1158.26" cy="185.2693" r="0.08" />
+      <line x1="1158.452" y1="185.7813" x2="1159.412" y2="185.7813" />
+      <circle cx="1158.26" cy="185.7813" r="0.08" />
+      <line x1="1158.452" y1="186.2933" x2="1159.412" y2="186.2933" />
+      <circle cx="1158.26" cy="186.2933" r="0.08" />
+    </g>
+    <g id="vts-icon-human-correction-poster-subsec-012" data-p2p-vision-style="true" data-p2p-component-id="vts-icon-human-correction-poster-subsec-012" data-p2p-style-layer="approved_decoration_overlay" data-p2p-z-index="66" data-p2p-bbox-ref="flow_layout.json#/objects/poster-subsec-012#safe-right-icon" data-p2p-bbox-x="308.3" data-p2p-bbox-y="647.7144" data-p2p-bbox-width="3.2" data-p2p-bbox-height="3.2" fill="none" stroke="#1a5f9e" stroke-width="0.384" stroke-linecap="round" stroke-linejoin="round" opacity="0.82">
+      <circle cx="309.516" cy="648.7384" r="0.384" />
+      <path d="M 309.004 650.2104 C 309.196 649.4744 309.9 649.4744 310.092 650.2104" />
+      <path d="M 310.156 649.2504 L 310.476 649.6344 L 310.988 648.8664" />
+    </g>
+    <g id="vts-icon-limitation-poster-subsec-013" data-p2p-vision-style="true" data-p2p-component-id="vts-icon-limitation-poster-subsec-013" data-p2p-style-layer="approved_decoration_overlay" data-p2p-z-index="66" data-p2p-bbox-ref="flow_layout.json#/objects/poster-subsec-013#safe-right-icon" data-p2p-bbox-x="308.3" data-p2p-bbox-y="730.8296" data-p2p-bbox-width="3.2" data-p2p-bbox-height="3.2" fill="none" stroke="#1a5f9e" stroke-width="0.384" stroke-linecap="round" stroke-linejoin="round" opacity="0.82">
+      <polygon points="309.9,731.3096 310.988,733.4536 308.812,733.4536" />
+      <line x1="309.9" y1="731.9816" x2="309.9" y2="732.6856" />
+      <circle cx="309.9" cy="733.0696" r="0.08" />
+    </g>
+    <g id="vts-icon-takeaway-poster-subsec-014" data-p2p-vision-style="true" data-p2p-component-id="vts-icon-takeaway-poster-subsec-014" data-p2p-style-layer="approved_decoration_overlay" data-p2p-z-index="66" data-p2p-bbox-ref="flow_layout.json#/objects/poster-subsec-014#safe-right-icon" data-p2p-bbox-x="1157.3" data-p2p-bbox-y="744.9301" data-p2p-bbox-width="3.2" data-p2p-bbox-height="3.2" fill="none" stroke="#1a5f9e" stroke-width="0.384" stroke-linecap="round" stroke-linejoin="round" opacity="0.82">
+      <polygon points="1158.9,745.1541 1159.2762,746.0123 1160.2087,746.1049 1159.5087,746.7279 1159.7088,747.6433 1158.9,747.1701 1158.0912,747.6433 1158.2913,746.7279 1157.5913,746.1049 1158.5238,746.0123" />
+    </g>
+  </g>
+</svg>

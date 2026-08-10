@@ -1,8 +1,9 @@
 """Shared deterministic machinery for Module 5 Visual Design Exploration V0.
 
-This package performs local preparation, hashing, validation, and safe scaffold
-generation only.  It never calls a model, browser, network service, or Module 4
-renderer, and it never writes into an upstream artifact directory.
+The shared helpers perform local preparation, hashing, validation, and safe
+path enforcement.  Provider invocation is isolated in image_style_provider;
+these helpers never call a model, browser, network service, or Module 4
+renderer, and they never write into an upstream artifact directory.
 """
 
 from __future__ import annotations

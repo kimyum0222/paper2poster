@@ -1,0 +1,846 @@
+{
+  "artifact_type": "paper2poster.experimental.design_freedom_map",
+  "schema_version": "2.0.0",
+  "profile": "visual_design_exploration_v0",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "source_bundle_sha256": "497588477eef8b9957246b7cf11274fabb1770cc45dac39729f84c2db4a3e902",
+  "canvas": {
+    "x": 0.0,
+    "y": 0.0,
+    "width": 1189.0,
+    "height": 841.0
+  },
+  "content_protection": {
+    "protected_padding_mm": 0.35,
+    "protected_pixel_ratio": 0.35096808402846996,
+    "editable_pixel_ratio": 0.6490319159715301,
+    "text_elements": 85,
+    "scientific_assets": 3,
+    "pixel_content_only": true
+  },
+  "regions": [
+    {
+      "region_id": "design-canvas",
+      "region_type": "canvas_background",
+      "bbox": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1189.0,
+        "height": 841.0
+      },
+      "editability": "partially_editable_around_protected_content",
+      "allowed_capabilities": [
+        "solid_fill",
+        "linear_gradient",
+        "rounded_rectangle",
+        "border",
+        "accent_line",
+        "divider",
+        "subtle_shadow",
+        "simple_geometric_pattern"
+      ],
+      "prohibited_capabilities": [
+        "text",
+        "numbers",
+        "logo",
+        "scientific_figure",
+        "table",
+        "content_geometry_change"
+      ],
+      "protected_padding_mm": 0.35,
+      "maximum_decoration_density": 0.08
+    },
+    {
+      "region_id": "header",
+      "region_type": "global_header",
+      "bbox": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1189.0,
+        "height": 132.0
+      },
+      "editability": "partially_editable_around_protected_content",
+      "allowed_capabilities": [
+        "solid_fill",
+        "linear_gradient",
+        "rounded_rectangle",
+        "border",
+        "accent_line",
+        "divider",
+        "subtle_shadow",
+        "simple_geometric_pattern"
+      ],
+      "prohibited_capabilities": [
+        "text",
+        "numbers",
+        "logo",
+        "scientific_figure",
+        "table",
+        "content_geometry_change"
+      ],
+      "protected_padding_mm": 0.35,
+      "maximum_decoration_density": 0.12
+    },
+    {
+      "region_id": "column-left",
+      "region_type": "column_panel",
+      "bbox": {
+        "x": 20.0,
+        "y": 145.0,
+        "width": 300.0,
+        "height": 696.0
+      },
+      "editability": "partially_editable_around_protected_content",
+      "allowed_capabilities": [
+        "solid_fill",
+        "linear_gradient",
+        "rounded_rectangle",
+        "border",
+        "accent_line",
+        "divider",
+        "subtle_shadow"
+      ],
+      "prohibited_capabilities": [
+        "text",
+        "numbers",
+        "logo",
+        "scientific_figure",
+        "table",
+        "content_geometry_change"
+      ],
+      "protected_padding_mm": 0.35,
+      "maximum_decoration_density": 0.06
+    },
+    {
+      "region_id": "column-center",
+      "region_type": "column_panel",
+      "bbox": {
+        "x": 330.0,
+        "y": 145.0,
+        "width": 520.0,
+        "height": 696.0
+      },
+      "editability": "partially_editable_around_protected_content",
+      "allowed_capabilities": [
+        "solid_fill",
+        "linear_gradient",
+        "rounded_rectangle",
+        "border",
+        "accent_line",
+        "divider",
+        "subtle_shadow"
+      ],
+      "prohibited_capabilities": [
+        "text",
+        "numbers",
+        "logo",
+        "scientific_figure",
+        "table",
+        "content_geometry_change"
+      ],
+      "protected_padding_mm": 0.35,
+      "maximum_decoration_density": 0.06
+    },
+    {
+      "region_id": "column-right",
+      "region_type": "column_panel",
+      "bbox": {
+        "x": 860.0,
+        "y": 145.0,
+        "width": 309.0,
+        "height": 696.0
+      },
+      "editability": "partially_editable_around_protected_content",
+      "allowed_capabilities": [
+        "solid_fill",
+        "linear_gradient",
+        "rounded_rectangle",
+        "border",
+        "accent_line",
+        "divider",
+        "subtle_shadow"
+      ],
+      "prohibited_capabilities": [
+        "text",
+        "numbers",
+        "logo",
+        "scientific_figure",
+        "table",
+        "content_geometry_change"
+      ],
+      "protected_padding_mm": 0.35,
+      "maximum_decoration_density": 0.06
+    },
+    {
+      "region_id": "poster-sec-001",
+      "region_type": "macro_panel_surface",
+      "bbox": {
+        "x": 28.0,
+        "y": 158.0,
+        "width": 284.0,
+        "height": 300.6444
+      },
+      "editability": "partially_editable_around_protected_content",
+      "allowed_capabilities": [
+        "solid_fill",
+        "linear_gradient",
+        "rounded_rectangle",
+        "border",
+        "accent_line",
+        "divider",
+        "subtle_shadow"
+      ],
+      "prohibited_capabilities": [
+        "text",
+        "numbers",
+        "logo",
+        "scientific_figure",
+        "table",
+        "content_geometry_change"
+      ],
+      "protected_padding_mm": 0.35,
+      "maximum_decoration_density": 0.05
+    },
+    {
+      "region_id": "poster-sec-004",
+      "region_type": "macro_panel_surface",
+      "bbox": {
+        "x": 28.0,
+        "y": 482.6444,
+        "width": 284.0,
+        "height": 327.1342
+      },
+      "editability": "partially_editable_around_protected_content",
+      "allowed_capabilities": [
+        "solid_fill",
+        "linear_gradient",
+        "rounded_rectangle",
+        "border",
+        "accent_line",
+        "divider",
+        "subtle_shadow"
+      ],
+      "prohibited_capabilities": [
+        "text",
+        "numbers",
+        "logo",
+        "scientific_figure",
+        "table",
+        "content_geometry_change"
+      ],
+      "protected_padding_mm": 0.35,
+      "maximum_decoration_density": 0.05
+    },
+    {
+      "region_id": "poster-sec-002",
+      "region_type": "macro_panel_surface",
+      "bbox": {
+        "x": 338.0,
+        "y": 158.0,
+        "width": 504.0,
+        "height": 658.4249
+      },
+      "editability": "partially_editable_around_protected_content",
+      "allowed_capabilities": [
+        "solid_fill",
+        "linear_gradient",
+        "rounded_rectangle",
+        "border",
+        "accent_line",
+        "divider",
+        "subtle_shadow"
+      ],
+      "prohibited_capabilities": [
+        "text",
+        "numbers",
+        "logo",
+        "scientific_figure",
+        "table",
+        "content_geometry_change"
+      ],
+      "protected_padding_mm": 0.35,
+      "maximum_decoration_density": 0.05
+    },
+    {
+      "region_id": "poster-sec-003",
+      "region_type": "macro_panel_surface",
+      "bbox": {
+        "x": 868.0,
+        "y": 158.0,
+        "width": 293.0,
+        "height": 467.6149
+      },
+      "editability": "partially_editable_around_protected_content",
+      "allowed_capabilities": [
+        "solid_fill",
+        "linear_gradient",
+        "rounded_rectangle",
+        "border",
+        "accent_line",
+        "divider",
+        "subtle_shadow"
+      ],
+      "prohibited_capabilities": [
+        "text",
+        "numbers",
+        "logo",
+        "scientific_figure",
+        "table",
+        "content_geometry_change"
+      ],
+      "protected_padding_mm": 0.35,
+      "maximum_decoration_density": 0.05
+    },
+    {
+      "region_id": "macro-header-poster-sec-001",
+      "region_type": "macro_header_surface",
+      "bbox": {
+        "x": 28.0,
+        "y": 158.0,
+        "width": 284.0,
+        "height": 27.9813
+      },
+      "editability": "partially_editable_around_protected_content",
+      "allowed_capabilities": [
+        "solid_fill",
+        "linear_gradient",
+        "rounded_rectangle",
+        "border",
+        "accent_line",
+        "divider",
+        "subtle_shadow"
+      ],
+      "prohibited_capabilities": [
+        "text",
+        "numbers",
+        "logo",
+        "scientific_figure",
+        "table",
+        "content_geometry_change"
+      ],
+      "protected_padding_mm": 0.35,
+      "maximum_decoration_density": 0.08
+    },
+    {
+      "region_id": "macro-header-poster-sec-004",
+      "region_type": "macro_header_surface",
+      "bbox": {
+        "x": 28.0,
+        "y": 482.6444,
+        "width": 284.0,
+        "height": 27.9813
+      },
+      "editability": "partially_editable_around_protected_content",
+      "allowed_capabilities": [
+        "solid_fill",
+        "linear_gradient",
+        "rounded_rectangle",
+        "border",
+        "accent_line",
+        "divider",
+        "subtle_shadow"
+      ],
+      "prohibited_capabilities": [
+        "text",
+        "numbers",
+        "logo",
+        "scientific_figure",
+        "table",
+        "content_geometry_change"
+      ],
+      "protected_padding_mm": 0.35,
+      "maximum_decoration_density": 0.08
+    },
+    {
+      "region_id": "macro-header-poster-sec-002",
+      "region_type": "macro_header_surface",
+      "bbox": {
+        "x": 338.0,
+        "y": 158.0,
+        "width": 504.0,
+        "height": 23.9813
+      },
+      "editability": "partially_editable_around_protected_content",
+      "allowed_capabilities": [
+        "solid_fill",
+        "linear_gradient",
+        "rounded_rectangle",
+        "border",
+        "accent_line",
+        "divider",
+        "subtle_shadow"
+      ],
+      "prohibited_capabilities": [
+        "text",
+        "numbers",
+        "logo",
+        "scientific_figure",
+        "table",
+        "content_geometry_change"
+      ],
+      "protected_padding_mm": 0.35,
+      "maximum_decoration_density": 0.08
+    },
+    {
+      "region_id": "macro-header-poster-sec-003",
+      "region_type": "macro_header_surface",
+      "bbox": {
+        "x": 868.0,
+        "y": 158.0,
+        "width": 293.0,
+        "height": 23.9813
+      },
+      "editability": "partially_editable_around_protected_content",
+      "allowed_capabilities": [
+        "solid_fill",
+        "linear_gradient",
+        "rounded_rectangle",
+        "border",
+        "accent_line",
+        "divider",
+        "subtle_shadow"
+      ],
+      "prohibited_capabilities": [
+        "text",
+        "numbers",
+        "logo",
+        "scientific_figure",
+        "table",
+        "content_geometry_change"
+      ],
+      "protected_padding_mm": 0.35,
+      "maximum_decoration_density": 0.08
+    },
+    {
+      "region_id": "comparison-item-primitive-0002-01",
+      "region_type": "comparison_cell_surface",
+      "bbox": {
+        "x": 30.5,
+        "y": 320.2308,
+        "width": 137.5,
+        "height": 64.5389
+      },
+      "editability": "partially_editable_around_protected_content",
+      "allowed_capabilities": [
+        "solid_fill",
+        "linear_gradient",
+        "rounded_rectangle",
+        "border",
+        "accent_line",
+        "divider",
+        "subtle_shadow"
+      ],
+      "prohibited_capabilities": [
+        "text",
+        "numbers",
+        "logo",
+        "scientific_figure",
+        "table",
+        "content_geometry_change"
+      ],
+      "protected_padding_mm": 0.35,
+      "maximum_decoration_density": 0.05
+    },
+    {
+      "region_id": "comparison-item-primitive-0002-02",
+      "region_type": "comparison_cell_surface",
+      "bbox": {
+        "x": 172.0,
+        "y": 320.2308,
+        "width": 137.5,
+        "height": 64.5389
+      },
+      "editability": "partially_editable_around_protected_content",
+      "allowed_capabilities": [
+        "solid_fill",
+        "linear_gradient",
+        "rounded_rectangle",
+        "border",
+        "accent_line",
+        "divider",
+        "subtle_shadow"
+      ],
+      "prohibited_capabilities": [
+        "text",
+        "numbers",
+        "logo",
+        "scientific_figure",
+        "table",
+        "content_geometry_change"
+      ],
+      "protected_padding_mm": 0.35,
+      "maximum_decoration_density": 0.05
+    },
+    {
+      "region_id": "comparison-item-primitive-0009-01",
+      "region_type": "comparison_cell_surface",
+      "bbox": {
+        "x": 870.5,
+        "y": 459.5031,
+        "width": 142.0,
+        "height": 64.5389
+      },
+      "editability": "partially_editable_around_protected_content",
+      "allowed_capabilities": [
+        "solid_fill",
+        "linear_gradient",
+        "rounded_rectangle",
+        "border",
+        "accent_line",
+        "divider",
+        "subtle_shadow"
+      ],
+      "prohibited_capabilities": [
+        "text",
+        "numbers",
+        "logo",
+        "scientific_figure",
+        "table",
+        "content_geometry_change"
+      ],
+      "protected_padding_mm": 0.35,
+      "maximum_decoration_density": 0.05
+    },
+    {
+      "region_id": "comparison-item-primitive-0009-02",
+      "region_type": "comparison_cell_surface",
+      "bbox": {
+        "x": 1016.5,
+        "y": 459.5031,
+        "width": 142.0,
+        "height": 64.5389
+      },
+      "editability": "partially_editable_around_protected_content",
+      "allowed_capabilities": [
+        "solid_fill",
+        "linear_gradient",
+        "rounded_rectangle",
+        "border",
+        "accent_line",
+        "divider",
+        "subtle_shadow"
+      ],
+      "prohibited_capabilities": [
+        "text",
+        "numbers",
+        "logo",
+        "scientific_figure",
+        "table",
+        "content_geometry_change"
+      ],
+      "protected_padding_mm": 0.35,
+      "maximum_decoration_density": 0.05
+    },
+    {
+      "region_id": "example-box-primitive-0007",
+      "region_type": "example_surface",
+      "bbox": {
+        "x": 338.0,
+        "y": 334.1435,
+        "width": 504.0,
+        "height": 46.701
+      },
+      "editability": "partially_editable_around_protected_content",
+      "allowed_capabilities": [
+        "solid_fill",
+        "linear_gradient",
+        "rounded_rectangle",
+        "border",
+        "accent_line",
+        "divider",
+        "subtle_shadow"
+      ],
+      "prohibited_capabilities": [
+        "text",
+        "numbers",
+        "logo",
+        "scientific_figure",
+        "table",
+        "content_geometry_change"
+      ],
+      "protected_padding_mm": 0.35,
+      "maximum_decoration_density": 0.05
+    },
+    {
+      "region_id": "primitive-0013",
+      "region_type": "limitation_surface",
+      "bbox": {
+        "x": 28.0,
+        "y": 751.283,
+        "width": 284.0,
+        "height": 58.4956
+      },
+      "editability": "partially_editable_around_protected_content",
+      "allowed_capabilities": [
+        "solid_fill",
+        "linear_gradient",
+        "rounded_rectangle",
+        "border",
+        "accent_line",
+        "divider",
+        "subtle_shadow"
+      ],
+      "prohibited_capabilities": [
+        "text",
+        "numbers",
+        "logo",
+        "scientific_figure",
+        "table",
+        "content_geometry_change"
+      ],
+      "protected_padding_mm": 0.35,
+      "maximum_decoration_density": 0.05
+    },
+    {
+      "region_id": "primitive-0010",
+      "region_type": "evidence_surface",
+      "bbox": {
+        "x": 868.0,
+        "y": 553.1954,
+        "width": 293.0,
+        "height": 72.4195
+      },
+      "editability": "partially_editable_around_protected_content",
+      "allowed_capabilities": [
+        "solid_fill",
+        "linear_gradient",
+        "rounded_rectangle",
+        "border",
+        "accent_line",
+        "divider",
+        "subtle_shadow"
+      ],
+      "prohibited_capabilities": [
+        "text",
+        "numbers",
+        "logo",
+        "scientific_figure",
+        "table",
+        "content_geometry_change"
+      ],
+      "protected_padding_mm": 0.35,
+      "maximum_decoration_density": 0.05
+    },
+    {
+      "region_id": "primitive-0014",
+      "region_type": "takeaway_surface",
+      "bbox": {
+        "x": 868.0,
+        "y": 765.3835,
+        "width": 293.0,
+        "height": 45.5453
+      },
+      "editability": "partially_editable_around_protected_content",
+      "allowed_capabilities": [
+        "solid_fill",
+        "linear_gradient",
+        "rounded_rectangle",
+        "border",
+        "accent_line",
+        "divider",
+        "subtle_shadow"
+      ],
+      "prohibited_capabilities": [
+        "text",
+        "numbers",
+        "logo",
+        "scientific_figure",
+        "table",
+        "content_geometry_change"
+      ],
+      "protected_padding_mm": 0.35,
+      "maximum_decoration_density": 0.05
+    },
+    {
+      "region_id": "protected-visual-primitive-0011",
+      "region_type": "protected_scientific_asset",
+      "bbox": {
+        "x": 30.5,
+        "y": 535.7791,
+        "width": 279.0,
+        "height": 43.0653
+      },
+      "editability": "protected_content",
+      "allowed_capabilities": [],
+      "prohibited_capabilities": [
+        "text",
+        "numbers",
+        "logo",
+        "scientific_figure",
+        "table",
+        "content_geometry_change"
+      ],
+      "protected_padding_mm": 0.35,
+      "maximum_decoration_density": 0.0
+    },
+    {
+      "region_id": "hero-visual-primitive-0015",
+      "region_type": "hero_frame",
+      "bbox": {
+        "x": 340.5,
+        "y": 387.3445,
+        "width": 499.0,
+        "height": 388.0954
+      },
+      "editability": "partially_editable_around_protected_content",
+      "allowed_capabilities": [
+        "solid_fill",
+        "linear_gradient",
+        "rounded_rectangle",
+        "border",
+        "accent_line",
+        "divider",
+        "subtle_shadow",
+        "hero_background_emphasis",
+        "simple_geometric_pattern"
+      ],
+      "prohibited_capabilities": [
+        "text",
+        "numbers",
+        "logo",
+        "scientific_figure",
+        "table",
+        "content_geometry_change"
+      ],
+      "protected_padding_mm": 0.35,
+      "maximum_decoration_density": 0.08
+    },
+    {
+      "region_id": "protected-visual-primitive-0015",
+      "region_type": "protected_scientific_asset",
+      "bbox": {
+        "x": 340.5,
+        "y": 387.3445,
+        "width": 499.0,
+        "height": 388.0954
+      },
+      "editability": "protected_content",
+      "allowed_capabilities": [],
+      "prohibited_capabilities": [
+        "text",
+        "numbers",
+        "logo",
+        "scientific_figure",
+        "table",
+        "content_geometry_change"
+      ],
+      "protected_padding_mm": 0.35,
+      "maximum_decoration_density": 0.0
+    },
+    {
+      "region_id": "protected-visual-primitive-0008",
+      "region_type": "protected_scientific_asset",
+      "bbox": {
+        "x": 870.5,
+        "y": 207.1347,
+        "width": 288.0,
+        "height": 192.5926
+      },
+      "editability": "protected_content",
+      "allowed_capabilities": [],
+      "prohibited_capabilities": [
+        "text",
+        "numbers",
+        "logo",
+        "scientific_figure",
+        "table",
+        "content_geometry_change"
+      ],
+      "protected_padding_mm": 0.35,
+      "maximum_decoration_density": 0.0
+    },
+    {
+      "region_id": "gutter-1",
+      "region_type": "gutter_margin",
+      "bbox": {
+        "x": 320.0,
+        "y": 145.0,
+        "width": 10.0,
+        "height": 696.0
+      },
+      "editability": "fully_editable",
+      "allowed_capabilities": [
+        "solid_fill",
+        "divider",
+        "simple_geometric_pattern",
+        "accent_line"
+      ],
+      "prohibited_capabilities": [
+        "text",
+        "numbers",
+        "logo",
+        "scientific_figure",
+        "table",
+        "content_geometry_change"
+      ],
+      "protected_padding_mm": 0.35,
+      "maximum_decoration_density": 0.06
+    },
+    {
+      "region_id": "gutter-2",
+      "region_type": "gutter_margin",
+      "bbox": {
+        "x": 850.0,
+        "y": 145.0,
+        "width": 10.0,
+        "height": 696.0
+      },
+      "editability": "fully_editable",
+      "allowed_capabilities": [
+        "solid_fill",
+        "divider",
+        "simple_geometric_pattern",
+        "accent_line"
+      ],
+      "prohibited_capabilities": [
+        "text",
+        "numbers",
+        "logo",
+        "scientific_figure",
+        "table",
+        "content_geometry_change"
+      ],
+      "protected_padding_mm": 0.35,
+      "maximum_decoration_density": 0.06
+    },
+    {
+      "region_id": "top-content-margin",
+      "region_type": "gutter_margin",
+      "bbox": {
+        "x": 0.0,
+        "y": 132.0,
+        "width": 1189.0,
+        "height": 13.0
+      },
+      "editability": "fully_editable",
+      "allowed_capabilities": [
+        "solid_fill",
+        "divider",
+        "simple_geometric_pattern",
+        "accent_line"
+      ],
+      "prohibited_capabilities": [
+        "text",
+        "numbers",
+        "logo",
+        "scientific_figure",
+        "table",
+        "content_geometry_change"
+      ],
+      "protected_padding_mm": 0.35,
+      "maximum_decoration_density": 0.04
+    }
+  ],
+  "geometry_contract": {
+    "flow_layout_sha256": "f3411c395f2ac2adf439098b6cf6b3305d03502ecd14d924520f22c3c7b0180d",
+    "panel_bbox_sha256": "7a1f8205a1077bb87dc84000724f8ea3277987ede15736ade0e756053440e2e3",
+    "slot_bbox_sha256": "de510bb70a8a738e3634734dc49654de9f6dadb92b3c9a414268daf33819c73a",
+    "visual_bbox_sha256": "165b8e98d4e1fd425c46b63f8a53b4b84d4f24a7dc604e46a0f24b933dabb66d",
+    "bbox_mutation_allowed": false
+  },
+  "phase_boundary": {
+    "design_reference_only": true,
+    "final_poster_eligible": false,
+    "module1_to_4_modified": false
+  }
+}

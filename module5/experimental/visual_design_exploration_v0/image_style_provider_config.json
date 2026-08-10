@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0.0",
+  "default_provider": "local-conservative",
+  "providers": {
+    "local-conservative": {
+      "provider_type": "deterministic_baseline",
+      "provider_id": "paper2poster.local_conservative_style",
+      "provider_version": "1.0.0",
+      "model_id": "paper2poster.procedural_academic_editorial",
+      "model_version": "1.0.0"
+    },
+    "local-conservative-v2": {
+      "provider_type": "deterministic_baseline",
+      "provider_id": "paper2poster.local_conservative_style_v2",
+      "provider_version": "2.0.0",
+      "model_id": "paper2poster.procedural_academic_editorial_v2",
+      "model_version": "2.0.0"
+    },
+    "command": {
+      "provider_type": "legacy_style_background_provider",
+      "provider_id": "paper2poster.configured_command_style",
+      "provider_version": "1.0.0",
+      "command_environment_variable": "PAPER2POSTER_IMAGE_STYLE_COMMAND"
+    }
+  }
+}

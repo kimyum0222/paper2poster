@@ -1,0 +1,151 @@
+{
+  "artifact_type": "paper2poster.experimental.refined_academic_v1.full_validation_report",
+  "schema_version": "0.1.0",
+  "profile": "vision_to_template_refined_academic_v1",
+  "template_id": "refined_academic_v1",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "validator": "refined-academic-template-validator/0.1.0",
+  "status": "passed",
+  "valid": true,
+  "timestamp": "1970-01-01T00:00:00Z",
+  "checks": {
+    "title_exact": {
+      "status": "passed"
+    },
+    "authors_exact": {
+      "status": "passed"
+    },
+    "text_blocks_exact": {
+      "status": "passed",
+      "official_text_block_count": 56,
+      "new_text_block_count": 56
+    },
+    "final_svg_content_lines_exact": {
+      "status": "passed",
+      "official_line_count": 85,
+      "final_content_line_count": 85,
+      "decorative_text_nodes_excluded": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ]
+    },
+    "numbers_exact": {
+      "status": "passed",
+      "decorative_section_numbers_excluded": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ]
+    },
+    "scientific_asset_hashes_exact": {
+      "status": "passed",
+      "expected": {
+        "fig-0001": "9abdb52b02469e45361d55688aca78b629c1b41ffeaad9a01a54b13b54c3ff37",
+        "tbl-0001": "b5abf8cb44fbc1c37eaf6916cce692b36749d3a7a535f7607b44d2d71e970a81",
+        "tbl-0002": "52c27077adbe0abcc1df4930d30ad3137a21be557c9027b2d970542682ca9f27"
+      },
+      "actual": {
+        "fig-0001": "9abdb52b02469e45361d55688aca78b629c1b41ffeaad9a01a54b13b54c3ff37",
+        "tbl-0001": "b5abf8cb44fbc1c37eaf6916cce692b36749d3a7a535f7607b44d2d71e970a81",
+        "tbl-0002": "52c27077adbe0abcc1df4930d30ad3137a21be557c9027b2d970542682ca9f27"
+      }
+    },
+    "no_ocr_derived_content": {
+      "status": "passed"
+    },
+    "no_full_mockup_png_embedding": {
+      "status": "passed"
+    },
+    "new_layout_not_old_flow_v4": {
+      "status": "passed"
+    },
+    "all_formal_objects_mapped": {
+      "status": "passed"
+    },
+    "capacity_feasibility_gate": {
+      "status": "passed",
+      "capacity_checks": {
+        "overflow_count": 0,
+        "overflow_records": [],
+        "minimum_font_size_preserved": true,
+        "figure_aspect_ratio_preserved": true,
+        "figure_crop_policy": "no_crop",
+        "all_content_coverage": true,
+        "a0_canvas_preserved": true,
+        "safety_reserve_mm": 8
+      }
+    },
+    "direct_svg_preview": {
+      "status": "passed",
+      "preview": {
+        "path": "evaluation/svg-flow-visual-design-v0/react/vision-to-template-refined-academic-v1/direct_svg_preview.png",
+        "sha256": "9617b6ea8188e027dc028ffc40157eb1a4d661aec1e87ff80320401e9002ede6",
+        "width_px": 1800,
+        "height_px": 1273,
+        "aspect_ratio": 1.413982718,
+        "mode": "RGB",
+        "renderer": "cairosvg.svg2png",
+        "source_svg": "evaluation/svg-flow-visual-design-v0/react/vision-to-template-refined-academic-v1/poster_refined_academic_v1.svg"
+      },
+      "source": "poster_refined_academic_v1.svg"
+    },
+    "original_svg_direct_preview": {
+      "status": "passed",
+      "preview": {
+        "path": "evaluation/svg-flow-visual-design-v0/react/vision-to-template-refined-academic-v1/original_direct_svg_preview.png",
+        "sha256": "205f9af2c33e1df5bd2216d95c386b7d4aaefe9d307811c62d5645e2942f3d0d",
+        "width_px": 1800,
+        "height_px": 1273,
+        "aspect_ratio": 1.413982718,
+        "mode": "RGB",
+        "renderer": "cairosvg.svg2png",
+        "source_svg": "evaluation/svg-flow-hierarchical-v1/react/slot-capacity-v2-phase4a/poster_flow.svg"
+      }
+    },
+    "central_hero_v2_not_modified": {
+      "status": "passed",
+      "central_hero_v2_template_sha256": "b2210d428646991700446e29edc85072641024544e4951876ca6e68b96cfc63e",
+      "expected_locked_sha256": "b2210d428646991700446e29edc85072641024544e4951876ca6e68b96cfc63e"
+    },
+    "required_regions_present": {
+      "status": "passed"
+    },
+    "flow_layout_objects_present": {
+      "status": "passed"
+    },
+    "poster_flow_svg_unmodified": {
+      "status": "passed",
+      "path": "evaluation/svg-flow-hierarchical-v1/react/slot-capacity-v2-phase4a/poster_flow.svg"
+    }
+  },
+  "acceptance": {
+    "content_integrity": "passed",
+    "new_layout": "passed",
+    "mockup_design_coverage": "reported",
+    "visual_comparison": "passed"
+  },
+  "visual_comparison": {
+    "original_vs_mockup_vs_new_svg": {
+      "path": "evaluation/svg-flow-visual-design-v0/react/vision-to-template-refined-academic-v1/original_vs_mockup_vs_new_svg.png",
+      "sha256": "bc655ab13a410abb47ba4bb277526a82a923d51fbc3dbad59dd51fdb2cc23179",
+      "width_px": 1924,
+      "height_px": 512,
+      "aspect_ratio": 3.7578125,
+      "mode": "RGB",
+      "inputs": [
+        "evaluation/svg-flow-visual-design-v0/react/vision-to-template-refined-academic-v1/original_direct_svg_preview.png",
+        "evaluation/svg-flow-visual-design-v0/react/generative-mockups-v1/mockup_refined_academic.png",
+        "evaluation/svg-flow-visual-design-v0/react/vision-to-template-refined-academic-v1/direct_svg_preview.png"
+      ]
+    },
+    "comparison_order": [
+      "original SVG direct preview",
+      "selected Mockup",
+      "new SVG direct preview"
+    ],
+    "old_exact_content_overlay_replay_used_as_new_svg_representation": false
+  }
+}

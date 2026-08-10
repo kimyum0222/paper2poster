@@ -1,0 +1,64 @@
+{
+  "artifact_type": "paper2poster.experimental.deferred_layout_changes",
+  "schema_version": "0.1.0",
+  "profile": "vision_to_svg_refined_academic_v0",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "changes": [
+    {
+      "detected_change": "mockup uses a shallower global header band than the locked Flow header",
+      "mockup_evidence": "registration.global_header.height_alignment",
+      "affected_objects": [
+        "header-slot",
+        "header"
+      ],
+      "required_return_phase": "Module 4 template/runtime geometry review",
+      "expected_benefit": "more vertical space for body content",
+      "implementation_risk": "would move title and authors outside locked text bboxes"
+    },
+    {
+      "detected_change": "mockup visually repartitions the central hero into multiple compact trajectory cards",
+      "mockup_evidence": "mockup_visual_analysis.hero_emphasis",
+      "affected_objects": [
+        "method-hero-slot",
+        "visual-primitive-0015"
+      ],
+      "required_return_phase": "Module 3/4 Flow layout planning",
+      "expected_benefit": "stronger local sequence legibility",
+      "implementation_risk": "would redraw or resize the scientific figure"
+    },
+    {
+      "detected_change": "mockup introduces a bottom full-width closing ribbon",
+      "mockup_evidence": "mockup_visual_analysis.discussion_takeaway_styling",
+      "affected_objects": [
+        "takeaway-slot",
+        "column-right"
+      ],
+      "required_return_phase": "template topology change",
+      "expected_benefit": "stronger final message",
+      "implementation_risk": "would migrate content across macro topology"
+    },
+    {
+      "detected_change": "mockup adds more internal whitespace around subsections",
+      "mockup_evidence": "mockup_visual_analysis.whitespace_rhythm",
+      "affected_objects": [
+        "all TemplateSlot and Primitive objects"
+      ],
+      "required_return_phase": "capacity and typography reflow",
+      "expected_benefit": "lighter density",
+      "implementation_risk": "could overflow locked text blocks"
+    },
+    {
+      "detected_change": "mockup uses visible section numerals as text-like ornaments",
+      "mockup_evidence": "mockup_visual_analysis.section_numbering",
+      "affected_objects": [
+        "macro-header-poster-sec-001",
+        "macro-header-poster-sec-002",
+        "macro-header-poster-sec-003",
+        "macro-header-poster-sec-004"
+      ],
+      "required_return_phase": "content policy or renderer decorative-text approval",
+      "expected_benefit": "faster macro ordering",
+      "implementation_risk": "would add non-Flow-Text-Layout glyphs to final SVG"
+    }
+  ]
+}

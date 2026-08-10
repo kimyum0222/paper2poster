@@ -1,0 +1,309 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://paper2poster.local/schemas/vision-to-svg-scene-spec.schema.json",
+  "title": "Paper2Poster Module 5 Vision-to-SVG Scene Spec",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "artifact_type",
+    "schema_version",
+    "profile",
+    "reconstruction_mode",
+    "document_id",
+    "canvas",
+    "design_tokens",
+    "icon_registry",
+    "components"
+  ],
+  "properties": {
+    "artifact_type": {
+      "const": "paper2poster.experimental.vision_to_svg_scene_spec"
+    },
+    "schema_version": {
+      "const": "0.1.0"
+    },
+    "profile": {
+      "const": "vision_to_svg_refined_academic_v0"
+    },
+    "reconstruction_mode": {
+      "const": "style_with_locked_content_geometry"
+    },
+    "document_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "canvas": {
+      "$ref": "#/$defs/canvas"
+    },
+    "design_tokens": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "palette",
+        "gradients",
+        "patterns",
+        "filters"
+      ],
+      "properties": {
+        "palette": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/color"
+          }
+        },
+        "gradients": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/paintRef"
+          }
+        },
+        "patterns": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/paintRef"
+          }
+        },
+        "filters": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/paintRef"
+          }
+        }
+      }
+    },
+    "icon_registry": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "icon_id",
+          "semantic_role",
+          "implementation",
+          "allowed_elements"
+        ],
+        "properties": {
+          "icon_id": {
+            "type": "string",
+            "pattern": "^vts-icon-[a-z0-9-]+$"
+          },
+          "semantic_role": {
+            "type": "string",
+            "minLength": 1
+          },
+          "implementation": {
+            "const": "registered_svg_primitives"
+          },
+          "allowed_elements": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "rect",
+                "circle",
+                "ellipse",
+                "line",
+                "polyline",
+                "polygon",
+                "path"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "components": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/component"
+      }
+    }
+  },
+  "$defs": {
+    "canvas": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "width",
+        "height",
+        "unit",
+        "viewBox"
+      ],
+      "properties": {
+        "width": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "height": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "unit": {
+          "const": "mm"
+        },
+        "viewBox": {
+          "type": "array",
+          "prefixItems": [
+            { "const": 0 },
+            { "const": 0 },
+            { "type": "number", "exclusiveMinimum": 0 },
+            { "type": "number", "exclusiveMinimum": 0 }
+          ],
+          "items": false
+        }
+      }
+    },
+    "bbox": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "x",
+        "y",
+        "width",
+        "height"
+      ],
+      "properties": {
+        "x": { "type": "number" },
+        "y": { "type": "number" },
+        "width": { "type": "number", "minimum": 0 },
+        "height": { "type": "number", "minimum": 0 }
+      }
+    },
+    "color": {
+      "type": "string",
+      "pattern": "^#[0-9a-fA-F]{6}$"
+    },
+    "paintRef": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "role"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^vts-[a-z0-9-]+$"
+        },
+        "role": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "component": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "component_id",
+        "component_type",
+        "parent_object_id",
+        "bbox",
+        "bbox_ref",
+        "layer",
+        "z_index",
+        "fill",
+        "stroke",
+        "opacity",
+        "corner_radius",
+        "gradient_ref",
+        "pattern_ref",
+        "clip_policy",
+        "design_token_role",
+        "implementation_source",
+        "confidence"
+      ],
+      "properties": {
+        "component_id": {
+          "type": "string",
+          "pattern": "^vts-[a-z0-9-]+$"
+        },
+        "component_type": {
+          "enum": [
+            "svg_primitive",
+            "svg_pattern_or_gradient",
+            "registered_vector_icon",
+            "raster_decoration",
+            "deferred_layout_change",
+            "unsupported"
+          ]
+        },
+        "parent_object_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "bbox": {
+          "$ref": "#/$defs/bbox"
+        },
+        "bbox_ref": {
+          "type": "string",
+          "minLength": 1
+        },
+        "layer": {
+          "enum": [
+            "underlay",
+            "surface",
+            "approved_decoration_overlay"
+          ]
+        },
+        "z_index": {
+          "type": "integer"
+        },
+        "fill": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "stroke": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "opacity": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "corner_radius": {
+          "type": "number",
+          "minimum": 0
+        },
+        "gradient_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "pattern_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "clip_policy": {
+          "enum": [
+            "canvas",
+            "bbox",
+            "none"
+          ]
+        },
+        "design_token_role": {
+          "type": "string",
+          "minLength": 1
+        },
+        "implementation_source": {
+          "type": "string",
+          "minLength": 1
+        },
+        "confidence": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      }
+    }
+  }
+}

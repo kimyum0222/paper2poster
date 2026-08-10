@@ -1,0 +1,1199 @@
+{
+  "artifact_type": "paper2poster.experimental.refined_academic_v1.template_geometry_spec",
+  "schema_version": "0.1.0",
+  "profile": "vision_to_template_refined_academic_v1",
+  "template_id": "refined_academic_v1",
+  "template_version": "1.0.0",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "interpreter": {
+    "id": "mockup-to-template-interpreter/0.1.0",
+    "mockup_path": "evaluation/svg-flow-visual-design-v0/react/generative-mockups-v1/mockup_refined_academic.png",
+    "mockup_sha256": "96936d93657e5f2478371631f0914cac78a52399370abf55f108a87676acbf11",
+    "mockup_width_px": 1536,
+    "mockup_height_px": 1024,
+    "mockup_aspect_ratio": 1.5,
+    "mockup_ocr_used": false,
+    "full_mockup_png_embedded": false
+  },
+  "canvas": {
+    "width": 1189.0,
+    "height": 841.0,
+    "unit": "mm",
+    "format": "A0 landscape",
+    "viewBox": [
+      0,
+      0,
+      1189.0,
+      841.0
+    ]
+  },
+  "column_system": {
+    "left": {
+      "x": 18.0,
+      "y": 128.0,
+      "width": 304.0,
+      "height": 673.0
+    },
+    "center": {
+      "x": 334.0,
+      "y": 128.0,
+      "width": 522.0,
+      "height": 673.0
+    },
+    "right": {
+      "x": 868.0,
+      "y": 128.0,
+      "width": 303.0,
+      "height": 673.0
+    },
+    "gutters": [
+      12,
+      12
+    ],
+    "outer_margin": {
+      "left": 18,
+      "right": 18
+    },
+    "width_ratios": {
+      "left": 0.269265,
+      "center": 0.462356,
+      "right": 0.268379
+    },
+    "old_flow_layout_used_as_final_geometry": false
+  },
+  "regions": [
+    {
+      "object_id": "canvas",
+      "semantic_role": "A0 landscape poster canvas",
+      "parent": null,
+      "canonical_bbox": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1189.0,
+        "height": 841.0
+      },
+      "normalized_bbox": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1.0,
+        "height": 1.0
+      },
+      "padding": {
+        "top": 0.0,
+        "right": 0.0,
+        "bottom": 0.0,
+        "left": 0.0
+      },
+      "surface_role": "canvas_background",
+      "reading_order": 0,
+      "capacity_role": "fixed_canvas",
+      "permitted_content_types": [
+        "template_surface"
+      ],
+      "typography_role": "none",
+      "mockup_basis": "canvas aspect registered against selected mockup"
+    },
+    {
+      "object_id": "header",
+      "semantic_role": "global paper identity header",
+      "parent": "canvas",
+      "canonical_bbox": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1189.0,
+        "height": 118.0
+      },
+      "normalized_bbox": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1.0,
+        "height": 0.14030916
+      },
+      "padding": {
+        "top": 10.0,
+        "right": 40.0,
+        "bottom": 6.0,
+        "left": 40.0
+      },
+      "surface_role": "gradient_header_with_angled_decoration",
+      "reading_order": 1,
+      "capacity_role": "fixed_identity",
+      "permitted_content_types": [
+        "title",
+        "authors"
+      ],
+      "typography_role": "poster_identity",
+      "mockup_basis": "shallow full-width refined academic header"
+    },
+    {
+      "object_id": "header-title-zone",
+      "semantic_role": "poster title placement",
+      "parent": "header",
+      "canonical_bbox": {
+        "x": 40.0,
+        "y": 10.0,
+        "width": 1109.0,
+        "height": 73.2
+      },
+      "normalized_bbox": {
+        "x": 0.03364172,
+        "y": 0.01189061,
+        "width": 0.93271657,
+        "height": 0.08703924
+      },
+      "padding": {
+        "top": 0.0,
+        "right": 0.0,
+        "bottom": 0.0,
+        "left": 0.0
+      },
+      "surface_role": "transparent_text_zone",
+      "reading_order": 2,
+      "capacity_role": "fixed_title",
+      "permitted_content_types": [
+        "title"
+      ],
+      "typography_role": "poster_title",
+      "mockup_basis": "title remains first visual anchor"
+    },
+    {
+      "object_id": "header-authors-zone",
+      "semantic_role": "poster authors placement",
+      "parent": "header",
+      "canonical_bbox": {
+        "x": 40.0,
+        "y": 85.8,
+        "width": 1109.0,
+        "height": 26.4
+      },
+      "normalized_bbox": {
+        "x": 0.03364172,
+        "y": 0.1020214,
+        "width": 0.93271657,
+        "height": 0.0313912
+      },
+      "padding": {
+        "top": 0.0,
+        "right": 0.0,
+        "bottom": 0.0,
+        "left": 0.0
+      },
+      "surface_role": "transparent_text_zone",
+      "reading_order": 3,
+      "capacity_role": "fixed_authors",
+      "permitted_content_types": [
+        "authors"
+      ],
+      "typography_role": "authors",
+      "mockup_basis": "authors remain within header band"
+    },
+    {
+      "object_id": "body",
+      "semantic_role": "three-column poster body",
+      "parent": "canvas",
+      "canonical_bbox": {
+        "x": 18.0,
+        "y": 128.0,
+        "width": 1153.0,
+        "height": 673.0
+      },
+      "normalized_bbox": {
+        "x": 0.01513877,
+        "y": 0.15219976,
+        "width": 0.96972246,
+        "height": 0.80023781
+      },
+      "padding": {
+        "top": 0.0,
+        "right": 0.0,
+        "bottom": 0.0,
+        "left": 0.0
+      },
+      "surface_role": "body_grid",
+      "reading_order": 4,
+      "capacity_role": "body_layout",
+      "permitted_content_types": [
+        "macro_section",
+        "card",
+        "figure",
+        "table"
+      ],
+      "typography_role": "body",
+      "mockup_basis": "three-column mockup body rhythm"
+    },
+    {
+      "object_id": "column-left",
+      "semantic_role": "left column",
+      "parent": "body",
+      "canonical_bbox": {
+        "x": 18.0,
+        "y": 128.0,
+        "width": 304.0,
+        "height": 673.0
+      },
+      "normalized_bbox": {
+        "x": 0.01513877,
+        "y": 0.15219976,
+        "width": 0.25567704,
+        "height": 0.80023781
+      },
+      "padding": {
+        "top": 0.0,
+        "right": 0.0,
+        "bottom": 0.0,
+        "left": 0.0
+      },
+      "surface_role": "column_lane",
+      "reading_order": 5,
+      "capacity_role": "column",
+      "permitted_content_types": [
+        "macro_section",
+        "card"
+      ],
+      "typography_role": "body",
+      "mockup_basis": "left column proportion interpreted from mockup"
+    },
+    {
+      "object_id": "column-center",
+      "semantic_role": "center hero column",
+      "parent": "body",
+      "canonical_bbox": {
+        "x": 334.0,
+        "y": 128.0,
+        "width": 522.0,
+        "height": 673.0
+      },
+      "normalized_bbox": {
+        "x": 0.28090833,
+        "y": 0.15219976,
+        "width": 0.43902439,
+        "height": 0.80023781
+      },
+      "padding": {
+        "top": 0.0,
+        "right": 0.0,
+        "bottom": 0.0,
+        "left": 0.0
+      },
+      "surface_role": "column_lane_hero",
+      "reading_order": 6,
+      "capacity_role": "hero_column",
+      "permitted_content_types": [
+        "macro_section",
+        "figure",
+        "card"
+      ],
+      "typography_role": "body",
+      "mockup_basis": "wide central method/hero column"
+    },
+    {
+      "object_id": "column-right",
+      "semantic_role": "right results column",
+      "parent": "body",
+      "canonical_bbox": {
+        "x": 868.0,
+        "y": 128.0,
+        "width": 303.0,
+        "height": 673.0
+      },
+      "normalized_bbox": {
+        "x": 0.73002523,
+        "y": 0.15219976,
+        "width": 0.254836,
+        "height": 0.80023781
+      },
+      "padding": {
+        "top": 0.0,
+        "right": 0.0,
+        "bottom": 0.0,
+        "left": 0.0
+      },
+      "surface_role": "column_lane",
+      "reading_order": 7,
+      "capacity_role": "results_column",
+      "permitted_content_types": [
+        "macro_section",
+        "table",
+        "card"
+      ],
+      "typography_role": "body",
+      "mockup_basis": "right evidence and takeaway column"
+    },
+    {
+      "object_id": "macro-section-background",
+      "semantic_role": "Background macro section",
+      "parent": "column-left",
+      "canonical_bbox": {
+        "x": 18.0,
+        "y": 128.0,
+        "width": 304.0,
+        "height": 322.0
+      },
+      "normalized_bbox": {
+        "x": 0.01513877,
+        "y": 0.15219976,
+        "width": 0.25567704,
+        "height": 0.38287753
+      },
+      "padding": {
+        "top": 6.0,
+        "right": 6.0,
+        "bottom": 6.0,
+        "left": 6.0
+      },
+      "surface_role": "macro_surface",
+      "reading_order": 10,
+      "capacity_role": "home",
+      "permitted_content_types": [
+        "macro_header",
+        "subsection",
+        "primitive",
+        "comparison"
+      ],
+      "typography_role": "macro_section",
+      "mockup_basis": "left top macro block"
+    },
+    {
+      "object_id": "macro-header-background",
+      "semantic_role": "Background macro header with ordinal badge and icon",
+      "parent": "macro-section-background",
+      "canonical_bbox": {
+        "x": 18.0,
+        "y": 128.0,
+        "width": 304.0,
+        "height": 32.0
+      },
+      "normalized_bbox": {
+        "x": 0.01513877,
+        "y": 0.15219976,
+        "width": 0.25567704,
+        "height": 0.03804994
+      },
+      "padding": {
+        "top": 4.0,
+        "right": 4.0,
+        "bottom": 4.0,
+        "left": 4.0
+      },
+      "surface_role": "macro_header_gradient_bar",
+      "reading_order": 11,
+      "capacity_role": "section_header",
+      "permitted_content_types": [
+        "macro_title",
+        "section_number",
+        "registered_icon"
+      ],
+      "typography_role": "macro_section_title",
+      "mockup_basis": "dark compact header bar"
+    },
+    {
+      "object_id": "background-overview-card",
+      "semantic_role": "Background internal overview grouping",
+      "parent": "macro-section-background",
+      "canonical_bbox": {
+        "x": 28.0,
+        "y": 168.0,
+        "width": 284.0,
+        "height": 103.0
+      },
+      "normalized_bbox": {
+        "x": 0.0235492,
+        "y": 0.19976219,
+        "width": 0.23885618,
+        "height": 0.12247325
+      },
+      "padding": {
+        "top": 6.0,
+        "right": 6.0,
+        "bottom": 6.0,
+        "left": 6.0
+      },
+      "surface_role": "pale_information_card",
+      "reading_order": 12,
+      "capacity_role": "home_overview",
+      "permitted_content_types": [
+        "subsection_title",
+        "bullet_list"
+      ],
+      "typography_role": "body",
+      "mockup_basis": "internal information group"
+    },
+    {
+      "object_id": "background-comparison-card",
+      "semantic_role": "Background comparison grouping",
+      "parent": "macro-section-background",
+      "canonical_bbox": {
+        "x": 28.0,
+        "y": 279.0,
+        "width": 284.0,
+        "height": 94.0
+      },
+      "normalized_bbox": {
+        "x": 0.0235492,
+        "y": 0.33174792,
+        "width": 0.23885618,
+        "height": 0.1117717
+      },
+      "padding": {
+        "top": 6.0,
+        "right": 6.0,
+        "bottom": 6.0,
+        "left": 6.0
+      },
+      "surface_role": "comparison_card",
+      "reading_order": 13,
+      "capacity_role": "comparison",
+      "permitted_content_types": [
+        "subsection_title",
+        "comparison"
+      ],
+      "typography_role": "comparison",
+      "mockup_basis": "paired comparison component"
+    },
+    {
+      "object_id": "background-challenge-card",
+      "semantic_role": "Background core challenge grouping",
+      "parent": "macro-section-background",
+      "canonical_bbox": {
+        "x": 28.0,
+        "y": 381.0,
+        "width": 284.0,
+        "height": 65.0
+      },
+      "normalized_bbox": {
+        "x": 0.0235492,
+        "y": 0.4530321,
+        "width": 0.23885618,
+        "height": 0.07728894
+      },
+      "padding": {
+        "top": 6.0,
+        "right": 6.0,
+        "bottom": 6.0,
+        "left": 6.0
+      },
+      "surface_role": "pale_information_card",
+      "reading_order": 14,
+      "capacity_role": "home_gap",
+      "permitted_content_types": [
+        "subsection_title",
+        "bullet_list"
+      ],
+      "typography_role": "body",
+      "mockup_basis": "compact gap card"
+    },
+    {
+      "object_id": "macro-section-discussion",
+      "semantic_role": "Discussion macro section",
+      "parent": "column-left",
+      "canonical_bbox": {
+        "x": 18.0,
+        "y": 458.0,
+        "width": 304.0,
+        "height": 343.0
+      },
+      "normalized_bbox": {
+        "x": 0.01513877,
+        "y": 0.54458977,
+        "width": 0.25567704,
+        "height": 0.4078478
+      },
+      "padding": {
+        "top": 6.0,
+        "right": 6.0,
+        "bottom": 6.0,
+        "left": 6.0
+      },
+      "surface_role": "macro_surface",
+      "reading_order": 50,
+      "capacity_role": "discussion",
+      "permitted_content_types": [
+        "macro_header",
+        "card",
+        "table",
+        "callout"
+      ],
+      "typography_role": "macro_section",
+      "mockup_basis": "lower-left discussion stack"
+    },
+    {
+      "object_id": "macro-header-discussion",
+      "semantic_role": "Discussion macro header with ordinal badge and icon",
+      "parent": "macro-section-discussion",
+      "canonical_bbox": {
+        "x": 18.0,
+        "y": 458.0,
+        "width": 304.0,
+        "height": 32.0
+      },
+      "normalized_bbox": {
+        "x": 0.01513877,
+        "y": 0.54458977,
+        "width": 0.25567704,
+        "height": 0.03804994
+      },
+      "padding": {
+        "top": 4.0,
+        "right": 4.0,
+        "bottom": 4.0,
+        "left": 4.0
+      },
+      "surface_role": "macro_header_gradient_bar",
+      "reading_order": 51,
+      "capacity_role": "section_header",
+      "permitted_content_types": [
+        "macro_title",
+        "section_number",
+        "registered_icon"
+      ],
+      "typography_role": "macro_section_title",
+      "mockup_basis": "dark compact header bar"
+    },
+    {
+      "object_id": "discussion-card",
+      "semantic_role": "Discussion / failure modes card",
+      "parent": "macro-section-discussion",
+      "canonical_bbox": {
+        "x": 28.0,
+        "y": 498.0,
+        "width": 284.0,
+        "height": 126.0
+      },
+      "normalized_bbox": {
+        "x": 0.0235492,
+        "y": 0.5921522,
+        "width": 0.23885618,
+        "height": 0.14982164
+      },
+      "padding": {
+        "top": 6.0,
+        "right": 6.0,
+        "bottom": 6.0,
+        "left": 6.0
+      },
+      "surface_role": "evidence_card",
+      "reading_order": 52,
+      "capacity_role": "discussion_analysis",
+      "permitted_content_types": [
+        "subsection_title",
+        "table",
+        "caption",
+        "annotation"
+      ],
+      "typography_role": "body_caption",
+      "mockup_basis": "discussion card from mockup group vocabulary"
+    },
+    {
+      "object_id": "human-correction-card",
+      "semantic_role": "Human correction card",
+      "parent": "macro-section-discussion",
+      "canonical_bbox": {
+        "x": 28.0,
+        "y": 632.0,
+        "width": 284.0,
+        "height": 77.0
+      },
+      "normalized_bbox": {
+        "x": 0.0235492,
+        "y": 0.75148633,
+        "width": 0.23885618,
+        "height": 0.09155767
+      },
+      "padding": {
+        "top": 6.0,
+        "right": 6.0,
+        "bottom": 6.0,
+        "left": 6.0
+      },
+      "surface_role": "human_correction_card",
+      "reading_order": 53,
+      "capacity_role": "practical_implication",
+      "permitted_content_types": [
+        "subsection_title",
+        "bullet_list"
+      ],
+      "typography_role": "body",
+      "mockup_basis": "callout card treatment"
+    },
+    {
+      "object_id": "limitation-card",
+      "semantic_role": "Limitation card",
+      "parent": "macro-section-discussion",
+      "canonical_bbox": {
+        "x": 28.0,
+        "y": 717.0,
+        "width": 284.0,
+        "height": 84.0
+      },
+      "normalized_bbox": {
+        "x": 0.0235492,
+        "y": 0.85255648,
+        "width": 0.23885618,
+        "height": 0.09988109
+      },
+      "padding": {
+        "top": 6.0,
+        "right": 6.0,
+        "bottom": 6.0,
+        "left": 6.0
+      },
+      "surface_role": "limitation_card",
+      "reading_order": 54,
+      "capacity_role": "limitation",
+      "permitted_content_types": [
+        "subsection_title",
+        "limitation_callout"
+      ],
+      "typography_role": "callout",
+      "mockup_basis": "limitation callout treatment"
+    },
+    {
+      "object_id": "macro-section-method",
+      "semantic_role": "Method macro section",
+      "parent": "column-center",
+      "canonical_bbox": {
+        "x": 334.0,
+        "y": 128.0,
+        "width": 522.0,
+        "height": 673.0
+      },
+      "normalized_bbox": {
+        "x": 0.28090833,
+        "y": 0.15219976,
+        "width": 0.43902439,
+        "height": 0.80023781
+      },
+      "padding": {
+        "top": 8.0,
+        "right": 8.0,
+        "bottom": 8.0,
+        "left": 8.0
+      },
+      "surface_role": "hero_macro_surface",
+      "reading_order": 20,
+      "capacity_role": "hero",
+      "permitted_content_types": [
+        "macro_header",
+        "method_summary",
+        "reason_act_observe",
+        "figure",
+        "caption",
+        "annotation"
+      ],
+      "typography_role": "body",
+      "mockup_basis": "central method/hero composition"
+    },
+    {
+      "object_id": "macro-header-method",
+      "semantic_role": "Method macro header with ordinal badge and icon",
+      "parent": "macro-section-method",
+      "canonical_bbox": {
+        "x": 334.0,
+        "y": 128.0,
+        "width": 522.0,
+        "height": 32.0
+      },
+      "normalized_bbox": {
+        "x": 0.28090833,
+        "y": 0.15219976,
+        "width": 0.43902439,
+        "height": 0.03804994
+      },
+      "padding": {
+        "top": 4.0,
+        "right": 4.0,
+        "bottom": 4.0,
+        "left": 4.0
+      },
+      "surface_role": "macro_header_gradient_bar",
+      "reading_order": 21,
+      "capacity_role": "section_header",
+      "permitted_content_types": [
+        "macro_title",
+        "section_number",
+        "registered_icon"
+      ],
+      "typography_role": "macro_section_title",
+      "mockup_basis": "dark compact header bar"
+    },
+    {
+      "object_id": "method-summary-card",
+      "semantic_role": "Method summary area",
+      "parent": "macro-section-method",
+      "canonical_bbox": {
+        "x": 346.0,
+        "y": 168.0,
+        "width": 498.0,
+        "height": 116.0
+      },
+      "normalized_bbox": {
+        "x": 0.29100084,
+        "y": 0.19976219,
+        "width": 0.41883936,
+        "height": 0.13793103
+      },
+      "padding": {
+        "top": 6.0,
+        "right": 6.0,
+        "bottom": 6.0,
+        "left": 6.0
+      },
+      "surface_role": "method_summary_card",
+      "reading_order": 22,
+      "capacity_role": "method_summary",
+      "permitted_content_types": [
+        "subsection_title",
+        "numbered_steps",
+        "bullet_list"
+      ],
+      "typography_role": "method_summary",
+      "mockup_basis": "summary block above central hero"
+    },
+    {
+      "object_id": "reason-act-observe-component",
+      "semantic_role": "Reason-Act-Observe visual component",
+      "parent": "method-summary-card",
+      "canonical_bbox": {
+        "x": 352.0,
+        "y": 192.0,
+        "width": 486.0,
+        "height": 43.0
+      },
+      "normalized_bbox": {
+        "x": 0.2960471,
+        "y": 0.22829964,
+        "width": 0.40874685,
+        "height": 0.05112961
+      },
+      "padding": {
+        "top": 4.0,
+        "right": 4.0,
+        "bottom": 4.0,
+        "left": 4.0
+      },
+      "surface_role": "rao_component",
+      "reading_order": 23,
+      "capacity_role": "sequence",
+      "permitted_content_types": [
+        "numbered_steps",
+        "connector"
+      ],
+      "typography_role": "numbered_step",
+      "mockup_basis": "three-step visual component"
+    },
+    {
+      "object_id": "hero-context-card",
+      "semantic_role": "Central hero figure context card",
+      "parent": "macro-section-method",
+      "canonical_bbox": {
+        "x": 346.0,
+        "y": 292.0,
+        "width": 498.0,
+        "height": 67.0
+      },
+      "normalized_bbox": {
+        "x": 0.29100084,
+        "y": 0.34720571,
+        "width": 0.41883936,
+        "height": 0.07966706
+      },
+      "padding": {
+        "top": 6.0,
+        "right": 6.0,
+        "bottom": 6.0,
+        "left": 6.0
+      },
+      "surface_role": "method_context_card",
+      "reading_order": 24,
+      "capacity_role": "hero_context",
+      "permitted_content_types": [
+        "subsection_title",
+        "example_box"
+      ],
+      "typography_role": "body",
+      "mockup_basis": "contextual label and legend-like explanation"
+    },
+    {
+      "object_id": "central-hero-figure",
+      "semantic_role": "central Hero Figure area",
+      "parent": "macro-section-method",
+      "canonical_bbox": {
+        "x": 350.0,
+        "y": 362.0,
+        "width": 490.0,
+        "height": 405.5
+      },
+      "normalized_bbox": {
+        "x": 0.29436501,
+        "y": 0.43043995,
+        "width": 0.41211102,
+        "height": 0.48216409
+      },
+      "padding": {
+        "top": 0.0,
+        "right": 0.0,
+        "bottom": 0.0,
+        "left": 0.0
+      },
+      "surface_role": "hero_figure_frame",
+      "reading_order": 25,
+      "capacity_role": "hero_visual",
+      "permitted_content_types": [
+        "figure"
+      ],
+      "typography_role": "none",
+      "mockup_basis": "large central scientific figure"
+    },
+    {
+      "object_id": "figure-labels-legend-caption-area",
+      "semantic_role": "Figure labels, legend, and caption area",
+      "parent": "macro-section-method",
+      "canonical_bbox": {
+        "x": 350.0,
+        "y": 772.0,
+        "width": 490.0,
+        "height": 29.0
+      },
+      "normalized_bbox": {
+        "x": 0.29436501,
+        "y": 0.91795482,
+        "width": 0.41211102,
+        "height": 0.03448276
+      },
+      "padding": {
+        "top": 4.0,
+        "right": 4.0,
+        "bottom": 4.0,
+        "left": 4.0
+      },
+      "surface_role": "caption_strip",
+      "reading_order": 26,
+      "capacity_role": "caption_annotation",
+      "permitted_content_types": [
+        "caption",
+        "annotation",
+        "legend_marker"
+      ],
+      "typography_role": "caption",
+      "mockup_basis": "caption/annotation zone below hero"
+    },
+    {
+      "object_id": "macro-section-results",
+      "semantic_role": "Experiments and evidence macro section",
+      "parent": "column-right",
+      "canonical_bbox": {
+        "x": 868.0,
+        "y": 128.0,
+        "width": 303.0,
+        "height": 500.0
+      },
+      "normalized_bbox": {
+        "x": 0.73002523,
+        "y": 0.15219976,
+        "width": 0.254836,
+        "height": 0.59453032
+      },
+      "padding": {
+        "top": 6.0,
+        "right": 6.0,
+        "bottom": 6.0,
+        "left": 6.0
+      },
+      "surface_role": "macro_surface",
+      "reading_order": 30,
+      "capacity_role": "evidence",
+      "permitted_content_types": [
+        "macro_header",
+        "table",
+        "comparison",
+        "evidence_interpretation"
+      ],
+      "typography_role": "body",
+      "mockup_basis": "right-column result stack"
+    },
+    {
+      "object_id": "macro-header-results",
+      "semantic_role": "Experiments macro header with ordinal badge and icon",
+      "parent": "macro-section-results",
+      "canonical_bbox": {
+        "x": 868.0,
+        "y": 128.0,
+        "width": 303.0,
+        "height": 32.0
+      },
+      "normalized_bbox": {
+        "x": 0.73002523,
+        "y": 0.15219976,
+        "width": 0.254836,
+        "height": 0.03804994
+      },
+      "padding": {
+        "top": 4.0,
+        "right": 4.0,
+        "bottom": 4.0,
+        "left": 4.0
+      },
+      "surface_role": "macro_header_gradient_bar",
+      "reading_order": 31,
+      "capacity_role": "section_header",
+      "permitted_content_types": [
+        "macro_title",
+        "section_number",
+        "registered_icon"
+      ],
+      "typography_role": "macro_section_title",
+      "mockup_basis": "dark compact header bar"
+    },
+    {
+      "object_id": "experiments-table-card",
+      "semantic_role": "Experiments table area",
+      "parent": "macro-section-results",
+      "canonical_bbox": {
+        "x": 878.0,
+        "y": 168.0,
+        "width": 283.0,
+        "height": 252.0
+      },
+      "normalized_bbox": {
+        "x": 0.73843566,
+        "y": 0.19976219,
+        "width": 0.23801514,
+        "height": 0.29964328
+      },
+      "padding": {
+        "top": 6.0,
+        "right": 6.0,
+        "bottom": 6.0,
+        "left": 6.0
+      },
+      "surface_role": "experiments_table_card",
+      "reading_order": 32,
+      "capacity_role": "evidence_table",
+      "permitted_content_types": [
+        "subsection_title",
+        "table",
+        "caption"
+      ],
+      "typography_role": "body_caption",
+      "mockup_basis": "framed table area"
+    },
+    {
+      "object_id": "baseline-comparison-card",
+      "semantic_role": "Baseline Comparison area",
+      "parent": "macro-section-results",
+      "canonical_bbox": {
+        "x": 878.0,
+        "y": 414.0,
+        "width": 283.0,
+        "height": 95.0
+      },
+      "normalized_bbox": {
+        "x": 0.73843566,
+        "y": 0.49227111,
+        "width": 0.23801514,
+        "height": 0.11296076
+      },
+      "padding": {
+        "top": 6.0,
+        "right": 6.0,
+        "bottom": 6.0,
+        "left": 6.0
+      },
+      "surface_role": "comparison_card",
+      "reading_order": 33,
+      "capacity_role": "baseline_comparison",
+      "permitted_content_types": [
+        "subsection_title",
+        "comparison"
+      ],
+      "typography_role": "comparison",
+      "mockup_basis": "paired comparison treatment"
+    },
+    {
+      "object_id": "evidence-card",
+      "semantic_role": "Evidence interpretation area",
+      "parent": "macro-section-results",
+      "canonical_bbox": {
+        "x": 878.0,
+        "y": 531.0,
+        "width": 283.0,
+        "height": 97.0
+      },
+      "normalized_bbox": {
+        "x": 0.73843566,
+        "y": 0.6313912,
+        "width": 0.23801514,
+        "height": 0.11533888
+      },
+      "padding": {
+        "top": 6.0,
+        "right": 6.0,
+        "bottom": 6.0,
+        "left": 6.0
+      },
+      "surface_role": "evidence_card",
+      "reading_order": 34,
+      "capacity_role": "evidence_interpretation",
+      "permitted_content_types": [
+        "subsection_title",
+        "evidence_interpretation",
+        "body"
+      ],
+      "typography_role": "body",
+      "mockup_basis": "evidence callout treatment"
+    },
+    {
+      "object_id": "interaction-loop-card",
+      "semantic_role": "Interaction Loop area",
+      "parent": "column-right",
+      "canonical_bbox": {
+        "x": 878.0,
+        "y": 636.0,
+        "width": 283.0,
+        "height": 79.0
+      },
+      "normalized_bbox": {
+        "x": 0.73843566,
+        "y": 0.75624257,
+        "width": 0.23801514,
+        "height": 0.09393579
+      },
+      "padding": {
+        "top": 6.0,
+        "right": 6.0,
+        "bottom": 6.0,
+        "left": 6.0
+      },
+      "surface_role": "method_support_card",
+      "reading_order": 40,
+      "capacity_role": "method_component",
+      "permitted_content_types": [
+        "subsection_title",
+        "bullet_list"
+      ],
+      "typography_role": "body",
+      "mockup_basis": "relocated method support card"
+    },
+    {
+      "object_id": "takeaway-card",
+      "semantic_role": "Takeaway card",
+      "parent": "column-right",
+      "canonical_bbox": {
+        "x": 878.0,
+        "y": 723.0,
+        "width": 283.0,
+        "height": 78.0
+      },
+      "normalized_bbox": {
+        "x": 0.73843566,
+        "y": 0.85969084,
+        "width": 0.23801514,
+        "height": 0.09274673
+      },
+      "padding": {
+        "top": 6.0,
+        "right": 6.0,
+        "bottom": 6.0,
+        "left": 6.0
+      },
+      "surface_role": "takeaway_card",
+      "reading_order": 60,
+      "capacity_role": "takeaway",
+      "permitted_content_types": [
+        "subsection_title",
+        "takeaway"
+      ],
+      "typography_role": "takeaway",
+      "mockup_basis": "right-bottom closing card"
+    },
+    {
+      "object_id": "footer",
+      "semantic_role": "footer band",
+      "parent": "canvas",
+      "canonical_bbox": {
+        "x": 0.0,
+        "y": 813.0,
+        "width": 1189.0,
+        "height": 28.0
+      },
+      "normalized_bbox": {
+        "x": 0.0,
+        "y": 0.9667063,
+        "width": 1.0,
+        "height": 0.0332937
+      },
+      "padding": {
+        "top": 0.0,
+        "right": 0.0,
+        "bottom": 0.0,
+        "left": 0.0
+      },
+      "surface_role": "footer_ribbon",
+      "reading_order": 70,
+      "capacity_role": "footer",
+      "permitted_content_types": [
+        "template_surface"
+      ],
+      "typography_role": "none",
+      "mockup_basis": "low footer band and visual stop"
+    }
+  ],
+  "required_region_coverage": {
+    "Canvas and Header": [
+      "canvas",
+      "header"
+    ],
+    "three_columns": [
+      "column-left",
+      "column-center",
+      "column-right"
+    ],
+    "Macro Section areas": [
+      "macro-section-background",
+      "macro-section-method",
+      "macro-section-results",
+      "macro-section-discussion"
+    ],
+    "Macro Header numbering and icons": [
+      "macro-header-background",
+      "macro-header-method",
+      "macro-header-results",
+      "macro-header-discussion"
+    ],
+    "Background internal grouping": [
+      "background-overview-card",
+      "background-comparison-card",
+      "background-challenge-card"
+    ],
+    "Discussion / Limitation / Human Correction / Takeaway cards": [
+      "discussion-card",
+      "limitation-card",
+      "human-correction-card",
+      "takeaway-card"
+    ],
+    "Method summary": [
+      "method-summary-card"
+    ],
+    "Reason-Act-Observe": [
+      "reason-act-observe-component"
+    ],
+    "central Hero Figure": [
+      "central-hero-figure"
+    ],
+    "Figure labels / legend / caption": [
+      "figure-labels-legend-caption-area"
+    ],
+    "Experiments table": [
+      "experiments-table-card"
+    ],
+    "Baseline Comparison": [
+      "baseline-comparison-card"
+    ],
+    "Evidence": [
+      "evidence-card"
+    ],
+    "Footer": [
+      "footer"
+    ]
+  }
+}

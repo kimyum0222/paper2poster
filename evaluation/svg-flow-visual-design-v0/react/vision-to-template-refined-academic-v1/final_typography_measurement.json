@@ -1,0 +1,798 @@
+{
+  "artifact_type": "paper2poster.experimental.refined_academic_v1.final_typography_measurement",
+  "schema_version": "0.1.0",
+  "profile": "vision_to_template_refined_academic_v1",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "template_id": "refined_academic_v1",
+  "source": {
+    "candidate_typography_measurement_sha256": "6b39984a6c4a086b8a868dc8f4fc840f81f0f6c7fff8ecc56b01ec5326b4863e",
+    "flow_text_layout_sha256": "b0140dfd28cf6475c4b4932a3f52bdc261eac9d42fbffe64b9de1c365a924d7e"
+  },
+  "measurements": [
+    {
+      "text_block_id": "text-measure-header-title",
+      "target_region_id": "header-title-zone",
+      "bbox": {
+        "x": 40.0,
+        "y": 10.0,
+        "width": 1109.0,
+        "height": 73.152
+      },
+      "font_size_pt": 96.0,
+      "minimum_font_size_pt": 80,
+      "line_count": 2,
+      "overflow": false
+    },
+    {
+      "text_block_id": "text-measure-header-authors",
+      "target_region_id": "header-authors-zone",
+      "bbox": {
+        "x": 40.0,
+        "y": 85.8,
+        "width": 1109.0,
+        "height": 26.2467
+      },
+      "font_size_pt": 62.0,
+      "minimum_font_size_pt": 44,
+      "line_count": 1,
+      "overflow": false
+    },
+    {
+      "text_block_id": "text-measure-macro-poster-sec-001",
+      "target_region_id": "macro-header-background",
+      "bbox": {
+        "x": 58.0,
+        "y": 134.0093,
+        "width": 228.0,
+        "height": 19.9813
+      },
+      "font_size_pt": 48,
+      "minimum_font_size_pt": 48,
+      "line_count": 1,
+      "overflow": false
+    },
+    {
+      "text_block_id": "text-measure-macro-poster-sec-002",
+      "target_region_id": "macro-header-method",
+      "bbox": {
+        "x": 374.0,
+        "y": 134.0093,
+        "width": 446.0,
+        "height": 19.9813
+      },
+      "font_size_pt": 48,
+      "minimum_font_size_pt": 48,
+      "line_count": 1,
+      "overflow": false
+    },
+    {
+      "text_block_id": "text-measure-macro-poster-sec-003",
+      "target_region_id": "macro-header-results",
+      "bbox": {
+        "x": 908.0,
+        "y": 134.0093,
+        "width": 227.0,
+        "height": 19.9813
+      },
+      "font_size_pt": 48,
+      "minimum_font_size_pt": 48,
+      "line_count": 1,
+      "overflow": false
+    },
+    {
+      "text_block_id": "text-measure-macro-poster-sec-004",
+      "target_region_id": "macro-header-discussion",
+      "bbox": {
+        "x": 58.0,
+        "y": 464.0093,
+        "width": 228.0,
+        "height": 19.9813
+      },
+      "font_size_pt": 48,
+      "minimum_font_size_pt": 48,
+      "line_count": 1,
+      "overflow": false
+    },
+    {
+      "text_block_id": "text-measure-subsection-poster-subsec-001",
+      "target_region_id": "background-overview-card",
+      "bbox": {
+        "x": 34.0,
+        "y": 174.5,
+        "width": 272.0,
+        "height": 14.1534
+      },
+      "font_size_pt": 34,
+      "minimum_font_size_pt": 32,
+      "line_count": 1,
+      "overflow": false
+    },
+    {
+      "text_block_id": "text-measure-primitive-0001-01",
+      "target_region_id": "background-overview-card",
+      "bbox": {
+        "x": 34.0,
+        "y": 194.1534,
+        "width": 272.0,
+        "height": 23.4809
+      },
+      "font_size_pt": 26,
+      "minimum_font_size_pt": 25,
+      "line_count": 2,
+      "overflow": false
+    },
+    {
+      "text_block_id": "text-measure-primitive-0001-02",
+      "target_region_id": "background-overview-card",
+      "bbox": {
+        "x": 34.0,
+        "y": 220.1343,
+        "width": 272.0,
+        "height": 23.4809
+      },
+      "font_size_pt": 26,
+      "minimum_font_size_pt": 25,
+      "line_count": 2,
+      "overflow": false
+    },
+    {
+      "text_block_id": "text-measure-primitive-0001-03",
+      "target_region_id": "background-overview-card",
+      "bbox": {
+        "x": 34.0,
+        "y": 246.1152,
+        "width": 272.0,
+        "height": 23.4809
+      },
+      "font_size_pt": 26,
+      "minimum_font_size_pt": 25,
+      "line_count": 2,
+      "overflow": false
+    },
+    {
+      "text_block_id": "text-measure-subsection-poster-subsec-002",
+      "target_region_id": "background-comparison-card",
+      "bbox": {
+        "x": 34.0,
+        "y": 285.5,
+        "width": 272.0,
+        "height": 14.1534
+      },
+      "font_size_pt": 34,
+      "minimum_font_size_pt": 32,
+      "line_count": 1,
+      "overflow": false
+    },
+    {
+      "text_block_id": "text-measure-primitive-0002-01",
+      "target_region_id": "background-comparison-card",
+      "bbox": {
+        "x": 34.0,
+        "y": 310.6534,
+        "width": 132.5,
+        "height": 10.5833
+      },
+      "font_size_pt": 25,
+      "minimum_font_size_pt": 24,
+      "line_count": 1,
+      "overflow": false
+    },
+    {
+      "text_block_id": "text-measure-primitive-0002-02",
+      "target_region_id": "background-comparison-card",
+      "bbox": {
+        "x": 34.0,
+        "y": 324.2368,
+        "width": 132.5,
+        "height": 45.1556
+      },
+      "font_size_pt": 25,
+      "minimum_font_size_pt": 24,
+      "line_count": 4,
+      "overflow": false
+    },
+    {
+      "text_block_id": "text-measure-primitive-0002-03",
+      "target_region_id": "background-comparison-card",
+      "bbox": {
+        "x": 173.5,
+        "y": 310.6534,
+        "width": 132.5,
+        "height": 10.5833
+      },
+      "font_size_pt": 25,
+      "minimum_font_size_pt": 24,
+      "line_count": 1,
+      "overflow": false
+    },
+    {
+      "text_block_id": "text-measure-primitive-0002-04",
+      "target_region_id": "background-comparison-card",
+      "bbox": {
+        "x": 173.5,
+        "y": 324.2368,
+        "width": 132.5,
+        "height": 45.1556
+      },
+      "font_size_pt": 25,
+      "minimum_font_size_pt": 24,
+      "line_count": 4,
+      "overflow": false
+    },
+    {
+      "text_block_id": "text-measure-subsection-poster-subsec-003",
+      "target_region_id": "background-challenge-card",
+      "bbox": {
+        "x": 34.0,
+        "y": 387.5,
+        "width": 272.0,
+        "height": 14.1534
+      },
+      "font_size_pt": 34,
+      "minimum_font_size_pt": 32,
+      "line_count": 1,
+      "overflow": false
+    },
+    {
+      "text_block_id": "text-measure-primitive-0003-01",
+      "target_region_id": "background-challenge-card",
+      "bbox": {
+        "x": 34.0,
+        "y": 407.1534,
+        "width": 272.0,
+        "height": 23.4809
+      },
+      "font_size_pt": 26,
+      "minimum_font_size_pt": 25,
+      "line_count": 2,
+      "overflow": false
+    },
+    {
+      "text_block_id": "text-measure-primitive-0003-02",
+      "target_region_id": "background-challenge-card",
+      "bbox": {
+        "x": 34.0,
+        "y": 433.1343,
+        "width": 272.0,
+        "height": 11.7404
+      },
+      "font_size_pt": 26,
+      "minimum_font_size_pt": 25,
+      "line_count": 1,
+      "overflow": false
+    },
+    {
+      "text_block_id": "text-measure-subsection-poster-subsec-004",
+      "target_region_id": "method-summary-card",
+      "bbox": {
+        "x": 352.0,
+        "y": 174.5,
+        "width": 486.0,
+        "height": 14.1534
+      },
+      "font_size_pt": 34,
+      "minimum_font_size_pt": 32,
+      "line_count": 1,
+      "overflow": false
+    },
+    {
+      "text_block_id": "text-measure-primitive-0004-01",
+      "target_region_id": "reason-act-observe-component",
+      "bbox": {
+        "x": 359.0,
+        "y": 193.6534,
+        "width": 472.0,
+        "height": 11.7404
+      },
+      "font_size_pt": 26,
+      "minimum_font_size_pt": 25,
+      "line_count": 1,
+      "overflow": false
+    },
+    {
+      "text_block_id": "text-measure-primitive-0004-02",
+      "target_region_id": "reason-act-observe-component",
+      "bbox": {
+        "x": 359.0,
+        "y": 207.1939,
+        "width": 472.0,
+        "height": 11.7404
+      },
+      "font_size_pt": 26,
+      "minimum_font_size_pt": 25,
+      "line_count": 1,
+      "overflow": false
+    },
+    {
+      "text_block_id": "text-measure-primitive-0004-03",
+      "target_region_id": "reason-act-observe-component",
+      "bbox": {
+        "x": 359.0,
+        "y": 220.7343,
+        "width": 472.0,
+        "height": 11.7404
+      },
+      "font_size_pt": 26,
+      "minimum_font_size_pt": 25,
+      "line_count": 1,
+      "overflow": false
+    },
+    {
+      "text_block_id": "text-measure-subsection-poster-subsec-006",
+      "target_region_id": "method-summary-card",
+      "bbox": {
+        "x": 352.0,
+        "y": 236.7748,
+        "width": 486.0,
+        "height": 14.1534
+      },
+      "font_size_pt": 34,
+      "minimum_font_size_pt": 32,
+      "line_count": 1,
+      "overflow": false
+    },
+    {
+      "text_block_id": "text-measure-primitive-0006-01",
+      "target_region_id": "method-summary-card",
+      "bbox": {
+        "x": 352.0,
+        "y": 255.9282,
+        "width": 486.0,
+        "height": 11.7404
+      },
+      "font_size_pt": 26,
+      "minimum_font_size_pt": 25,
+      "line_count": 1,
+      "overflow": false
+    },
+    {
+      "text_block_id": "text-measure-primitive-0006-02",
+      "target_region_id": "method-summary-card",
+      "bbox": {
+        "x": 352.0,
+        "y": 269.6687,
+        "width": 486.0,
+        "height": 11.7404
+      },
+      "font_size_pt": 26,
+      "minimum_font_size_pt": 25,
+      "line_count": 1,
+      "overflow": false
+    },
+    {
+      "text_block_id": "text-measure-subsection-poster-subsec-007",
+      "target_region_id": "hero-context-card",
+      "bbox": {
+        "x": 352.0,
+        "y": 298.5,
+        "width": 486.0,
+        "height": 14.1534
+      },
+      "font_size_pt": 34,
+      "minimum_font_size_pt": 32,
+      "line_count": 1,
+      "overflow": false
+    },
+    {
+      "text_block_id": "text-measure-primitive-0007-01",
+      "target_region_id": "hero-context-card",
+      "bbox": {
+        "x": 352.0,
+        "y": 318.1534,
+        "width": 486.0,
+        "height": 10.8232
+      },
+      "font_size_pt": 26,
+      "minimum_font_size_pt": 24,
+      "line_count": 1,
+      "overflow": false
+    },
+    {
+      "text_block_id": "text-measure-primitive-0007-02",
+      "target_region_id": "hero-context-card",
+      "bbox": {
+        "x": 352.0,
+        "y": 331.4766,
+        "width": 486.0,
+        "height": 11.2889
+      },
+      "font_size_pt": 25,
+      "minimum_font_size_pt": 24,
+      "line_count": 1,
+      "overflow": false
+    },
+    {
+      "text_block_id": "text-measure-primitive-0007-03",
+      "target_region_id": "hero-context-card",
+      "bbox": {
+        "x": 352.0,
+        "y": 345.2655,
+        "width": 486.0,
+        "height": 11.2889
+      },
+      "font_size_pt": 25,
+      "minimum_font_size_pt": 24,
+      "line_count": 1,
+      "overflow": false
+    },
+    {
+      "text_block_id": "text-measure-primitive-0016-01",
+      "target_region_id": "figure-labels-legend-caption-area",
+      "bbox": {
+        "x": 354.0,
+        "y": 777.0,
+        "width": 482.0,
+        "height": 10.0612
+      },
+      "font_size_pt": 23,
+      "minimum_font_size_pt": 20,
+      "line_count": 1,
+      "overflow": false
+    },
+    {
+      "text_block_id": "text-measure-primitive-0017-01",
+      "target_region_id": "figure-labels-legend-caption-area",
+      "bbox": {
+        "x": 354.0,
+        "y": 789.5612,
+        "width": 482.0,
+        "height": 9.6238
+      },
+      "font_size_pt": 22,
+      "minimum_font_size_pt": 20,
+      "line_count": 1,
+      "overflow": false
+    },
+    {
+      "text_block_id": "text-measure-subsection-poster-subsec-005",
+      "target_region_id": "interaction-loop-card",
+      "bbox": {
+        "x": 884.0,
+        "y": 642.5,
+        "width": 271.0,
+        "height": 14.1534
+      },
+      "font_size_pt": 34,
+      "minimum_font_size_pt": 32,
+      "line_count": 1,
+      "overflow": false
+    },
+    {
+      "text_block_id": "text-measure-primitive-0005-01",
+      "target_region_id": "interaction-loop-card",
+      "bbox": {
+        "x": 884.0,
+        "y": 662.1534,
+        "width": 271.0,
+        "height": 23.4809
+      },
+      "font_size_pt": 26,
+      "minimum_font_size_pt": 25,
+      "line_count": 2,
+      "overflow": false
+    },
+    {
+      "text_block_id": "text-measure-primitive-0005-02",
+      "target_region_id": "interaction-loop-card",
+      "bbox": {
+        "x": 884.0,
+        "y": 688.1343,
+        "width": 271.0,
+        "height": 23.4809
+      },
+      "font_size_pt": 26,
+      "minimum_font_size_pt": 25,
+      "line_count": 2,
+      "overflow": false
+    },
+    {
+      "text_block_id": "text-measure-subsection-poster-subsec-008",
+      "target_region_id": "experiments-table-card",
+      "bbox": {
+        "x": 884.0,
+        "y": 174.5,
+        "width": 271.0,
+        "height": 14.1534
+      },
+      "font_size_pt": 34,
+      "minimum_font_size_pt": 32,
+      "line_count": 1,
+      "overflow": false
+    },
+    {
+      "text_block_id": "text-measure-primitive-0018-01",
+      "target_region_id": "experiments-table-card",
+      "bbox": {
+        "x": 884.0,
+        "y": 390.1122,
+        "width": 271.0,
+        "height": 20.1224
+      },
+      "font_size_pt": 23,
+      "minimum_font_size_pt": 20,
+      "line_count": 2,
+      "overflow": false
+    },
+    {
+      "text_block_id": "text-measure-subsection-poster-subsec-009",
+      "target_region_id": "baseline-comparison-card",
+      "bbox": {
+        "x": 884.0,
+        "y": 420.5,
+        "width": 271.0,
+        "height": 14.1534
+      },
+      "font_size_pt": 34,
+      "minimum_font_size_pt": 32,
+      "line_count": 1,
+      "overflow": false
+    },
+    {
+      "text_block_id": "text-measure-primitive-0009-01",
+      "target_region_id": "baseline-comparison-card",
+      "bbox": {
+        "x": 884.0,
+        "y": 445.6534,
+        "width": 132.0,
+        "height": 10.5833
+      },
+      "font_size_pt": 25,
+      "minimum_font_size_pt": 24,
+      "line_count": 1,
+      "overflow": false
+    },
+    {
+      "text_block_id": "text-measure-primitive-0009-02",
+      "target_region_id": "baseline-comparison-card",
+      "bbox": {
+        "x": 884.0,
+        "y": 459.2368,
+        "width": 132.0,
+        "height": 33.8667
+      },
+      "font_size_pt": 25,
+      "minimum_font_size_pt": 24,
+      "line_count": 3,
+      "overflow": false
+    },
+    {
+      "text_block_id": "text-measure-primitive-0009-03",
+      "target_region_id": "baseline-comparison-card",
+      "bbox": {
+        "x": 1023.0,
+        "y": 445.6534,
+        "width": 132.0,
+        "height": 10.5833
+      },
+      "font_size_pt": 25,
+      "minimum_font_size_pt": 24,
+      "line_count": 1,
+      "overflow": false
+    },
+    {
+      "text_block_id": "text-measure-primitive-0009-04",
+      "target_region_id": "baseline-comparison-card",
+      "bbox": {
+        "x": 1023.0,
+        "y": 459.2368,
+        "width": 132.0,
+        "height": 45.1556
+      },
+      "font_size_pt": 25,
+      "minimum_font_size_pt": 24,
+      "line_count": 4,
+      "overflow": false
+    },
+    {
+      "text_block_id": "text-measure-subsection-poster-subsec-010",
+      "target_region_id": "evidence-card",
+      "bbox": {
+        "x": 884.0,
+        "y": 537.5,
+        "width": 271.0,
+        "height": 14.1534
+      },
+      "font_size_pt": 34,
+      "minimum_font_size_pt": 32,
+      "line_count": 1,
+      "overflow": false
+    },
+    {
+      "text_block_id": "text-measure-primitive-0010-01",
+      "target_region_id": "evidence-card",
+      "bbox": {
+        "x": 884.0,
+        "y": 557.1534,
+        "width": 271.0,
+        "height": 35.7717
+      },
+      "font_size_pt": 26,
+      "minimum_font_size_pt": 25,
+      "line_count": 3,
+      "overflow": false
+    },
+    {
+      "text_block_id": "text-measure-primitive-0010-02",
+      "target_region_id": "evidence-card",
+      "bbox": {
+        "x": 884.0,
+        "y": 595.4251,
+        "width": 271.0,
+        "height": 11.9239
+      },
+      "font_size_pt": 26,
+      "minimum_font_size_pt": 25,
+      "line_count": 1,
+      "overflow": false
+    },
+    {
+      "text_block_id": "text-measure-primitive-0010-03",
+      "target_region_id": "evidence-card",
+      "bbox": {
+        "x": 884.0,
+        "y": 609.849,
+        "width": 271.0,
+        "height": 11.9239
+      },
+      "font_size_pt": 26,
+      "minimum_font_size_pt": 25,
+      "line_count": 1,
+      "overflow": false
+    },
+    {
+      "text_block_id": "text-measure-subsection-poster-subsec-011",
+      "target_region_id": "discussion-card",
+      "bbox": {
+        "x": 34.0,
+        "y": 504.5,
+        "width": 272.0,
+        "height": 14.1534
+      },
+      "font_size_pt": 34,
+      "minimum_font_size_pt": 32,
+      "line_count": 1,
+      "overflow": false
+    },
+    {
+      "text_block_id": "text-measure-primitive-0019-01",
+      "target_region_id": "discussion-card",
+      "bbox": {
+        "x": 34.0,
+        "y": 575.9924,
+        "width": 272.0,
+        "height": 20.1224
+      },
+      "font_size_pt": 23,
+      "minimum_font_size_pt": 20,
+      "line_count": 2,
+      "overflow": false
+    },
+    {
+      "text_block_id": "text-measure-primitive-0020-01",
+      "target_region_id": "discussion-card",
+      "bbox": {
+        "x": 34.0,
+        "y": 598.1148,
+        "width": 272.0,
+        "height": 19.2476
+      },
+      "font_size_pt": 22,
+      "minimum_font_size_pt": 20,
+      "line_count": 2,
+      "overflow": false
+    },
+    {
+      "text_block_id": "text-measure-subsection-poster-subsec-012",
+      "target_region_id": "human-correction-card",
+      "bbox": {
+        "x": 34.0,
+        "y": 638.5,
+        "width": 272.0,
+        "height": 14.1534
+      },
+      "font_size_pt": 34,
+      "minimum_font_size_pt": 32,
+      "line_count": 1,
+      "overflow": false
+    },
+    {
+      "text_block_id": "text-measure-primitive-0012-01",
+      "target_region_id": "human-correction-card",
+      "bbox": {
+        "x": 34.0,
+        "y": 658.1534,
+        "width": 272.0,
+        "height": 23.4809
+      },
+      "font_size_pt": 26,
+      "minimum_font_size_pt": 25,
+      "line_count": 2,
+      "overflow": false
+    },
+    {
+      "text_block_id": "text-measure-primitive-0012-02",
+      "target_region_id": "human-correction-card",
+      "bbox": {
+        "x": 34.0,
+        "y": 684.1343,
+        "width": 272.0,
+        "height": 23.4809
+      },
+      "font_size_pt": 26,
+      "minimum_font_size_pt": 25,
+      "line_count": 2,
+      "overflow": false
+    },
+    {
+      "text_block_id": "text-measure-subsection-poster-subsec-013",
+      "target_region_id": "limitation-card",
+      "bbox": {
+        "x": 34.0,
+        "y": 723.5,
+        "width": 272.0,
+        "height": 14.1534
+      },
+      "font_size_pt": 34,
+      "minimum_font_size_pt": 32,
+      "line_count": 1,
+      "overflow": false
+    },
+    {
+      "text_block_id": "text-measure-primitive-0013-01",
+      "target_region_id": "limitation-card",
+      "bbox": {
+        "x": 34.0,
+        "y": 743.1534,
+        "width": 272.0,
+        "height": 23.8478
+      },
+      "font_size_pt": 26,
+      "minimum_font_size_pt": 25,
+      "line_count": 2,
+      "overflow": false
+    },
+    {
+      "text_block_id": "text-measure-primitive-0013-02",
+      "target_region_id": "limitation-card",
+      "bbox": {
+        "x": 34.0,
+        "y": 769.5012,
+        "width": 272.0,
+        "height": 23.8478
+      },
+      "font_size_pt": 26,
+      "minimum_font_size_pt": 25,
+      "line_count": 2,
+      "overflow": false
+    },
+    {
+      "text_block_id": "text-measure-subsection-poster-subsec-014",
+      "target_region_id": "takeaway-card",
+      "bbox": {
+        "x": 884.0,
+        "y": 729.5,
+        "width": 271.0,
+        "height": 14.1534
+      },
+      "font_size_pt": 34,
+      "minimum_font_size_pt": 32,
+      "line_count": 1,
+      "overflow": false
+    },
+    {
+      "text_block_id": "text-measure-primitive-0014-01",
+      "target_region_id": "takeaway-card",
+      "bbox": {
+        "x": 884.0,
+        "y": 749.1534,
+        "width": 271.0,
+        "height": 36.7453
+      },
+      "font_size_pt": 28,
+      "minimum_font_size_pt": 26,
+      "line_count": 3,
+      "overflow": false
+    }
+  ],
+  "status": "passed"
+}

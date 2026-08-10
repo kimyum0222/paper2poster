@@ -44,6 +44,10 @@ SCHEMAS = (
     "visual-critique.schema.json", "visual-design-brief.schema.json",
     "protected-regions.schema.json", "mockup-request.schema.json",
     "mockup-selection.schema.json", "visual-revision-plan.schema.json",
+    "visual-style-request.schema.json", "image-provider-result.schema.json",
+    "visual-style-validation-report.schema.json",
+    "visual-style-content-overlay-manifest.schema.json",
+    "image-style-provider-config.schema.json",
 )
 
 
@@ -250,7 +254,7 @@ class VisualDesignExplorationV0Test(unittest.TestCase):
 
     def test_no_external_api_or_browser_imports(self) -> None:
         package = PROJECT_ROOT / "module5/experimental/visual_design_exploration_v0"
-        pattern = re.compile(r"^\s*(?:from|import)\s+(?:requests|httpx|openai|anthropic|selenium|playwright|cairosvg)\b", re.MULTILINE)
+        pattern = re.compile(r"^\s*(?:from|import)\s+(?:requests|httpx|openai|anthropic|selenium|playwright)\b", re.MULTILINE)
         for path in package.glob("*.py"):
             self.assertIsNone(pattern.search(path.read_text(encoding="utf-8")), path)
 

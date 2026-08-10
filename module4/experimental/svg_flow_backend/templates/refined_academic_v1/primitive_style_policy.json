@@ -1,0 +1,58 @@
+{
+  "artifact_type": "paper2poster.experimental.refined_academic_v1.primitive_style_policy",
+  "schema_version": "0.1.0",
+  "profile": "vision_to_template_refined_academic_v1",
+  "template_id": "refined_academic_v1",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "policies": [
+    {
+      "primitive_type": "bullet_list",
+      "surface_role": "pale_information_card",
+      "text_source": "official_flow_text_layout",
+      "bullets_rendered_as": "official_text_lines_only"
+    },
+    {
+      "primitive_type": "comparison",
+      "surface_role": "two_cell_comparison_card",
+      "text_source": "official_flow_text_layout",
+      "divider": "vertical_rule"
+    },
+    {
+      "primitive_type": "numbered_steps",
+      "surface_role": "reason_act_observe_sequence",
+      "text_source": "official_flow_text_layout",
+      "ornamental_step_badges": "allowed_from_formal_step_order"
+    },
+    {
+      "primitive_type": "figure",
+      "surface_role": "scientific_asset_frame",
+      "asset_source": "poster_assets.flow.json",
+      "crop": "never"
+    },
+    {
+      "primitive_type": "figure_caption",
+      "surface_role": "caption_strip",
+      "text_source": "official_flow_text_layout"
+    },
+    {
+      "primitive_type": "figure_annotation",
+      "surface_role": "caption_strip",
+      "text_source": "official_flow_text_layout"
+    },
+    {
+      "primitive_type": "evidence_interpretation",
+      "surface_role": "evidence_card",
+      "text_source": "official_flow_text_layout"
+    },
+    {
+      "primitive_type": "limitation_callout",
+      "surface_role": "limitation_card",
+      "text_source": "official_flow_text_layout"
+    },
+    {
+      "primitive_type": "takeaway",
+      "surface_role": "takeaway_card",
+      "text_source": "official_flow_text_layout"
+    }
+  ]
+}

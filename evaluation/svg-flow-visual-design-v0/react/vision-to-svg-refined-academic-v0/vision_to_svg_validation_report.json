@@ -1,0 +1,204 @@
+{
+  "artifact_type": "paper2poster.experimental.vision_to_svg_validation_report",
+  "schema_version": "0.1.0",
+  "profile": "vision_to_svg_refined_academic_v0",
+  "reconstruction_mode": "style_with_locked_content_geometry",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "validator_version": "vision-to-svg-validator/0.1.0",
+  "status": "passed",
+  "valid": true,
+  "checks": {
+    "scene_spec_schema": {
+      "status": "passed",
+      "details": {}
+    },
+    "style_layer_has_no_text_or_scientific_assets": {
+      "status": "passed",
+      "details": {
+        "text_count": 0,
+        "image_count": 0
+      }
+    },
+    "all_text_lines_exact": {
+      "status": "passed",
+      "details": {
+        "line_count": 85,
+        "svg_order_matches_baseline": true,
+        "flow_text_layout_multiset_exact": true
+      }
+    },
+    "title_exact": {
+      "status": "passed",
+      "details": {
+        "line_count": 2
+      }
+    },
+    "authors_exact": {
+      "status": "passed",
+      "details": {
+        "author_line": "Shunyu Yao∗*,1, Jeffrey Zhao2, Dian Yu2, Nan Du2, Izhak Shafran2, Karthik Narasimhan1, Yuan Cao2"
+      }
+    },
+    "numbers_exact": {
+      "status": "passed",
+      "details": {
+        "numeric_source": "text_line_identity"
+      }
+    },
+    "scientific_asset_hashes_exact": {
+      "status": "passed",
+      "details": {
+        "asset_count": 3
+      }
+    },
+    "no_generated_scientific_figure": {
+      "status": "passed",
+      "details": {
+        "source_ids": [
+          "fig-0001",
+          "tbl-0001",
+          "tbl-0002"
+        ]
+      }
+    },
+    "no_full_poster_png_embedding": {
+      "status": "passed",
+      "details": {
+        "image_count": 3
+      }
+    },
+    "canvas_exact": {
+      "status": "passed",
+      "details": {}
+    },
+    "text_bbox_exact": {
+      "status": "passed",
+      "details": {
+        "text_group_count": 56
+      }
+    },
+    "figure_bbox_exact": {
+      "status": "passed",
+      "details": {
+        "image_count": 3
+      }
+    },
+    "current_flow_layout_bbox_exact": {
+      "status": "passed",
+      "details": {
+        "layout_sha256": "f3411c395f2ac2adf439098b6cf6b3305d03502ecd14d924520f22c3c7b0180d"
+      }
+    },
+    "no_unexpected_content_movement": {
+      "status": "passed",
+      "details": {}
+    },
+    "no_content_clipping": {
+      "status": "passed",
+      "details": {}
+    },
+    "svg_safety": {
+      "status": "passed",
+      "details": {
+        "errors": []
+      }
+    },
+    "stable_ids": {
+      "status": "passed",
+      "details": {}
+    },
+    "no_script_foreignobject_external_url": {
+      "status": "passed",
+      "details": {}
+    },
+    "no_unknown_image_asset": {
+      "status": "passed",
+      "details": {}
+    },
+    "no_style_element_covering_protected_content": {
+      "status": "passed",
+      "details": {
+        "errors": []
+      }
+    },
+    "raster_decoration_safety": {
+      "status": "passed",
+      "details": {
+        "asset_count": 0
+      }
+    },
+    "supported_components_implemented": {
+      "status": "passed",
+      "details": {
+        "feature_count": 12
+      }
+    },
+    "scene_spec_coverage": {
+      "status": "passed",
+      "details": {
+        "component_count": 47
+      }
+    },
+    "registered_icon_coverage": {
+      "status": "passed",
+      "details": {
+        "registry_count": 9
+      }
+    },
+    "gradient_pattern_coverage": {
+      "status": "passed",
+      "details": {}
+    },
+    "unsupported_features_explicit": {
+      "status": "passed",
+      "details": {}
+    },
+    "deferred_layout_changes_explicit": {
+      "status": "passed",
+      "details": {}
+    },
+    "deterministic_style_layer_hash": {
+      "status": "passed",
+      "details": {
+        "sha256": "0c95847f0383ccab2b20938e264a72ad7bbc1ad3690107905fd5ad2ba1eb15c2"
+      }
+    },
+    "deterministic_final_svg_hash": {
+      "status": "passed",
+      "details": {
+        "sha256": "4fb0475275dceb022b3fc02961801ac7df56b8063e60446f9b2105909d558f01"
+      }
+    },
+    "preview_generated": {
+      "status": "passed",
+      "details": {
+        "renderer": "pillow_scene_replay_exact_content_overlay",
+        "preview_is_svg_rasterization": false,
+        "content_overlay_used": true,
+        "preview_path": "evaluation/svg-flow-visual-design-v0/react/vision-to-svg-refined-academic-v0/refined_academic_preview.png",
+        "preview_png_sha256": "5411fd5fce26c72ee472d18119a605c67f551230866dba38802b536fe7bd2d58",
+        "comparison_path": "evaluation/svg-flow-visual-design-v0/react/vision-to-svg-refined-academic-v0/original_vs_mockup_vs_svg.png",
+        "comparison_png_sha256": "34bfaf58b584e597ae0844cb0d6bf35f591378a6d3a56055c56320ec86c63474",
+        "width_px": 7022,
+        "height_px": 4967
+      }
+    }
+  },
+  "errors": [],
+  "warnings": [
+    {
+      "code": "PREVIEW_IS_CONTENT_LOCKED_REPLAY",
+      "message": "No reliable local SVG rasterizer was available; preview uses deterministic Pillow scene replay plus exact content overlay."
+    }
+  ],
+  "metrics": {
+    "style_layer_sha256": "0c95847f0383ccab2b20938e264a72ad7bbc1ad3690107905fd5ad2ba1eb15c2",
+    "final_svg_sha256": "4fb0475275dceb022b3fc02961801ac7df56b8063e60446f9b2105909d558f01",
+    "scene_component_count": 47,
+    "vector_component_count": 47,
+    "raster_component_count": 0,
+    "deferred_layout_change_count": 5,
+    "unsupported_feature_count": 4
+  },
+  "manifest_sha256": "ac7ffa555923f55aeb10c53ecd109902cd8f60a532637f3662729ce44dbc3834"
+}

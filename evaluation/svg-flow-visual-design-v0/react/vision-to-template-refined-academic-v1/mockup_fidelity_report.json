@@ -1,0 +1,92 @@
+{
+  "artifact_type": "paper2poster.experimental.refined_academic_v1.mockup_fidelity_report",
+  "schema_version": "0.1.0",
+  "profile": "vision_to_template_refined_academic_v1",
+  "template_id": "refined_academic_v1",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "comparison_inputs": {
+    "mockup": "evaluation/svg-flow-visual-design-v0/react/generative-mockups-v1/mockup_refined_academic.png",
+    "new_svg_direct_preview": {
+      "path": "evaluation/svg-flow-visual-design-v0/react/vision-to-template-refined-academic-v1/direct_svg_preview.png",
+      "sha256": "9617b6ea8188e027dc028ffc40157eb1a4d661aec1e87ff80320401e9002ede6",
+      "width_px": 1800,
+      "height_px": 1273,
+      "aspect_ratio": 1.413982718,
+      "mode": "RGB",
+      "renderer": "cairosvg.svg2png",
+      "source_svg": "evaluation/svg-flow-visual-design-v0/react/vision-to-template-refined-academic-v1/poster_refined_academic_v1.svg"
+    }
+  },
+  "structural_fidelity": [
+    {
+      "feature": "Section numbering",
+      "status": "implemented",
+      "assessment": "Formal section-order numerals rendered in macro badges; not OCR-derived."
+    },
+    {
+      "feature": "Icon coverage",
+      "status": "implemented",
+      "assessment": "All requested roles are present in the controlled icon registry or card icons."
+    },
+    {
+      "feature": "Header treatment",
+      "status": "implemented",
+      "assessment": "Full-width navy gradient and angled accents rebuilt as SVG primitives."
+    },
+    {
+      "feature": "Macro Header treatment",
+      "status": "implemented",
+      "assessment": "Dark rounded header bars with badge and registered icon zones."
+    },
+    {
+      "feature": "card/surface coverage",
+      "status": "implemented",
+      "assessment": "Background, discussion, limitation, human correction, takeaway, comparison, evidence, and method cards are explicit regions."
+    },
+    {
+      "feature": "Hero framing",
+      "status": "implemented",
+      "assessment": "Central source figure is reframed without crop or mockup bitmap reuse."
+    },
+    {
+      "feature": "Comparison treatment",
+      "status": "implemented",
+      "assessment": "Comparison sections have paired cell surfaces and dividers."
+    },
+    {
+      "feature": "Evidence treatment",
+      "status": "implemented",
+      "assessment": "Evidence table and interpretation receive separate right-column surfaces."
+    },
+    {
+      "feature": "Footer",
+      "status": "implemented",
+      "assessment": "Footer ribbon implemented as vector surface without extra content text."
+    },
+    {
+      "feature": "whitespace rhythm",
+      "status": "partial",
+      "assessment": "Major whitespace rhythm and gutters changed; exact mockup micro-spacing is approximated."
+    }
+  ],
+  "regional_differences": [
+    {
+      "region": "Header",
+      "difference": "Template uses official title/authors at formal sizes, so header remains slightly taller and text-authentic than the mockup."
+    },
+    {
+      "region": "central Hero Figure",
+      "difference": "Scientific figure pixels and aspect ratio are preserved; mockup-like redrawing of the internal diagram is intentionally not implemented."
+    },
+    {
+      "region": "Footer",
+      "difference": "Footer is a vector visual stop only because no authoritative footer text exists in formal content."
+    },
+    {
+      "region": "Right column",
+      "difference": "Interaction Loop and Takeaway are relocated into right-column cards while preserving original macro lineage in mapping artifacts."
+    }
+  ],
+  "mockup_ocr_text_used": false,
+  "full_mockup_png_embedded": false
+}

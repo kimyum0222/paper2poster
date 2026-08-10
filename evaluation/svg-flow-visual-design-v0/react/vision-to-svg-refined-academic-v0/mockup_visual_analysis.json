@@ -1,0 +1,147 @@
+{
+  "artifact_type": "paper2poster.experimental.mockup_visual_analysis",
+  "schema_version": "0.1.0",
+  "profile": "vision_to_svg_refined_academic_v0",
+  "reconstruction_mode": "style_with_locked_content_geometry",
+  "document_id": "sha256:f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+  "inputs": {
+    "formal_preview": "evaluation/svg-flow-hierarchical-v1/react/slot-capacity-v2-phase4b/poster_flow_preview_highres.png",
+    "mockup": "evaluation/svg-flow-visual-design-v0/react/generative-mockups-v1/mockup_refined_academic.png",
+    "flow_layout": "evaluation/svg-flow-hierarchical-v1/react/slot-capacity-v2-phase2/flow_layout.json"
+  },
+  "content_boundary": {
+    "mockup_ocr_permitted": false,
+    "mockup_text_used_as_source": false,
+    "mockup_figures_used_as_source": false,
+    "formal_text_source": "flow_text_layout.json",
+    "formal_asset_source": "poster_assets.flow.json"
+  },
+  "items": [
+    {
+      "category": "overall_palette",
+      "observation": "Deep navy anchors, pale blue surfaces, white content fields, and thin cool-blue rules dominate the selected design reference.",
+      "inferred_design_intent": "Use a calmer academic palette with high contrast header and low chroma body panels.",
+      "implementation_proposal": "Map to controlled navy, steel-blue, pale-blue, white, and slate tokens; leave text values and asset pixels unchanged.",
+      "confidence": 0.92
+    },
+    {
+      "category": "global_header",
+      "observation": "The header reads as a strong full-width band with subtle depth and brighter upper emphasis.",
+      "inferred_design_intent": "Make paper identity the first visual anchor without changing its locked text boxes.",
+      "implementation_proposal": "Replace header fills with a linear navy gradient and add clipped angled accents below identity text.",
+      "confidence": 0.9
+    },
+    {
+      "category": "column_hierarchy",
+      "observation": "The three columns are separated by fine vertical rules and slightly lifted pale surfaces.",
+      "inferred_design_intent": "Keep scan paths distinct while softening the rigid baseline grid.",
+      "implementation_proposal": "Restyle existing column and slot rectangles using the same Flow bboxes, shadows, and pale fills.",
+      "confidence": 0.86
+    },
+    {
+      "category": "Macro Header treatment",
+      "observation": "Major section headers use compact dark bars with small ordered badges and lightweight icon cues.",
+      "inferred_design_intent": "Make macro sections easier to identify before reading body copy.",
+      "implementation_proposal": "Apply dark gradient bars to existing MacroHeader surfaces; add shape-only badge disks and registered vector icons outside text.",
+      "confidence": 0.88
+    },
+    {
+      "category": "panel_surfaces",
+      "observation": "Body regions appear as pale blue-white panels with rounded corners and restrained separation.",
+      "inferred_design_intent": "Create a polished academic feel without adding new cards.",
+      "implementation_proposal": "Retain every panel bbox and alter only fill, stroke, radius, and shadow tokens.",
+      "confidence": 0.88
+    },
+    {
+      "category": "border_divider_system",
+      "observation": "Borders are thin, cool-blue, and less saturated than the baseline.",
+      "inferred_design_intent": "Use rules as hierarchy cues rather than heavy containment.",
+      "implementation_proposal": "Compile accent rules and lighter strokes; keep all geometry locked.",
+      "confidence": 0.84
+    },
+    {
+      "category": "corner_radius",
+      "observation": "Panels and comparison cells use small rounded corners.",
+      "inferred_design_intent": "Signal grouping while staying within a formal poster vocabulary.",
+      "implementation_proposal": "Use radius values from 3.5 to 6 mm on existing rectangular surfaces.",
+      "confidence": 0.83
+    },
+    {
+      "category": "gradients",
+      "observation": "Header and panel areas show subtle vertical tonal shifts.",
+      "inferred_design_intent": "Add dimensionality without raster texture.",
+      "implementation_proposal": "Use linearGradient and radialGradient definitions only.",
+      "confidence": 0.86
+    },
+    {
+      "category": "shadows",
+      "observation": "Panel separation is supported by soft shadowing rather than thick outlines.",
+      "inferred_design_intent": "Lift section groups while preserving dense readability.",
+      "implementation_proposal": "Use one limited feDropShadow filter on background panel layers.",
+      "confidence": 0.76
+    },
+    {
+      "category": "geometric_decoration",
+      "observation": "Small dots, angled slivers, and icon strokes add controlled energy.",
+      "inferred_design_intent": "Give the scientific layout a designed rhythm without replacing content.",
+      "implementation_proposal": "Use pattern dots, polygons, circles, and thin line motifs only.",
+      "confidence": 0.82
+    },
+    {
+      "category": "hero_emphasis",
+      "observation": "The central method/trajectory area receives the clearest visual frame and local callout surfaces.",
+      "inferred_design_intent": "Help viewers land on the method story before scanning results.",
+      "implementation_proposal": "Add a pale hero frame and accent rule around the existing central visual bbox; do not resize or redraw the figure.",
+      "confidence": 0.86
+    },
+    {
+      "category": "comparison_styling",
+      "observation": "Comparison cells use pale surfaces, thin borders, and compact label emphasis.",
+      "inferred_design_intent": "Make paired contrasts readable without changing copy.",
+      "implementation_proposal": "Restyle existing ComparisonItem rectangles and add tiny safe-margin registered icons.",
+      "confidence": 0.84
+    },
+    {
+      "category": "result_evidence_styling",
+      "observation": "The results column uses a framed table region with clear evidence separation.",
+      "inferred_design_intent": "Give empirical material a stronger but not larger visual container.",
+      "implementation_proposal": "Add a controlled evidence frame around existing table bboxes.",
+      "confidence": 0.82
+    },
+    {
+      "category": "discussion_takeaway_styling",
+      "observation": "Discussion and takeaway regions use calm pale callout treatment.",
+      "inferred_design_intent": "Separate limitations and closing message as review targets.",
+      "implementation_proposal": "Style existing support/takeaway slots with soft fills and accent rules; defer global footer migration.",
+      "confidence": 0.8
+    },
+    {
+      "category": "section_numbering",
+      "observation": "Number badges are present as section-order ornaments.",
+      "inferred_design_intent": "Give macro sections a quick ordinal cue.",
+      "implementation_proposal": "Implement badge surfaces as SVG shapes only; omit numeral glyphs to keep the final text set exact.",
+      "confidence": 0.78
+    },
+    {
+      "category": "icon_system",
+      "observation": "Simple line icons support background, method, experiment, evidence, comparison, correction, limitation, and takeaway roles.",
+      "inferred_design_intent": "Provide semantic scanning anchors independent of paper-specific wording.",
+      "implementation_proposal": "Draw icons from a controlled primitive registry; use no cropped mockup icon bitmaps.",
+      "confidence": 0.83
+    },
+    {
+      "category": "reading_flow_cues",
+      "observation": "Thin arrows and loop-like marks suggest progression through the central method story.",
+      "inferred_design_intent": "Clarify the reasoning-action-observation sequence visually.",
+      "implementation_proposal": "Use small line/polyline cues in safe whitespace; keep scientific figure geometry locked.",
+      "confidence": 0.75
+    },
+    {
+      "category": "whitespace_rhythm",
+      "observation": "The reference has more breathing room around local units than the current dense baseline.",
+      "inferred_design_intent": "Improve scan comfort and reduce visual heaviness.",
+      "implementation_proposal": "Apply only surface styling now; record spacing and relocation requests as deferred layout changes.",
+      "confidence": 0.79
+    }
+  ]
+}
